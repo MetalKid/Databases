@@ -113,7 +113,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 136,5,3,305,Clockwork Cuckoo,clockwork-cuckoo,ガチャコッコ,0,0,0,0,0,0,1380,320,530,660,520,300,-,,False
 137,6,2,365,Cloud Surfer,cloud-surfer,くものきょじん,0,0,0,0,0,0,1390,400,560,470,460,430,-,,False
 329,1,4,37,Cococoa Blobelisk,cococoa-blobelisk,チョコタワー,0,0,0,0,0,0,1360,480,470,360,600,480,-,,False
-665,1,2,20,Coconut Slime,placeholder-2,トロピカルスライム,0,,,,,,1400,380,470,510,510,550,"These hirsute handfuls have a habit of finding their way into actual coconut crops. They even contain a kind of milk, though it's far too viscous for human consumption.",,True
+665,1,2,20,Coconut Slime,coconut-slime,トロピカルスライム,0,,,,,,1400,380,470,510,510,550,"These hirsute handfuls have a habit of finding their way into actual coconut crops. They even contain a kind of milk, though it's far too viscous for human consumption.",,True
 444,5,4,316,Coralossus,coralossus,シーゴーレム,0,0,0,0,0,0,1380,380,630,590,380,390,-,,False
 512,7,4,466,Corpsickle,corpsickle,ポイズンゾンビ,0,0,0,0,0,0,1440,330,590,400,430,370,-,,False
 540,8,8,508,Corvus,corvus,堕天使エルギオス,0,0,0,0,0,0,1330,340,680,470,390,630,-,,False
@@ -239,7 +239,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 663,4,1,233,Gloomy Grublin,gloomygrublin,メソコボルト,1,1,1,1,3,3,1360,390,520,440,560,570,Innocent-looking imps that roam the grasslands. Often found weeping over boo-boos incurred by tripping over their own feet.,,True
 626,4,5,259,Gnumesis,gnumesis,まかいじゅう,0,0,0,0,0,0,1390,340,620,560,460,280,-,,False
 610,4,7,276,Gnuriel,gnuriel,デスゴーゴン,0,0,0,0,0,0,1360,280,610,640,460,400,-,,False
-673,5,2,316,Gold Golem,placeholder-10,ゴールドマン,0,,,,,,1400,420,520,580,380,600,"Silent servants of solid gold. Not to be confused with the storefront statues modelled after them, which are popular among merchants as symbols of wealth.",,True
+673,5,2,316,Gold Golem,gold-golem,ゴールドマン,0,,,,,,1400,420,520,580,380,600,"Silent servants of solid gold. Not to be confused with the storefront statues modelled after them, which are popular among merchants as symbols of wealth.",,True
 464,5,6,341,Golem,golem,ゴーレム,0,0,0,0,0,0,1370,280,630,690,400,390,-,,False
 486,6,5,404,Goobonce,ice-breaker,ブルーイーター,0,0,0,0,0,0,1300,330,660,430,580,460,-,,False
 282,5,3,304,Goodybag,goodybag,おどるほうせき,0,0,0,0,0,0,1290,490,470,620,530,630,-,,False
@@ -252,7 +252,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 611,5,7,350,Great Keeper,great-keeper,てんのもんばん,0,0,0,0,0,0,1440,330,550,680,380,270,-,,False
 552,4,4,243,Great Sabercat,great-sabercat,キラーパンサー,0,0,0,0,0,0,1340,300,640,440,580,360,-,,False
 168,4,1,232,Great Sabrecub,great-sabrecub,ベビーパンサー,1,1,2,3,3,1,1400,310,550,550,570,300,"The offspring of a great sabrecat. If taken in at an early age and lavished with care and affection, they can be tamed and kept as pets.",,True
-670,6,2,393,Greater Dracky,placeholder-7,ジャンボドラキー,0,,,,,,1430,430,530,560,310,610,"These gentle giants are the physical elite of drackykind, capable of crushing all comers. As kind as they are huge, they're always looking out for their smaller kin.",,True
+670,6,2,393,Greater Dracky,greater-dracky,ジャンボドラキー,0,,,,,,1430,430,530,560,310,610,"These gentle giants are the physical elite of drackykind, capable of crushing all comers. As kind as they are huge, they're always looking out for their smaller kin.",,True
 312,4,8,279,Greater Platypink,greater-platypink,ももいろキング,0,0,0,0,0,0,1420,410,520,570,380,440,-,,False
 427,4,5,257,Greater Platypunk,greater-platypunk,ビッグももんじゃ,0,0,0,0,0,0,1460,310,520,660,380,290,-,,False
 590,7,6,489,Green Bogey,green-bogey,キラーシャドー,0,0,0,0,0,0,1280,560,580,430,500,630,-,,False
@@ -295,7 +295,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 603,6,6,415,Hyperanemon,hyperanemon,ライオネック,0,0,0,0,0,0,1340,470,520,390,520,600,-,,False
 423,4,5,253,Hyperboarean,hyperboarean,アバランチャー,0,0,0,0,0,0,1390,330,610,530,480,300,-,,False
 471,6,4,386,Hypothermion,hypothermion,シャドーサタン,0,0,0,0,0,0,1320,430,530,470,540,580,-,,False
-666,2,1,75,Icy Dragling,placeholder-3,ピクシードラゴン,0,,,,,,1320,440,490,460,620,600,"Darling little dragons who could easily pass as pixies. Their favourite food (if you could call it that) is solid ice, but their tender tummies can't take too much.",,True
+666,2,1,75,Icy Dragling,icy-dragling,ピクシードラゴン,0,,,,,,1320,440,490,460,620,600,"Darling little dragons who could easily pass as pixies. Their favourite food (if you could call it that) is solid ice, but their tender tummies can't take too much.",,True
 179,6,1,385,Imp,imp,ベビーサタン,0,1,2,2,3,3,1300,310,570,530,570,680,"These little devils carry the future of the underworld upon their shoulders. Desperate to be seen as grown-up, they're always trying to cast spells they're not yet big or bad enough to pull off.",,True
 608,2,7,123,Infernal Serpent,infernal-serpent,サラマンダー,0,0,0,0,0,0,1410,350,630,420,390,450,-,,False
 286,7,3,459,Iron Maiden,iron-maiden,メイデンドール,0,0,0,0,0,0,1280,460,550,690,470,590,-,,False
@@ -304,7 +304,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 181,2,2,86,Jargon,jargon,デンデン竜,0,1,4,4,1,1,1400,310,650,590,430,340,"These chaps will shove anything and everything into their beloved jars<--->pickles, preserves, jams, chutneys...even the occasional weapon.",,True
 543,8,8,514,Jasper Unbound,jasper-unbound,魔軍司令ホメロス,0,0,0,0,0,0,1330,470,510,530,460,640,-,,False
 334,1,5,43,Jester Slime,jester-slime,スライムジョーカー,0,0,0,0,0,0,1300,660,400,410,570,690,-,,False
-667,3,2,166,Jingle Bug,placeholder-4,チンチロむし,1,,,,,,1300,440,500,410,680,590,"These oversized insects ring in the autumn. Their tintinnabulations may sound sweet to the ear, but make it difficult for them to flee from predators.",,True
+667,3,2,166,Jingle Bug,jingle-bug,チンチロむし,1,,,,,,1300,440,500,410,680,590,"These oversized insects ring in the autumn. Their tintinnabulations may sound sweet to the ear, but make it difficult for them to flee from predators.",,True
 288,6,3,382,Jinkster,jinkster,ひとつめピエロ,0,0,0,0,0,0,1330,560,490,350,530,630,-,,False
 429,4,5,260,Jowler,jowler,マムー,0,0,0,0,0,0,1410,300,620,540,440,300,-,,False
 492,6,6,411,Jugular joker,jugular-joker,キラージャック,0,0,0,0,0,0,1330,350,580,510,590,380,-,,False
@@ -356,7 +356,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 370,2,6,112,Mandrake Marshal,mandrake-marshal,シュプリンガー,0,0,0,0,0,0,1340,390,580,530,490,480,-,,False
 391,3,4,175,Mangleclaw,mangleclaw,スノーグリフォン,0,0,0,0,0,0,1320,560,520,270,580,590,-,,False
 425,4,5,255,Maniacal Mole,maniacal-mole,キラーピッケル,0,0,0,0,0,0,1360,300,590,500,580,320,-,,False
-664,1,2,12,Marislime,placeholder-1,アクアスライム,0,,,,,,1390,410,460,460,570,510,"When a careless slime fell into the sea, it was sink or swim<--->fortunately, some friendly fish were around to show it the ropes. Evolution eventually gave it the ability to stay underwater for extended periods without dissolving a bit.",,True
+664,1,2,12,Marislime,marislime,アクアスライム,0,,,,,,1390,410,460,460,570,510,"When a careless slime fell into the sea, it was sink or swim<--->fortunately, some friendly fish were around to show it the ropes. Evolution eventually gave it the ability to stay underwater for extended periods without dissolving a bit.",,True
 635,4,7,273,Marquis De Leon,marquis-de-leon,キングレオ,0,0,0,0,0,0,1360,320,520,560,450,640,-,Only available in the post-game.,False
 622,7,5,480,Marrow Escapee,marrow-escapee,ボーンプリズナー,0,0,0,0,0,0,1420,300,600,470,420,410,-,,False
 57,5,7,,Material Family (A),material-a,,0,,,,,,,,,,,,-,,True
@@ -458,7 +458,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 220,3,2,153,Pogoin' Penguin,pogoin-penguin,タップペンギー,0,0,0,0,0,0,1330,300,550,550,580,470,-,,False
 221,4,2,237,Powie Yowie,powie-yowie,イエティ,2,1,3,3,3,2,1360,290,600,570,540,420,"Shaggy-haired horrors at home in colder climates. They love an occasional dip in a hot spring, but when their fur is wet and slicked down you'll soon see they're thin as rakes.",,True
 298,5,3,303,Prancing Pillar,prancing-pillar,エンタシスマン,0,0,0,0,0,0,1380,360,540,560,450,480,-,,False
-669,6,2,398,Prestidigitator,placeholder-6,まほうつかい,0,,,,,,1360,530,430,440,550,630,"Insatiable greed for mystical power left these malign mages steeped in malevolence. Unable to reliably retain human form, they cloak their protean persons in robes.",,True
+669,6,2,398,Prestidigitator,prestidigitator,まほうつかい,0,,,,,,1360,530,430,440,550,630,"Insatiable greed for mystical power left these malign mages steeped in malevolence. Unable to reliably retain human form, they cloak their protean persons in robes.",,True
 413,3,8,204,Prism peacock,prism-peacock,にじくじゃく,0,0,0,0,0,0,1370,500,590,410,490,350,-,,False
 565,6,7,417,Pruslas,pruslas,ギガデーモン,0,0,0,0,0,0,1420,310,590,590,370,400,-,,False
 633,8,8,510,Psaro the Manslayer,psaro-the-manslayer,デスピサロ,0,0,0,0,0,0,1320,300,640,590,510,430,-,,False
@@ -542,7 +542,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 242,1,1,10,Slimeshroom,slimeshroom,マッシュスライム,0,0,0,0,0,0,1400,380,520,410,480,510,-,,False
 350,1,7,61,Slionheart,slionheart,ゴッドライダー,0,0,0,0,0,0,1270,420,630,590,520,510,-,,False
 244,2,1,73,Small Fry,small-fry,ドラゴンキッズ,2,3,2,1,2,1,1450,470,530,340,510,310,"Cheeky dragon hatchlings, or so it's commonly thought. They may well be full-grown, but no one knows who their parents are, so the truth remains unclear.",,True
-672,5,2,317,Smog,placeholder-9,スモーク,0,,,,,,1290,450,540,580,590,550,These murky amalgamations are the unquiet spirits of travellers who died deep in the mountains. They descend like mist to give victims a taste of what they suffered themselves.,,True
+672,5,2,317,Smog,smog,スモーク,0,,,,,,1290,450,540,580,590,550,These murky amalgamations are the unquiet spirits of travellers who died deep in the mountains. They descend like mist to give victims a taste of what they suffered themselves.,,True
 245,1,2,15,Snail Slime,snail-slime,スライムカルゴ,0,3,1,5,1,4,1410,470,480,820,240,630,The spiral shells shouldered by these slimes grow as they age. Some say they've seen shells so sizable that a human could live inside one.,,True
 414,3,8,205,Snipevine,snipevine,ロイヤルブルーム,0,0,0,0,0,0,1350,590,450,610,360,680,-,,False
 408,3,6,198,Snowbird,snowbird,ホークブリザード,0,0,0,0,0,0,1320,400,570,440,550,540,-,,False
@@ -585,7 +585,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 598,4,6,266,Tigergram,tigergram,とうだいタイガー,0,0,0,0,0,0,1310,370,650,490,540,420,-,,False
 260,3,1,156,Toady,toady,フロッガー,2,1,2,1,2,1,1410,360,560,450,520,390,"These ample amphibians might have mutated into mega-sized monsters, but they retain their love for croaking out a tune. They like to put on evening concerts just after the rain lets up.",,True
 485,6,5,402,Togre,togre,ネクロバルサ,0,0,0,0,0,0,1370,450,590,380,400,610,-,,False
-668,4,2,243,Tongue Fu Fighter,placeholder-5,ちゅうまじゅう,0,,,,,,1420,320,580,570,430,410,"Curious creatures that will literally lick anything they like the look of. As such, they find it rather difficult to make friends, and lap up lashings of sweet nectar to alleviate their loneliness.",,True
+668,4,2,243,Tongue Fu Fighter,tongue-fu-fighter,ちゅうまじゅう,0,,,,,,1420,320,580,570,430,410,"Curious creatures that will literally lick anything they like the look of. As such, they find it rather difficult to make friends, and lap up lashings of sweet nectar to alleviate their loneliness.",,True
 261,2,3,86,Tortoceratops,tortoceratops,デンタザウルス,0,0,0,0,0,0,1350,370,560,690,450,420,-,,False
 576,7,4,464,Tortured Soul,tortured-soul,なげきの亡霊,0,0,0,0,0,0,1370,510,320,520,540,670,-,,False
 572,3,3,167,Tree Feller,tree-feller,ヘルボックル,0,0,0,0,0,0,1320,430,530,500,600,430,-,,False
@@ -610,7 +610,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 71,7,1,,Undead Family (G),undead-g,,0,,,,,,,,,,,,-,,True
 78,7,8,,Undead Family (S),undead-s,,0,,,,,,,,,,,,-,,True
 79,7,9,,Undead Family (X),undead-x,,0,,,,,,,,,,,,-,,True
-674,5,2,314,Urnexpected,placeholder-11,あくまのツボ,0,,,,,,1350,470,500,590,480,580,"Travellers who peer inside these pots are put on the spot and ordered to say something funny. Luckily, they get the giggles at even the most groan-worthy jokes, so if you want that laugh, you don't really have to urn it.",,True
+674,5,2,314,Urnexpected,urnexpected,あくまのツボ,0,,,,,,1350,470,500,590,480,580,"Travellers who peer inside these pots are put on the spot and ordered to say something funny. Luckily, they get the giggles at even the most groan-worthy jokes, so if you want that laugh, you don't really have to urn it.",,True
 320,4,3,251,Ursa Major,ursa-major,グリズリー,0,0,0,0,0,0,1360,370,630,340,550,490,"Wild bears brimming with malice. Their territorial disputes can get seriously grisly, sending other monsters fleeing from the forest in their droves.",,True
 596,4,6,265,Ursa Mega,ursa-mega,ダースリカント,0,0,0,0,0,0,1290,340,640,460,580,500,-,,False
 262,4,2,239,Vampire Cat,vampire-cat,キャットフライ,1,3,1,2,4,3,1310,430,450,430,700,600,"Feline fiends that flit through gloomy skies. If you catch one grooming itself, it usually means rain is on the way.",,True
@@ -624,7 +624,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 268,6,2,368,Whizzard,whizzard,コンジャラー,0,0,0,0,0,0,1310,550,520,550,460,600,-,,False
 556,7,6,492,Wight King,wight-king,ワイトキング,0,0,0,0,0,0,1310,620,320,500,610,680,-,,False
 325,1,4,33,Wild Slime,wild-slime,スライムファング,0,0,0,0,0,0,1400,270,660,400,440,430,-,,False
-671,7,1,467,Will-o'-the-Whips,placeholder-8,ナイトウイプス,1,,,,,,1330,490,550,410,530,620,"These sneering spirits can insinuate their slender, supple bodies into the most cramped of crannies, ready to lash out when prey passes by.",,True
+671,7,1,467,Will-o'-the-Whips,will-o-the-whips,ナイトウイプス,1,,,,,,1330,490,550,410,530,620,"These sneering spirits can insinuate their slender, supple bodies into the most cramped of crannies, ready to lash out when prey passes by.",,True
 102,1,1,8,Wing Slime,wing-slime,はねスライム,0,3,2,1,3,2,1320,490,520,360,640,550,Slimes that sprouted wings to make dreams of soaring through the sky come true. Their wings double as a snug sleeping bag at night.,,True
 269,6,1,380,Winky,winky,おおめだま,1,2,2,2,2,2,1350,440,560,520,520,480,"Clocking in at over 50% eyeball, these ocular oddities have a soft spot for children. When they get angry, their eyes turn red and they grow in strength.",,True
 270,3,1,152,Woebergine,woebergine,ナスビナーラ,0,4,1,1,2,3,1360,610,490,440,480,570,These adorable vegetable-based monsters are proud of their ability to cut some rug. Any traveller straying into their terrain should be prepared to see them strut their stuff.,,True

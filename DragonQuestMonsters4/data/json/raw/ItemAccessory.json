@@ -1,0 +1,134 @@
+[
+  {
+    "ItemAccessoryId": 1,
+    "ItemId": 66,
+    "UpgradeLevel": 0,
+    "HPBonus": 10,
+    "MPBonus": 0,
+    "AttackBonus": 0,
+    "DefenceBonus": 0,
+    "AgilityBonus": 0,
+    "WisdomBonus": 0
+  },
+  {
+    "ItemAccessoryId": 2,
+    "ItemId": 66,
+    "UpgradeLevel": 1,
+    "HPBonus": 25,
+    "MPBonus": 0,
+    "AttackBonus": 0,
+    "DefenceBonus": 0,
+    "AgilityBonus": 0,
+    "WisdomBonus": 0
+  },
+  {
+    "ItemAccessoryId": 3,
+    "ItemId": 66,
+    "UpgradeLevel": 2,
+    "HPBonus": 40,
+    "MPBonus": 0,
+    "AttackBonus": 0,
+    "DefenceBonus": 0,
+    "AgilityBonus": 0,
+    "WisdomBonus": 0
+  },
+  {
+    "ItemAccessoryId": 4,
+    "ItemId": 67,
+    "UpgradeLevel": 0,
+    "HPBonus": 0,
+    "MPBonus": 10,
+    "AttackBonus": 0,
+    "DefenceBonus": 0,
+    "AgilityBonus": 0,
+    "WisdomBonus": 0
+  },
+  {
+    "ItemAccessoryId": 5,
+    "ItemId": 67,
+    "UpgradeLevel": 1,
+    "HPBonus": 0,
+    "MPBonus": 25,
+    "AttackBonus": 0,
+    "DefenceBonus": 0,
+    "AgilityBonus": 0,
+    "WisdomBonus": 0
+  },
+  {
+    "ItemAccessoryId": 6,
+    "ItemId": 67,
+    "UpgradeLevel": 2,
+    "HPBonus": 0,
+    "MPBonus": 40,
+    "AttackBonus": 0,
+    "DefenceBonus": 0,
+    "AgilityBonus": 0,
+    "WisdomBonus": 0
+  },
+  {
+    "ItemAccessoryId": 7,
+    "ItemId": 68,
+    "UpgradeLevel": 0,
+    "HPBonus": 0,
+    "MPBonus": 0,
+    "AttackBonus": 10,
+    "DefenceBonus": 0,
+    "AgilityBonus": 0,
+    "WisdomBonus": 0
+  },
+  {
+    "ItemAccessoryId": 8,
+    "ItemId": 68,
+    "UpgradeLevel": 1,
+    "HPBonus": 0,
+    "MPBonus": 0,
+    "AttackBonus": 25,
+    "DefenceBonus": 0,
+    "AgilityBonus": 0,
+    "WisdomBonus": 0
+  },
+  {
+    "ItemAccessoryId": 9,
+    "ItemId": 68,
+    "UpgradeLevel": 2,
+    "HPBonus": 0,
+    "MPBonus": 0,
+    "AttackBonus": 40,
+    "DefenceBonus": 0,
+    "AgilityBonus": 0,
+    "WisdomBonus": 0
+  },
+  {
+    "ItemAccessoryId": 10,
+    "ItemId": 69,
+    "UpgradeLevel": 0,
+    "HPBonus": 0,
+    "MPBonus": 0,
+    "AttackBonus": 5,
+    "DefenceBonus": 0,
+    "AgilityBonus": 5,
+    "WisdomBonus": 0
+  },
+  {
+    "ItemAccessoryId": 11,
+    "ItemId": 69,
+    "UpgradeLevel": 1,
+    "HPBonus": 0,
+    "MPBonus": 0,
+    "AttackBonus": 15,
+    "DefenceBonus": 0,
+    "AgilityBonus": 15,
+    "WisdomBonus": 0
+  },
+  {
+    "ItemAccessoryId": 12,
+    "ItemId": 69,
+    "UpgradeLevel": 2,
+    "HPBonus": 0,
+    "MPBonus": 0,
+    "AttackBonus": 25,
+    "DefenceBonus": 0,
+    "AgilityBonus": 25,
+    "WisdomBonus": 0
+  }
+]

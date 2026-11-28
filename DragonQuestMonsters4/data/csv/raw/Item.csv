@@ -76,7 +76,7 @@ ItemId,Name,Identifier,JapaneseName,Description,MaxCount,ItemTypeId,BuyPrice,Sel
 2,Strong Medicine,strong-medicine,上薬草,Restores 60 HP to a single ally.,999,,50,5,,,,,,,
 57,Sun-Bleached Seashell,sun-bleached-seashell,白い貝がら,A shell found on the beach that's white as bone.,999,,100,10,,,,,,,
 83,Sunstone,sunstone,ひかりの石,?,999,7,0,0,,,,,,,
-24,The 20/20 Visionary,the-20/20-visionary,じょうねつかの本,A book so forward-thinking that it changes a monster's personality to <6>visionary<9>. The monster will develop very high max. MP.,999,,5000,500,,,,,,,
+24,The 20/20 Visionary,the-20-20-visionary,じょうねつかの本,A book so forward-thinking that it changes a monster's personality to <6>visionary<9>. The monster will develop very high max. MP.,999,,5000,500,,,,,,,
 71,Thinkincense,thinkincense,さとりそう,?,999,7,0,0,,,,,,,
 42,Thunderball,thunderball,いかずちのたま,A crystal globe formed through the power of lightning.,999,,1000,100,,,,,,,
 70,Tiny Tortoise Shell,small-shell,小さなこうら,?,999,7,0,0,,,,,,,
