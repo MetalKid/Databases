@@ -1,3 +1,5 @@
 MapPointTypeId,Name,Identifier
+4,Dungeon,dungeon
 2,Flower,flower
+3,Map Exit,map-exit
 1,Root,root

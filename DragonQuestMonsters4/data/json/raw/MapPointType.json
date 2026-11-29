@@ -1,8 +1,18 @@
 [
   {
+    "MapPointTypeId": 4,
+    "Name": "Dungeon",
+    "Identifier": "dungeon"
+  },
+  {
     "MapPointTypeId": 2,
     "Name": "Flower",
     "Identifier": "flower"
+  },
+  {
+    "MapPointTypeId": 3,
+    "Name": "Map Exit",
+    "Identifier": "map-exit"
   },
   {
     "MapPointTypeId": 1,
