@@ -101,7 +101,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 132,6,2,399,Cannonbrawler,cannonbrawler,ランドセーラー,2,3,4,1,2,1,1370,430,690,410,460,380,"Their ships sunk, these salty seafarers are trying to regain their land legs. The urge to roam remains strong for some, who dream of traversing the world on the back of their trusty cannons.",,True
 133,3,1,149,Capsichum,capsichum,くしざしツインズ,1,2,2,2,2,2,1370,440,570,480,490,480,"These vile vegetal dizygotes have been joined at the hip since birth with a skewer. Constantly butting heads, they are usually encountered mid-quarrel.",,True
 394,3,4,178,Carnivine,carnivine,ひとくいそう,0,0,0,0,0,0,1370,340,590,430,470,530,-,,False
-276,2,2,87,Cauldragon,cauldragon,毒つぼドラゴン,2,1,4,1,2,2,1380,340,690,370,490,410,"Poisonous creatures that ingest all manner of toxicants to keep predators at bay. Their venom varies in effect depending on what disgusting diet they're on, which is usually so unhealthy that a sip of pure spring water will actually upset their stomachs.",,True
+276,2,2,87,Cauldragon,cauldragon,毒つぼドラゴン,4,2,3,1,1,1,1380,340,690,370,490,410,"Poisonous creatures that ingest all manner of toxicants to keep predators at bay. Their venom varies in effect depending on what disgusting diet they're on, which is usually so unhealthy that a sip of pure spring water will actually upset their stomachs.",,True
 530,7,7,495,Cetacean Sorcerer,cetacean-sorcerer,ホエールロード,0,0,0,0,0,0,1380,740,360,320,400,800,-,,False
 420,4,4,248,Cheater Cheetah,cheater-cheetah,ベンガル,0,0,0,0,0,0,1380,300,580,430,480,530,-,,False
 567,2,5,101,Chihuawyrm,chihuawyrm,ウルフドラゴン,0,0,0,0,0,0,1360,310,600,430,600,320,-,,False
@@ -180,7 +180,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 591,4,6,262,Draguar,draguar,ゲリュオン,0,0,0,0,0,0,1320,340,620,460,540,500,-,,False
 152,1,2,19,Drake Slime,drake-slime,ドラゴスライム,2,3,2,1,3,2,1380,460,540,380,580,400,These orange slimes love dragons so much they've sculpted their own bodies into imitations of their idols. They long to grow up to be fully fledged dragons.,,True
 589,2,6,110,Drakulard,drakulard,ギガントドラゴン,0,0,0,0,0,0,1400,270,610,640,420,330,-,,False
-313,2,3,91,Drakularge,drakularge,ギガントヒルズ,3,1,4,4,2,1,1400,330,630,620,450,290,"These corpulent dragons are so vast as to be oft mistaken for minor hillocks. Said to carry their hoards of gold wherever they go, hidden somewhere upon their person.",,True
+313,2,3,91,Drakularge,drakularge,ギガントヒルズ,4,3,3,3,1,1,1400,330,630,620,450,290,"These corpulent dragons are so vast as to be oft mistaken for minor hillocks. Said to carry their hoards of gold wherever they go, hidden somewhere upon their person.",,True
 378,2,7,125,Dread Dragon,dread-dragon,ダースドラゴン,0,0,0,0,0,0,1350,280,560,570,470,590,-,,False
 371,2,6,113,Dread Dragooner,dread-dragooner,ハデスナイト,0,0,0,0,0,0,1280,370,630,430,600,520,-,,False
 651,4,2,236,Dread Squirrel,dreadsquirrel,アカリリス,2,2,2,1,4,3,1370,380,530,390,590,510,These adorable rodents use their detachable tails as pillows when they bed down for the night.,,True
@@ -193,7 +193,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 155,5,2,322,Erazor Blade,erazor-blade,ひとくいサーベル,2,1,3,3,3,2,1330,360,600,510,580,450,"These monsters come to life when sinful souls settle in sabres which travellers have left for scrap. The blades are impeccably maintained, their sharpness visible in every sinister sparkle.",,True
 156,5,3,309,Escudogre,escudogre,シールドオーガ,0,0,0,0,0,0,1330,380,610,720,450,360,-,,False
 632,8,9,520,Estark,estark,エスターク,0,0,0,0,0,0,1400,290,520,480,470,550,-,,False
-354,2,2,83,Ethereal Serpent,ethereal-serpent,スカイドラゴン,2,1,3,3,3,2,1360,320,600,530,530,450,"These golden dragons, said to hail from the distant east, like to drift dreamily above the clouds.",,True
+354,2,2,83,Ethereal Serpent,ethereal-serpent,スカイドラゴン,4,2,2,2,2,1,1360,320,600,530,530,450,"These golden dragons, said to hail from the distant east, like to drift dreamily above the clouds.",,True
 617,4,7,278,Evil Sir Leopold,evil-sir-leopold,魔犬レオパルド,0,0,0,0,0,0,1310,440,590,530,580,350,-,,False
 421,4,4,249,Ewwnicorn,ewwnicorn,ユニコーン,0,0,0,0,0,0,1390,580,330,370,520,690,-,,False
 459,5,5,336,Face Invader,face-invader,ルバンカ,0,0,0,0,0,0,1350,530,420,460,500,670,-,,False
@@ -239,7 +239,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 663,4,1,233,Gloomy Grublin,gloomygrublin,メソコボルト,1,1,1,1,3,3,1360,390,520,440,560,570,Innocent-looking imps that roam the grasslands. Often found weeping over boo-boos incurred by tripping over their own feet.,,True
 626,4,5,259,Gnumesis,gnumesis,まかいじゅう,0,0,0,0,0,0,1390,340,620,560,460,280,-,,False
 610,4,7,276,Gnuriel,gnuriel,デスゴーゴン,0,0,0,0,0,0,1360,280,610,640,460,400,-,,False
-673,5,2,316,Gold Golem,gold-golem,ゴールドマン,2,3,2,3,1,3,1400,420,520,580,380,600,"Silent servants of solid gold. Not to be confused with the storefront statues modelled after them, which are popular among merchants as symbols of wealth.",,True
+673,5,2,316,Gold Golem,gold-golem,ゴールドマン,4,4,1,3,1,3,1400,420,520,580,380,600,"Silent servants of solid gold. Not to be confused with the storefront statues modelled after them, which are popular among merchants as symbols of wealth.",,True
 464,5,6,341,Golem,golem,ゴーレム,0,0,0,0,0,0,1370,280,630,690,400,390,-,,False
 486,6,5,404,Goobonce,ice-breaker,ブルーイーター,0,0,0,0,0,0,1300,330,660,430,580,460,-,,False
 282,5,3,304,Goodybag,goodybag,おどるほうせき,0,0,0,0,0,0,1290,490,470,620,530,630,-,,False
@@ -252,7 +252,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 611,5,7,350,Great Keeper,great-keeper,てんのもんばん,0,0,0,0,0,0,1440,330,550,680,380,270,-,,False
 552,4,4,243,Great Sabercat,great-sabercat,キラーパンサー,0,0,0,0,0,0,1340,300,640,440,580,360,-,,False
 168,4,1,232,Great Sabrecub,great-sabrecub,ベビーパンサー,1,1,2,3,3,1,1400,310,550,550,570,300,"The offspring of a great sabrecat. If taken in at an early age and lavished with care and affection, they can be tamed and kept as pets.",,True
-670,6,2,393,Greater Dracky,greater-dracky,ジャンボドラキー,2,3,2,3,1,3,1430,430,530,560,310,610,"These gentle giants are the physical elite of drackykind, capable of crushing all comers. As kind as they are huge, they're always looking out for their smaller kin.",,True
+670,6,2,393,Greater Dracky,greater-dracky,ジャンボドラキー,4,4,1,2,1,3,1430,430,530,560,310,610,"These gentle giants are the physical elite of drackykind, capable of crushing all comers. As kind as they are huge, they're always looking out for their smaller kin.",,True
 312,4,8,279,Greater Platypink,greater-platypink,ももいろキング,0,0,0,0,0,0,1420,410,520,570,380,440,-,,False
 427,4,5,257,Greater Platypunk,greater-platypunk,ビッグももんじゃ,0,0,0,0,0,0,1460,310,520,660,380,290,-,,False
 590,7,6,489,Green Bogey,green-bogey,キラーシャドー,0,0,0,0,0,0,1280,560,580,430,500,630,-,,False
@@ -348,7 +348,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 194,6,1,386,Lunatick,lunatick,メーダ,1,3,2,1,2,3,1400,450,530,400,460,570,"These curious creatures comprise an enormous eyeball that affords excellent vision, even in absolute darkness. Once they set their sights on their prey, they don't stop until it's tangled up in their tentacles.",,True
 430,4,5,261,Luneyetic,luneyetic,ムーンフェイス,0,0,0,0,0,0,1390,300,420,590,500,610,-,,False
 613,4,7,277,Macho Picchu,macho-picchu,ネンガル,0,0,0,0,0,0,1350,320,740,330,500,370,-,,False
-649,5,2,321,Mad Moai,madmoai,ビッグモアイ,2,2,3,4,1,4,1400,410,560,600,320,630,"These undead heads of giants remember the pain of decapitation, and are still angry about it, as their permanent scowl reveals.",,True
+649,5,2,321,Mad Moai,madmoai,ビッグモアイ,4,3,1,3,1,3,1400,410,560,600,320,630,"These undead heads of giants remember the pain of decapitation, and are still angry about it, as their permanent scowl reveals.",,True
 195,3,1,151,Mad Mollusk,mad-mollusk,テールイーター,2,4,2,1,1,2,1410,530,580,360,410,490,"These monsters have two mouths, one at each end. The one at the front is a strict vegetarian, while the one on the tail is proudly carnivorous.",,True
 452,5,4,325,Magmalice,magmalice,ようがんまじん,0,0,0,0,0,0,1350,370,580,530,450,540,-,,False
 536,8,8,504,Malroth,malroth,シドー,0,0,0,0,0,0,1300,470,560,500,410,790,-,,False
@@ -463,7 +463,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 565,6,7,417,Pruslas,pruslas,ギガデーモン,0,0,0,0,0,0,1420,310,590,590,370,400,-,,False
 633,8,8,510,Psaro the Manslayer,psaro-the-manslayer,デスピサロ,0,0,0,0,0,0,1320,300,640,590,510,430,-,,False
 473,6,4,388,Psaro's Pawn,psaros-pawn,ピサロのてさき,0,0,0,0,0,0,1310,550,520,550,460,600,-,,False
-222,2,1,77,Pteranodon,pteranodon,プテラノドン,1,1,2,1,4,1,1370,360,580,350,620,410,"Highly adaptable to changing conditions, these flying reptiles have endured since the primeval past. Some of the very earliest writings contain references to their airborne antics.",,True
+222,2,1,77,Pteranodon,pteranodon,プテラノドン,3,2,1,1,3,1,1370,360,580,350,620,410,"Highly adaptable to changing conditions, these flying reptiles have endured since the primeval past. Some of the very earliest writings contain references to their airborne antics.",,True
 305,3,3,158,Puffpoise,puffpoise,イルカちょうちん,0,0,0,0,0,0,1410,280,480,600,460,500,-,,False
 436,4,7,272,Purrgatroyd,purrgatroyd,キャットリベリオ,0,0,0,0,0,0,1240,420,650,430,660,470,-,,False
 223,7,1,459,Putrefido,putrefido,アニマルゾンビ,1,3,3,1,2,1,1400,500,620,400,480,300,"Cadaverous canines brought back to life by a pernicious power after expiring of exhaustion. Sadly, any smarts they once had did not make the return journey.",,True
@@ -501,7 +501,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 547,8,8,519,Scruffy,scruffy,ワルぼう,0,0,0,0,0,0,1310,590,490,330,560,640,-,,False
 475,6,4,390,Sculptrice,sculptrice,ヘルビースト,0,0,0,0,0,0,1360,350,600,640,410,450,-,,False
 327,1,4,35,Scuttle Slime,scuttle-slime,石炭つむり,0,0,0,0,0,0,1390,360,540,640,440,380,-,,False
-655,2,2,81,Seasaur,seasaur,ギャオース,2,1,4,4,2,2,1350,320,690,620,440,400,"These tyrants of the open seas have sent more humans to a watery end than they can count. When their distinctive cry rings out, even the crustiest captain turns tail and sails for home port.",,True
+655,2,2,81,Seasaur,seasaur,ギャオース,3,2,3,3,1,1,1350,320,690,620,440,400,"These tyrants of the open seas have sent more humans to a watery end than they can count. When their distinctive cry rings out, even the crustiest captain turns tail and sails for home port.",,True
 271,6,2,392,See Urchin,see-urchin,シーメーダ,2,4,1,1,5,3,1330,580,370,360,690,620,"This cowardly creature flees the second it senses danger, with no concern for the fate of any companions. Few monsters see eye to eye with them on this issue.",,True
 518,7,5,473,Sekerleton,sekerleton,しにがみ,0,0,0,0,0,0,1390,320,620,320,580,300,-,,False
 616,2,7,126,Serpent of the Scales,serpent-of-the-scales,ひかりの番人,0,0,0,0,0,0,1430,320,590,610,370,330,-,,False
@@ -589,7 +589,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 261,2,3,86,Tortoceratops,tortoceratops,デンタザウルス,0,0,0,0,0,0,1350,370,560,690,450,420,-,,False
 576,7,4,464,Tortured Soul,tortured-soul,なげきの亡霊,0,0,0,0,0,0,1370,510,320,520,540,670,-,,False
 572,3,3,167,Tree Feller,tree-feller,ヘルボックル,0,0,0,0,0,0,1320,430,530,500,600,430,-,,False
-505,7,3,483,Treeface,treeface,じんめんじゅ,2,3,3,3,3,4,1340,430,530,540,480,650,"Ancient trees, well over a thousand years old, possessed by wicked spirits. They will stupefy any who stray into their demesne, condemning unwary wanderers to walk the woods lost, never to return home.",,True
+505,7,3,483,Treeface,treeface,じんめんじゅ,4,4,1,2,1,3,1340,430,530,540,480,650,"Ancient trees, well over a thousand years old, possessed by wicked spirits. They will stupefy any who stray into their demesne, condemning unwary wanderers to walk the woods lost, never to return home.",,True
 566,7,5,471,Treevil,treevil,ウドラー,0,0,0,0,0,0,1340,510,490,590,390,680,-,,False
 303,1,1,525,Triple Splatty,triple-splatty,バーガースライム,0,0,0,0,0,0,1340,390,570,510,490,520,-,,False
 384,2,8,133,True Dragonlord,true-dragonlord,竜王,0,0,0,0,0,0,1290,340,610,650,460,610,-,,False
@@ -611,7 +611,7 @@ MonsterId,FamilyId,RankId,Number,Name,Identifier,JapaneseName,HP,MP,Att,Def,Agi,
 78,7,8,,Undead Family (S),undead-s,,0,,,,,,,,,,,,-,,True
 79,7,9,,Undead Family (X),undead-x,,0,,,,,,,,,,,,-,,True
 674,5,2,314,Urnexpected,urnexpected,あくまのツボ,2,3,2,4,2,3,1350,470,500,590,480,580,"Travellers who peer inside these pots are put on the spot and ordered to say something funny. Luckily, they get the giggles at even the most groan-worthy jokes, so if you want that laugh, you don't really have to urn it.",,True
-320,4,3,251,Ursa Major,ursa-major,グリズリー,2,2,4,1,3,3,1360,370,630,340,550,490,"Wild bears brimming with malice. Their territorial disputes can get seriously grisly, sending other monsters fleeing from the forest in their droves.",,True
+320,4,3,251,Ursa Major,ursa-major,グリズリー,4,3,3,1,2,2,1360,370,630,340,550,490,"Wild bears brimming with malice. Their territorial disputes can get seriously grisly, sending other monsters fleeing from the forest in their droves.",,True
 596,4,6,265,Ursa Mega,ursa-mega,ダースリカント,0,0,0,0,0,0,1290,340,640,460,580,500,-,,False
 262,4,2,239,Vampire Cat,vampire-cat,キャットフライ,1,3,1,2,5,3,1310,430,450,430,700,600,"Feline fiends that flit through gloomy skies. If you catch one grooming itself, it usually means rain is on the way.",,True
 263,2,1,74,Vegandragora,vegandragora,はなまきドラゴ,1,4,3,1,1,1,1380,570,630,370,450,380,Dragons that live in harmony with herbs and flowers. They love nothing more than basking in the sun and will get together to lap up the rays on summer days.,,True
