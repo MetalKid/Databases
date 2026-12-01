@@ -362,7 +362,7 @@
   {
     "TalentTraitId": 130,
     "TalentId": 66,
-    "TraitId": 139,
+    "TraitId": 132,
     "Points": 70
   },
   {
@@ -716,7 +716,7 @@
   {
     "TalentTraitId": 189,
     "TalentId": 75,
-    "TraitId": 161,
+    "TraitId": 170,
     "Points": 90
   },
   {
@@ -1592,7 +1592,7 @@
   {
     "TalentTraitId": 352,
     "TalentId": 120,
-    "TraitId": 132,
+    "TraitId": 123,
     "Points": 120
   },
   {
@@ -1796,7 +1796,7 @@
   {
     "TalentTraitId": 386,
     "TalentId": 133,
-    "TraitId": 123,
+    "TraitId": 134,
     "Points": 20
   },
   {
@@ -4060,5 +4060,539 @@
     "TalentId": 6,
     "TraitId": 135,
     "Points": 110
+  },
+  {
+    "TalentTraitId": 780,
+    "TalentId": 252,
+    "TraitId": 49,
+    "Points": 120
+  },
+  {
+    "TalentTraitId": 781,
+    "TalentId": 254,
+    "TraitId": 158,
+    "Points": 30
+  },
+  {
+    "TalentTraitId": 782,
+    "TalentId": 260,
+    "TraitId": 141,
+    "Points": 20
+  },
+  {
+    "TalentTraitId": 783,
+    "TalentId": 260,
+    "TraitId": 124,
+    "Points": 100
+  },
+  {
+    "TalentTraitId": 784,
+    "TalentId": 262,
+    "TraitId": 49,
+    "Points": 100
+  },
+  {
+    "TalentTraitId": 785,
+    "TalentId": 265,
+    "TraitId": 152,
+    "Points": 100
+  },
+  {
+    "TalentTraitId": 786,
+    "TalentId": 267,
+    "TraitId": 192,
+    "Points": 100
+  },
+  {
+    "TalentTraitId": 787,
+    "TalentId": 267,
+    "TraitId": 194,
+    "Points": 120
+  },
+  {
+    "TalentTraitId": 788,
+    "TalentId": 269,
+    "TraitId": 198,
+    "Points": 120
+  },
+  {
+    "TalentTraitId": 789,
+    "TalentId": 144,
+    "TraitId": 183,
+    "Points": 120
+  },
+  {
+    "TalentTraitId": 790,
+    "TalentId": 272,
+    "TraitId": 141,
+    "Points": 30
+  },
+  {
+    "TalentTraitId": 791,
+    "TalentId": 274,
+    "TraitId": 134,
+    "Points": 20
+  },
+  {
+    "TalentTraitId": 792,
+    "TalentId": 275,
+    "TraitId": 204,
+    "Points": 50
+  },
+  {
+    "TalentTraitId": 793,
+    "TalentId": 276,
+    "TraitId": 183,
+    "Points": 85
+  },
+  {
+    "TalentTraitId": 794,
+    "TalentId": 277,
+    "TraitId": 178,
+    "Points": 85
+  },
+  {
+    "TalentTraitId": 795,
+    "TalentId": 277,
+    "TraitId": 190,
+    "Points": 100
+  },
+  {
+    "TalentTraitId": 796,
+    "TalentId": 166,
+    "TraitId": 50,
+    "Points": 150
+  },
+  {
+    "TalentTraitId": 797,
+    "TalentId": 194,
+    "TraitId": 234,
+    "Points": 150
+  },
+  {
+    "TalentTraitId": 798,
+    "TalentId": 155,
+    "TraitId": 171,
+    "Points": 70
+  },
+  {
+    "TalentTraitId": 799,
+    "TalentId": 283,
+    "TraitId": 124,
+    "Points": 30
+  },
+  {
+    "TalentTraitId": 800,
+    "TalentId": 283,
+    "TraitId": 144,
+    "Points": 100
+  },
+  {
+    "TalentTraitId": 801,
+    "TalentId": 285,
+    "TraitId": 170,
+    "Points": 30
+  },
+  {
+    "TalentTraitId": 802,
+    "TalentId": 286,
+    "TraitId": 161,
+    "Points": 30
+  },
+  {
+    "TalentTraitId": 803,
+    "TalentId": 286,
+    "TraitId": 136,
+    "Points": 100
+  },
+  {
+    "TalentTraitId": 804,
+    "TalentId": 287,
+    "TraitId": 204,
+    "Points": 70
+  },
+  {
+    "TalentTraitId": 805,
+    "TalentId": 290,
+    "TraitId": 134,
+    "Points": 20
+  },
+  {
+    "TalentTraitId": 806,
+    "TalentId": 290,
+    "TraitId": 198,
+    "Points": 85
+  },
+  {
+    "TalentTraitId": 807,
+    "TalentId": 292,
+    "TraitId": 198,
+    "Points": 100
+  },
+  {
+    "TalentTraitId": 808,
+    "TalentId": 293,
+    "TraitId": 200,
+    "Points": 100
+  },
+  {
+    "TalentTraitId": 809,
+    "TalentId": 300,
+    "TraitId": 184,
+    "Points": 100
+  },
+  {
+    "TalentTraitId": 810,
+    "TalentId": 300,
+    "TraitId": 200,
+    "Points": 120
+  },
+  {
+    "TalentTraitId": 811,
+    "TalentId": 301,
+    "TraitId": 177,
+    "Points": 20
+  },
+  {
+    "TalentTraitId": 812,
+    "TalentId": 301,
+    "TraitId": 200,
+    "Points": 30
+  },
+  {
+    "TalentTraitId": 813,
+    "TalentId": 302,
+    "TraitId": 192,
+    "Points": 50
+  },
+  {
+    "TalentTraitId": 814,
+    "TalentId": 303,
+    "TraitId": 183,
+    "Points": 100
+  },
+  {
+    "TalentTraitId": 815,
+    "TalentId": 303,
+    "TraitId": 190,
+    "Points": 120
+  },
+  {
+    "TalentTraitId": 816,
+    "TalentId": 304,
+    "TraitId": 181,
+    "Points": 50
+  },
+  {
+    "TalentTraitId": 817,
+    "TalentId": 304,
+    "TraitId": 198,
+    "Points": 85
+  },
+  {
+    "TalentTraitId": 818,
+    "TalentId": 304,
+    "TraitId": 234,
+    "Points": 150
+  },
+  {
+    "TalentTraitId": 819,
+    "TalentId": 305,
+    "TraitId": 182,
+    "Points": 85
+  },
+  {
+    "TalentTraitId": 820,
+    "TalentId": 306,
+    "TraitId": 198,
+    "Points": 20
+  },
+  {
+    "TalentTraitId": 821,
+    "TalentId": 306,
+    "TraitId": 186,
+    "Points": 85
+  },
+  {
+    "TalentTraitId": 822,
+    "TalentId": 235,
+    "TraitId": 234,
+    "Points": 200
+  },
+  {
+    "TalentTraitId": 823,
+    "TalentId": 308,
+    "TraitId": 234,
+    "Points": 200
+  },
+  {
+    "TalentTraitId": 824,
+    "TalentId": 239,
+    "TraitId": 234,
+    "Points": 200
+  },
+  {
+    "TalentTraitId": 825,
+    "TalentId": 234,
+    "TraitId": 234,
+    "Points": 150
+  },
+  {
+    "TalentTraitId": 826,
+    "TalentId": 214,
+    "TraitId": 234,
+    "Points": 150
+  },
+  {
+    "TalentTraitId": 827,
+    "TalentId": 236,
+    "TraitId": 234,
+    "Points": 200
+  },
+  {
+    "TalentTraitId": 828,
+    "TalentId": 227,
+    "TraitId": 234,
+    "Points": 150
+  },
+  {
+    "TalentTraitId": 829,
+    "TalentId": 231,
+    "TraitId": 234,
+    "Points": 150
+  },
+  {
+    "TalentTraitId": 830,
+    "TalentId": 241,
+    "TraitId": 234,
+    "Points": 200
+  },
+  {
+    "TalentTraitId": 831,
+    "TalentId": 232,
+    "TraitId": 234,
+    "Points": 200
+  },
+  {
+    "TalentTraitId": 832,
+    "TalentId": 188,
+    "TraitId": 234,
+    "Points": 200
+  },
+  {
+    "TalentTraitId": 833,
+    "TalentId": 206,
+    "TraitId": 234,
+    "Points": 200
+  },
+  {
+    "TalentTraitId": 834,
+    "TalentId": 309,
+    "TraitId": 198,
+    "Points": 120
+  },
+  {
+    "TalentTraitId": 835,
+    "TalentId": 309,
+    "TraitId": 200,
+    "Points": 200
+  },
+  {
+    "TalentTraitId": 836,
+    "TalentId": 310,
+    "TraitId": 49,
+    "Points": 200
+  },
+  {
+    "TalentTraitId": 837,
+    "TalentId": 311,
+    "TraitId": 234,
+    "Points": 200
+  },
+  {
+    "TalentTraitId": 838,
+    "TalentId": 243,
+    "TraitId": 170,
+    "Points": 50
+  },
+  {
+    "TalentTraitId": 839,
+    "TalentId": 243,
+    "TraitId": 234,
+    "Points": 150
+  },
+  {
+    "TalentTraitId": 840,
+    "TalentId": 242,
+    "TraitId": 234,
+    "Points": 200
+  },
+  {
+    "TalentTraitId": 841,
+    "TalentId": 244,
+    "TraitId": 234,
+    "Points": 200
+  },
+  {
+    "TalentTraitId": 842,
+    "TalentId": 316,
+    "TraitId": 186,
+    "Points": 120
+  },
+  {
+    "TalentTraitId": 843,
+    "TalentId": 316,
+    "TraitId": 190,
+    "Points": 200
+  },
+  {
+    "TalentTraitId": 844,
+    "TalentId": 317,
+    "TraitId": 234,
+    "Points": 150
+  },
+  {
+    "TalentTraitId": 845,
+    "TalentId": 322,
+    "TraitId": 172,
+    "Points": 50
+  },
+  {
+    "TalentTraitId": 846,
+    "TalentId": 322,
+    "TraitId": 180,
+    "Points": 120
+  },
+  {
+    "TalentTraitId": 847,
+    "TalentId": 322,
+    "TraitId": 284,
+    "Points": 200
+  },
+  {
+    "TalentTraitId": 848,
+    "TalentId": 323,
+    "TraitId": 143,
+    "Points": 50
+  },
+  {
+    "TalentTraitId": 849,
+    "TalentId": 323,
+    "TraitId": 183,
+    "Points": 120
+  },
+  {
+    "TalentTraitId": 850,
+    "TalentId": 323,
+    "TraitId": 283,
+    "Points": 200
+  },
+  {
+    "TalentTraitId": 851,
+    "TalentId": 324,
+    "TraitId": 154,
+    "Points": 50
+  },
+  {
+    "TalentTraitId": 852,
+    "TalentId": 324,
+    "TraitId": 176,
+    "Points": 120
+  },
+  {
+    "TalentTraitId": 853,
+    "TalentId": 324,
+    "TraitId": 286,
+    "Points": 200
+  },
+  {
+    "TalentTraitId": 854,
+    "TalentId": 325,
+    "TraitId": 161,
+    "Points": 50
+  },
+  {
+    "TalentTraitId": 855,
+    "TalentId": 325,
+    "TraitId": 178,
+    "Points": 120
+  },
+  {
+    "TalentTraitId": 856,
+    "TalentId": 325,
+    "TraitId": 285,
+    "Points": 200
+  },
+  {
+    "TalentTraitId": 857,
+    "TalentId": 326,
+    "TraitId": 134,
+    "Points": 50
+  },
+  {
+    "TalentTraitId": 858,
+    "TalentId": 326,
+    "TraitId": 194,
+    "Points": 100
+  },
+  {
+    "TalentTraitId": 859,
+    "TalentId": 327,
+    "TraitId": 170,
+    "Points": 50
+  },
+  {
+    "TalentTraitId": 860,
+    "TalentId": 328,
+    "TraitId": 159,
+    "Points": 50
+  },
+  {
+    "TalentTraitId": 861,
+    "TalentId": 329,
+    "TraitId": 152,
+    "Points": 50
+  },
+  {
+    "TalentTraitId": 862,
+    "TalentId": 329,
+    "TraitId": 198,
+    "Points": 100
+  },
+  {
+    "TalentTraitId": 863,
+    "TalentId": 330,
+    "TraitId": 141,
+    "Points": 50
+  },
+  {
+    "TalentTraitId": 864,
+    "TalentId": 330,
+    "TraitId": 184,
+    "Points": 100
+  },
+  {
+    "TalentTraitId": 865,
+    "TalentId": 331,
+    "TraitId": 122,
+    "Points": 20
+  },
+  {
+    "TalentTraitId": 866,
+    "TalentId": 331,
+    "TraitId": 49,
+    "Points": 100
+  },
+  {
+    "TalentTraitId": 867,
+    "TalentId": 332,
+    "TraitId": 122,
+    "Points": 20
+  },
+  {
+    "TalentTraitId": 868,
+    "TalentId": 332,
+    "TraitId": 182,
+    "Points": 100
   }
 ]

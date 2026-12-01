@@ -556,5 +556,41 @@
     "LocationX": -5430.000000,
     "LocationY": -11960.000000,
     "Angle": null
+  },
+  {
+    "MapPointId": 63,
+    "MapId": 2,
+    "MapPointTypeId": 5,
+    "NextLocationId": null,
+    "LocationX": 1978.000000,
+    "LocationY": -3983.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 64,
+    "MapId": 6,
+    "MapPointTypeId": 5,
+    "NextLocationId": null,
+    "LocationX": 1570.000000,
+    "LocationY": 6780.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 65,
+    "MapId": 6,
+    "MapPointTypeId": 5,
+    "NextLocationId": null,
+    "LocationX": 1513.000000,
+    "LocationY": -1349.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 66,
+    "MapId": 9,
+    "MapPointTypeId": 5,
+    "NextLocationId": null,
+    "LocationX": 49370.000000,
+    "LocationY": 5714.000000,
+    "Angle": null
   }
 ]

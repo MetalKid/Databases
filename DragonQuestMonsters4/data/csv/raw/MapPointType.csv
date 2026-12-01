@@ -2,4 +2,5 @@ MapPointTypeId,Name,Identifier
 4,Dungeon,dungeon
 2,Flower,flower
 3,Map Exit,map-exit
+5,Matchmaking NPC,matchmaking-npc
 1,Root,root

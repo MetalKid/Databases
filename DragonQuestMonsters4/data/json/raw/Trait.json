@@ -162,7 +162,7 @@
     "AgilityBonus": 32,
     "WisdomBonus": null,
     "Notes": null,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 214,
@@ -207,7 +207,7 @@
     "AgilityBonus": 40,
     "WisdomBonus": null,
     "Notes": null,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 165,
@@ -237,7 +237,7 @@
     "AgilityBonus": 64,
     "WisdomBonus": null,
     "Notes": null,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 159,
@@ -258,7 +258,7 @@
     "TraitId": 185,
     "Name": "Antitoxidant",
     "Identifier": "antitoxidant",
-    "JapaneseName": "毒ガード",
+    "JapaneseName": "毒ガード小",
     "Description": "Slightly increases resistance to poison and severe poison.",
     "HPBonus": null,
     "MPBonus": null,
@@ -267,7 +267,22 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TraitId": 279,
+    "Name": "Artful Dodger",
+    "Identifier": "artful-dodger",
+    "JapaneseName": "みかわしアップ小",
+    "Description": "Makes it slightly easier to avoid enemy attacks.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
   },
   {
     "TraitId": 142,
@@ -372,7 +387,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": null,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 229,
@@ -417,7 +432,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": null,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 147,
@@ -447,7 +462,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": null,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 141,
@@ -513,8 +528,8 @@
     "TraitId": 247,
     "Name": "Bang Ward",
     "Identifier": "bang-ward",
-    "JapaneseName": "爆発ガード",
-    "Description": "Slightly increases resistance to explosion attacks.",
+    "JapaneseName": "爆発ガード小",
+    "Description": "Slightly increases resistance to explosive attacks.",
     "HPBonus": null,
     "MPBonus": null,
     "AttackBonus": null,
@@ -522,7 +537,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 26,
@@ -552,7 +567,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases damage by 100%. Lowers all resistances by 5%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 88,
@@ -600,10 +615,25 @@
     "IsVerified": true
   },
   {
+    "TraitId": 274,
+    "Name": "Bloodlust",
+    "Identifier": "bloodlust",
+    "JapaneseName": "バトルマニア",
+    "Description": "If the monster's action causes the death of an enemy, it can perform another action. Only activates once per round.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
     "TraitId": 243,
     "Name": "Bossesbane",
     "Identifier": "bossesbane",
-    "JapaneseName": "？？？キラー",
+    "JapaneseName": "ハテナキラー",
     "Description": "Increases damage inflicted on monsters from the ??? family and slightly lowers all resistances.",
     "HPBonus": null,
     "MPBonus": null,
@@ -612,7 +642,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases damage by 100%. Lowers all resistances by 5%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 273,
@@ -620,6 +650,21 @@
     "Identifier": "bubbling-rage",
     "JapaneseName": "怒りの泉",
     "Description": "Sometimes raises the Rage Gauge during battle.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 282,
+    "Name": "Castcutter",
+    "Identifier": "castcutter",
+    "JapaneseName": "しょうひＭＰせつやく",
+    "Description": "Reduces MP consumption by 1/4.",
     "HPBonus": null,
     "MPBonus": null,
     "AttackBonus": null,
@@ -645,10 +690,25 @@
     "IsVerified": true
   },
   {
+    "TraitId": 276,
+    "Name": "Charitable Status",
+    "Identifier": "charitable-status",
+    "JapaneseName": "おもてなし",
+    "Description": "Sometimes applies some kind of beneficial status to an ally during battle.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
     "TraitId": 189,
     "Name": "Clear Thinker",
     "Identifier": "clear-thinker",
-    "JapaneseName": "混乱ガード",
+    "JapaneseName": "混乱ガード小",
     "Description": "Slightly increases resistance to confusion.",
     "HPBonus": null,
     "MPBonus": null,
@@ -657,7 +717,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 84,
@@ -708,7 +768,7 @@
     "TraitId": 244,
     "Name": "Crack Ward",
     "Identifier": "crack-ward",
-    "JapaneseName": "氷結ガード",
+    "JapaneseName": "氷結ガード小",
     "Description": "Slightly increases resistance to ice-elemental attacks.",
     "HPBonus": null,
     "MPBonus": null,
@@ -717,7 +777,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 27,
@@ -738,8 +798,8 @@
     "TraitId": 248,
     "Name": "Crafty Banger",
     "Identifier": "crafty-banger",
-    "JapaneseName": "爆発ブレイク",
-    "Description": "Slightly increases the damage inflicted by explosion attacks.",
+    "JapaneseName": "爆発ブレイク小",
+    "Description": "Slightly increases the damage inflicted by explosive attacks.",
     "HPBonus": null,
     "MPBonus": null,
     "AttackBonus": null,
@@ -747,13 +807,28 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Reduces enemy resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TraitId": 305,
+    "Name": "Crafty Confuser",
+    "Identifier": "crafty-confuser",
+    "JapaneseName": "混乱ブレイク小",
+    "Description": "Makes it slightly easier to confuse the enemy.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
   },
   {
     "TraitId": 245,
     "Name": "Crafty Cracker",
     "Identifier": "crafty-cracker",
-    "JapaneseName": "氷結ブレイク",
+    "JapaneseName": "氷結ブレイク小",
     "Description": "Slightly increases the damage inflicted by ice-elemental attacks.",
     "HPBonus": null,
     "MPBonus": null,
@@ -762,13 +837,13 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Reduces enemy resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 258,
     "Name": "Crafty Cragger",
     "Identifier": "crafty-cragger",
-    "JapaneseName": "地ブレイク",
+    "JapaneseName": "地ブレイク小",
     "Description": "Slightly increases the damage inflicted by earth-elemental attacks.",
     "HPBonus": null,
     "MPBonus": null,
@@ -777,7 +852,37 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Reduces enemy resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TraitId": 302,
+    "Name": "Crafty Dazzler",
+    "Identifier": "crafty-dazzler",
+    "JapaneseName": "幻惑ブレイク小",
+    "Description": "Makes it slightly easier to bedazzle the enemy.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 301,
+    "Name": "Crafty Debilitator",
+    "Identifier": "crafty-debilitator",
+    "JapaneseName": "弱体化ブレイク小",
+    "Description": "Makes it slightly easier to reduce an enemy's attack, defence, agility or wisdom.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
   },
   {
     "TraitId": 121,
@@ -798,7 +903,7 @@
     "TraitId": 255,
     "Name": "Crafty Frizzer",
     "Identifier": "crafty-frizzer",
-    "JapaneseName": "火ブレイク",
+    "JapaneseName": "火ブレイク小",
     "Description": "Slightly increases the damage inflicted by fire-elemental attacks.",
     "HPBonus": null,
     "MPBonus": null,
@@ -807,13 +912,58 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Reduces enemy resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TraitId": 304,
+    "Name": "Crafty Magic Drainer",
+    "Identifier": "crafty-magic-drainer",
+    "JapaneseName": "MP吸収ブレイク小",
+    "Description": "Makes it slightly easier to absorb MP.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 307,
+    "Name": "Crafty Paralyser",
+    "Identifier": "crafty-paralyser",
+    "JapaneseName": "マヒブレイク小",
+    "Description": "Makes it slightly easier to paralyse the enemy.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 309,
+    "Name": "Crafty Poisoner",
+    "Identifier": "crafty-poisoner",
+    "JapaneseName": "毒ブレイク小",
+    "Description": "Makes it slightly easier to poison or severely poison the enemy.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
   },
   {
     "TraitId": 256,
     "Name": "Crafty Sizzer",
     "Identifier": "crafty-sizzer",
-    "JapaneseName": "光ブレイク",
+    "JapaneseName": "光ブレイク小",
     "Description": "Slightly increases the damage inflicted by light-elemental attacks.",
     "HPBonus": null,
     "MPBonus": null,
@@ -822,13 +972,43 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Reduces enemy resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TraitId": 306,
+    "Name": "Crafty Sleeper",
+    "Identifier": "crafty-sleeper",
+    "JapaneseName": "眠りブレイク小",
+    "Description": "Makes it slightly easier to put the enemy to sleep.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 303,
+    "Name": "Crafty Spellbinder",
+    "Identifier": "crafty-spellbinder",
+    "JapaneseName": "封じブレイク小",
+    "Description": "Makes it slightly easier to prevent spellcasting.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
   },
   {
     "TraitId": 254,
     "Name": "Crafty Splasher",
     "Identifier": "crafty-spalsher",
-    "JapaneseName": "水ブレイク",
+    "JapaneseName": "水ブレイク小",
     "Description": "Slightly increases the damage inflicted by water-elemental attacks.",
     "HPBonus": null,
     "MPBonus": null,
@@ -837,13 +1017,43 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Reduces enemy resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TraitId": 308,
+    "Name": "Crafty Stunner",
+    "Identifier": "crafty-stunner",
+    "JapaneseName": "休みブレイク小",
+    "Description": "Makes it slightly easier to stun the enemy.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 310,
+    "Name": "Crafty Whacker",
+    "Identifier": "crafty-whacker",
+    "JapaneseName": "即死ブレイク小",
+    "Description": "Makes it slightly easier to kill the enemy instantly.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
   },
   {
     "TraitId": 261,
     "Name": "Crafty Woosher",
     "Identifier": "crafty-woosher",
-    "JapaneseName": "風ブレイク",
+    "JapaneseName": "風ブレイク小",
     "Description": "Slightly increases the damage inflicted by wind-elemental attacks.",
     "HPBonus": null,
     "MPBonus": null,
@@ -852,13 +1062,13 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Reduces enemy resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 250,
     "Name": "Crafty Zammer",
     "Identifier": "crafty-zammer",
-    "JapaneseName": "闇ブレイク",
+    "JapaneseName": "闇ブレイク小",
     "Description": "Slightly increases the damage inflicted by dark-elemental attacks.",
     "HPBonus": null,
     "MPBonus": null,
@@ -867,13 +1077,13 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Reduces enemy resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 259,
     "Name": "Crafty Zapper",
     "Identifier": "crafty-zapper",
-    "JapaneseName": "電撃ブレイク",
+    "JapaneseName": "電撃ブレイク小",
     "Description": "Slightly increases the damage inflicted by electrical attacks.",
     "HPBonus": null,
     "MPBonus": null,
@@ -882,13 +1092,13 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Reduces enemy resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 257,
     "Name": "Crag Ward",
     "Identifier": "crag-ward",
-    "JapaneseName": "地ガード",
+    "JapaneseName": "地ガード小",
     "Description": "Slightly increases resistance to earth-elemental attacks.",
     "HPBonus": null,
     "MPBonus": null,
@@ -897,7 +1107,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 25,
@@ -912,6 +1122,21 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases damage by 15%.",
+    "IsVerified": true
+  },
+  {
+    "TraitId": 280,
+    "Name": "Critical Favourite",
+    "Identifier": "critical-favourite",
+    "JapaneseName": "会心率アップ小",
+    "Description": "Makes it slightly easier to inflict critical hits.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
     "IsVerified": true
   },
   {
@@ -975,6 +1200,21 @@
     "IsVerified": true
   },
   {
+    "TraitId": 281,
+    "Name": "Critical Thinker",
+    "Identifier": "critical-thinker",
+    "JapaneseName": "呪文会心率アップ小",
+    "Description": "Makes it slightly easier to cast critical spells.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
     "TraitId": 43,
     "Name": "Critical Triumph",
     "Identifier": "critical-triumph",
@@ -1008,7 +1248,7 @@
     "TraitId": 195,
     "Name": "Death Defier",
     "Identifier": "death-defier",
-    "JapaneseName": "即死ガード",
+    "JapaneseName": "即死ガード小",
     "Description": "Slightly increases resistance to instant death.",
     "HPBonus": null,
     "MPBonus": null,
@@ -1017,7 +1257,22 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TraitId": 278,
+    "Name": "Deathly Skin",
+    "Identifier": "deathly-skin",
+    "JapaneseName": "デスボディ",
+    "Description": "Sometimes reduces an enemy's HP to 1 if it lands a direct attack.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
   },
   {
     "TraitId": 230,
@@ -1047,7 +1302,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": null,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 152,
@@ -1167,7 +1422,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": null,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 216,
@@ -1242,7 +1497,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases damage by 100%. Lowers all resistances by 5%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 48,
@@ -1265,6 +1520,21 @@
     "Identifier": "detox",
     "JapaneseName": "セラピー",
     "Description": "Sometimes cures allies of poison, severe poison, paralysis and stun.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 313,
+    "Name": "Disruptive Wave",
+    "Identifier": "disruptive-wave",
+    "JapaneseName": "共闘_いてつくはどう",
+    "Description": "(EN-GB)敵専用特性のため翻訳不要",
     "HPBonus": null,
     "MPBonus": null,
     "AttackBonus": null,
@@ -1302,13 +1572,13 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases damage by 100%. Lowers all resistances by 5%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 203,
     "Name": "Drain Blocker",
     "Identifier": "drain-blocker",
-    "JapaneseName": "MP吸収ガード",
+    "JapaneseName": "MP吸収ガード小",
     "Description": "Slightly increases resistance to MP absorption.",
     "HPBonus": null,
     "MPBonus": null,
@@ -1317,7 +1587,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 99,
@@ -1353,7 +1623,7 @@
     "TraitId": 193,
     "Name": "Fidget",
     "Identifier": "fidget",
-    "JapaneseName": "マヒガード",
+    "JapaneseName": "マヒガード小",
     "Description": "Slightly increases resistance to paralysis.",
     "HPBonus": null,
     "MPBonus": null,
@@ -1362,13 +1632,13 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 246,
     "Name": "Frizz Ward",
     "Identifier": "frizz-ward",
-    "JapaneseName": "火ガード",
+    "JapaneseName": "火ガード小",
     "Description": "Slightly increases resistance to fire-elemental attacks.",
     "HPBonus": null,
     "MPBonus": null,
@@ -1377,7 +1647,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 22,
@@ -1410,10 +1680,55 @@
     "IsVerified": true
   },
   {
+    "TraitId": 295,
+    "Name": "Gold Digger",
+    "Identifier": "gold-digger",
+    "JapaneseName": "ゴールドアップ中",
+    "Description": "Increases the amount of gold coins acquired from battle.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 296,
+    "Name": "Gold Miner",
+    "Identifier": "gold-miner",
+    "JapaneseName": "ゴールドアップ大",
+    "Description": "Greatly increases the amount of gold coins acquired from battle.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 294,
+    "Name": "Gold Panner",
+    "Identifier": "gold-panner",
+    "JapaneseName": "ゴールドアップ小",
+    "Description": "Slightly increases the amount of gold coins acquired from battle.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
     "TraitId": 188,
     "Name": "Granite Chin",
     "Identifier": "granite-chin",
-    "JapaneseName": "休みガード",
+    "JapaneseName": "休みガード小",
     "Description": "Slightly increases resistance to being stunned.",
     "HPBonus": null,
     "MPBonus": null,
@@ -1422,7 +1737,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 31,
@@ -1530,11 +1845,11 @@
     "IsVerified": true
   },
   {
-    "TraitId": 236,
-    "Name": "Hothead",
-    "Identifier": "hothead",
-    "JapaneseName": "バースト確率アップ",
-    "Description": "Makes it easier to activate a frenzied state, turning the monster into a formidable fighting force.",
+    "TraitId": 299,
+    "Name": "Hoarder",
+    "Identifier": "hoarder",
+    "JapaneseName": "ドロップ率アップ大",
+    "Description": "Greatly increases the likelihood of acquiring an item from battle.",
     "HPBonus": null,
     "MPBonus": null,
     "AttackBonus": null,
@@ -1542,7 +1857,22 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": null,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TraitId": 287,
+    "Name": "Indefensibly Ignorant",
+    "Identifier": "indefensibly-ignorant",
+    "JapaneseName": "心眼",
+    "Description": "Allows monster to attack while ignoring the fact an enemy is defending or avoiding attacks.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
   },
   {
     "TraitId": 34,
@@ -1578,7 +1908,7 @@
     "TraitId": 191,
     "Name": "Insomniac",
     "Identifier": "insomniac",
-    "JapaneseName": "眠りガード",
+    "JapaneseName": "眠りガード小",
     "Description": "Slightly increases resistance to being put to sleep.",
     "HPBonus": null,
     "MPBonus": null,
@@ -1587,7 +1917,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 7,
@@ -1665,6 +1995,21 @@
     "IsVerified": true
   },
   {
+    "TraitId": 275,
+    "Name": "Instavincibility",
+    "Identifier": "instavincibility",
+    "JapaneseName": "聖なる護り",
+    "Description": "Monster sometimes uses Buffer Zone and Mist Me on itself at the start of battle.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
     "TraitId": 74,
     "Name": "Insult to Injury",
     "Identifier": "insult-to-injury",
@@ -1685,6 +2030,81 @@
     "Identifier": "intimidating",
     "JapaneseName": "プレッシャー",
     "Description": "Sometimes stuns the enemy during battle for 1 turn.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 291,
+    "Name": "Iota of Experience",
+    "Identifier": "iota-of-experience",
+    "JapaneseName": "経験値アップ小",
+    "Description": "Slightly increases the amount of experience points earned from battle.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 286,
+    "Name": "Irresistant Breath",
+    "Identifier": "irresistant-breath",
+    "JapaneseName": "神の息吹",
+    "Description": "Breath attacks lower all enemy resistances.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 285,
+    "Name": "Irresistant Dance",
+    "Identifier": "irresistant-dance",
+    "JapaneseName": "神の踊り手",
+    "Description": "Dancing attacks lower all enemy resistances.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 284,
+    "Name": "Irresistant Spell",
+    "Identifier": "irresistant-spell",
+    "JapaneseName": "大賢者",
+    "Description": "Attacking spells lower all enemy resistances.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 283,
+    "Name": "Irresistant Strike",
+    "Identifier": "irresistant-strike",
+    "JapaneseName": "大剣豪",
+    "Description": "Direct attacks lower all enemy resistances.",
     "HPBonus": null,
     "MPBonus": null,
     "AttackBonus": null,
@@ -1812,7 +2232,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases damage by 100%. Lowers all resistances by 5%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 124,
@@ -1917,7 +2337,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": null,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 210,
@@ -1962,7 +2382,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": null,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 129,
@@ -1992,7 +2412,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": null,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 123,
@@ -2052,7 +2472,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": null,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 135,
@@ -2157,7 +2577,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": null,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 208,
@@ -2239,7 +2659,7 @@
     "Name": "Metal Skin",
     "Identifier": "metal-skin",
     "JapaneseName": "メタルボディ",
-    "Description": "Reduces damage received by 1/3, but doubles the MP consumption of spells and abiltiies.",
+    "Description": "Reduces damage received by 1/3, but doubles the MP consumption of spells and abilities.",
     "HPBonus": null,
     "MPBonus": null,
     "AttackBonus": null,
@@ -2247,7 +2667,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "This also reduces the effective base HP to 1/3 as well. The true max value is reflected on the site.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 68,
@@ -2255,6 +2675,21 @@
     "Identifier": "miraculous-touch",
     "JapaneseName": "ミラクル攻撃",
     "Description": "Regular attacks restore 1/2 of the damage they inflict on the enemy as HP.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 292,
+    "Name": "Modicum of Experience",
+    "Identifier": "modicum-of-experience",
+    "JapaneseName": "経験値アップ中",
+    "Description": "Increases the amount of experience points earned from battle.",
     "HPBonus": null,
     "MPBonus": null,
     "AttackBonus": null,
@@ -2292,7 +2727,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases damage by 100%. Lowers all resistances by 5%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 66,
@@ -2355,6 +2790,21 @@
     "IsVerified": true
   },
   {
+    "TraitId": 277,
+    "Name": "Quick Trick",
+    "Identifier": "quick-trick",
+    "JapaneseName": "フットワーク",
+    "Description": "Monster sometimes increases its own agility and evasion.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
     "TraitId": 12,
     "Name": "Rando-Accel",
     "Identifier": "rando-accel",
@@ -2397,7 +2847,22 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": null,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TraitId": 289,
+    "Name": "Random Act of Kindness",
+    "Identifier": "random-act-of-kindness",
+    "JapaneseName": "聖なる癒し",
+    "Description": "If the monster dies, it fully heals a single ally and cures all its status ailments.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
   },
   {
     "TraitId": 14,
@@ -2490,6 +2955,21 @@
     "IsVerified": true
   },
   {
+    "TraitId": 297,
+    "Name": "Rummager",
+    "Identifier": "rummager",
+    "JapaneseName": "ドロップ率アップ小",
+    "Description": "Increases the likelihood of acquiring an item from battle.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
     "TraitId": 268,
     "Name": "Saving Grace",
     "Identifier": "saving-grace",
@@ -2505,10 +2985,40 @@
     "IsVerified": true
   },
   {
+    "TraitId": 298,
+    "Name": "Scavenger",
+    "Identifier": "scavenger",
+    "JapaneseName": "ドロップ率アップ中",
+    "Description": "Somewhat increases the likelihood of acquiring an item from battle.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 300,
+    "Name": "Scout's Honour",
+    "Identifier": "scouts-honour",
+    "JapaneseName": "スカウトアップ",
+    "Description": "Sometimes increases the likelihood of a successful show of force.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
     "TraitId": 251,
     "Name": "Sizz Ward",
     "Identifier": "sizz-ward",
-    "JapaneseName": "光ガード",
+    "JapaneseName": "光ガード小",
     "Description": "Slightly increases resistance to light-elemental attacks.",
     "HPBonus": null,
     "MPBonus": null,
@@ -2517,7 +3027,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 29,
@@ -2592,7 +3102,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases damage by 100%. Lowers all resistances by 5%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 86,
@@ -2643,7 +3153,7 @@
     "TraitId": 201,
     "Name": "Spellbinder",
     "Identifier": "spellbinder",
-    "JapaneseName": "封じガード",
+    "JapaneseName": "封じガード小",
     "Description": "Slightly increases resistance to antimagic.",
     "HPBonus": null,
     "MPBonus": null,
@@ -2652,7 +3162,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 33,
@@ -2673,7 +3183,7 @@
     "TraitId": 253,
     "Name": "Splish Ward",
     "Identifier": "splish-wrd",
-    "JapaneseName": "水ガード",
+    "JapaneseName": "水ガード小",
     "Description": "Slightly increases resistance to water-elemental attacks.",
     "HPBonus": null,
     "MPBonus": null,
@@ -2682,7 +3192,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 23,
@@ -2720,6 +3230,21 @@
     "Identifier": "static-discharge",
     "JapaneseName": "たいでんたいしつ",
     "Description": "Sometimes paralyses enemies that inflict direct attacks when the monster is paralysed itself.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 290,
+    "Name": "Stench of Death",
+    "Identifier": "stench-of-death",
+    "JapaneseName": "死の瘴気",
+    "Description": "Sometimes causes instant death when inflicting poison-based damage on an enemy that is already poisoned or severely poisoned.",
     "HPBonus": null,
     "MPBonus": null,
     "AttackBonus": null,
@@ -2805,11 +3330,71 @@
     "IsVerified": true
   },
   {
+    "TraitId": 314,
+    "Name": "Super Auto-Restora",
+    "Identifier": "super-auto-restora",
+    "JapaneseName": "共闘_自動HP回復",
+    "Description": "(EN-GB)敵専用特性のため翻訳不要",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 316,
+    "Name": "Super Crafty Devil",
+    "Identifier": "super-crafty-devil",
+    "JapaneseName": "共闘_全ガードブレイク",
+    "Description": "(EN-GB)敵専用特性のため翻訳不要",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 315,
+    "Name": "Super Ultra Crafty Frizzer",
+    "Identifier": "super-ultra-crafty-frizzer",
+    "JapaneseName": "共闘_火ブレイク大",
+    "Description": "(EN-GB)敵専用特性のため翻訳不要",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
     "TraitId": 41,
     "Name": "Supreme Sidestepper",
     "Identifier": "supreme-sidestepper",
     "JapaneseName": "超みかわしアップ",
     "Description": "Makes it much easier to avoid enemy attacks.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 288,
+    "Name": "Suspended Reanimation",
+    "Identifier": "suspended-reanimation",
+    "JapaneseName": "再生",
+    "Description": "If the monster dies, it is resurrected 2 rounds later at the end of the round, and with 1 HP.",
     "HPBonus": null,
     "MPBonus": null,
     "AttackBonus": null,
@@ -2847,6 +3432,21 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Reduces all stats by 20%. Attacks 1 to 3 times.",
+    "IsVerified": true
+  },
+  {
+    "TraitId": 311,
+    "Name": "Tactical Guru",
+    "Identifier": "tactical-guru",
+    "JapaneseName": "共闘_行動回数３",
+    "Description": "(EN-GB)敵専用特性のため翻訳不要",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
     "IsVerified": true
   },
   {
@@ -2898,7 +3498,7 @@
     "TraitId": 197,
     "Name": "Tough Customer",
     "Identifier": "tough-customer",
-    "JapaneseName": "弱体化ガード",
+    "JapaneseName": "弱体化ガード小",
     "Description": "Slightly increases resistance to debilitation.",
     "HPBonus": null,
     "MPBonus": null,
@@ -2907,7 +3507,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 101,
@@ -2943,7 +3543,7 @@
     "TraitId": 231,
     "Name": "Über Bossesbane",
     "Identifier": "uber-bossesbane",
-    "JapaneseName": "超？？？キラー",
+    "JapaneseName": "超ハテナキラー",
     "Description": "Greatly increases damage inflicted on monsters from the ??? family and lowers all resistances.",
     "HPBonus": null,
     "MPBonus": null,
@@ -2952,7 +3552,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases damage by 200%. Lowers all resistances by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 242,
@@ -2982,7 +3582,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases damage by 200%. Lowers all resistances by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 61,
@@ -2997,7 +3597,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases damage by 200%. Lowers all resistances by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 57,
@@ -3027,7 +3627,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases damage by 200%. Lowers all resistances by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 60,
@@ -3042,7 +3642,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases damage by 200%. Lowers all resistances by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 186,
@@ -3267,7 +3867,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": null,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 116,
@@ -3633,7 +4233,7 @@
     "TraitId": 199,
     "Name": "Visionary",
     "Identifier": "visionary",
-    "JapaneseName": "幻惑ガード",
+    "JapaneseName": "幻惑ガード小",
     "Description": "Slightly increases resistance to bedazzlement.",
     "HPBonus": null,
     "MPBonus": null,
@@ -3642,7 +4242,37 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TraitId": 312,
+    "Name": "Wave of Panic",
+    "Identifier": "wave-of-panic",
+    "JapaneseName": "共闘_やみのはどう",
+    "Description": "(EN-GB)敵専用特性のため翻訳不要",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
+  },
+  {
+    "TraitId": 293,
+    "Name": "Wealth of Experience",
+    "Identifier": "wealth-of-experience",
+    "JapaneseName": "経験値アップ大",
+    "Description": "Greatly increases the amount of experience points earned from battle.",
+    "HPBonus": null,
+    "MPBonus": null,
+    "AttackBonus": null,
+    "DefenceBonus": null,
+    "AgilityBonus": null,
+    "WisdomBonus": null,
+    "Notes": null,
+    "IsVerified": true
   },
   {
     "TraitId": 267,
@@ -3672,7 +4302,7 @@
     "AgilityBonus": null,
     "WisdomBonus": 12,
     "Notes": null,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 170,
@@ -3792,7 +4422,7 @@
     "AgilityBonus": null,
     "WisdomBonus": 64,
     "Notes": null,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 224,
@@ -3873,7 +4503,7 @@
     "TraitId": 260,
     "Name": "Woosh Ward",
     "Identifier": "woosh-ward",
-    "JapaneseName": "風ガード",
+    "JapaneseName": "風ガード小",
     "Description": "Slightly increases resistance to wind-elemental attacks.",
     "HPBonus": null,
     "MPBonus": null,
@@ -3882,7 +4512,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 24,
@@ -3903,7 +4533,7 @@
     "TraitId": 249,
     "Name": "Zam Ward",
     "Identifier": "zam-ward",
-    "JapaneseName": "闇ガード",
+    "JapaneseName": "闇ガード小",
     "Description": "Slightly increases resistance to dark-elemental attacks.",
     "HPBonus": null,
     "MPBonus": null,
@@ -3912,7 +4542,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 30,
@@ -3933,7 +4563,7 @@
     "TraitId": 252,
     "Name": "Zap Ward",
     "Identifier": "zap-ward",
-    "JapaneseName": "電撃ガード",
+    "JapaneseName": "電撃ガード小",
     "Description": "Slightly increases resistance to electrical attacks.",
     "HPBonus": null,
     "MPBonus": null,
@@ -3942,7 +4572,7 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TraitId": 28,
@@ -3987,6 +4617,6 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases damage by 100%. Lowers all resistances by 5%.",
-    "IsVerified": false
+    "IsVerified": true
   }
 ]

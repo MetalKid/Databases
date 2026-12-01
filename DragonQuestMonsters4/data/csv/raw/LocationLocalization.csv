@@ -152,3 +152,219 @@ LocationLocalizationId,LocationId,LanguageCode,Name
 151,17,ZH-TW,牧場
 152,17,ZH-CN,牧场
 153,17,KO-KR,목장
+163,30,JP-JP,マルタ - 地上
+164,30,EN-GB,Soleil Sands
+165,30,FR-FR,Côte aux cocotiers
+166,30,IT-IT,Costa di Estaterna
+167,30,DE-DE,Sommerküste
+168,30,ES-ES,La Cococosta
+169,30,ZH-TW,盛夏海岸
+170,30,ZH-CN,盛夏海岸
+171,30,KO-KR,남국 해안
+172,31,JP-JP,マルタ - 海底
+173,31,EN-GB,Tourbillon Seabed
+174,31,FR-FR,Profondeurs tourbillonnantes
+175,31,IT-IT,Fondale turbolento
+176,31,DE-DE,Strudelgrund
+177,31,ES-ES,Fondo Maremolino
+178,31,ZH-TW,渦流海底
+179,31,ZH-CN,涡流海底
+180,31,KO-KR,소용돌이 해저
+181,32,JP-JP,マルタ - 沈没船 - 下層
+182,32,EN-GB,"The Sunken Ship, Lower Deck"
+183,32,FR-FR,Navire naufragé - étage inférieur
+184,32,IT-IT,Nave affondata - Inferiore
+185,32,DE-DE,Versunkenes Schiff – Unten
+186,32,ES-ES,Pecio - Nivel inferior
+187,32,ZH-TW,沉船‧下層
+188,32,ZH-CN,沉船·下层
+189,32,KO-KR,침몰선 하층
+190,33,JP-JP,マルタ - 沈没船 - 上層
+191,33,EN-GB,"The Sunken Ship, Upper Deck"
+192,33,FR-FR,Navire naufragé - étage supérieur
+193,33,IT-IT,Nave affondata - Superiore
+194,33,DE-DE,Versunkenes Schiff – Oben
+195,33,ES-ES,Pecio - Nivel superior
+196,33,ZH-TW,沉船‧上層
+197,33,ZH-CN,沉船·上层
+198,33,KO-KR,침몰선 상층
+199,34,JP-JP,マルタ - 沈没船 - ボス
+200,34,EN-GB,"The Sunken Ship, Hidden Grotto"
+201,34,FR-FR,Arrière du navire naufragé
+202,34,IT-IT,Abisso dietro alla nave
+203,34,DE-DE,Wrackrücken
+204,34,ES-ES,Pecio - Fondo posterior
+205,34,ZH-TW,沉船後方的海底
+206,34,ZH-CN,沉船后方的海底
+207,34,KO-KR,침몰선 뒤편 해저
+208,35,JP-JP,タイボク - 竹林
+209,35,EN-GB,Grave Grove
+210,35,FR-FR,Bambouseraie macabre
+211,35,IT-IT,Bosco del confine
+212,35,DE-DE,Jenseitshain
+213,35,ES-ES,Bosque de Bam-Bú
+214,35,ZH-TW,彼岸竹林
+215,35,ZH-CN,彼岸竹林
+216,35,KO-KR,비원의 대나무 숲
+217,36,JP-JP,魔界 - エリア
+218,36,EN-GB,"Lament's Roost, Entrance"
+219,36,FR-FR,Perchoir des Complaintes - entrée
+220,36,IT-IT,Nido del lamento - Entrata
+221,36,DE-DE,Klagenest – Eingang
+222,36,ES-ES,Guarida de la Desdicha - Entrada
+223,36,ZH-TW,愁嘆魔巢‧入口
+224,36,ZH-CN,愁叹魔巢·入口
+225,36,KO-KR,비탄의 둥지 입구
+226,37,JP-JP,魔界 - 愁嘆の魔巣 - 1F
+227,37,EN-GB,"Lament's Roost, Level 1"
+228,37,FR-FR,Perchoir des Complaintes - rez-de-chaussée
+229,37,IT-IT,Nido del lamento - PT
+230,37,DE-DE,Klagenest – EG
+231,37,ES-ES,Guarida de la Desdicha - P1
+232,37,ZH-TW,愁嘆魔巢‧１樓
+233,37,ZH-CN,愁叹魔巢·１楼
+234,37,KO-KR,비탄의 둥지 1층
+235,38,JP-JP,魔界 - 愁嘆の魔巣 - 2F
+236,38,EN-GB,"Lament's Roost, Level 2"
+237,38,FR-FR,Perchoir des Complaintes - 1er étage
+238,38,IT-IT,Nido del lamento - P1
+239,38,DE-DE,Klagenest – 1. OG
+240,38,ES-ES,Guarida de la Desdicha - P2
+241,38,ZH-TW,愁嘆魔巢‧２樓
+242,38,ZH-CN,愁叹魔巢·２楼
+243,38,KO-KR,비탄의 둥지 2층
+244,39,JP-JP,魔界 - 愁嘆の魔巣 - 3F
+245,39,EN-GB,"Lament's Roost, Level 3"
+246,39,FR-FR,Perchoir des Complaintes - 2e étage
+247,39,IT-IT,Nido del lamento - P2
+248,39,DE-DE,Klagenest – 2. OG
+249,39,ES-ES,Guarida de la Desdicha - P3
+250,39,ZH-TW,愁嘆魔巢‧３樓
+251,39,ZH-CN,愁叹魔巢·３楼
+252,39,KO-KR,비탄의 둥지 3층
+253,40,JP-JP,魔界 - 愁嘆の魔巣 - 4F
+254,40,EN-GB,"Lament's Roost, Level 4"
+255,40,FR-FR,Perchoir des Complaintes - 3e étage
+256,40,IT-IT,Nido del lamento - P3
+257,40,DE-DE,Klagenest – 3. OG
+258,40,ES-ES,Guarida de la Desdicha - P4
+259,40,ZH-TW,愁嘆魔巢‧４樓
+260,40,ZH-CN,愁叹魔巢·４楼
+261,40,KO-KR,비탄의 둥지 4층
+262,41,JP-JP,魔界 - 愁嘆の魔巣 - 5F
+263,41,EN-GB,"Lament's Roost, Level 5"
+264,41,FR-FR,Perchoir des Complaintes - 4e étage
+265,41,IT-IT,Nido del lamento - P4
+266,41,DE-DE,Klagenest – 4. OG
+267,41,ES-ES,Guarida de la Desdicha - P5
+268,41,ZH-TW,愁嘆魔巢‧５樓
+269,41,ZH-CN,愁叹魔巢·５楼
+270,41,KO-KR,비탄의 둥지 5층
+271,42,JP-JP,魔界 - 愁嘆の魔巣 - 6F
+272,42,EN-GB,"Lament's Roost, Level 6"
+273,42,FR-FR,Perchoir des Complaintes - 5e étage
+274,42,IT-IT,Nido del lamento - P5
+275,42,DE-DE,Klagenest – 5. OG
+276,42,ES-ES,Guarida de la Desdicha - P6
+277,42,ZH-TW,愁嘆魔巢‧６樓
+278,42,ZH-CN,愁叹魔巢·６楼
+279,42,KO-KR,비탄의 둥지 6층
+280,43,JP-JP,魔界 - 愁嘆の魔巣 - 7F
+281,43,EN-GB,"Lament's Roost, Level 7"
+282,43,FR-FR,Perchoir des Complaintes - 6e étage
+283,43,IT-IT,Nido del lamento - P6
+284,43,DE-DE,Klagenest – 6. OG
+285,43,ES-ES,Guarida de la Desdicha - P7
+286,43,ZH-TW,愁嘆魔巢‧７樓
+287,43,ZH-CN,愁叹魔巢·７楼
+288,43,KO-KR,비탄의 둥지 7층
+289,44,JP-JP,魔界 - 愁嘆の魔巣 - 8F
+290,44,EN-GB,"Lament's Roost, Level 8"
+291,44,FR-FR,Perchoir des Complaintes - 7e étage
+292,44,IT-IT,Nido del lamento - P7
+293,44,DE-DE,Klagenest – 7. OG
+294,44,ES-ES,Guarida de la Desdicha - P8
+295,44,ZH-TW,愁嘆魔巢‧８樓
+296,44,ZH-CN,愁叹魔巢·８楼
+297,44,KO-KR,비탄의 둥지 8층
+298,45,JP-JP,魔界 - 愁嘆の魔巣 - 9F
+299,45,EN-GB,"Lament's Roost, Level 9"
+300,45,FR-FR,Perchoir des Complaintes - 8e étage
+301,45,IT-IT,Nido del lamento - P8
+302,45,DE-DE,Klagenest – 8. OG
+303,45,ES-ES,Guarida de la Desdicha - P9
+304,45,ZH-TW,愁嘆魔巢‧９樓
+305,45,ZH-CN,愁叹魔巢·９楼
+306,45,KO-KR,비탄의 둥지 9층
+307,46,JP-JP,魔界 - 愁嘆の魔巣 - 10F
+308,46,EN-GB,"Lament's Roost, Level 10"
+309,46,FR-FR,Perchoir des Complaintes - 9e étage
+310,46,IT-IT,Nido del lamento - P9
+311,46,DE-DE,Klagenest – 9. OG
+312,46,ES-ES,Guarida de la Desdicha - P10
+313,46,ZH-TW,愁嘆魔巢‧１０樓
+314,46,ZH-CN,愁叹魔巢·１０楼
+315,46,KO-KR,비탄의 둥지 10층
+316,47,JP-JP,魔界 - 愁嘆の魔巣 - 11F
+317,47,EN-GB,"Lament's Roost, Level 11"
+318,47,FR-FR,Perchoir des Complaintes - 10e étage
+319,47,IT-IT,Nido del lamento - P10
+320,47,DE-DE,Klagenest – 10. OG
+321,47,ES-ES,Guarida de la Desdicha - P11
+322,47,ZH-TW,愁嘆魔巢‧１１樓
+323,47,ZH-CN,愁叹魔巢·１１楼
+324,47,KO-KR,비탄의 둥지 11층
+325,48,JP-JP,魔界 - 愁嘆の魔巣 - 12F
+326,48,EN-GB,"Lament's Roost, Level 12"
+327,48,FR-FR,Perchoir des Complaintes - 11e étage
+328,48,IT-IT,Nido del lamento - P11
+329,48,DE-DE,Klagenest – 11. OG
+330,48,ES-ES,Guarida de la Desdicha - P12
+331,48,ZH-TW,愁嘆魔巢‧１２樓
+332,48,ZH-CN,愁叹魔巢·１２楼
+333,48,KO-KR,비탄의 둥지 12층
+334,49,JP-JP,魔界 - 愁嘆の魔巣 - 13F
+335,49,EN-GB,"Lament's Roost, Level 13"
+336,49,FR-FR,Perchoir des Complaintes - 12e étage
+337,49,IT-IT,Nido del lamento - P12
+338,49,DE-DE,Klagenest – 12. OG
+339,49,ES-ES,Guarida de la Desdicha - P13
+340,49,ZH-TW,愁嘆魔巢‧１３樓
+341,49,ZH-CN,愁叹魔巢·１３楼
+342,49,KO-KR,비탄의 둥지 13층
+343,50,JP-JP,魔界 - 愁嘆の魔巣 - 14F
+344,50,EN-GB,"Lament's Roost, Level 14"
+345,50,FR-FR,Perchoir des Complaintes - 13e étage
+346,50,IT-IT,Nido del lamento - P13
+347,50,DE-DE,Klagenest – 13. OG
+348,50,ES-ES,Guarida de la Desdicha - P14
+349,50,ZH-TW,愁嘆魔巢‧１４樓
+350,50,ZH-CN,愁叹魔巢·１４楼
+351,50,KO-KR,비탄의 둥지 14층
+352,51,JP-JP,魔界 - 愁嘆の魔巣 - 15F
+353,51,EN-GB,"Lament's Roost, Level 15"
+354,51,FR-FR,Perchoir des Complaintes - 14e étage
+355,51,IT-IT,Nido del lamento - P14
+356,51,DE-DE,Klagenest – 14. OG
+357,51,ES-ES,Guarida de la Desdicha - P15
+358,51,ZH-TW,愁嘆魔巢‧１５樓
+359,51,ZH-CN,愁叹魔巢·１５楼
+360,51,KO-KR,비탄의 둥지 15층
+361,52,JP-JP,魔界 - 愁嘆の魔巣 - 頂上
+362,52,EN-GB,"Lament's Roost, Lucifus's Nest"
+363,52,FR-FR,Perchoir des Complaintes - sommet
+364,52,IT-IT,Nido del lamento - Cima
+365,52,DE-DE,Klagenest – Zenit
+366,52,ES-ES,Guarida de la Desdicha - Cima
+367,52,ZH-TW,愁嘆魔巢‧頂部
+368,52,ZH-CN,愁叹魔巢·顶部
+369,52,KO-KR,비탄의 둥지 정상
+370,53,JP-JP,潜ダンジョン - フロア - 15
+371,53,EN-GB,The Mega Mole Hole
+372,53,FR-FR,Super Tauppidum
+373,53,IT-IT,Tana delle Talpe Deluxe
+374,53,DE-DE,Mega-Maulwurfbau
+375,53,ES-ES,La Topera Limonera
+376,53,ZH-TW,真追憶的鼴鼠迷宮
+377,53,ZH-CN,真回忆的鼹鼠迷宫
+378,53,KO-KR,진 추억의 두더지 던전

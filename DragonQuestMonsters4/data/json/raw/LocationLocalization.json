@@ -916,5 +916,1301 @@
     "LocationId": 17,
     "LanguageCode": "KO-KR",
     "Name": "목장"
+  },
+  {
+    "LocationLocalizationId": 163,
+    "LocationId": 30,
+    "LanguageCode": "JP-JP",
+    "Name": "マルタ - 地上"
+  },
+  {
+    "LocationLocalizationId": 164,
+    "LocationId": 30,
+    "LanguageCode": "EN-GB",
+    "Name": "Soleil Sands"
+  },
+  {
+    "LocationLocalizationId": 165,
+    "LocationId": 30,
+    "LanguageCode": "FR-FR",
+    "Name": "Côte aux cocotiers"
+  },
+  {
+    "LocationLocalizationId": 166,
+    "LocationId": 30,
+    "LanguageCode": "IT-IT",
+    "Name": "Costa di Estaterna"
+  },
+  {
+    "LocationLocalizationId": 167,
+    "LocationId": 30,
+    "LanguageCode": "DE-DE",
+    "Name": "Sommerküste"
+  },
+  {
+    "LocationLocalizationId": 168,
+    "LocationId": 30,
+    "LanguageCode": "ES-ES",
+    "Name": "La Cococosta"
+  },
+  {
+    "LocationLocalizationId": 169,
+    "LocationId": 30,
+    "LanguageCode": "ZH-TW",
+    "Name": "盛夏海岸"
+  },
+  {
+    "LocationLocalizationId": 170,
+    "LocationId": 30,
+    "LanguageCode": "ZH-CN",
+    "Name": "盛夏海岸"
+  },
+  {
+    "LocationLocalizationId": 171,
+    "LocationId": 30,
+    "LanguageCode": "KO-KR",
+    "Name": "남국 해안"
+  },
+  {
+    "LocationLocalizationId": 172,
+    "LocationId": 31,
+    "LanguageCode": "JP-JP",
+    "Name": "マルタ - 海底"
+  },
+  {
+    "LocationLocalizationId": 173,
+    "LocationId": 31,
+    "LanguageCode": "EN-GB",
+    "Name": "Tourbillon Seabed"
+  },
+  {
+    "LocationLocalizationId": 174,
+    "LocationId": 31,
+    "LanguageCode": "FR-FR",
+    "Name": "Profondeurs tourbillonnantes"
+  },
+  {
+    "LocationLocalizationId": 175,
+    "LocationId": 31,
+    "LanguageCode": "IT-IT",
+    "Name": "Fondale turbolento"
+  },
+  {
+    "LocationLocalizationId": 176,
+    "LocationId": 31,
+    "LanguageCode": "DE-DE",
+    "Name": "Strudelgrund"
+  },
+  {
+    "LocationLocalizationId": 177,
+    "LocationId": 31,
+    "LanguageCode": "ES-ES",
+    "Name": "Fondo Maremolino"
+  },
+  {
+    "LocationLocalizationId": 178,
+    "LocationId": 31,
+    "LanguageCode": "ZH-TW",
+    "Name": "渦流海底"
+  },
+  {
+    "LocationLocalizationId": 179,
+    "LocationId": 31,
+    "LanguageCode": "ZH-CN",
+    "Name": "涡流海底"
+  },
+  {
+    "LocationLocalizationId": 180,
+    "LocationId": 31,
+    "LanguageCode": "KO-KR",
+    "Name": "소용돌이 해저"
+  },
+  {
+    "LocationLocalizationId": 181,
+    "LocationId": 32,
+    "LanguageCode": "JP-JP",
+    "Name": "マルタ - 沈没船 - 下層"
+  },
+  {
+    "LocationLocalizationId": 182,
+    "LocationId": 32,
+    "LanguageCode": "EN-GB",
+    "Name": "The Sunken Ship, Lower Deck"
+  },
+  {
+    "LocationLocalizationId": 183,
+    "LocationId": 32,
+    "LanguageCode": "FR-FR",
+    "Name": "Navire naufragé - étage inférieur"
+  },
+  {
+    "LocationLocalizationId": 184,
+    "LocationId": 32,
+    "LanguageCode": "IT-IT",
+    "Name": "Nave affondata - Inferiore"
+  },
+  {
+    "LocationLocalizationId": 185,
+    "LocationId": 32,
+    "LanguageCode": "DE-DE",
+    "Name": "Versunkenes Schiff – Unten"
+  },
+  {
+    "LocationLocalizationId": 186,
+    "LocationId": 32,
+    "LanguageCode": "ES-ES",
+    "Name": "Pecio - Nivel inferior"
+  },
+  {
+    "LocationLocalizationId": 187,
+    "LocationId": 32,
+    "LanguageCode": "ZH-TW",
+    "Name": "沉船‧下層"
+  },
+  {
+    "LocationLocalizationId": 188,
+    "LocationId": 32,
+    "LanguageCode": "ZH-CN",
+    "Name": "沉船·下层"
+  },
+  {
+    "LocationLocalizationId": 189,
+    "LocationId": 32,
+    "LanguageCode": "KO-KR",
+    "Name": "침몰선 하층"
+  },
+  {
+    "LocationLocalizationId": 190,
+    "LocationId": 33,
+    "LanguageCode": "JP-JP",
+    "Name": "マルタ - 沈没船 - 上層"
+  },
+  {
+    "LocationLocalizationId": 191,
+    "LocationId": 33,
+    "LanguageCode": "EN-GB",
+    "Name": "The Sunken Ship, Upper Deck"
+  },
+  {
+    "LocationLocalizationId": 192,
+    "LocationId": 33,
+    "LanguageCode": "FR-FR",
+    "Name": "Navire naufragé - étage supérieur"
+  },
+  {
+    "LocationLocalizationId": 193,
+    "LocationId": 33,
+    "LanguageCode": "IT-IT",
+    "Name": "Nave affondata - Superiore"
+  },
+  {
+    "LocationLocalizationId": 194,
+    "LocationId": 33,
+    "LanguageCode": "DE-DE",
+    "Name": "Versunkenes Schiff – Oben"
+  },
+  {
+    "LocationLocalizationId": 195,
+    "LocationId": 33,
+    "LanguageCode": "ES-ES",
+    "Name": "Pecio - Nivel superior"
+  },
+  {
+    "LocationLocalizationId": 196,
+    "LocationId": 33,
+    "LanguageCode": "ZH-TW",
+    "Name": "沉船‧上層"
+  },
+  {
+    "LocationLocalizationId": 197,
+    "LocationId": 33,
+    "LanguageCode": "ZH-CN",
+    "Name": "沉船·上层"
+  },
+  {
+    "LocationLocalizationId": 198,
+    "LocationId": 33,
+    "LanguageCode": "KO-KR",
+    "Name": "침몰선 상층"
+  },
+  {
+    "LocationLocalizationId": 199,
+    "LocationId": 34,
+    "LanguageCode": "JP-JP",
+    "Name": "マルタ - 沈没船 - ボス"
+  },
+  {
+    "LocationLocalizationId": 200,
+    "LocationId": 34,
+    "LanguageCode": "EN-GB",
+    "Name": "The Sunken Ship, Hidden Grotto"
+  },
+  {
+    "LocationLocalizationId": 201,
+    "LocationId": 34,
+    "LanguageCode": "FR-FR",
+    "Name": "Arrière du navire naufragé"
+  },
+  {
+    "LocationLocalizationId": 202,
+    "LocationId": 34,
+    "LanguageCode": "IT-IT",
+    "Name": "Abisso dietro alla nave"
+  },
+  {
+    "LocationLocalizationId": 203,
+    "LocationId": 34,
+    "LanguageCode": "DE-DE",
+    "Name": "Wrackrücken"
+  },
+  {
+    "LocationLocalizationId": 204,
+    "LocationId": 34,
+    "LanguageCode": "ES-ES",
+    "Name": "Pecio - Fondo posterior"
+  },
+  {
+    "LocationLocalizationId": 205,
+    "LocationId": 34,
+    "LanguageCode": "ZH-TW",
+    "Name": "沉船後方的海底"
+  },
+  {
+    "LocationLocalizationId": 206,
+    "LocationId": 34,
+    "LanguageCode": "ZH-CN",
+    "Name": "沉船后方的海底"
+  },
+  {
+    "LocationLocalizationId": 207,
+    "LocationId": 34,
+    "LanguageCode": "KO-KR",
+    "Name": "침몰선 뒤편 해저"
+  },
+  {
+    "LocationLocalizationId": 208,
+    "LocationId": 35,
+    "LanguageCode": "JP-JP",
+    "Name": "タイボク - 竹林"
+  },
+  {
+    "LocationLocalizationId": 209,
+    "LocationId": 35,
+    "LanguageCode": "EN-GB",
+    "Name": "Grave Grove"
+  },
+  {
+    "LocationLocalizationId": 210,
+    "LocationId": 35,
+    "LanguageCode": "FR-FR",
+    "Name": "Bambouseraie macabre"
+  },
+  {
+    "LocationLocalizationId": 211,
+    "LocationId": 35,
+    "LanguageCode": "IT-IT",
+    "Name": "Bosco del confine"
+  },
+  {
+    "LocationLocalizationId": 212,
+    "LocationId": 35,
+    "LanguageCode": "DE-DE",
+    "Name": "Jenseitshain"
+  },
+  {
+    "LocationLocalizationId": 213,
+    "LocationId": 35,
+    "LanguageCode": "ES-ES",
+    "Name": "Bosque de Bam-Bú"
+  },
+  {
+    "LocationLocalizationId": 214,
+    "LocationId": 35,
+    "LanguageCode": "ZH-TW",
+    "Name": "彼岸竹林"
+  },
+  {
+    "LocationLocalizationId": 215,
+    "LocationId": 35,
+    "LanguageCode": "ZH-CN",
+    "Name": "彼岸竹林"
+  },
+  {
+    "LocationLocalizationId": 216,
+    "LocationId": 35,
+    "LanguageCode": "KO-KR",
+    "Name": "비원의 대나무 숲"
+  },
+  {
+    "LocationLocalizationId": 217,
+    "LocationId": 36,
+    "LanguageCode": "JP-JP",
+    "Name": "魔界 - エリア"
+  },
+  {
+    "LocationLocalizationId": 218,
+    "LocationId": 36,
+    "LanguageCode": "EN-GB",
+    "Name": "Lament's Roost, Entrance"
+  },
+  {
+    "LocationLocalizationId": 219,
+    "LocationId": 36,
+    "LanguageCode": "FR-FR",
+    "Name": "Perchoir des Complaintes - entrée"
+  },
+  {
+    "LocationLocalizationId": 220,
+    "LocationId": 36,
+    "LanguageCode": "IT-IT",
+    "Name": "Nido del lamento - Entrata"
+  },
+  {
+    "LocationLocalizationId": 221,
+    "LocationId": 36,
+    "LanguageCode": "DE-DE",
+    "Name": "Klagenest – Eingang"
+  },
+  {
+    "LocationLocalizationId": 222,
+    "LocationId": 36,
+    "LanguageCode": "ES-ES",
+    "Name": "Guarida de la Desdicha - Entrada"
+  },
+  {
+    "LocationLocalizationId": 223,
+    "LocationId": 36,
+    "LanguageCode": "ZH-TW",
+    "Name": "愁嘆魔巢‧入口"
+  },
+  {
+    "LocationLocalizationId": 224,
+    "LocationId": 36,
+    "LanguageCode": "ZH-CN",
+    "Name": "愁叹魔巢·入口"
+  },
+  {
+    "LocationLocalizationId": 225,
+    "LocationId": 36,
+    "LanguageCode": "KO-KR",
+    "Name": "비탄의 둥지 입구"
+  },
+  {
+    "LocationLocalizationId": 226,
+    "LocationId": 37,
+    "LanguageCode": "JP-JP",
+    "Name": "魔界 - 愁嘆の魔巣 - 1F"
+  },
+  {
+    "LocationLocalizationId": 227,
+    "LocationId": 37,
+    "LanguageCode": "EN-GB",
+    "Name": "Lament's Roost, Level 1"
+  },
+  {
+    "LocationLocalizationId": 228,
+    "LocationId": 37,
+    "LanguageCode": "FR-FR",
+    "Name": "Perchoir des Complaintes - rez-de-chaussée"
+  },
+  {
+    "LocationLocalizationId": 229,
+    "LocationId": 37,
+    "LanguageCode": "IT-IT",
+    "Name": "Nido del lamento - PT"
+  },
+  {
+    "LocationLocalizationId": 230,
+    "LocationId": 37,
+    "LanguageCode": "DE-DE",
+    "Name": "Klagenest – EG"
+  },
+  {
+    "LocationLocalizationId": 231,
+    "LocationId": 37,
+    "LanguageCode": "ES-ES",
+    "Name": "Guarida de la Desdicha - P1"
+  },
+  {
+    "LocationLocalizationId": 232,
+    "LocationId": 37,
+    "LanguageCode": "ZH-TW",
+    "Name": "愁嘆魔巢‧１樓"
+  },
+  {
+    "LocationLocalizationId": 233,
+    "LocationId": 37,
+    "LanguageCode": "ZH-CN",
+    "Name": "愁叹魔巢·１楼"
+  },
+  {
+    "LocationLocalizationId": 234,
+    "LocationId": 37,
+    "LanguageCode": "KO-KR",
+    "Name": "비탄의 둥지 1층"
+  },
+  {
+    "LocationLocalizationId": 235,
+    "LocationId": 38,
+    "LanguageCode": "JP-JP",
+    "Name": "魔界 - 愁嘆の魔巣 - 2F"
+  },
+  {
+    "LocationLocalizationId": 236,
+    "LocationId": 38,
+    "LanguageCode": "EN-GB",
+    "Name": "Lament's Roost, Level 2"
+  },
+  {
+    "LocationLocalizationId": 237,
+    "LocationId": 38,
+    "LanguageCode": "FR-FR",
+    "Name": "Perchoir des Complaintes - 1er étage"
+  },
+  {
+    "LocationLocalizationId": 238,
+    "LocationId": 38,
+    "LanguageCode": "IT-IT",
+    "Name": "Nido del lamento - P1"
+  },
+  {
+    "LocationLocalizationId": 239,
+    "LocationId": 38,
+    "LanguageCode": "DE-DE",
+    "Name": "Klagenest – 1. OG"
+  },
+  {
+    "LocationLocalizationId": 240,
+    "LocationId": 38,
+    "LanguageCode": "ES-ES",
+    "Name": "Guarida de la Desdicha - P2"
+  },
+  {
+    "LocationLocalizationId": 241,
+    "LocationId": 38,
+    "LanguageCode": "ZH-TW",
+    "Name": "愁嘆魔巢‧２樓"
+  },
+  {
+    "LocationLocalizationId": 242,
+    "LocationId": 38,
+    "LanguageCode": "ZH-CN",
+    "Name": "愁叹魔巢·２楼"
+  },
+  {
+    "LocationLocalizationId": 243,
+    "LocationId": 38,
+    "LanguageCode": "KO-KR",
+    "Name": "비탄의 둥지 2층"
+  },
+  {
+    "LocationLocalizationId": 244,
+    "LocationId": 39,
+    "LanguageCode": "JP-JP",
+    "Name": "魔界 - 愁嘆の魔巣 - 3F"
+  },
+  {
+    "LocationLocalizationId": 245,
+    "LocationId": 39,
+    "LanguageCode": "EN-GB",
+    "Name": "Lament's Roost, Level 3"
+  },
+  {
+    "LocationLocalizationId": 246,
+    "LocationId": 39,
+    "LanguageCode": "FR-FR",
+    "Name": "Perchoir des Complaintes - 2e étage"
+  },
+  {
+    "LocationLocalizationId": 247,
+    "LocationId": 39,
+    "LanguageCode": "IT-IT",
+    "Name": "Nido del lamento - P2"
+  },
+  {
+    "LocationLocalizationId": 248,
+    "LocationId": 39,
+    "LanguageCode": "DE-DE",
+    "Name": "Klagenest – 2. OG"
+  },
+  {
+    "LocationLocalizationId": 249,
+    "LocationId": 39,
+    "LanguageCode": "ES-ES",
+    "Name": "Guarida de la Desdicha - P3"
+  },
+  {
+    "LocationLocalizationId": 250,
+    "LocationId": 39,
+    "LanguageCode": "ZH-TW",
+    "Name": "愁嘆魔巢‧３樓"
+  },
+  {
+    "LocationLocalizationId": 251,
+    "LocationId": 39,
+    "LanguageCode": "ZH-CN",
+    "Name": "愁叹魔巢·３楼"
+  },
+  {
+    "LocationLocalizationId": 252,
+    "LocationId": 39,
+    "LanguageCode": "KO-KR",
+    "Name": "비탄의 둥지 3층"
+  },
+  {
+    "LocationLocalizationId": 253,
+    "LocationId": 40,
+    "LanguageCode": "JP-JP",
+    "Name": "魔界 - 愁嘆の魔巣 - 4F"
+  },
+  {
+    "LocationLocalizationId": 254,
+    "LocationId": 40,
+    "LanguageCode": "EN-GB",
+    "Name": "Lament's Roost, Level 4"
+  },
+  {
+    "LocationLocalizationId": 255,
+    "LocationId": 40,
+    "LanguageCode": "FR-FR",
+    "Name": "Perchoir des Complaintes - 3e étage"
+  },
+  {
+    "LocationLocalizationId": 256,
+    "LocationId": 40,
+    "LanguageCode": "IT-IT",
+    "Name": "Nido del lamento - P3"
+  },
+  {
+    "LocationLocalizationId": 257,
+    "LocationId": 40,
+    "LanguageCode": "DE-DE",
+    "Name": "Klagenest – 3. OG"
+  },
+  {
+    "LocationLocalizationId": 258,
+    "LocationId": 40,
+    "LanguageCode": "ES-ES",
+    "Name": "Guarida de la Desdicha - P4"
+  },
+  {
+    "LocationLocalizationId": 259,
+    "LocationId": 40,
+    "LanguageCode": "ZH-TW",
+    "Name": "愁嘆魔巢‧４樓"
+  },
+  {
+    "LocationLocalizationId": 260,
+    "LocationId": 40,
+    "LanguageCode": "ZH-CN",
+    "Name": "愁叹魔巢·４楼"
+  },
+  {
+    "LocationLocalizationId": 261,
+    "LocationId": 40,
+    "LanguageCode": "KO-KR",
+    "Name": "비탄의 둥지 4층"
+  },
+  {
+    "LocationLocalizationId": 262,
+    "LocationId": 41,
+    "LanguageCode": "JP-JP",
+    "Name": "魔界 - 愁嘆の魔巣 - 5F"
+  },
+  {
+    "LocationLocalizationId": 263,
+    "LocationId": 41,
+    "LanguageCode": "EN-GB",
+    "Name": "Lament's Roost, Level 5"
+  },
+  {
+    "LocationLocalizationId": 264,
+    "LocationId": 41,
+    "LanguageCode": "FR-FR",
+    "Name": "Perchoir des Complaintes - 4e étage"
+  },
+  {
+    "LocationLocalizationId": 265,
+    "LocationId": 41,
+    "LanguageCode": "IT-IT",
+    "Name": "Nido del lamento - P4"
+  },
+  {
+    "LocationLocalizationId": 266,
+    "LocationId": 41,
+    "LanguageCode": "DE-DE",
+    "Name": "Klagenest – 4. OG"
+  },
+  {
+    "LocationLocalizationId": 267,
+    "LocationId": 41,
+    "LanguageCode": "ES-ES",
+    "Name": "Guarida de la Desdicha - P5"
+  },
+  {
+    "LocationLocalizationId": 268,
+    "LocationId": 41,
+    "LanguageCode": "ZH-TW",
+    "Name": "愁嘆魔巢‧５樓"
+  },
+  {
+    "LocationLocalizationId": 269,
+    "LocationId": 41,
+    "LanguageCode": "ZH-CN",
+    "Name": "愁叹魔巢·５楼"
+  },
+  {
+    "LocationLocalizationId": 270,
+    "LocationId": 41,
+    "LanguageCode": "KO-KR",
+    "Name": "비탄의 둥지 5층"
+  },
+  {
+    "LocationLocalizationId": 271,
+    "LocationId": 42,
+    "LanguageCode": "JP-JP",
+    "Name": "魔界 - 愁嘆の魔巣 - 6F"
+  },
+  {
+    "LocationLocalizationId": 272,
+    "LocationId": 42,
+    "LanguageCode": "EN-GB",
+    "Name": "Lament's Roost, Level 6"
+  },
+  {
+    "LocationLocalizationId": 273,
+    "LocationId": 42,
+    "LanguageCode": "FR-FR",
+    "Name": "Perchoir des Complaintes - 5e étage"
+  },
+  {
+    "LocationLocalizationId": 274,
+    "LocationId": 42,
+    "LanguageCode": "IT-IT",
+    "Name": "Nido del lamento - P5"
+  },
+  {
+    "LocationLocalizationId": 275,
+    "LocationId": 42,
+    "LanguageCode": "DE-DE",
+    "Name": "Klagenest – 5. OG"
+  },
+  {
+    "LocationLocalizationId": 276,
+    "LocationId": 42,
+    "LanguageCode": "ES-ES",
+    "Name": "Guarida de la Desdicha - P6"
+  },
+  {
+    "LocationLocalizationId": 277,
+    "LocationId": 42,
+    "LanguageCode": "ZH-TW",
+    "Name": "愁嘆魔巢‧６樓"
+  },
+  {
+    "LocationLocalizationId": 278,
+    "LocationId": 42,
+    "LanguageCode": "ZH-CN",
+    "Name": "愁叹魔巢·６楼"
+  },
+  {
+    "LocationLocalizationId": 279,
+    "LocationId": 42,
+    "LanguageCode": "KO-KR",
+    "Name": "비탄의 둥지 6층"
+  },
+  {
+    "LocationLocalizationId": 280,
+    "LocationId": 43,
+    "LanguageCode": "JP-JP",
+    "Name": "魔界 - 愁嘆の魔巣 - 7F"
+  },
+  {
+    "LocationLocalizationId": 281,
+    "LocationId": 43,
+    "LanguageCode": "EN-GB",
+    "Name": "Lament's Roost, Level 7"
+  },
+  {
+    "LocationLocalizationId": 282,
+    "LocationId": 43,
+    "LanguageCode": "FR-FR",
+    "Name": "Perchoir des Complaintes - 6e étage"
+  },
+  {
+    "LocationLocalizationId": 283,
+    "LocationId": 43,
+    "LanguageCode": "IT-IT",
+    "Name": "Nido del lamento - P6"
+  },
+  {
+    "LocationLocalizationId": 284,
+    "LocationId": 43,
+    "LanguageCode": "DE-DE",
+    "Name": "Klagenest – 6. OG"
+  },
+  {
+    "LocationLocalizationId": 285,
+    "LocationId": 43,
+    "LanguageCode": "ES-ES",
+    "Name": "Guarida de la Desdicha - P7"
+  },
+  {
+    "LocationLocalizationId": 286,
+    "LocationId": 43,
+    "LanguageCode": "ZH-TW",
+    "Name": "愁嘆魔巢‧７樓"
+  },
+  {
+    "LocationLocalizationId": 287,
+    "LocationId": 43,
+    "LanguageCode": "ZH-CN",
+    "Name": "愁叹魔巢·７楼"
+  },
+  {
+    "LocationLocalizationId": 288,
+    "LocationId": 43,
+    "LanguageCode": "KO-KR",
+    "Name": "비탄의 둥지 7층"
+  },
+  {
+    "LocationLocalizationId": 289,
+    "LocationId": 44,
+    "LanguageCode": "JP-JP",
+    "Name": "魔界 - 愁嘆の魔巣 - 8F"
+  },
+  {
+    "LocationLocalizationId": 290,
+    "LocationId": 44,
+    "LanguageCode": "EN-GB",
+    "Name": "Lament's Roost, Level 8"
+  },
+  {
+    "LocationLocalizationId": 291,
+    "LocationId": 44,
+    "LanguageCode": "FR-FR",
+    "Name": "Perchoir des Complaintes - 7e étage"
+  },
+  {
+    "LocationLocalizationId": 292,
+    "LocationId": 44,
+    "LanguageCode": "IT-IT",
+    "Name": "Nido del lamento - P7"
+  },
+  {
+    "LocationLocalizationId": 293,
+    "LocationId": 44,
+    "LanguageCode": "DE-DE",
+    "Name": "Klagenest – 7. OG"
+  },
+  {
+    "LocationLocalizationId": 294,
+    "LocationId": 44,
+    "LanguageCode": "ES-ES",
+    "Name": "Guarida de la Desdicha - P8"
+  },
+  {
+    "LocationLocalizationId": 295,
+    "LocationId": 44,
+    "LanguageCode": "ZH-TW",
+    "Name": "愁嘆魔巢‧８樓"
+  },
+  {
+    "LocationLocalizationId": 296,
+    "LocationId": 44,
+    "LanguageCode": "ZH-CN",
+    "Name": "愁叹魔巢·８楼"
+  },
+  {
+    "LocationLocalizationId": 297,
+    "LocationId": 44,
+    "LanguageCode": "KO-KR",
+    "Name": "비탄의 둥지 8층"
+  },
+  {
+    "LocationLocalizationId": 298,
+    "LocationId": 45,
+    "LanguageCode": "JP-JP",
+    "Name": "魔界 - 愁嘆の魔巣 - 9F"
+  },
+  {
+    "LocationLocalizationId": 299,
+    "LocationId": 45,
+    "LanguageCode": "EN-GB",
+    "Name": "Lament's Roost, Level 9"
+  },
+  {
+    "LocationLocalizationId": 300,
+    "LocationId": 45,
+    "LanguageCode": "FR-FR",
+    "Name": "Perchoir des Complaintes - 8e étage"
+  },
+  {
+    "LocationLocalizationId": 301,
+    "LocationId": 45,
+    "LanguageCode": "IT-IT",
+    "Name": "Nido del lamento - P8"
+  },
+  {
+    "LocationLocalizationId": 302,
+    "LocationId": 45,
+    "LanguageCode": "DE-DE",
+    "Name": "Klagenest – 8. OG"
+  },
+  {
+    "LocationLocalizationId": 303,
+    "LocationId": 45,
+    "LanguageCode": "ES-ES",
+    "Name": "Guarida de la Desdicha - P9"
+  },
+  {
+    "LocationLocalizationId": 304,
+    "LocationId": 45,
+    "LanguageCode": "ZH-TW",
+    "Name": "愁嘆魔巢‧９樓"
+  },
+  {
+    "LocationLocalizationId": 305,
+    "LocationId": 45,
+    "LanguageCode": "ZH-CN",
+    "Name": "愁叹魔巢·９楼"
+  },
+  {
+    "LocationLocalizationId": 306,
+    "LocationId": 45,
+    "LanguageCode": "KO-KR",
+    "Name": "비탄의 둥지 9층"
+  },
+  {
+    "LocationLocalizationId": 307,
+    "LocationId": 46,
+    "LanguageCode": "JP-JP",
+    "Name": "魔界 - 愁嘆の魔巣 - 10F"
+  },
+  {
+    "LocationLocalizationId": 308,
+    "LocationId": 46,
+    "LanguageCode": "EN-GB",
+    "Name": "Lament's Roost, Level 10"
+  },
+  {
+    "LocationLocalizationId": 309,
+    "LocationId": 46,
+    "LanguageCode": "FR-FR",
+    "Name": "Perchoir des Complaintes - 9e étage"
+  },
+  {
+    "LocationLocalizationId": 310,
+    "LocationId": 46,
+    "LanguageCode": "IT-IT",
+    "Name": "Nido del lamento - P9"
+  },
+  {
+    "LocationLocalizationId": 311,
+    "LocationId": 46,
+    "LanguageCode": "DE-DE",
+    "Name": "Klagenest – 9. OG"
+  },
+  {
+    "LocationLocalizationId": 312,
+    "LocationId": 46,
+    "LanguageCode": "ES-ES",
+    "Name": "Guarida de la Desdicha - P10"
+  },
+  {
+    "LocationLocalizationId": 313,
+    "LocationId": 46,
+    "LanguageCode": "ZH-TW",
+    "Name": "愁嘆魔巢‧１０樓"
+  },
+  {
+    "LocationLocalizationId": 314,
+    "LocationId": 46,
+    "LanguageCode": "ZH-CN",
+    "Name": "愁叹魔巢·１０楼"
+  },
+  {
+    "LocationLocalizationId": 315,
+    "LocationId": 46,
+    "LanguageCode": "KO-KR",
+    "Name": "비탄의 둥지 10층"
+  },
+  {
+    "LocationLocalizationId": 316,
+    "LocationId": 47,
+    "LanguageCode": "JP-JP",
+    "Name": "魔界 - 愁嘆の魔巣 - 11F"
+  },
+  {
+    "LocationLocalizationId": 317,
+    "LocationId": 47,
+    "LanguageCode": "EN-GB",
+    "Name": "Lament's Roost, Level 11"
+  },
+  {
+    "LocationLocalizationId": 318,
+    "LocationId": 47,
+    "LanguageCode": "FR-FR",
+    "Name": "Perchoir des Complaintes - 10e étage"
+  },
+  {
+    "LocationLocalizationId": 319,
+    "LocationId": 47,
+    "LanguageCode": "IT-IT",
+    "Name": "Nido del lamento - P10"
+  },
+  {
+    "LocationLocalizationId": 320,
+    "LocationId": 47,
+    "LanguageCode": "DE-DE",
+    "Name": "Klagenest – 10. OG"
+  },
+  {
+    "LocationLocalizationId": 321,
+    "LocationId": 47,
+    "LanguageCode": "ES-ES",
+    "Name": "Guarida de la Desdicha - P11"
+  },
+  {
+    "LocationLocalizationId": 322,
+    "LocationId": 47,
+    "LanguageCode": "ZH-TW",
+    "Name": "愁嘆魔巢‧１１樓"
+  },
+  {
+    "LocationLocalizationId": 323,
+    "LocationId": 47,
+    "LanguageCode": "ZH-CN",
+    "Name": "愁叹魔巢·１１楼"
+  },
+  {
+    "LocationLocalizationId": 324,
+    "LocationId": 47,
+    "LanguageCode": "KO-KR",
+    "Name": "비탄의 둥지 11층"
+  },
+  {
+    "LocationLocalizationId": 325,
+    "LocationId": 48,
+    "LanguageCode": "JP-JP",
+    "Name": "魔界 - 愁嘆の魔巣 - 12F"
+  },
+  {
+    "LocationLocalizationId": 326,
+    "LocationId": 48,
+    "LanguageCode": "EN-GB",
+    "Name": "Lament's Roost, Level 12"
+  },
+  {
+    "LocationLocalizationId": 327,
+    "LocationId": 48,
+    "LanguageCode": "FR-FR",
+    "Name": "Perchoir des Complaintes - 11e étage"
+  },
+  {
+    "LocationLocalizationId": 328,
+    "LocationId": 48,
+    "LanguageCode": "IT-IT",
+    "Name": "Nido del lamento - P11"
+  },
+  {
+    "LocationLocalizationId": 329,
+    "LocationId": 48,
+    "LanguageCode": "DE-DE",
+    "Name": "Klagenest – 11. OG"
+  },
+  {
+    "LocationLocalizationId": 330,
+    "LocationId": 48,
+    "LanguageCode": "ES-ES",
+    "Name": "Guarida de la Desdicha - P12"
+  },
+  {
+    "LocationLocalizationId": 331,
+    "LocationId": 48,
+    "LanguageCode": "ZH-TW",
+    "Name": "愁嘆魔巢‧１２樓"
+  },
+  {
+    "LocationLocalizationId": 332,
+    "LocationId": 48,
+    "LanguageCode": "ZH-CN",
+    "Name": "愁叹魔巢·１２楼"
+  },
+  {
+    "LocationLocalizationId": 333,
+    "LocationId": 48,
+    "LanguageCode": "KO-KR",
+    "Name": "비탄의 둥지 12층"
+  },
+  {
+    "LocationLocalizationId": 334,
+    "LocationId": 49,
+    "LanguageCode": "JP-JP",
+    "Name": "魔界 - 愁嘆の魔巣 - 13F"
+  },
+  {
+    "LocationLocalizationId": 335,
+    "LocationId": 49,
+    "LanguageCode": "EN-GB",
+    "Name": "Lament's Roost, Level 13"
+  },
+  {
+    "LocationLocalizationId": 336,
+    "LocationId": 49,
+    "LanguageCode": "FR-FR",
+    "Name": "Perchoir des Complaintes - 12e étage"
+  },
+  {
+    "LocationLocalizationId": 337,
+    "LocationId": 49,
+    "LanguageCode": "IT-IT",
+    "Name": "Nido del lamento - P12"
+  },
+  {
+    "LocationLocalizationId": 338,
+    "LocationId": 49,
+    "LanguageCode": "DE-DE",
+    "Name": "Klagenest – 12. OG"
+  },
+  {
+    "LocationLocalizationId": 339,
+    "LocationId": 49,
+    "LanguageCode": "ES-ES",
+    "Name": "Guarida de la Desdicha - P13"
+  },
+  {
+    "LocationLocalizationId": 340,
+    "LocationId": 49,
+    "LanguageCode": "ZH-TW",
+    "Name": "愁嘆魔巢‧１３樓"
+  },
+  {
+    "LocationLocalizationId": 341,
+    "LocationId": 49,
+    "LanguageCode": "ZH-CN",
+    "Name": "愁叹魔巢·１３楼"
+  },
+  {
+    "LocationLocalizationId": 342,
+    "LocationId": 49,
+    "LanguageCode": "KO-KR",
+    "Name": "비탄의 둥지 13층"
+  },
+  {
+    "LocationLocalizationId": 343,
+    "LocationId": 50,
+    "LanguageCode": "JP-JP",
+    "Name": "魔界 - 愁嘆の魔巣 - 14F"
+  },
+  {
+    "LocationLocalizationId": 344,
+    "LocationId": 50,
+    "LanguageCode": "EN-GB",
+    "Name": "Lament's Roost, Level 14"
+  },
+  {
+    "LocationLocalizationId": 345,
+    "LocationId": 50,
+    "LanguageCode": "FR-FR",
+    "Name": "Perchoir des Complaintes - 13e étage"
+  },
+  {
+    "LocationLocalizationId": 346,
+    "LocationId": 50,
+    "LanguageCode": "IT-IT",
+    "Name": "Nido del lamento - P13"
+  },
+  {
+    "LocationLocalizationId": 347,
+    "LocationId": 50,
+    "LanguageCode": "DE-DE",
+    "Name": "Klagenest – 13. OG"
+  },
+  {
+    "LocationLocalizationId": 348,
+    "LocationId": 50,
+    "LanguageCode": "ES-ES",
+    "Name": "Guarida de la Desdicha - P14"
+  },
+  {
+    "LocationLocalizationId": 349,
+    "LocationId": 50,
+    "LanguageCode": "ZH-TW",
+    "Name": "愁嘆魔巢‧１４樓"
+  },
+  {
+    "LocationLocalizationId": 350,
+    "LocationId": 50,
+    "LanguageCode": "ZH-CN",
+    "Name": "愁叹魔巢·１４楼"
+  },
+  {
+    "LocationLocalizationId": 351,
+    "LocationId": 50,
+    "LanguageCode": "KO-KR",
+    "Name": "비탄의 둥지 14층"
+  },
+  {
+    "LocationLocalizationId": 352,
+    "LocationId": 51,
+    "LanguageCode": "JP-JP",
+    "Name": "魔界 - 愁嘆の魔巣 - 15F"
+  },
+  {
+    "LocationLocalizationId": 353,
+    "LocationId": 51,
+    "LanguageCode": "EN-GB",
+    "Name": "Lament's Roost, Level 15"
+  },
+  {
+    "LocationLocalizationId": 354,
+    "LocationId": 51,
+    "LanguageCode": "FR-FR",
+    "Name": "Perchoir des Complaintes - 14e étage"
+  },
+  {
+    "LocationLocalizationId": 355,
+    "LocationId": 51,
+    "LanguageCode": "IT-IT",
+    "Name": "Nido del lamento - P14"
+  },
+  {
+    "LocationLocalizationId": 356,
+    "LocationId": 51,
+    "LanguageCode": "DE-DE",
+    "Name": "Klagenest – 14. OG"
+  },
+  {
+    "LocationLocalizationId": 357,
+    "LocationId": 51,
+    "LanguageCode": "ES-ES",
+    "Name": "Guarida de la Desdicha - P15"
+  },
+  {
+    "LocationLocalizationId": 358,
+    "LocationId": 51,
+    "LanguageCode": "ZH-TW",
+    "Name": "愁嘆魔巢‧１５樓"
+  },
+  {
+    "LocationLocalizationId": 359,
+    "LocationId": 51,
+    "LanguageCode": "ZH-CN",
+    "Name": "愁叹魔巢·１５楼"
+  },
+  {
+    "LocationLocalizationId": 360,
+    "LocationId": 51,
+    "LanguageCode": "KO-KR",
+    "Name": "비탄의 둥지 15층"
+  },
+  {
+    "LocationLocalizationId": 361,
+    "LocationId": 52,
+    "LanguageCode": "JP-JP",
+    "Name": "魔界 - 愁嘆の魔巣 - 頂上"
+  },
+  {
+    "LocationLocalizationId": 362,
+    "LocationId": 52,
+    "LanguageCode": "EN-GB",
+    "Name": "Lament's Roost, Lucifus's Nest"
+  },
+  {
+    "LocationLocalizationId": 363,
+    "LocationId": 52,
+    "LanguageCode": "FR-FR",
+    "Name": "Perchoir des Complaintes - sommet"
+  },
+  {
+    "LocationLocalizationId": 364,
+    "LocationId": 52,
+    "LanguageCode": "IT-IT",
+    "Name": "Nido del lamento - Cima"
+  },
+  {
+    "LocationLocalizationId": 365,
+    "LocationId": 52,
+    "LanguageCode": "DE-DE",
+    "Name": "Klagenest – Zenit"
+  },
+  {
+    "LocationLocalizationId": 366,
+    "LocationId": 52,
+    "LanguageCode": "ES-ES",
+    "Name": "Guarida de la Desdicha - Cima"
+  },
+  {
+    "LocationLocalizationId": 367,
+    "LocationId": 52,
+    "LanguageCode": "ZH-TW",
+    "Name": "愁嘆魔巢‧頂部"
+  },
+  {
+    "LocationLocalizationId": 368,
+    "LocationId": 52,
+    "LanguageCode": "ZH-CN",
+    "Name": "愁叹魔巢·顶部"
+  },
+  {
+    "LocationLocalizationId": 369,
+    "LocationId": 52,
+    "LanguageCode": "KO-KR",
+    "Name": "비탄의 둥지 정상"
+  },
+  {
+    "LocationLocalizationId": 370,
+    "LocationId": 53,
+    "LanguageCode": "JP-JP",
+    "Name": "潜ダンジョン - フロア - 15"
+  },
+  {
+    "LocationLocalizationId": 371,
+    "LocationId": 53,
+    "LanguageCode": "EN-GB",
+    "Name": "The Mega Mole Hole"
+  },
+  {
+    "LocationLocalizationId": 372,
+    "LocationId": 53,
+    "LanguageCode": "FR-FR",
+    "Name": "Super Tauppidum"
+  },
+  {
+    "LocationLocalizationId": 373,
+    "LocationId": 53,
+    "LanguageCode": "IT-IT",
+    "Name": "Tana delle Talpe Deluxe"
+  },
+  {
+    "LocationLocalizationId": 374,
+    "LocationId": 53,
+    "LanguageCode": "DE-DE",
+    "Name": "Mega-Maulwurfbau"
+  },
+  {
+    "LocationLocalizationId": 375,
+    "LocationId": 53,
+    "LanguageCode": "ES-ES",
+    "Name": "La Topera Limonera"
+  },
+  {
+    "LocationLocalizationId": 376,
+    "LocationId": 53,
+    "LanguageCode": "ZH-TW",
+    "Name": "真追憶的鼴鼠迷宮"
+  },
+  {
+    "LocationLocalizationId": 377,
+    "LocationId": 53,
+    "LanguageCode": "ZH-CN",
+    "Name": "真回忆的鼹鼠迷宫"
+  },
+  {
+    "LocationLocalizationId": 378,
+    "LocationId": 53,
+    "LanguageCode": "KO-KR",
+    "Name": "진 추억의 두더지 던전"
   }
 ]

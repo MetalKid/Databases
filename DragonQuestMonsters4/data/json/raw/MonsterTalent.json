@@ -2,1423 +2,3481 @@
   {
     "MonsterTalentId": 1,
     "MonsterId": 101,
-    "TalentId": 23,
+    "TalentId": 189,
     "IsPrimary": true
   },
   {
     "MonsterTalentId": 2,
-    "MonsterId": 101,
-    "TalentId": 62,
-    "IsPrimary": false
+    "MonsterId": 102,
+    "TalentId": 160,
+    "IsPrimary": true
   },
   {
     "MonsterTalentId": 3,
-    "MonsterId": 101,
-    "TalentId": 69,
-    "IsPrimary": false
+    "MonsterId": 103,
+    "TalentId": 158,
+    "IsPrimary": true
   },
   {
     "MonsterTalentId": 4,
-    "MonsterId": 229,
-    "TalentId": 11,
+    "MonsterId": 104,
+    "TalentId": 176,
     "IsPrimary": true
   },
   {
     "MonsterTalentId": 5,
-    "MonsterId": 229,
-    "TalentId": 56,
-    "IsPrimary": false
+    "MonsterId": 105,
+    "TalentId": 54,
+    "IsPrimary": true
   },
   {
     "MonsterTalentId": 6,
-    "MonsterId": 229,
-    "TalentId": 71,
-    "IsPrimary": false
+    "MonsterId": 106,
+    "TalentId": 158,
+    "IsPrimary": true
   },
   {
     "MonsterTalentId": 7,
-    "MonsterId": 643,
-    "TalentId": 55,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 8,
-    "MonsterId": 643,
-    "TalentId": 78,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 9,
-    "MonsterId": 643,
-    "TalentId": 64,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 10,
-    "MonsterId": 149,
-    "TalentId": 17,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 11,
-    "MonsterId": 149,
-    "TalentId": 58,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 12,
-    "MonsterId": 149,
-    "TalentId": 76,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 13,
-    "MonsterId": 128,
-    "TalentId": 28,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 14,
-    "MonsterId": 128,
-    "TalentId": 85,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 15,
-    "MonsterId": 128,
-    "TalentId": 64,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 16,
-    "MonsterId": 116,
-    "TalentId": 247,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 17,
-    "MonsterId": 116,
-    "TalentId": 58,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 18,
-    "MonsterId": 116,
-    "TalentId": 84,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 19,
-    "MonsterId": 103,
-    "TalentId": 23,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 20,
-    "MonsterId": 103,
-    "TalentId": 56,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 21,
-    "MonsterId": 103,
-    "TalentId": 81,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 22,
-    "MonsterId": 644,
-    "TalentId": 27,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 23,
-    "MonsterId": 644,
-    "TalentId": 60,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 24,
-    "MonsterId": 644,
-    "TalentId": 72,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 25,
-    "MonsterId": 129,
-    "TalentId": 34,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 26,
-    "MonsterId": 130,
-    "TalentId": 52,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 27,
-    "MonsterId": 130,
-    "TalentId": 64,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 28,
-    "MonsterId": 130,
-    "TalentId": 83,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 29,
-    "MonsterId": 140,
-    "TalentId": 5,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 30,
-    "MonsterId": 140,
-    "TalentId": 64,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 31,
-    "MonsterId": 140,
-    "TalentId": 70,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 32,
-    "MonsterId": 152,
-    "TalentId": 20,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 33,
-    "MonsterId": 157,
-    "TalentId": 7,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 34,
-    "MonsterId": 157,
-    "TalentId": 68,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 35,
-    "MonsterId": 157,
-    "TalentId": 62,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 37,
-    "MonsterId": 106,
-    "TalentId": 75,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 38,
-    "MonsterId": 106,
-    "TalentId": 49,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 39,
-    "MonsterId": 119,
-    "TalentId": 30,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 40,
-    "MonsterId": 119,
-    "TalentId": 70,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 42,
-    "MonsterId": 142,
-    "TalentId": 58,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 43,
-    "MonsterId": 142,
-    "TalentId": 49,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 44,
-    "MonsterId": 164,
-    "TalentId": 35,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 45,
-    "MonsterId": 166,
-    "TalentId": 25,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 46,
-    "MonsterId": 171,
-    "TalentId": 38,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 47,
-    "MonsterId": 171,
-    "TalentId": 60,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 48,
-    "MonsterId": 171,
-    "TalentId": 72,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 49,
-    "MonsterId": 166,
-    "TalentId": 58,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 51,
-    "MonsterId": 187,
-    "TalentId": 54,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 52,
-    "MonsterId": 187,
-    "TalentId": 56,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 53,
-    "MonsterId": 187,
-    "TalentId": 73,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 54,
-    "MonsterId": 188,
-    "TalentId": 1,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 55,
-    "MonsterId": 188,
-    "TalentId": 58,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 56,
-    "MonsterId": 191,
-    "TalentId": 43,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 57,
-    "MonsterId": 191,
-    "TalentId": 60,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 58,
-    "MonsterId": 645,
-    "TalentId": 29,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 59,
-    "MonsterId": 645,
-    "TalentId": 66,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 60,
-    "MonsterId": 645,
-    "TalentId": 78,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 61,
-    "MonsterId": 194,
-    "TalentId": 36,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 62,
-    "MonsterId": 194,
-    "TalentId": 58,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 63,
-    "MonsterId": 194,
-    "TalentId": 80,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 64,
-    "MonsterId": 199,
-    "TalentId": 46,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 65,
-    "MonsterId": 202,
-    "TalentId": 35,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 66,
-    "MonsterId": 205,
-    "TalentId": 22,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 67,
-    "MonsterId": 205,
-    "TalentId": 56,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 68,
-    "MonsterId": 205,
-    "TalentId": 71,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 69,
-    "MonsterId": 204,
-    "TalentId": 7,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 70,
-    "MonsterId": 204,
-    "TalentId": 56,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 71,
-    "MonsterId": 204,
-    "TalentId": 78,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 72,
-    "MonsterId": 209,
-    "TalentId": 99,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 73,
-    "MonsterId": 218,
-    "TalentId": 28,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 74,
-    "MonsterId": 218,
-    "TalentId": 56,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 75,
-    "MonsterId": 646,
-    "TalentId": 46,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 76,
-    "MonsterId": 646,
-    "TalentId": 77,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 77,
-    "MonsterId": 646,
-    "TalentId": 64,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 78,
-    "MonsterId": 221,
-    "TalentId": 110,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 79,
-    "MonsterId": 222,
-    "TalentId": 24,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 80,
-    "MonsterId": 222,
-    "TalentId": 77,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 81,
-    "MonsterId": 236,
-    "TalentId": 54,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 82,
-    "MonsterId": 236,
-    "TalentId": 79,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 83,
-    "MonsterId": 238,
-    "TalentId": 25,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 84,
-    "MonsterId": 238,
-    "TalentId": 60,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 85,
-    "MonsterId": 273,
-    "TalentId": 97,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 86,
-    "MonsterId": 273,
-    "TalentId": 82,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 87,
-    "MonsterId": 252,
-    "TalentId": 30,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 88,
-    "MonsterId": 252,
-    "TalentId": 66,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 89,
-    "MonsterId": 252,
-    "TalentId": 79,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 90,
-    "MonsterId": 254,
-    "TalentId": 31,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 91,
-    "MonsterId": 254,
-    "TalentId": 66,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 92,
-    "MonsterId": 647,
-    "TalentId": 52,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 93,
-    "MonsterId": 259,
-    "TalentId": 29,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 94,
-    "MonsterId": 259,
-    "TalentId": 66,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 95,
-    "MonsterId": 260,
-    "TalentId": 3,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 96,
-    "MonsterId": 260,
-    "TalentId": 69,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 97,
-    "MonsterId": 263,
-    "TalentId": 15,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 98,
-    "MonsterId": 263,
-    "TalentId": 62,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 99,
-    "MonsterId": 196,
-    "TalentId": 5,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 100,
-    "MonsterId": 139,
-    "TalentId": 34,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 101,
-    "MonsterId": 253,
-    "TalentId": 90,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 102,
-    "MonsterId": 120,
-    "TalentId": 44,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 103,
-    "MonsterId": 219,
-    "TalentId": 97,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 104,
-    "MonsterId": 141,
-    "TalentId": 5,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 105,
-    "MonsterId": 206,
-    "TalentId": 248,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 106,
-    "MonsterId": 265,
+    "MonsterId": 107,
     "TalentId": 33,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 107,
-    "MonsterId": 230,
-    "TalentId": 3,
+    "MonsterTalentId": 8,
+    "MonsterId": 108,
+    "TalentId": 213,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 108,
-    "MonsterId": 110,
-    "TalentId": 44,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 109,
-    "MonsterId": 648,
-    "TalentId": 107,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 110,
-    "MonsterId": 649,
-    "TalentId": 27,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 111,
+    "MonsterTalentId": 9,
     "MonsterId": 109,
-    "TalentId": 54,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 112,
-    "MonsterId": 121,
-    "TalentId": 51,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 113,
-    "MonsterId": 245,
-    "TalentId": 89,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 114,
-    "MonsterId": 155,
-    "TalentId": 41,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 115,
-    "MonsterId": 132,
-    "TalentId": 9,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 116,
-    "MonsterId": 181,
-    "TalentId": 19,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 117,
-    "MonsterId": 183,
-    "TalentId": 32,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 118,
-    "MonsterId": 126,
-    "TalentId": 31,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 119,
-    "MonsterId": 127,
-    "TalentId": 39,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 120,
-    "MonsterId": 214,
-    "TalentId": 31,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 121,
-    "MonsterId": 158,
-    "TalentId": 34,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 122,
-    "MonsterId": 185,
-    "TalentId": 26,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 123,
-    "MonsterId": 650,
-    "TalentId": 31,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 124,
-    "MonsterId": 200,
-    "TalentId": 99,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 125,
-    "MonsterId": 212,
-    "TalentId": 31,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 126,
-    "MonsterId": 651,
-    "TalentId": 28,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 127,
-    "MonsterId": 195,
-    "TalentId": 43,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 128,
-    "MonsterId": 652,
-    "TalentId": 26,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 129,
-    "MonsterId": 271,
-    "TalentId": 3,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 130,
-    "MonsterId": 211,
-    "TalentId": 53,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 131,
-    "MonsterId": 653,
-    "TalentId": 32,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 132,
-    "MonsterId": 654,
-    "TalentId": 26,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 133,
-    "MonsterId": 655,
-    "TalentId": 3,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 134,
-    "MonsterId": 656,
-    "TalentId": 98,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 135,
-    "MonsterId": 657,
-    "TalentId": 249,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 136,
-    "MonsterId": 243,
-    "TalentId": 13,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 137,
-    "MonsterId": 168,
-    "TalentId": 28,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 138,
-    "MonsterId": 658,
-    "TalentId": 250,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 139,
-    "MonsterId": 659,
-    "TalentId": 11,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 140,
-    "MonsterId": 244,
-    "TalentId": 24,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 141,
-    "MonsterId": 104,
-    "TalentId": 47,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 142,
-    "MonsterId": 122,
-    "TalentId": 22,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 143,
-    "MonsterId": 184,
-    "TalentId": 50,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 144,
-    "MonsterId": 241,
-    "TalentId": 88,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 145,
-    "MonsterId": 246,
-    "TalentId": 11,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 146,
-    "MonsterId": 231,
-    "TalentId": 25,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 147,
-    "MonsterId": 224,
-    "TalentId": 20,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 148,
-    "MonsterId": 227,
-    "TalentId": 42,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 149,
-    "MonsterId": 169,
-    "TalentId": 48,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 150,
-    "MonsterId": 256,
-    "TalentId": 112,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 151,
-    "MonsterId": 170,
-    "TalentId": 36,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 152,
-    "MonsterId": 264,
-    "TalentId": 25,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 153,
-    "MonsterId": 262,
-    "TalentId": 113,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 154,
-    "MonsterId": 151,
-    "TalentId": 39,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 155,
-    "MonsterId": 150,
-    "TalentId": 34,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 156,
-    "MonsterId": 235,
-    "TalentId": 20,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 157,
-    "MonsterId": 660,
-    "TalentId": 5,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 158,
-    "MonsterId": 661,
     "TalentId": 52,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 159,
-    "MonsterId": 160,
-    "TalentId": 1,
+    "MonsterTalentId": 10,
+    "MonsterId": 110,
+    "TalentId": 39,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 160,
-    "MonsterId": 161,
+    "MonsterTalentId": 11,
+    "MonsterId": 111,
+    "TalentId": 39,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 12,
+    "MonsterId": 112,
+    "TalentId": 39,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 13,
+    "MonsterId": 113,
+    "TalentId": 268,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 14,
+    "MonsterId": 114,
+    "TalentId": 97,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 15,
+    "MonsterId": 115,
+    "TalentId": 160,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 16,
+    "MonsterId": 116,
+    "TalentId": 38,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 17,
+    "MonsterId": 117,
+    "TalentId": 294,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 18,
+    "MonsterId": 118,
+    "TalentId": 110,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 19,
+    "MonsterId": 119,
+    "TalentId": 46,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 20,
+    "MonsterId": 120,
+    "TalentId": 28,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 21,
+    "MonsterId": 121,
+    "TalentId": 99,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 22,
+    "MonsterId": 122,
+    "TalentId": 44,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 23,
+    "MonsterId": 123,
+    "TalentId": 34,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 24,
+    "MonsterId": 124,
+    "TalentId": 3,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 25,
+    "MonsterId": 125,
     "TalentId": 50,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 161,
-    "MonsterId": 198,
-    "TalentId": 32,
+    "MonsterTalentId": 26,
+    "MonsterId": 126,
+    "TalentId": 168,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 162,
-    "MonsterId": 276,
-    "TalentId": 55,
+    "MonsterTalentId": 27,
+    "MonsterId": 127,
+    "TalentId": 179,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 163,
-    "MonsterId": 239,
+    "MonsterTalentId": 28,
+    "MonsterId": 128,
+    "TalentId": 166,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 29,
+    "MonsterId": 129,
+    "TalentId": 273,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 30,
+    "MonsterId": 130,
+    "TalentId": 242,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 31,
+    "MonsterId": 131,
+    "TalentId": 264,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 32,
+    "MonsterId": 132,
+    "TalentId": 202,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 33,
+    "MonsterId": 133,
+    "TalentId": 96,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 34,
+    "MonsterId": 134,
+    "TalentId": 40,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 35,
+    "MonsterId": 135,
+    "TalentId": 30,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 36,
+    "MonsterId": 136,
+    "TalentId": 38,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 37,
+    "MonsterId": 137,
+    "TalentId": 95,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 38,
+    "MonsterId": 138,
+    "TalentId": 207,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 39,
+    "MonsterId": 139,
+    "TalentId": 247,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 40,
+    "MonsterId": 140,
+    "TalentId": 7,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 41,
+    "MonsterId": 141,
+    "TalentId": 113,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 42,
+    "MonsterId": 142,
     "TalentId": 87,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 164,
-    "MonsterId": 193,
+    "MonsterTalentId": 43,
+    "MonsterId": 143,
+    "TalentId": 52,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 44,
+    "MonsterId": 144,
+    "TalentId": 31,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 45,
+    "MonsterId": 145,
+    "TalentId": 176,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 46,
+    "MonsterId": 146,
+    "TalentId": 55,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 47,
+    "MonsterId": 147,
+    "TalentId": 33,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 48,
+    "MonsterId": 148,
+    "TalentId": 25,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 49,
+    "MonsterId": 149,
+    "TalentId": 214,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 50,
+    "MonsterId": 150,
+    "TalentId": 151,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 51,
+    "MonsterId": 151,
+    "TalentId": 25,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 52,
+    "MonsterId": 152,
+    "TalentId": 141,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 53,
+    "MonsterId": 153,
+    "TalentId": 108,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 54,
+    "MonsterId": 154,
+    "TalentId": 30,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 55,
+    "MonsterId": 155,
     "TalentId": 5,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 165,
-    "MonsterId": 662,
-    "TalentId": 37,
+    "MonsterTalentId": 56,
+    "MonsterId": 156,
+    "TalentId": 89,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 166,
+    "MonsterTalentId": 57,
+    "MonsterId": 157,
+    "TalentId": 162,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 58,
+    "MonsterId": 158,
+    "TalentId": 27,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 59,
+    "MonsterId": 159,
+    "TalentId": 15,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 60,
+    "MonsterId": 160,
+    "TalentId": 141,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 61,
+    "MonsterId": 161,
+    "TalentId": 295,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 62,
+    "MonsterId": 162,
+    "TalentId": 150,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 63,
+    "MonsterId": 163,
+    "TalentId": 150,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 64,
+    "MonsterId": 164,
+    "TalentId": 247,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 65,
+    "MonsterId": 165,
+    "TalentId": 5,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 66,
+    "MonsterId": 166,
+    "TalentId": 250,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 67,
+    "MonsterId": 167,
+    "TalentId": 48,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 68,
+    "MonsterId": 168,
+    "TalentId": 100,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 69,
+    "MonsterId": 169,
+    "TalentId": 26,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 70,
+    "MonsterId": 170,
+    "TalentId": 189,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 71,
+    "MonsterId": 171,
+    "TalentId": 113,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 72,
+    "MonsterId": 172,
+    "TalentId": 297,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 73,
+    "MonsterId": 173,
+    "TalentId": 53,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 74,
+    "MonsterId": 174,
+    "TalentId": 151,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 75,
+    "MonsterId": 175,
+    "TalentId": 164,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 76,
+    "MonsterId": 176,
+    "TalentId": 167,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 77,
+    "MonsterId": 177,
+    "TalentId": 164,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 78,
+    "MonsterId": 178,
+    "TalentId": 225,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 79,
+    "MonsterId": 179,
+    "TalentId": 31,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 80,
+    "MonsterId": 180,
+    "TalentId": 209,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 81,
+    "MonsterId": 181,
+    "TalentId": 139,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 82,
+    "MonsterId": 182,
+    "TalentId": 294,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 83,
+    "MonsterId": 183,
+    "TalentId": 185,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 84,
+    "MonsterId": 184,
+    "TalentId": 295,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 85,
+    "MonsterId": 185,
+    "TalentId": 25,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 86,
+    "MonsterId": 186,
+    "TalentId": 53,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 87,
+    "MonsterId": 187,
+    "TalentId": 90,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 88,
+    "MonsterId": 188,
+    "TalentId": 200,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 89,
+    "MonsterId": 189,
+    "TalentId": 112,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 90,
+    "MonsterId": 190,
+    "TalentId": 175,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 91,
+    "MonsterId": 191,
+    "TalentId": 15,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 92,
+    "MonsterId": 192,
+    "TalentId": 173,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 93,
+    "MonsterId": 193,
+    "TalentId": 39,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 94,
+    "MonsterId": 194,
+    "TalentId": 199,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 95,
+    "MonsterId": 195,
+    "TalentId": 170,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 96,
+    "MonsterId": 196,
+    "TalentId": 221,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 97,
+    "MonsterId": 197,
+    "TalentId": 48,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 98,
+    "MonsterId": 198,
+    "TalentId": 51,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 99,
+    "MonsterId": 199,
+    "TalentId": 54,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 100,
+    "MonsterId": 200,
+    "TalentId": 228,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 101,
+    "MonsterId": 201,
+    "TalentId": 208,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 102,
+    "MonsterId": 202,
+    "TalentId": 149,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 103,
+    "MonsterId": 203,
+    "TalentId": 175,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 104,
+    "MonsterId": 204,
+    "TalentId": 146,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 105,
+    "MonsterId": 205,
+    "TalentId": 25,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 106,
+    "MonsterId": 206,
+    "TalentId": 139,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 107,
+    "MonsterId": 207,
+    "TalentId": 211,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 108,
+    "MonsterId": 208,
+    "TalentId": 178,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 109,
+    "MonsterId": 209,
+    "TalentId": 190,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 110,
+    "MonsterId": 210,
+    "TalentId": 54,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 111,
+    "MonsterId": 211,
+    "TalentId": 210,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 112,
+    "MonsterId": 212,
+    "TalentId": 172,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 113,
+    "MonsterId": 213,
+    "TalentId": 96,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 114,
+    "MonsterId": 214,
+    "TalentId": 266,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 115,
+    "MonsterId": 215,
+    "TalentId": 173,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 116,
+    "MonsterId": 216,
+    "TalentId": 167,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 117,
+    "MonsterId": 217,
+    "TalentId": 34,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 118,
+    "MonsterId": 218,
+    "TalentId": 111,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 119,
+    "MonsterId": 219,
+    "TalentId": 159,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 120,
+    "MonsterId": 220,
+    "TalentId": 276,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 121,
+    "MonsterId": 221,
+    "TalentId": 182,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 122,
+    "MonsterId": 222,
+    "TalentId": 3,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 123,
+    "MonsterId": 223,
+    "TalentId": 89,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 124,
+    "MonsterId": 224,
+    "TalentId": 156,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 125,
+    "MonsterId": 225,
+    "TalentId": 222,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 126,
+    "MonsterId": 226,
+    "TalentId": 137,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 127,
+    "MonsterId": 227,
+    "TalentId": 173,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 128,
+    "MonsterId": 228,
+    "TalentId": 229,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 129,
+    "MonsterId": 229,
+    "TalentId": 153,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 130,
+    "MonsterId": 230,
+    "TalentId": 213,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 131,
+    "MonsterId": 231,
+    "TalentId": 52,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 132,
+    "MonsterId": 232,
+    "TalentId": 143,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 133,
+    "MonsterId": 233,
+    "TalentId": 42,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 134,
     "MonsterId": 234,
     "TalentId": 37,
     "IsPrimary": true
   },
   {
+    "MonsterTalentId": 135,
+    "MonsterId": 235,
+    "TalentId": 137,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 136,
+    "MonsterId": 236,
+    "TalentId": 40,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 137,
+    "MonsterId": 237,
+    "TalentId": 149,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 138,
+    "MonsterId": 238,
+    "TalentId": 207,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 139,
+    "MonsterId": 239,
+    "TalentId": 88,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 140,
+    "MonsterId": 240,
+    "TalentId": 263,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 141,
+    "MonsterId": 241,
+    "TalentId": 37,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 142,
+    "MonsterId": 242,
+    "TalentId": 224,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 143,
+    "MonsterId": 243,
+    "TalentId": 20,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 144,
+    "MonsterId": 244,
+    "TalentId": 36,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 145,
+    "MonsterId": 245,
+    "TalentId": 87,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 146,
+    "MonsterId": 246,
+    "TalentId": 97,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 147,
+    "MonsterId": 247,
+    "TalentId": 167,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 148,
+    "MonsterId": 248,
+    "TalentId": 286,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 149,
+    "MonsterId": 249,
+    "TalentId": 34,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 150,
+    "MonsterId": 250,
+    "TalentId": 7,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 151,
+    "MonsterId": 251,
+    "TalentId": 265,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 152,
+    "MonsterId": 252,
+    "TalentId": 152,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 153,
+    "MonsterId": 253,
+    "TalentId": 110,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 154,
+    "MonsterId": 254,
+    "TalentId": 203,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 155,
+    "MonsterId": 255,
+    "TalentId": 11,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 156,
+    "MonsterId": 256,
+    "TalentId": 271,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 157,
+    "MonsterId": 257,
+    "TalentId": 113,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 158,
+    "MonsterId": 258,
+    "TalentId": 20,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 159,
+    "MonsterId": 259,
+    "TalentId": 23,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 160,
+    "MonsterId": 260,
+    "TalentId": 191,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 161,
+    "MonsterId": 261,
+    "TalentId": 89,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 162,
+    "MonsterId": 262,
+    "TalentId": 98,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 163,
+    "MonsterId": 263,
+    "TalentId": 147,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 164,
+    "MonsterId": 264,
+    "TalentId": 169,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 165,
+    "MonsterId": 265,
+    "TalentId": 19,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 166,
+    "MonsterId": 266,
+    "TalentId": 13,
+    "IsPrimary": true
+  },
+  {
     "MonsterTalentId": 167,
-    "MonsterId": 186,
-    "TalentId": 32,
+    "MonsterId": 267,
+    "TalentId": 54,
     "IsPrimary": true
   },
   {
     "MonsterTalentId": 168,
-    "MonsterId": 162,
-    "TalentId": 39,
+    "MonsterId": 268,
+    "TalentId": 31,
     "IsPrimary": true
   },
   {
     "MonsterTalentId": 169,
-    "MonsterId": 663,
-    "TalentId": 46,
+    "MonsterId": 269,
+    "TalentId": 88,
     "IsPrimary": true
   },
   {
     "MonsterTalentId": 170,
     "MonsterId": 270,
-    "TalentId": 22,
+    "TalentId": 260,
     "IsPrimary": true
   },
   {
     "MonsterTalentId": 171,
-    "MonsterId": 243,
-    "TalentId": 62,
-    "IsPrimary": false
+    "MonsterId": 271,
+    "TalentId": 154,
+    "IsPrimary": true
   },
   {
     "MonsterTalentId": 172,
-    "MonsterId": 243,
-    "TalentId": 82,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 173,
-    "MonsterId": 236,
-    "TalentId": 62,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 174,
-    "MonsterId": 106,
-    "TalentId": 66,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 175,
-    "MonsterId": 142,
-    "TalentId": 80,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 176,
-    "MonsterId": 222,
-    "TalentId": 60,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 177,
-    "MonsterId": 119,
-    "TalentId": 64,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 178,
-    "MonsterId": 260,
-    "TalentId": 56,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 179,
-    "MonsterId": 663,
-    "TalentId": 66,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 180,
-    "MonsterId": 663,
-    "TalentId": 84,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 181,
-    "MonsterId": 218,
-    "TalentId": 86,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 182,
-    "MonsterId": 229,
-    "TalentId": 7,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 183,
-    "MonsterId": 188,
-    "TalentId": 68,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 184,
-    "MonsterId": 259,
-    "TalentId": 76,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 185,
-    "MonsterId": 254,
-    "TalentId": 83,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 186,
-    "MonsterId": 166,
-    "TalentId": 74,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 187,
-    "MonsterId": 273,
-    "TalentId": 64,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 188,
-    "MonsterId": 105,
-    "TalentId": 33,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 189,
-    "MonsterId": 664,
-    "TalentId": 32,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 190,
-    "MonsterId": 665,
-    "TalentId": 181,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 191,
-    "MonsterId": 159,
-    "TalentId": 40,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 192,
-    "MonsterId": 123,
-    "TalentId": 51,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 193,
-    "MonsterId": 167,
-    "TalentId": 98,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 194,
-    "MonsterId": 126,
-    "TalentId": 62,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 195,
-    "MonsterId": 102,
-    "TalentId": 30,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 196,
-    "MonsterId": 354,
+    "MonsterId": 272,
     "TalentId": 20,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 197,
-    "MonsterId": 355,
-    "TalentId": 19,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 198,
-    "MonsterId": 138,
-    "TalentId": 51,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 199,
-    "MonsterId": 244,
-    "TalentId": 56,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 200,
-    "MonsterId": 666,
-    "TalentId": 47,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 201,
-    "MonsterId": 306,
-    "TalentId": 54,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 202,
-    "MonsterId": 189,
+    "MonsterTalentId": 173,
+    "MonsterId": 273,
     "TalentId": 33,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 203,
-    "MonsterId": 257,
-    "TalentId": 87,
+    "MonsterTalentId": 174,
+    "MonsterId": 274,
+    "TalentId": 154,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 204,
-    "MonsterId": 667,
-    "TalentId": 51,
+    "MonsterTalentId": 175,
+    "MonsterId": 275,
+    "TalentId": 276,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 205,
-    "MonsterId": 270,
-    "TalentId": 64,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 206,
-    "MonsterId": 133,
-    "TalentId": 53,
+    "MonsterTalentId": 176,
+    "MonsterId": 276,
+    "TalentId": 261,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 207,
-    "MonsterId": 417,
+    "MonsterTalentId": 177,
+    "MonsterId": 277,
+    "TalentId": 146,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 178,
+    "MonsterId": 278,
+    "TalentId": 156,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 179,
+    "MonsterId": 279,
+    "TalentId": 151,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 180,
+    "MonsterId": 280,
+    "TalentId": 167,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 181,
+    "MonsterId": 281,
+    "TalentId": 243,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 182,
+    "MonsterId": 282,
     "TalentId": 40,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 208,
-    "MonsterId": 208,
-    "TalentId": 100,
+    "MonsterTalentId": 183,
+    "MonsterId": 283,
+    "TalentId": 137,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 209,
-    "MonsterId": 267,
-    "TalentId": 35,
+    "MonsterTalentId": 184,
+    "MonsterId": 284,
+    "TalentId": 46,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 210,
-    "MonsterId": 213,
-    "TalentId": 95,
+    "MonsterTalentId": 185,
+    "MonsterId": 285,
+    "TalentId": 244,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 211,
-    "MonsterId": 668,
-    "TalentId": 107,
+    "MonsterTalentId": 186,
+    "MonsterId": 286,
+    "TalentId": 294,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 212,
-    "MonsterId": 235,
-    "TalentId": 66,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 213,
-    "MonsterId": 108,
-    "TalentId": 38,
+    "MonsterTalentId": 187,
+    "MonsterId": 287,
+    "TalentId": 185,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 214,
-    "MonsterId": 147,
-    "TalentId": 9,
+    "MonsterTalentId": 188,
+    "MonsterId": 288,
+    "TalentId": 171,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 215,
-    "MonsterId": 669,
-    "TalentId": 106,
+    "MonsterTalentId": 189,
+    "MonsterId": 289,
+    "TalentId": 199,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 216,
-    "MonsterId": 143,
-    "TalentId": 22,
+    "MonsterTalentId": 190,
+    "MonsterId": 290,
+    "TalentId": 201,
     "IsPrimary": true
   },
   {
-    "MonsterTalentId": 217,
-    "MonsterId": 670,
-    "TalentId": 247,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 218,
-    "MonsterId": 179,
-    "TalentId": 29,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 219,
-    "MonsterId": 179,
-    "TalentId": 58,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 220,
-    "MonsterId": 269,
-    "TalentId": 113,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 221,
-    "MonsterId": 226,
-    "TalentId": 111,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 222,
-    "MonsterId": 207,
-    "TalentId": 25,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 223,
-    "MonsterId": 173,
-    "TalentId": 17,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 224,
-    "MonsterId": 201,
-    "TalentId": 31,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 225,
-    "MonsterId": 265,
-    "TalentId": 66,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 226,
-    "MonsterId": 223,
-    "TalentId": 52,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 227,
-    "MonsterId": 153,
-    "TalentId": 43,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 228,
-    "MonsterId": 247,
-    "TalentId": 96,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 229,
-    "MonsterId": 247,
-    "TalentId": 15,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 230,
-    "MonsterId": 247,
-    "TalentId": 62,
-    "IsPrimary": false
-  },
-  {
-    "MonsterTalentId": 231,
-    "MonsterId": 671,
-    "TalentId": 25,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 232,
-    "MonsterId": 165,
-    "TalentId": 55,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 233,
-    "MonsterId": 178,
-    "TalentId": 41,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 234,
-    "MonsterId": 672,
-    "TalentId": 97,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 235,
-    "MonsterId": 131,
-    "TalentId": 36,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 236,
-    "MonsterId": 673,
-    "TalentId": 27,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 237,
-    "MonsterId": 674,
-    "TalentId": 251,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 238,
-    "MonsterId": 154,
-    "TalentId": 27,
-    "IsPrimary": true
-  },
-  {
-    "MonsterTalentId": 239,
-    "MonsterId": 115,
+    "MonsterTalentId": 191,
+    "MonsterId": 291,
     "TalentId": 34,
     "IsPrimary": true
   },
   {
+    "MonsterTalentId": 192,
+    "MonsterId": 292,
+    "TalentId": 87,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 193,
+    "MonsterId": 293,
+    "TalentId": 155,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 194,
+    "MonsterId": 294,
+    "TalentId": 52,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 195,
+    "MonsterId": 295,
+    "TalentId": 39,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 196,
+    "MonsterId": 296,
+    "TalentId": 31,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 197,
+    "MonsterId": 297,
+    "TalentId": 154,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 198,
+    "MonsterId": 298,
+    "TalentId": 182,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 199,
+    "MonsterId": 299,
+    "TalentId": 163,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 200,
+    "MonsterId": 300,
+    "TalentId": 141,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 201,
+    "MonsterId": 301,
+    "TalentId": 110,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 202,
+    "MonsterId": 302,
+    "TalentId": 43,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 203,
+    "MonsterId": 303,
+    "TalentId": 9,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 204,
+    "MonsterId": 304,
+    "TalentId": 234,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 205,
+    "MonsterId": 305,
+    "TalentId": 235,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 206,
+    "MonsterId": 306,
+    "TalentId": 41,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 207,
+    "MonsterId": 307,
+    "TalentId": 146,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 208,
+    "MonsterId": 308,
+    "TalentId": 141,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 209,
+    "MonsterId": 309,
+    "TalentId": 186,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 210,
+    "MonsterId": 310,
+    "TalentId": 54,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 211,
+    "MonsterId": 311,
+    "TalentId": 19,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 212,
+    "MonsterId": 312,
+    "TalentId": 211,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 213,
+    "MonsterId": 313,
+    "TalentId": 259,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 214,
+    "MonsterId": 314,
+    "TalentId": 166,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 215,
+    "MonsterId": 315,
+    "TalentId": 3,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 216,
+    "MonsterId": 316,
+    "TalentId": 35,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 217,
+    "MonsterId": 317,
+    "TalentId": 17,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 218,
+    "MonsterId": 318,
+    "TalentId": 180,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 219,
+    "MonsterId": 319,
+    "TalentId": 20,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 220,
+    "MonsterId": 320,
+    "TalentId": 261,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 221,
+    "MonsterId": 321,
+    "TalentId": 24,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 222,
+    "MonsterId": 322,
+    "TalentId": 184,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 223,
+    "MonsterId": 323,
+    "TalentId": 51,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 224,
+    "MonsterId": 324,
+    "TalentId": 5,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 225,
+    "MonsterId": 325,
+    "TalentId": 44,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 226,
+    "MonsterId": 326,
+    "TalentId": 236,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 227,
+    "MonsterId": 327,
+    "TalentId": 7,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 228,
+    "MonsterId": 328,
+    "TalentId": 22,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 229,
+    "MonsterId": 329,
+    "TalentId": 248,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 230,
+    "MonsterId": 330,
+    "TalentId": 43,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 231,
+    "MonsterId": 331,
+    "TalentId": 207,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 232,
+    "MonsterId": 332,
+    "TalentId": 99,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 233,
+    "MonsterId": 333,
+    "TalentId": 20,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 234,
+    "MonsterId": 334,
+    "TalentId": 113,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 235,
+    "MonsterId": 335,
+    "TalentId": 189,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 236,
+    "MonsterId": 336,
+    "TalentId": 164,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 237,
+    "MonsterId": 337,
+    "TalentId": 22,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 238,
+    "MonsterId": 338,
+    "TalentId": 166,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 239,
+    "MonsterId": 339,
+    "TalentId": 183,
+    "IsPrimary": true
+  },
+  {
     "MonsterTalentId": 240,
-    "MonsterId": 164,
-    "TalentId": 60,
-    "IsPrimary": false
+    "MonsterId": 340,
+    "TalentId": 42,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 241,
+    "MonsterId": 341,
+    "TalentId": 1,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 242,
+    "MonsterId": 342,
+    "TalentId": 237,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 243,
+    "MonsterId": 343,
+    "TalentId": 3,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 244,
+    "MonsterId": 344,
+    "TalentId": 99,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 245,
+    "MonsterId": 345,
+    "TalentId": 160,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 246,
+    "MonsterId": 346,
+    "TalentId": 162,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 247,
+    "MonsterId": 347,
+    "TalentId": 284,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 248,
+    "MonsterId": 348,
+    "TalentId": 179,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 249,
+    "MonsterId": 349,
+    "TalentId": 267,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 250,
+    "MonsterId": 350,
+    "TalentId": 148,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 251,
+    "MonsterId": 351,
+    "TalentId": 15,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 252,
+    "MonsterId": 352,
+    "TalentId": 30,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 253,
+    "MonsterId": 353,
+    "TalentId": 140,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 254,
+    "MonsterId": 354,
+    "TalentId": 23,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 255,
+    "MonsterId": 355,
+    "TalentId": 206,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 256,
+    "MonsterId": 356,
+    "TalentId": 170,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 257,
+    "MonsterId": 357,
+    "TalentId": 1,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 258,
+    "MonsterId": 358,
+    "TalentId": 34,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 259,
+    "MonsterId": 359,
+    "TalentId": 162,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 260,
+    "MonsterId": 360,
+    "TalentId": 30,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 261,
+    "MonsterId": 361,
+    "TalentId": 11,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 262,
+    "MonsterId": 362,
+    "TalentId": 20,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 263,
+    "MonsterId": 363,
+    "TalentId": 163,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 264,
+    "MonsterId": 364,
+    "TalentId": 22,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 265,
+    "MonsterId": 365,
+    "TalentId": 41,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 266,
+    "MonsterId": 366,
+    "TalentId": 140,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 267,
+    "MonsterId": 367,
+    "TalentId": 36,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 268,
+    "MonsterId": 368,
+    "TalentId": 106,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 269,
+    "MonsterId": 369,
+    "TalentId": 188,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 270,
+    "MonsterId": 370,
+    "TalentId": 110,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 271,
+    "MonsterId": 371,
+    "TalentId": 34,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 272,
+    "MonsterId": 372,
+    "TalentId": 19,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 273,
+    "MonsterId": 373,
+    "TalentId": 198,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 274,
+    "MonsterId": 374,
+    "TalentId": 49,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 275,
+    "MonsterId": 375,
+    "TalentId": 180,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 276,
+    "MonsterId": 376,
+    "TalentId": 35,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 277,
+    "MonsterId": 377,
+    "TalentId": 109,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 278,
+    "MonsterId": 378,
+    "TalentId": 32,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 279,
+    "MonsterId": 379,
+    "TalentId": 35,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 280,
+    "MonsterId": 380,
+    "TalentId": 156,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 281,
+    "MonsterId": 381,
+    "TalentId": 112,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 282,
+    "MonsterId": 382,
+    "TalentId": 24,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 283,
+    "MonsterId": 383,
+    "TalentId": 31,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 284,
+    "MonsterId": 384,
+    "TalentId": 107,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 285,
+    "MonsterId": 385,
+    "TalentId": 185,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 286,
+    "MonsterId": 386,
+    "TalentId": 187,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 287,
+    "MonsterId": 387,
+    "TalentId": 110,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 288,
+    "MonsterId": 388,
+    "TalentId": 152,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 289,
+    "MonsterId": 389,
+    "TalentId": 11,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 290,
+    "MonsterId": 390,
+    "TalentId": 180,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 291,
+    "MonsterId": 391,
+    "TalentId": 163,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 292,
+    "MonsterId": 392,
+    "TalentId": 250,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 293,
+    "MonsterId": 393,
+    "TalentId": 11,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 294,
+    "MonsterId": 394,
+    "TalentId": 3,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 295,
+    "MonsterId": 395,
+    "TalentId": 29,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 296,
+    "MonsterId": 396,
+    "TalentId": 28,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 297,
+    "MonsterId": 397,
+    "TalentId": 288,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 298,
+    "MonsterId": 398,
+    "TalentId": 226,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 299,
+    "MonsterId": 399,
+    "TalentId": 213,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 300,
+    "MonsterId": 400,
+    "TalentId": 154,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 301,
+    "MonsterId": 401,
+    "TalentId": 282,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 302,
+    "MonsterId": 402,
+    "TalentId": 210,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 303,
+    "MonsterId": 403,
+    "TalentId": 290,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 304,
+    "MonsterId": 404,
+    "TalentId": 50,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 305,
+    "MonsterId": 405,
+    "TalentId": 96,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 306,
+    "MonsterId": 406,
+    "TalentId": 47,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 307,
+    "MonsterId": 407,
+    "TalentId": 87,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 308,
+    "MonsterId": 408,
+    "TalentId": 187,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 309,
+    "MonsterId": 409,
+    "TalentId": 152,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 310,
+    "MonsterId": 410,
+    "TalentId": 88,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 311,
+    "MonsterId": 411,
+    "TalentId": 176,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 312,
+    "MonsterId": 412,
+    "TalentId": 51,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 313,
+    "MonsterId": 413,
+    "TalentId": 111,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 314,
+    "MonsterId": 414,
+    "TalentId": 148,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 315,
+    "MonsterId": 415,
+    "TalentId": 162,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 316,
+    "MonsterId": 416,
+    "TalentId": 170,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 317,
+    "MonsterId": 417,
+    "TalentId": 163,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 318,
+    "MonsterId": 418,
+    "TalentId": 22,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 319,
+    "MonsterId": 419,
+    "TalentId": 32,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 320,
+    "MonsterId": 420,
+    "TalentId": 204,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 321,
+    "MonsterId": 421,
+    "TalentId": 186,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 322,
+    "MonsterId": 422,
+    "TalentId": 212,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 323,
+    "MonsterId": 423,
+    "TalentId": 55,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 324,
+    "MonsterId": 424,
+    "TalentId": 7,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 325,
+    "MonsterId": 425,
+    "TalentId": 90,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 326,
+    "MonsterId": 426,
+    "TalentId": 176,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 327,
+    "MonsterId": 427,
+    "TalentId": 49,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 328,
+    "MonsterId": 428,
+    "TalentId": 25,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 329,
+    "MonsterId": 429,
+    "TalentId": 97,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 330,
+    "MonsterId": 430,
+    "TalentId": 106,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 331,
+    "MonsterId": 431,
+    "TalentId": 137,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 332,
+    "MonsterId": 432,
+    "TalentId": 239,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 333,
+    "MonsterId": 433,
+    "TalentId": 140,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 334,
+    "MonsterId": 434,
+    "TalentId": 240,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 335,
+    "MonsterId": 435,
+    "TalentId": 112,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 336,
+    "MonsterId": 436,
+    "TalentId": 36,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 337,
+    "MonsterId": 437,
+    "TalentId": 178,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 338,
+    "MonsterId": 438,
+    "TalentId": 211,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 339,
+    "MonsterId": 439,
+    "TalentId": 5,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 340,
+    "MonsterId": 440,
+    "TalentId": 139,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 341,
+    "MonsterId": 441,
+    "TalentId": 293,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 342,
+    "MonsterId": 442,
+    "TalentId": 1,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 343,
+    "MonsterId": 443,
+    "TalentId": 292,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 344,
+    "MonsterId": 444,
+    "TalentId": 41,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 345,
+    "MonsterId": 445,
+    "TalentId": 161,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 346,
+    "MonsterId": 446,
+    "TalentId": 1,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 347,
+    "MonsterId": 447,
+    "TalentId": 194,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 348,
+    "MonsterId": 448,
+    "TalentId": 29,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 349,
+    "MonsterId": 449,
+    "TalentId": 96,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 350,
+    "MonsterId": 450,
+    "TalentId": 168,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 351,
+    "MonsterId": 451,
+    "TalentId": 33,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 352,
+    "MonsterId": 452,
+    "TalentId": 28,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 353,
+    "MonsterId": 453,
+    "TalentId": 13,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 354,
+    "MonsterId": 454,
+    "TalentId": 260,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 355,
+    "MonsterId": 455,
+    "TalentId": 185,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 356,
+    "MonsterId": 456,
+    "TalentId": 17,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 357,
+    "MonsterId": 457,
+    "TalentId": 274,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 358,
+    "MonsterId": 458,
+    "TalentId": 100,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 359,
+    "MonsterId": 459,
+    "TalentId": 19,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 360,
+    "MonsterId": 460,
+    "TalentId": 140,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 361,
+    "MonsterId": 461,
+    "TalentId": 88,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 362,
+    "MonsterId": 462,
+    "TalentId": 245,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 363,
+    "MonsterId": 463,
+    "TalentId": 146,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 364,
+    "MonsterId": 464,
+    "TalentId": 1,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 365,
+    "MonsterId": 465,
+    "TalentId": 311,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 366,
+    "MonsterId": 466,
+    "TalentId": 9,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 367,
+    "MonsterId": 467,
+    "TalentId": 194,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 368,
+    "MonsterId": 468,
+    "TalentId": 253,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 369,
+    "MonsterId": 469,
+    "TalentId": 43,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 370,
+    "MonsterId": 470,
+    "TalentId": 191,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 371,
+    "MonsterId": 471,
+    "TalentId": 44,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 372,
+    "MonsterId": 472,
+    "TalentId": 180,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 373,
+    "MonsterId": 473,
+    "TalentId": 159,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 374,
+    "MonsterId": 474,
+    "TalentId": 183,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 375,
+    "MonsterId": 475,
+    "TalentId": 180,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 376,
+    "MonsterId": 476,
+    "TalentId": 149,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 377,
+    "MonsterId": 477,
+    "TalentId": 155,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 378,
+    "MonsterId": 478,
+    "TalentId": 261,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 379,
+    "MonsterId": 479,
+    "TalentId": 32,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 380,
+    "MonsterId": 480,
+    "TalentId": 219,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 381,
+    "MonsterId": 481,
+    "TalentId": 220,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 382,
+    "MonsterId": 482,
+    "TalentId": 227,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 383,
+    "MonsterId": 483,
+    "TalentId": 223,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 384,
+    "MonsterId": 484,
+    "TalentId": 155,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 385,
+    "MonsterId": 485,
+    "TalentId": 182,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 386,
+    "MonsterId": 486,
+    "TalentId": 153,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 387,
+    "MonsterId": 487,
+    "TalentId": 230,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 388,
+    "MonsterId": 488,
+    "TalentId": 204,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 389,
+    "MonsterId": 489,
+    "TalentId": 231,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 390,
+    "MonsterId": 490,
+    "TalentId": 198,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 391,
+    "MonsterId": 491,
+    "TalentId": 157,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 392,
+    "MonsterId": 492,
+    "TalentId": 19,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 393,
+    "MonsterId": 493,
+    "TalentId": 233,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 394,
+    "MonsterId": 494,
+    "TalentId": 232,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 395,
+    "MonsterId": 495,
+    "TalentId": 55,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 396,
+    "MonsterId": 496,
+    "TalentId": 238,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 397,
+    "MonsterId": 497,
+    "TalentId": 294,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 398,
+    "MonsterId": 498,
+    "TalentId": 241,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 399,
+    "MonsterId": 499,
+    "TalentId": 218,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 400,
+    "MonsterId": 500,
+    "TalentId": 217,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 401,
+    "MonsterId": 501,
+    "TalentId": 144,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 402,
+    "MonsterId": 502,
+    "TalentId": 32,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 403,
+    "MonsterId": 503,
+    "TalentId": 250,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 404,
+    "MonsterId": 504,
+    "TalentId": 286,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 405,
+    "MonsterId": 505,
+    "TalentId": 168,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 406,
+    "MonsterId": 506,
+    "TalentId": 11,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 407,
+    "MonsterId": 507,
+    "TalentId": 171,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 408,
+    "MonsterId": 508,
+    "TalentId": 308,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 409,
+    "MonsterId": 509,
+    "TalentId": 97,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 410,
+    "MonsterId": 510,
+    "TalentId": 144,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 411,
+    "MonsterId": 511,
+    "TalentId": 27,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 412,
+    "MonsterId": 512,
+    "TalentId": 297,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 413,
+    "MonsterId": 513,
+    "TalentId": 226,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 414,
+    "MonsterId": 514,
+    "TalentId": 25,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 415,
+    "MonsterId": 515,
+    "TalentId": 260,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 416,
+    "MonsterId": 516,
+    "TalentId": 310,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 417,
+    "MonsterId": 517,
+    "TalentId": 107,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 418,
+    "MonsterId": 518,
+    "TalentId": 98,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 419,
+    "MonsterId": 519,
+    "TalentId": 251,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 420,
+    "MonsterId": 520,
+    "TalentId": 293,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 421,
+    "MonsterId": 521,
+    "TalentId": 107,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 422,
+    "MonsterId": 522,
+    "TalentId": 25,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 423,
+    "MonsterId": 523,
+    "TalentId": 181,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 424,
+    "MonsterId": 524,
+    "TalentId": 176,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 425,
+    "MonsterId": 525,
+    "TalentId": 267,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 426,
+    "MonsterId": 526,
+    "TalentId": 212,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 427,
+    "MonsterId": 527,
+    "TalentId": 106,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 428,
+    "MonsterId": 528,
+    "TalentId": 209,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 429,
+    "MonsterId": 529,
+    "TalentId": 194,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 430,
+    "MonsterId": 530,
+    "TalentId": 253,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 431,
+    "MonsterId": 531,
+    "TalentId": 207,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 432,
+    "MonsterId": 532,
+    "TalentId": 142,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 433,
+    "MonsterId": 533,
+    "TalentId": 110,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 434,
+    "MonsterId": 534,
+    "TalentId": 187,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 435,
+    "MonsterId": 535,
+    "TalentId": 47,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 436,
+    "MonsterId": 536,
+    "TalentId": 216,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 437,
+    "MonsterId": 537,
+    "TalentId": 168,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 438,
+    "MonsterId": 538,
+    "TalentId": 55,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 439,
+    "MonsterId": 539,
+    "TalentId": 55,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 440,
+    "MonsterId": 540,
+    "TalentId": 171,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 441,
+    "MonsterId": 541,
+    "TalentId": 293,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 442,
+    "MonsterId": 542,
+    "TalentId": 179,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 443,
+    "MonsterId": 543,
+    "TalentId": 283,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 444,
+    "MonsterId": 544,
+    "TalentId": 28,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 445,
+    "MonsterId": 545,
+    "TalentId": 295,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 446,
+    "MonsterId": 546,
+    "TalentId": 46,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 447,
+    "MonsterId": 547,
+    "TalentId": 266,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 448,
+    "MonsterId": 548,
+    "TalentId": 112,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 449,
+    "MonsterId": 549,
+    "TalentId": 46,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 450,
+    "MonsterId": 550,
+    "TalentId": 291,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 451,
+    "MonsterId": 551,
+    "TalentId": 26,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 452,
+    "MonsterId": 552,
+    "TalentId": 287,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 453,
+    "MonsterId": 553,
+    "TalentId": 259,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 454,
+    "MonsterId": 554,
+    "TalentId": 284,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 455,
+    "MonsterId": 555,
+    "TalentId": 166,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 456,
+    "MonsterId": 556,
+    "TalentId": 106,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 457,
+    "MonsterId": 557,
+    "TalentId": 249,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 458,
+    "MonsterId": 558,
+    "TalentId": 272,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 459,
+    "MonsterId": 559,
+    "TalentId": 158,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 460,
+    "MonsterId": 560,
+    "TalentId": 283,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 461,
+    "MonsterId": 561,
+    "TalentId": 37,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 462,
+    "MonsterId": 562,
+    "TalentId": 29,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 463,
+    "MonsterId": 563,
+    "TalentId": 179,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 464,
+    "MonsterId": 564,
+    "TalentId": 263,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 465,
+    "MonsterId": 565,
+    "TalentId": 207,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 466,
+    "MonsterId": 566,
+    "TalentId": 106,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 467,
+    "MonsterId": 567,
+    "TalentId": 110,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 468,
+    "MonsterId": 568,
+    "TalentId": 152,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 469,
+    "MonsterId": 569,
+    "TalentId": 13,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 470,
+    "MonsterId": 570,
+    "TalentId": 37,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 471,
+    "MonsterId": 571,
+    "TalentId": 290,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 472,
+    "MonsterId": 572,
+    "TalentId": 155,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 473,
+    "MonsterId": 573,
+    "TalentId": 155,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 474,
+    "MonsterId": 574,
+    "TalentId": 27,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 475,
+    "MonsterId": 575,
+    "TalentId": 9,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 476,
+    "MonsterId": 576,
+    "TalentId": 165,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 477,
+    "MonsterId": 577,
+    "TalentId": 27,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 478,
+    "MonsterId": 578,
+    "TalentId": 109,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 479,
+    "MonsterId": 579,
+    "TalentId": 309,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 480,
+    "MonsterId": 580,
+    "TalentId": 31,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 481,
+    "MonsterId": 581,
+    "TalentId": 306,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 482,
+    "MonsterId": 582,
+    "TalentId": 164,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 483,
+    "MonsterId": 583,
+    "TalentId": 108,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 484,
+    "MonsterId": 584,
+    "TalentId": 254,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 485,
+    "MonsterId": 585,
+    "TalentId": 3,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 486,
+    "MonsterId": 586,
+    "TalentId": 287,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 487,
+    "MonsterId": 587,
+    "TalentId": 52,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 488,
+    "MonsterId": 588,
+    "TalentId": 305,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 489,
+    "MonsterId": 589,
+    "TalentId": 110,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 490,
+    "MonsterId": 590,
+    "TalentId": 304,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 491,
+    "MonsterId": 591,
+    "TalentId": 301,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 492,
+    "MonsterId": 592,
+    "TalentId": 295,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 493,
+    "MonsterId": 593,
+    "TalentId": 268,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 494,
+    "MonsterId": 594,
+    "TalentId": 107,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 495,
+    "MonsterId": 595,
+    "TalentId": 44,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 496,
+    "MonsterId": 596,
+    "TalentId": 289,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 497,
+    "MonsterId": 597,
+    "TalentId": 87,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 498,
+    "MonsterId": 598,
+    "TalentId": 26,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 499,
+    "MonsterId": 599,
+    "TalentId": 33,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 500,
+    "MonsterId": 600,
+    "TalentId": 52,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 501,
+    "MonsterId": 601,
+    "TalentId": 299,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 502,
+    "MonsterId": 602,
+    "TalentId": 164,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 503,
+    "MonsterId": 603,
+    "TalentId": 273,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 504,
+    "MonsterId": 604,
+    "TalentId": 275,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 505,
+    "MonsterId": 605,
+    "TalentId": 141,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 506,
+    "MonsterId": 606,
+    "TalentId": 156,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 507,
+    "MonsterId": 607,
+    "TalentId": 298,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 508,
+    "MonsterId": 608,
+    "TalentId": 284,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 509,
+    "MonsterId": 609,
+    "TalentId": 285,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 510,
+    "MonsterId": 610,
+    "TalentId": 247,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 511,
+    "MonsterId": 611,
+    "TalentId": 38,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 512,
+    "MonsterId": 612,
+    "TalentId": 296,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 513,
+    "MonsterId": 613,
+    "TalentId": 302,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 514,
+    "MonsterId": 614,
+    "TalentId": 263,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 515,
+    "MonsterId": 615,
+    "TalentId": 270,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 516,
+    "MonsterId": 616,
+    "TalentId": 143,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 517,
+    "MonsterId": 617,
+    "TalentId": 251,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 518,
+    "MonsterId": 618,
+    "TalentId": 155,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 519,
+    "MonsterId": 619,
+    "TalentId": 32,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 520,
+    "MonsterId": 620,
+    "TalentId": 264,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 521,
+    "MonsterId": 621,
+    "TalentId": 263,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 522,
+    "MonsterId": 622,
+    "TalentId": 300,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 523,
+    "MonsterId": 623,
+    "TalentId": 303,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 524,
+    "MonsterId": 624,
+    "TalentId": 277,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 525,
+    "MonsterId": 625,
+    "TalentId": 292,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 526,
+    "MonsterId": 626,
+    "TalentId": 97,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 527,
+    "MonsterId": 627,
+    "TalentId": 275,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 528,
+    "MonsterId": 628,
+    "TalentId": 186,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 529,
+    "MonsterId": 629,
+    "TalentId": 272,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 530,
+    "MonsterId": 630,
+    "TalentId": 292,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 531,
+    "MonsterId": 631,
+    "TalentId": 5,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 532,
+    "MonsterId": 632,
+    "TalentId": 211,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 533,
+    "MonsterId": 633,
+    "TalentId": 145,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 534,
+    "MonsterId": 634,
+    "TalentId": 190,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 535,
+    "MonsterId": 635,
+    "TalentId": 210,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 536,
+    "MonsterId": 636,
+    "TalentId": 176,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 537,
+    "MonsterId": 637,
+    "TalentId": 282,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 538,
+    "MonsterId": 638,
+    "TalentId": 307,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 539,
+    "MonsterId": 639,
+    "TalentId": 312,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 540,
+    "MonsterId": 640,
+    "TalentId": 252,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 541,
+    "MonsterId": 641,
+    "TalentId": 262,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 542,
+    "MonsterId": 642,
+    "TalentId": 51,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 543,
+    "MonsterId": 643,
+    "TalentId": 46,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 544,
+    "MonsterId": 644,
+    "TalentId": 313,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 545,
+    "MonsterId": 645,
+    "TalentId": 314,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 546,
+    "MonsterId": 646,
+    "TalentId": 315,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 547,
+    "MonsterId": 647,
+    "TalentId": 317,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 548,
+    "MonsterId": 648,
+    "TalentId": 275,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 549,
+    "MonsterId": 649,
+    "TalentId": 269,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 550,
+    "MonsterId": 650,
+    "TalentId": 316,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 551,
+    "MonsterId": 651,
+    "TalentId": 169,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 552,
+    "MonsterId": 652,
+    "TalentId": 270,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 553,
+    "MonsterId": 653,
+    "TalentId": 163,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 554,
+    "MonsterId": 654,
+    "TalentId": 269,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 555,
+    "MonsterId": 655,
+    "TalentId": 172,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 556,
+    "MonsterId": 656,
+    "TalentId": 262,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 557,
+    "MonsterId": 657,
+    "TalentId": 143,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 558,
+    "MonsterId": 658,
+    "TalentId": 31,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 559,
+    "MonsterId": 659,
+    "TalentId": 249,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 560,
+    "MonsterId": 660,
+    "TalentId": 194,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 561,
+    "MonsterId": 661,
+    "TalentId": 226,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 562,
+    "MonsterId": 662,
+    "TalentId": 248,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 563,
+    "MonsterId": 663,
+    "TalentId": 263,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 564,
+    "MonsterId": 664,
+    "TalentId": 137,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 565,
+    "MonsterId": 665,
+    "TalentId": 156,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 566,
+    "MonsterId": 666,
+    "TalentId": 173,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 567,
+    "MonsterId": 667,
+    "TalentId": 148,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 568,
+    "MonsterId": 668,
+    "TalentId": 192,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 569,
+    "MonsterId": 669,
+    "TalentId": 156,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 570,
+    "MonsterId": 670,
+    "TalentId": 294,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 571,
+    "MonsterId": 671,
+    "TalentId": 186,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 572,
+    "MonsterId": 672,
+    "TalentId": 145,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 573,
+    "MonsterId": 673,
+    "TalentId": 165,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 574,
+    "MonsterId": 674,
+    "TalentId": 326,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 575,
+    "MonsterId": 675,
+    "TalentId": 327,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 576,
+    "MonsterId": 676,
+    "TalentId": 328,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 577,
+    "MonsterId": 677,
+    "TalentId": 329,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 578,
+    "MonsterId": 678,
+    "TalentId": 330,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 579,
+    "MonsterId": 679,
+    "TalentId": 332,
+    "IsPrimary": true
+  },
+  {
+    "MonsterTalentId": 580,
+    "MonsterId": 680,
+    "TalentId": 331,
+    "IsPrimary": true
   }
 ]

@@ -2559,3 +2559,1197 @@ Tuttavia, il danno di ogni singolo colpo diminuisce in base al numero di attacch
 1852,273,ZH-TW,憤怒之泉,戰鬥中暴怒量表偶爾會上升
 1853,273,ZH-CN,愤怒之泉,战斗中暴怒量表偶尔会上升
 1854,273,KO-KR,분노의 샘,전투 중 가끔 격노 게이지가 상승한다.
+1856,274,JP-JP,バトルマニア,"自分の行動で　敵を死亡させたとき
+もう１回行動する
+発動するのは　各ラウンドに一度だけ"
+1857,274,EN-GB,Bloodlust,"If the monster's action causes the death of an enemy, it can perform another action. Only activates once per round."
+1858,274,FR-FR,Esprit de compétition,"Agit une fois de plus, quand une de ses actions provoque la mort d'un ennemi. Ne se déclenche qu'une fois par round."
+1859,274,IT-IT,Fervore guerriero,"Quando elimina un nemico con un'azione, il mostro può agire di nuovo.
+Si attiva solo una volta per round."
+1860,274,DE-DE,Kampfgeist,Kann beim Niederstrecken eines Gegners noch einmal in Aktion treten. Funktioniert nur ein Mal pro Runde.
+1861,274,ES-ES,Frenesí de combate,"Cuando las acciones del monstruo provoquen la muerte de un enemigo, se suma una acción adicional. Solo se activa una vez por ronda."
+1862,274,ZH-TW,戰鬥狂,"因自身的行動導致敵人死亡時
+可再行動１次
+每回合僅限生效１次"
+1863,274,ZH-CN,战斗狂,"因自身的行动导致敌人死亡时
+可再行动１次
+每回合仅限生效１次"
+1864,274,KO-KR,배틀 마니아,"자신의 행동으로 적이 사망했을 때
+한 번 더 행동할 수 있다.
+각 라운드에 1회 한정."
+1865,275,JP-JP,聖なる護り,"戦闘開始時　たまに
+自分に　ミラクルバリアと　まもりの霧を使う"
+1866,275,EN-GB,Instavincibility,Monster sometimes uses Buffer Zone and Mist Me on itself at the start of battle.
+1867,275,FR-FR,Égide sacrée,Utilise parfois Barrière magique et Brume de bataille sur soi-même en début de combat.
+1868,275,IT-IT,Difesa sacra,"All'inizio della battaglia, a volte lancia Barriera miracolosa e Nebbiamica su sé stesso."
+1869,275,DE-DE,Heiliger Schutz,Wirkt manchmal zu Beginn eines Kampfes <DE99>Rundumschutz<DE66> und <DE99>Konfuselnebel<DE66> auf sich selbst.
+1870,275,ES-ES,Manto sacro,A veces lanza Barrera mágica y Niebla al comienzo del combate.
+1871,275,ZH-TW,神聖守護,"戰鬥開始時偶爾會
+對自己使用奇蹟屏障與守護之霧"
+1872,275,ZH-CN,神圣守护,"战斗开始时偶尔会
+对自己使用奇迹屏障与守护之雾"
+1873,275,KO-KR,성스러운 수호,"전투 시작 시 가끔
+자신에게 미라클 배리어와 수호의 안개를 사용한다."
+1874,234,JP-JP,いてつくはどう,"戦闘中　たまに
+いてつくはどうを使う"
+1875,234,EN-GB,Rando-Disrupt,Sometimes uses Disruptive Wave during battle.
+1876,234,FR-FR,Perturbonde,Utilise parfois Perturbonde en cours de combat.
+1877,234,IT-IT,Onda distruttrice casuale,A volte usa Onda distruttrice durante la battaglia.
+1878,234,DE-DE,Welle des Frosts,Benutzt manchmal während des Kampfes <DE99>Störwelle<DE66>.
+1879,234,ES-ES,Onda purificadora ocasional,A veces usa Onda perjudicial durante el combate.
+1880,234,ZH-TW,凍結波動,"戰鬥中偶爾會
+發動凍結波動"
+1881,234,ZH-CN,冻结波动,"战斗中偶尔会
+发动冻结波动"
+1882,234,KO-KR,얼어붙는 파동,"전투 중 가끔
+얼어붙는 파동을 사용한다."
+1883,276,JP-JP,おもてなし,"戦闘中　たまに
+仲間の誰かに　なにか良い効果を与える"
+1884,276,EN-GB,Charitable Status,Sometimes applies some kind of beneficial status to an ally during battle.
+1885,276,FR-FR,Hospitalité,Octroie parfois un effet bénéfique à un allié au hasard en cours de combat.
+1886,276,IT-IT,Regalino,"Durante la battaglia, a volte conferisce un effetto positivo a un alleato."
+1887,276,DE-DE,Freundschaftsdienst,Verleiht einem Verbündeten während des Kampfes manchmal positive Statuseffekte.
+1888,276,ES-ES,Compostura,A veces potencia a algún aliado de alguna forma durante el combate.
+1889,276,ZH-TW,款待,"戰鬥時偶爾會
+賦予任一夥伴某種正面效果"
+1890,276,ZH-CN,款待,"战斗时偶尔会
+赋予任一伙伴某种正面效果"
+1891,276,KO-KR,대접,"전투 중 가끔
+동료 중 하나에게 무작위로 좋은 효과를 부여한다."
+1892,277,JP-JP,フットワーク,"戦闘中　たまに
+自分の　すばやさと　回避率を上げる"
+1893,277,EN-GB,Quick Trick,Monster sometimes increases its own agility and evasion.
+1894,277,FR-FR,Jeu de jambes,Augmente parfois son agilité et son esquive en cours de combat.
+1895,277,IT-IT,Fretta e furia,"Durante la battaglia, a volte aumenta la propria Agilità e Schivata."
+1896,277,DE-DE,Fußarbeit,Erhöht manchmal während des Kampfes die eigene Flinkheit und Ausweichchance.
+1897,277,ES-ES,Pies ligeros,A veces aumenta su propia agilidad y evasión.
+1898,277,ZH-TW,步法,"戰鬥時偶爾會
+提升自己的速度和閃避率"
+1899,277,ZH-CN,步法,"战斗时偶尔会
+提升自己的敏捷和闪避率"
+1900,277,KO-KR,풋워크,"전투 중 가끔
+자신의 민첩함과 회피율을 증가시킨다."
+1901,239,JP-JP,メタルボディ,"受けるダメージが　１/３になるが
+特技の消費ＭＰが　２倍になる"
+1902,239,EN-GB,Metal Skin,"Reduces damage received by 1/3, but doubles the MP consumption of spells and abilities."
+1903,239,FR-FR,Cuir d'acier,"Réduit d'un tiers les dégâts subis, mais double le coût en PM des compétences."
+1904,239,IT-IT,Pelle metallica,"Riduce i danni subiti a un terzo, ma raddoppia il consumo di PM per gli incantesimi e le tecniche."
+1905,239,DE-DE,Metallhaut,"Reduziert den erlittenen Schaden um ein Drittel, verdoppelt aber dafür die MP-Kosten von Zaubern und Fähigkeiten."
+1906,239,ES-ES,Piel de acero,"Reduce el daño sufrido en un tercio, pero duplica el consumo de PM de todas las habilidades y conjuros conocidos."
+1907,239,ZH-TW,金屬軀體,"受到的傷害降為１/３
+但特技所消耗的ＭＰ變成２倍"
+1908,239,ZH-CN,金属身躯,"受到的伤害降为１/３
+但特技所消耗的ＭＰ变成２倍"
+1909,239,KO-KR,메탈 보디,"받는 대미지가 1/3로 줄어들지만
+특기의 소비 MP가 2배로 늘어난다."
+1910,278,JP-JP,デスボディ,"直接攻撃してきた敵を
+たまに　ＨＰ１にする"
+1911,278,EN-GB,Deathly Skin,Sometimes reduces an enemy's HP to 1 if it lands a direct attack.
+1912,278,FR-FR,Aura mortelle,Réduit parfois à 1 les PV des ennemis qui lui portent des attaques directes.
+1913,278,IT-IT,Pelle mortale,A volte porta a 1 i PV di un nemico che sferra un attacco diretto.
+1914,278,DE-DE,Tödliche Haut,Setzt die LP eines direkt angreifenden Gegners manchmal auf 1.
+1915,278,ES-ES,Cuerpo inerte,A veces reduce a 1 PV a los enemigos que ejecutan ataques directos.
+1916,278,ZH-TW,死亡軀體,"偶爾會使直接攻擊自己的
+敵人的ＨＰ變為１"
+1917,278,ZH-CN,死亡身躯,"偶尔会使直接攻击自己的
+敌人的ＨＰ变为１"
+1918,278,KO-KR,데스 보디,"직접 공격해 온 적의 HP를
+가끔 1로 만든다."
+1919,279,JP-JP,みかわしアップ小,"敵からの攻撃を
+少し　かわしやすくなる"
+1920,279,EN-GB,Artful Dodger,Makes it slightly easier to avoid enemy attacks.
+1921,279,FR-FR,Double esquive,Augmente légèrement les chances d'esquiver les attaques ennemies.
+1922,279,IT-IT,Evasione totale,Rende un po' più facile schivare gli attacchi nemici.
+1923,279,DE-DE,Wendiges Wiesel,"Macht es geringfügig leichter, Angriffen auszuweichen."
+1924,279,ES-ES,Evasor hábil,Permite evitar un poco más fácilmente los ataques enemigos.
+1925,279,ZH-TW,閃避提升‧小,"小幅提升閃躲
+敵人攻擊的機率"
+1926,279,ZH-CN,闪避提升小,"小幅提升闪躲
+敌人攻击的概率"
+1927,279,KO-KR,회피 UP(소),"적의 공격을
+조금 피하기 쉬워진다."
+1928,280,JP-JP,会心率アップ小,"会心のいちげきが
+少し　出やすくなる"
+1929,280,EN-GB,Critical Favourite,Makes it slightly easier to inflict critical hits.
+1930,280,FR-FR,Pluie de critiques,Augmente légèrement les chances d'effectuer des coups critiques.
+1931,280,IT-IT,Favore critico,Rende un po' più facile sferrare colpi critici.
+1932,280,DE-DE,Liebling der Kritik,"Macht es geringfügig leichter, kritische Treffer zu landen."
+1933,280,ES-ES,Favorecedor crítico,Permite ejecutar golpes críticos un poco más fácilmente.
+1934,280,ZH-TW,會心率提升‧小,"小幅提升觸發
+會心一擊的機率"
+1935,280,ZH-CN,会心率提升小,"小幅提升触发
+会心一击的概率"
+1936,280,KO-KR,회심률 UP(소),"회심의 일격이
+조금 발생하기 쉬워진다."
+1937,281,JP-JP,呪文会心率アップ小,"魔力の暴走が
+少し　発生しやすくなる"
+1938,281,EN-GB,Critical Thinker,Makes it slightly easier to cast critical spells.
+1939,281,FR-FR,Pensée critique,Augmente légèrement les chances de lancer des sorts critiques.
+1940,281,IT-IT,Pensatore critico,Rende un po' più facile lanciare incantesimi critici.
+1941,281,DE-DE,Zunehmende Kritik,"Macht es geringfügig leichter, kritische Zauber zu wirken."
+1942,281,ES-ES,Pensamiento crítico,Permite lanzar conjuros críticos un poco más fácilmente.
+1943,281,ZH-TW,魔力失控率提升‧小,"小幅提升觸發
+魔力失控的機率"
+1944,281,ZH-CN,魔力失控率提升小,"小幅提升触发
+魔力失控的概率"
+1945,281,KO-KR,마력 폭주율 UP(소),"마력의 폭주가
+조금 발생하기 쉬워진다."
+1946,282,JP-JP,しょうひＭＰせつやく,消費ＭＰが　３/４になる
+1947,282,EN-GB,Castcutter,Reduces MP consumption by 1/4.
+1948,282,FR-FR,Promo magique,Réduit d'un quart les coûts en PM.
+1949,282,IT-IT,Sconto magico,Riduce il consumo di PM del 25%.
+1950,282,DE-DE,Zauberknauser,Senkt den MP-Verbrauch um ein Viertel.
+1951,282,ES-ES,Oferta mágica,Reduce en un cuarto el consumo de PM.
+1952,282,ZH-TW,節省ＭＰ消耗,消耗ＭＰ降為３/４
+1953,282,ZH-CN,节省ＭＰ消耗,消耗ＭＰ降为３/４
+1954,282,KO-KR,소비 MP 절약,소비 MP가 3/4으로 줄어든다.
+1955,241,JP-JP,スライムキラー,"スライム系のモンスターに
+与えるダメージが増える
+相手のすべての耐性値を
+少し下げて判定する"
+1956,241,EN-GB,Slimesbane,Increases damage inflicted on monsters from the slime family and slightly lowers all resistances.
+1957,241,FR-FR,Fléau des gluants,"Augmente les dégâts infligés aux monstres de la famille des gluants, et réduit légèrement toutes leurs résistances."
+1958,241,IT-IT,Ammazzaslime,Aumenta i danni inflitti ai mostri appartenenti alla famiglia degli Slime e riduce leggermente tutte le resistenze.
+1959,241,DE-DE,Schleimspalter,Fügt Monstern der Schleimfamilie erhöhten Schaden zu und reduziert alle Resistenzen geringfügig.
+1960,241,ES-ES,Dañalimos,Aumenta el daño infligido a monstruos de la familia de los limos y reduce ligeramente todas las resistencias.
+1961,241,ZH-TW,史萊姆剋星,"對史萊姆系怪物
+造成的傷害增加
+判定對手當前
+所有抗性值小幅降低"
+1962,241,ZH-CN,史莱姆杀手,"对史莱姆系怪物
+造成的伤害增加
+将对手当前所有抗性值
+视为小幅降低"
+1963,241,KO-KR,슬라임 킬러,"슬라임계 몬스터에게
+가하는 대미지가 증가한다.
+상대의 모든 내성치를
+일부 무시한다."
+1964,59,JP-JP,ドラゴンキラー,"ドラゴン系のモンスターに
+与えるダメージが増える
+相手のすべての耐性値を
+少し下げて判定する"
+1965,59,EN-GB,Dragonsbane,Increases damage inflicted on monsters from the dragon family and slightly lowers all resistances.
+1966,59,FR-FR,Fléau des dragons,"Augmente les dégâts infligés aux monstres de la famille des dragons, et réduit légèrement toutes leurs résistances."
+1967,59,IT-IT,Ammazzadraghi,Aumenta i danni inflitti ai mostri appartenenti alla famiglia dei draghi e riduce leggermente tutte le resistenze.
+1968,59,DE-DE,Drachenspalter,Fügt Monstern der Drachenfamilie erhöhten Schaden zu und reduziert alle Resistenzen geringfügig.
+1969,59,ES-ES,Dañadragones,Aumenta el daño infligido a monstruos de la familia de los dragones y reduce ligeramente todas las resistencias.
+1970,59,ZH-TW,龍族剋星,"對龍系怪物
+造成的傷害增加
+判定對手當前
+所有抗性值小幅降低"
+1971,59,ZH-CN,龙杀手,"对龙系怪物
+造成的伤害增加
+将对手当前所有抗性值
+视为小幅降低"
+1972,59,KO-KR,드래곤 킬러,"드래곤계 몬스터에게
+가하는 대미지가 증가한다.
+상대의 모든 내성치를
+일부 무시한다."
+1973,52,JP-JP,魔獣キラー,"魔獣系のモンスターに
+与えるダメージが増える
+相手のすべての耐性値を
+少し下げて判定する"
+1974,52,EN-GB,Beastsbane,Increases damage inflicted on monsters from the beast family and slightly lowers all resistances.
+1975,52,FR-FR,Fléau des bêtes,"Augmente les dégâts infligés aux monstres de la famille des bêtes, et réduit légèrement toutes leurs résistances."
+1976,52,IT-IT,Ammazzabelve,Aumenta i danni inflitti ai mostri appartenenti alla famiglia delle belve e riduce leggermente tutte le resistenze.
+1977,52,DE-DE,Bestienspalter,Fügt Monstern der Bestienfamilie erhöhten Schaden zu und reduziert alle Resistenzen geringfügig.
+1978,52,ES-ES,Dañabestias,Aumenta el daño infligido a monstruos de la familia de las bestias y reduce ligeramente todas las resistencias.
+1979,52,ZH-TW,魔獸剋星,"對魔獸系怪物
+造成的傷害增加
+判定對手當前
+所有抗性值小幅降低"
+1980,52,ZH-CN,魔兽杀手,"对魔兽系怪物
+造成的伤害增加
+将对手当前所有抗性值
+视为小幅降低"
+1981,52,KO-KR,마수 킬러,"마수계 몬스터에게
+가하는 대미지가 증가한다.
+상대의 모든 내성치를
+일부 무시한다."
+1982,58,JP-JP,自然キラー,"自然系のモンスターに
+与えるダメージが増える
+相手のすべての耐性値を
+少し下げて判定する"
+1983,58,EN-GB,Naturesbane,Increases damage inflicted on monsters from the nature family and slightly lowers all resistances.
+1984,58,FR-FR,Fléau des naturels,"Augmente les dégâts infligés aux monstres de la famille des naturels, et réduit légèrement toutes leurs résistances."
+1985,58,IT-IT,Ammazzanaturali,Aumenta i danni inflitti ai mostri appartenenti alla famiglia dei naturali e riduce leggermente tutte le resistenze.
+1986,58,DE-DE,Naturspalter,Fügt Monstern der Naturfamilie erhöhten Schaden zu und reduziert alle Resistenzen geringfügig.
+1987,58,ES-ES,Dañanaturales,Aumenta el daño infligido a monstruos de la familia natural y reduce ligeramente todas las resistencias.
+1988,58,ZH-TW,自然剋星,"對自然系怪物
+造成的傷害增加
+判定對手當前
+所有抗性值小幅降低"
+1989,58,ZH-CN,自然杀手,"对自然系怪物
+造成的伤害增加
+将对手当前所有抗性值
+视为小幅降低"
+1990,58,KO-KR,자연 킬러,"자연계 몬스터에게
+가하는 대미지가 증가한다.
+상대의 모든 내성치를
+일부 무시한다."
+1991,240,JP-JP,悪魔キラー,"悪魔系のモンスターに
+与えるダメージが増える
+相手のすべての耐性値を
+少し下げて判定する"
+1992,240,EN-GB,Demonsbane,Increases damage inflicted on monsters from the demon family and slightly lowers all resistances.
+1993,240,FR-FR,Fléau des démons,"Augmente les dégâts infligés aux monstres de la famille des démons, et réduit légèrement toutes leurs résistances."
+1994,240,IT-IT,Ammazzademoni,Aumenta i danni inflitti ai mostri appartenenti alla famiglia dei demoni e riduce leggermente tutte le resistenze.
+1995,240,DE-DE,Dämonenspalter,Fügt Monstern der Dämonenfamilie erhöhten Schaden zu und reduziert alle Resistenzen geringfügig.
+1996,240,ES-ES,Dañademonios,Aumenta el daño infligido a monstruos de la familia de los demonios y reduce ligeramente todas las resistencias.
+1997,240,ZH-TW,惡魔剋星,"對惡魔系怪物
+造成的傷害增加
+判定對手當前
+所有抗性值小幅降低"
+1998,240,ZH-CN,恶魔杀手,"对恶魔系怪物
+造成的伤害增加
+将对手当前所有抗性值
+视为小幅降低"
+1999,240,KO-KR,악마 킬러,"악마계 몬스터에게
+가하는 대미지가 증가한다.
+상대의 모든 내성치를
+일부 무시한다."
+2000,53,JP-JP,ゾンビキラー,"ゾンビ系のモンスターに
+与えるダメージが増える
+相手のすべての耐性値を
+少し下げて判定する"
+2001,53,EN-GB,Zombiesbane,Increases damage inflicted on monsters from the undead family and slightly lowers all resistances.
+2002,53,FR-FR,Fléau des zombies,"Augmente les dégâts infligés aux monstres de la famille des morts-vivants, et réduit légèrement toutes leurs résistances."
+2003,53,IT-IT,Ammazzazombie,Aumenta i danni inflitti ai mostri appartenenti alla famiglia dei non-morti e riduce leggermente tutte le resistenze.
+2004,53,DE-DE,Zombiespalter,Fügt Monstern der Untotenfamilie erhöhten Schaden zu und reduziert alle Resistenzen geringfügig.
+2005,53,ES-ES,Dañazombis,Aumenta el daño infligido a monstruos de la familia de los no muertos y reduce ligeramente todas las resistencias.
+2006,53,ZH-TW,喪屍剋星,"對喪屍系怪物
+造成的傷害增加
+判定對手當前
+所有抗性值小幅降低"
+2007,53,ZH-CN,僵尸杀手,"对僵尸系怪物
+造成的伤害增加
+将对手当前所有抗性值
+视为小幅降低"
+2008,53,KO-KR,좀비 킬러,"좀비계 몬스터에게
+가하는 대미지가 증가한다.
+상대의 모든 내성치를
+일부 무시한다."
+2009,54,JP-JP,物質キラー,"物質系のモンスターに
+与えるダメージが増える
+相手のすべての耐性値を
+少し下げて判定する"
+2010,54,EN-GB,Matterbane,Increases damage inflicted on monsters from the material family and slightly lowers all resistances.
+2011,54,FR-FR,Fléau des matières,"Augmente les dégâts infligés aux monstres de la famille des matières, et réduit légèrement toutes leurs résistances."
+2012,54,IT-IT,Ammazzamateriali,Aumenta i danni inflitti ai mostri appartenenti alla famiglia dei materiali e riduce leggermente tutte le resistenze.
+2013,54,DE-DE,Materialspalter,Fügt Monstern der Materialfamilie erhöhten Schaden zu und reduziert alle Resistenzen geringfügig.
+2014,54,ES-ES,Dañamaterias,Aumenta el daño infligido a monstruos de la familia material y reduce ligeramente todas las resistencias.
+2015,54,ZH-TW,物質剋星,"對物質系怪物
+造成的傷害增加
+判定對手當前
+所有抗性值小幅降低"
+2016,54,ZH-CN,物质杀手,"对物质系怪物
+造成的伤害增加
+将对手当前所有抗性值
+视为小幅降低"
+2017,54,KO-KR,물질 킬러,"물질계 몬스터에게
+가하는 대미지가 증가한다.
+상대의 모든 내성치를
+일부 무시한다."
+2018,243,JP-JP,ハテナキラー,"？？？系のモンスターに
+与えるダメージが増える
+相手のすべての耐性値を
+少し下げて判定する"
+2019,243,EN-GB,Bossesbane,Increases damage inflicted on monsters from the ??? family and slightly lowers all resistances.
+2020,243,FR-FR,Fléau des ???,"Augmente les dégâts infligés aux monstres de la famille des ???, et réduit légèrement toutes leurs résistances."
+2021,243,IT-IT,Ammazzaboss,Aumenta i danni inflitti ai mostri appartenenti alla famiglia ??? e riduce leggermente tutte le resistenze.
+2022,243,DE-DE,Bossspalter,Fügt Monstern der ???-Familie erhöhten Schaden zu und reduziert alle Resistenzen geringfügig.
+2023,243,ES-ES,Dañajefes,Aumenta el daño infligido a monstruos de la familia ¿? y reduce ligeramente todas las resistencias.
+2024,243,ZH-TW,？？？剋星,"對？？？系怪物
+造成的傷害增加
+判定對手當前
+所有抗性值小幅降低"
+2025,243,ZH-CN,？？？杀手,"对？？？系怪物
+造成的伤害增加
+将对手当前所有抗性值
+视为小幅降低"
+2026,243,KO-KR,??? 킬러,"???계 몬스터에게
+가하는 대미지가 증가한다.
+상대의 모든 내성치를
+일부 무시한다."
+2027,232,JP-JP,超スライムキラー,"スライム系のモンスターに
+与えるダメージが　かなり増える
+相手のすべての耐性値を
+下げて判定する"
+2028,232,EN-GB,Über Slimesbane,Greatly increases damage inflicted on monsters from the slime family and lowers all resistances.
+2029,232,FR-FR,Calamité des gluants,"Augmente grandement les dégâts infligés aux monstres de la famille des gluants, et réduit toutes leurs résistances."
+2030,232,IT-IT,Iper Ammazzaslime,Aumenta di molto i danni inflitti ai mostri appartenenti alla famiglia degli Slime e riduce tutte le resistenze.
+2031,232,DE-DE,Schlecklicher Schleimspalter,Fügt Monstern der Schleimfamilie erheblich höheren Schaden zu und reduziert alle Resistenzen ein wenig.
+2032,232,ES-ES,Ultradañalimos,Aumenta mucho el daño infligido a monstruos de la familia de los limos y reduce todas las resistencias.
+2033,232,ZH-TW,超史萊姆剋星,"對史萊姆系怪物
+造成的傷害大幅增加
+判定對手當前
+所有抗性值降低"
+2034,232,ZH-CN,超史莱姆杀手,"对史莱姆系怪物
+造成的伤害大幅增加
+将对手当前所有抗性值
+视为降低"
+2035,232,KO-KR,슈퍼 슬라임 킬러,"슬라임계 몬스터에게
+가하는 대미지가 상당히 증가한다.
+상대의 모든 내성치를
+상당량 무시한다."
+2036,55,JP-JP,超ドラゴンキラー,"ドラゴン系のモンスターに
+与えるダメージが　かなり増える
+相手のすべての耐性値を
+下げて判定する"
+2037,55,EN-GB,Über Dragonsbane,Greatly increases damage inflicted on monsters from the dragon family and lowers all resistances.
+2038,55,FR-FR,Calamité des dragons,"Augmente grandement les dégâts infligés aux monstres de la famille des dragons, et réduit toutes leurs résistances."
+2039,55,IT-IT,Iper Ammazzadraghi,Aumenta di molto i danni inflitti ai mostri appartenenti alla famiglia dei draghi e riduce tutte le resistenze.
+2040,55,DE-DE,Drakonischer Drachenspalter,Fügt Monstern der Drachenfamilie erheblich höheren Schaden zu und reduziert alle Resistenzen ein wenig.
+2041,55,ES-ES,Ultradañadragones,Aumenta mucho el daño infligido a monstruos de la familia de los dragones y reduce todas las resistencias.
+2042,55,ZH-TW,超龍族剋星,"對龍系怪物
+造成的傷害大幅增加
+判定對手當前
+所有抗性值降低"
+2043,55,ZH-CN,超龙杀手,"对龙系怪物
+造成的伤害大幅增加
+将对手当前所有抗性值
+视为降低"
+2044,55,KO-KR,슈퍼 드래곤 킬러,"드래곤계 몬스터에게
+가하는 대미지가 상당히 증가한다.
+상대의 모든 내성치를
+상당량 무시한다."
+2045,60,JP-JP,超ゾンビキラー,"ゾンビ系のモンスターに
+与えるダメージが　かなり増える
+相手のすべての耐性値を
+下げて判定する"
+2046,60,EN-GB,Über Zombiesbane,Greatly increases damage inflicted on monsters from the undead family and lowers all resistances.
+2047,60,FR-FR,Calamité des zombies,"Augmente grandement les dégâts infligés aux monstres de la famille des morts-vivants, et réduit toutes leurs résistances."
+2048,60,IT-IT,Iper Ammazzazombie,Aumenta di molto i danni inflitti ai mostri appartenenti alla famiglia dei non-morti e riduce tutte le resistenze.
+2049,60,DE-DE,Zerstörerischer Zombiespalter,Fügt Monstern der Untotenfamilie erheblich höheren Schaden zu und reduziert alle Resistenzen ein wenig.
+2050,60,ES-ES,Ultradañazombis,Aumenta mucho el daño infligido a monstruos de la familia de los no muertos y reduce todas las resistencias.
+2051,60,ZH-TW,超喪屍剋星,"對喪屍系怪物
+造成的傷害大幅增加
+判定對手當前
+所有抗性值降低"
+2052,60,ZH-CN,超僵尸杀手,"对僵尸系怪物
+造成的伤害大幅增加
+将对手当前所有抗性值
+视为降低"
+2053,60,KO-KR,슈퍼 좀비 킬러,"좀비계 몬스터에게
+가하는 대미지가 상당히 증가한다.
+상대의 모든 내성치를
+상당량 무시한다."
+2054,61,JP-JP,超物質キラー,"物質系のモンスターに
+与えるダメージが　かなり増える
+相手のすべての耐性値を
+下げて判定する"
+2055,61,EN-GB,Über Matterbane,Greatly increases damage inflicted on monsters from the material family and lowers all resistances.
+2056,61,FR-FR,Calamité des matières,"Augmente grandement les dégâts infligés aux monstres de la famille des matières, et réduit toutes leurs résistances."
+2057,61,IT-IT,Iper Ammazzamateriali,Aumenta di molto i danni inflitti ai mostri appartenenti alla famiglia dei materiali e riduce tutte le resistenze.
+2058,61,DE-DE,Machtvoller Materialspalter,Fügt Monstern der Materialfamilie erheblich höheren Schaden zu und reduziert alle Resistenzen ein wenig.
+2059,61,ES-ES,Ultradañamaterias,Aumenta mucho el daño infligido a monstruos de la familia material y reduce todas las resistencias.
+2060,61,ZH-TW,超物質剋星,"對物質系怪物
+造成的傷害大幅增加
+判定對手當前
+所有抗性值降低"
+2061,61,ZH-CN,超物质杀手,"对物质系怪物
+造成的伤害大幅增加
+将对手当前所有抗性值
+视为降低"
+2062,61,KO-KR,슈퍼 물질 킬러,"물질계 몬스터에게
+가하는 대미지가 상당히 증가한다.
+상대의 모든 내성치를
+상당량 무시한다."
+2063,231,JP-JP,超ハテナキラー,"？？？系のモンスターに
+与えるダメージが　かなり増える
+相手のすべての耐性値を
+下げて判定する"
+2064,231,EN-GB,Über Bossesbane,Greatly increases damage inflicted on monsters from the ??? family and lowers all resistances.
+2065,231,FR-FR,Calamité des ???,"Augmente grandement les dégâts infligés aux monstres de la famille des ???, et réduit toutes leurs résistances."
+2066,231,IT-IT,Iper Ammazzaboss,Aumenta di molto i danni inflitti ai mostri appartenenti alla famiglia ??? e riduce tutte le resistenze.
+2067,231,DE-DE,Beispielloser Bossspalter,Fügt Monstern der ???-Familie erheblich höheren Schaden zu und reduziert alle Resistenzen ein wenig.
+2068,231,ES-ES,Ultradañajefes,Aumenta mucho el daño infligido a monstruos de la familia ¿? y reduce todas las resistencias.
+2069,231,ZH-TW,超？？？剋星,"對？？？系怪物
+造成的傷害大幅增加
+判定對手當前
+所有抗性值降低"
+2070,231,ZH-CN,超？？？杀手,"对？？？系怪物
+造成的伤害大幅增加
+将对手当前所有抗性值
+视为降低"
+2071,231,KO-KR,슈퍼 ??? 킬러,"???계 몬스터에게
+가하는 대미지가 상당히 증가한다.
+상대의 모든 내성치를
+상당량 무시한다."
+2072,283,JP-JP,大剣豪,"直接攻撃をしたとき
+相手のすべての耐性値を
+下げて判定する"
+2073,283,EN-GB,Irresistant Strike,Direct attacks lower all enemy resistances.
+2074,283,FR-FR,Épéiste émérite,Permet aux attaques directes de réduire toutes les résistances de l'ennemi.
+2075,283,IT-IT,Spada suprema,Gli attacchi diretti riducono tutti i valori di resistenza del nemico.
+2076,283,DE-DE,Schwertmeister,Direkte Angriffe reduzieren alle Resistenzen des Gegners ein wenig.
+2077,283,ES-ES,Espada certera,Los ataques directos reducen todas las resistencias del enemigo.
+2078,283,ZH-TW,大劍豪,"發動直接攻擊時
+降低目標所有抗性值
+進行攻擊判定"
+2079,283,ZH-CN,大剑豪,"发动直接攻击时
+将对手当前所有抗性值
+视为降低"
+2080,283,KO-KR,대검호,"직접 공격을 했을 때
+상대의 모든 내성치를
+상당량 무시한다."
+2081,284,JP-JP,大賢者,"呪文攻撃をしたとき
+相手のすべての耐性値を
+下げて判定する"
+2082,284,EN-GB,Irresistant Spell,Attacking spells lower all enemy resistances.
+2083,284,FR-FR,Sage émérite,Permet aux sorts offensifs de réduire toutes les résistances de l'ennemi.
+2084,284,IT-IT,Saggezza suprema,Gli attacchi magici riducono tutti i valori di resistenza del nemico.
+2085,284,DE-DE,Erzmagier,Angriffe mit Zaubern reduzieren alle Resistenzen des Gegners ein wenig.
+2086,284,ES-ES,Saber acertado,Los ataques de conjuro reducen todas las resistencias del enemigo.
+2087,284,ZH-TW,大賢者,"發動咒文攻擊時
+降低目標所有抗性值
+進行攻擊判定"
+2088,284,ZH-CN,大贤者,"发动咒文攻击时
+将对手当前所有抗性值
+视为降低"
+2089,284,KO-KR,대현자,"주문 공격을 했을 때
+상대의 모든 내성치를
+상당량 무시한다."
+2090,285,JP-JP,神の踊り手,"踊り攻撃をしたとき
+相手のすべての耐性値を
+下げて判定する"
+2091,285,EN-GB,Irresistant Dance,Dancing attacks lower all enemy resistances.
+2092,285,FR-FR,Danseur divin,Permet aux danses offensives de réduire toutes les résistances de l'ennemi.
+2093,285,IT-IT,Danza suprema,Gli attacchi di danza riducono tutti i valori di resistenza del nemico.
+2094,285,DE-DE,Tanzvirtuose,Angriffe mit Tänzen reduzieren alle Resistenzen des Gegners ein wenig.
+2095,285,ES-ES,Fervor divino,Los ataques de baile reducen todas las resistencias del enemigo.
+2096,285,ZH-TW,神之舞者,"發動舞蹈攻擊時
+降低目標所有抗性值
+進行攻擊判定"
+2097,285,ZH-CN,神之舞者,"发动舞蹈攻击时
+将对手当前所有抗性值
+视为降低"
+2098,285,KO-KR,신의 무희,"춤 공격을 했을 때
+상대의 모든 내성치를
+상당량 무시한다."
+2099,286,JP-JP,神の息吹,"ブレス攻撃をしたとき
+相手のすべての耐性値を
+下げて判定する"
+2100,286,EN-GB,Irresistant Breath,Breath attacks lower all enemy resistances.
+2101,286,FR-FR,Souffle sacré,Permet aux souffles offensifs de réduire toutes les résistances de l'ennemi.
+2102,286,IT-IT,Alito supremo,Gli attacchi da respiro riducono tutti i valori di resistenza del nemico.
+2103,286,DE-DE,Atemberaubung,Odemangriffe reduzieren alle Resistenzen des Gegners ein wenig.
+2104,286,ES-ES,Aliento hechizador,Los ataques de aliento reducen todas las resistencias del enemigo.
+2105,286,ZH-TW,神之氣息,"發動吐息攻擊時
+降低目標所有抗性值
+進行攻擊判定"
+2106,286,ZH-CN,神之气息,"发动吐息攻击时
+将对手当前所有抗性值
+视为降低"
+2107,286,KO-KR,신의 숨결,"브레스 공격을 했을 때
+상대의 모든 내성치를
+상당량 무시한다."
+2108,287,JP-JP,心眼,"敵の防御　みがわりを
+無視して　攻撃できる"
+2109,287,EN-GB,Indefensibly Ignorant,Allows monster to attack while ignoring the fact an enemy is defending or avoiding attacks.
+2110,287,FR-FR,Troisième œil,Permet au monstre d'ignorer la défense et Altruisme de l'ennemi.
+2111,287,IT-IT,Previsione,Gli attacchi ignorano la Difesa e la Protezione degli alleati del nemico.
+2112,287,DE-DE,Inneres Auge,"Erlaubt es Angriffen, die Abwehr und Selbstlosigkeit des Gegners zu umgehen."
+2113,287,ES-ES,Ojo interior,Ignora la defensa y guardia del enemigo al atacar.
+2114,287,ZH-TW,心眼,"可無視敵人的防禦、替身效果
+進行攻擊"
+2115,287,ZH-CN,心眼,"可无视敌人的防御、替身效果
+进行攻击"
+2116,287,KO-KR,심안,"적의 대신 맞기를
+무시하고 공격할 수 있다."
+2117,288,JP-JP,再生,"死亡したとき
+２ラウンド後の最後に
+ＨＰ１で　復活する"
+2118,288,EN-GB,Suspended Reanimation,"If the monster dies, it is resurrected 2 rounds later at the end of the round, and with 1 HP."
+2119,288,FR-FR,Régénération,"Ressuscite avec 1 PV à la fin du round, deux rounds plus tard, si le monstre meurt."
+2120,288,IT-IT,Rinascita,"Quando muore, resuscita con 1 PV alla fine del round dopo il successivo."
+2121,288,DE-DE,Wiederauferstehung,"Wenn dieses Monster einen tödlichen Treffer einsteckt, wird es am Ende der übernächsten Runde mit 1<nbsp>LP wiederbelebt."
+2122,288,ES-ES,Resurrección,"Cuando el monstruo muere, resucita dos turnos más tarde con 1 PV al final de la ronda."
+2123,288,ZH-TW,重生,"死亡時會在２回合後的
+回合結束時
+以ＨＰ１的狀態復活"
+2124,288,ZH-CN,重生,"死亡时会在２回合后的
+回合结束时
+以ＨＰ１的状态复活"
+2125,288,KO-KR,재생,"사망 후 다다음 라운드가
+끝날 때 HP 1로 부활한다."
+2126,289,JP-JP,聖なる癒し,"死亡したとき
+仲間の誰かの　ＨＰを全回復し
+悪い状態を治す"
+2127,289,EN-GB,Random Act of Kindness,"If the monster dies, it fully heals a single ally and cures all its status ailments."
+2128,289,FR-FR,Guérison sacrée,Restaure tous les PV d'un allié au hasard et soigne toutes ses altérations d'état si le monstre meurt.
+2129,289,IT-IT,Cura sacra,"Quando muore, ripristina completamente i PV di un alleato e cura le sue alterazioni di stato."
+2130,289,DE-DE,Heilige Heilung,"Wenn dieses Monster einen tödlichen Treffer einsteckt, heilt es sämtliche LP eines Verbündeten und all seine Statusleiden."
+2131,289,ES-ES,Sanación celestial,"Cuando el monstruo muere, cura por completo los PV de un aliado y sus estados perniciosos."
+2132,289,ZH-TW,神聖療癒,"死亡時會完全恢復
+一個夥伴的ＨＰ
+並解除負面狀態"
+2133,289,ZH-CN,神圣疗愈,"死亡时会完全恢复
+一个伙伴的ＨＰ
+并解除负面状态"
+2134,289,KO-KR,성스러운 치유,"사망했을 때 동료 중 하나의
+HP를 완전 회복시키고
+나쁜 상태를 회복한다."
+2135,290,JP-JP,死の瘴気,"敵が　毒または猛毒状態による
+毒のダメージを　受けるとき
+たまに　即死させる"
+2136,290,EN-GB,Stench of Death,Sometimes causes instant death when inflicting poison-based damage on an enemy that is already poisoned or severely poisoned.
+2137,290,FR-FR,Miasmes mortels,"Provoque parfois la mort subite de l'ennemi, quand celui-ci subit des dégâts dus à l'empoisonnement ou à l'empoisonnement sévère."
+2138,290,IT-IT,Miasma mortale,"Quando il nemico subisce danni da veleno a causa di avvelenamento o avvelenamento grave, a volte muore all'istante."
+2139,290,DE-DE,Tödliches Miasma,"Tötet einen vergifteten oder schwer vergifteten Gegner manchmal sofort, wenn dieser Giftschaden erleidet."
+2140,290,ES-ES,Neblina mortal,A veces provoca muerte instantánea cuando el enemigo sufre daño por veneno debido a envenenamiento leve o grave.
+2141,290,ZH-TW,死亡瘴氣,"敵人因中毒或猛毒狀態
+承受毒傷害時
+偶爾能使其即死"
+2142,290,ZH-CN,死亡瘴气,"敌人因中毒或猛毒状态
+承受毒伤害时
+偶尔能使其即死"
+2143,290,KO-KR,죽음의 독기,"적이 독 또는 맹독 상태에 의해
+독 대미지를 입을 때
+가끔 즉사시킨다."
+2144,291,JP-JP,経験値アップ小,"戦闘で手に入る経験値が
+少し　増える"
+2145,291,EN-GB,Iota of Experience,Slightly increases the amount of experience points earned from battle.
+2146,291,FR-FR,Expérience inédite,Augmente légèrement le nombre de points d'expérience gagnés en combat.
+2147,291,IT-IT,Esperienza lieve,Aumenta di poco la quantità di Punti Esperienza ottenuti in battaglia.
+2148,291,DE-DE,Körnchen Erfahrung,Erhöht die Anzahl der in Kämpfen verdienten Erfahrungspunkte geringfügig.
+2149,291,ES-ES,Experiencia mínima,Aumenta ligeramente los puntos de experiencia obtenidos del combate.
+2150,291,ZH-TW,經驗值提升‧小,"戰鬥所獲得的經驗值
+小幅增加"
+2151,291,ZH-CN,经验值提升小,"战斗所获得的经验值
+小幅增加"
+2152,291,KO-KR,경험치 획득량 UP(소),"전투에서 획득하는 경험치가
+조금 늘어난다."
+2153,292,JP-JP,経験値アップ中,戦闘で手に入る経験値が　増える
+2154,292,EN-GB,Modicum of Experience,Increases the amount of experience points earned from battle.
+2155,292,FR-FR,Expérience marquante,Augmente le nombre de points d'expérience gagnés en combat.
+2156,292,IT-IT,Esperienza significativa,Aumenta la quantità di Punti Esperienza ottenuti in battaglia.
+2157,292,DE-DE,Quäntchen Erfahrung,Erhöht die Anzahl der in Kämpfen verdienten Erfahrungspunkte ein wenig.
+2158,292,ES-ES,Experiencia media,Aumenta bastante los puntos de experiencia obtenidos del combate.
+2159,292,ZH-TW,經驗值提升‧中,戰鬥所獲得的經驗值增加
+2160,292,ZH-CN,经验值提升中,战斗所获得的经验值增加
+2161,292,KO-KR,경험치 획득량 UP(중),"전투에서 획득하는 경험치가
+늘어난다."
+2162,293,JP-JP,経験値アップ大,"戦闘で手に入る経験値が
+かなり　増える"
+2163,293,EN-GB,Wealth of Experience,Greatly increases the amount of experience points earned from battle.
+2164,293,FR-FR,Expérience exceptionnelle,Augmente grandement le nombre de points d'expérience gagnés en combat.
+2165,293,IT-IT,Esperienza eccezionale,Aumenta di molto la quantità di Punti Esperienza ottenuti in battaglia.
+2166,293,DE-DE,Fülle an Erfahrung,Erhöht die Anzahl der in Kämpfen verdienten Erfahrungspunkte erheblich.
+2167,293,ES-ES,Experiencia avanzada,Aumenta mucho los puntos de experiencia obtenidos del combate.
+2168,293,ZH-TW,經驗值提升‧大,"戰鬥所獲得的經驗值
+大幅增加"
+2169,293,ZH-CN,经验值提升大,"战斗所获得的经验值
+大幅增加"
+2170,293,KO-KR,경험치 획득량 UP(대),"전투에서 획득하는 경험치가
+상당히 늘어난다."
+2171,294,JP-JP,ゴールドアップ小,"戦闘で手に入るゴールドが
+少し　増える"
+2172,294,EN-GB,Gold Panner,Slightly increases the amount of gold coins acquired from battle.
+2173,294,FR-FR,Prospecteur,Augmente légèrement le nombre de pièces d'or obtenues en combat.
+2174,294,IT-IT,Cercadoro,Aumenta di poco la quantità di monete d'oro ottenute in battaglia.
+2175,294,DE-DE,Goldwäscher,Erhöht die Anzahl der in Kämpfen erbeuteten Goldmünzen geringfügig.
+2176,294,ES-ES,Algo de oro,Aumenta ligeramente la cantidad de monedas de oro obtenidas del combate.
+2177,294,ZH-TW,金幣增加‧小,"戰鬥所獲得的金幣
+小幅增加"
+2178,294,ZH-CN,金币提升小,"战斗所获得的金币
+小幅增加"
+2179,294,KO-KR,골드 획득량 UP(소),"전투에서 획득하는 골드가
+조금 늘어난다."
+2180,295,JP-JP,ゴールドアップ中,戦闘で手に入るゴールドが　増える
+2181,295,EN-GB,Gold Digger,Increases the amount of gold coins acquired from battle.
+2182,295,FR-FR,Orpailleur,Augmente le nombre de pièces d'or obtenues en combat.
+2183,295,IT-IT,Battiloro,Aumenta la quantità di monete d'oro ottenute in battaglia.
+2184,295,DE-DE,Goldschürfer,Erhöht die Anzahl der in Kämpfen erbeuteten Goldmünzen ein wenig.
+2185,295,ES-ES,Más oro,Aumenta bastante la cantidad de monedas de oro obtenidas del combate.
+2186,295,ZH-TW,金幣增加‧中,戰鬥所獲得的金幣增加
+2187,295,ZH-CN,金币提升中,战斗所获得的金币增加
+2188,295,KO-KR,골드 획득량 UP(중),"전투에서 획득하는 골드가
+늘어난다."
+2189,296,JP-JP,ゴールドアップ大,"戦闘で手に入るゴールドが
+かなり　増える"
+2190,296,EN-GB,Gold Miner,Greatly increases the amount of gold coins acquired from battle.
+2191,296,FR-FR,Mineur,Augmente grandement le nombre de pièces d'or obtenues en combat.
+2192,296,IT-IT,Scavadoro,Aumenta di molto la quantità di monete d'oro ottenute in battaglia.
+2193,296,DE-DE,Goldgräber,Erhöht die Anzahl der in Kämpfen erbeuteten Goldmünzen erheblich.
+2194,296,ES-ES,Filón de oro,Aumenta mucho la cantidad de monedas de oro obtenidas del combate.
+2195,296,ZH-TW,金幣增加‧大,"戰鬥所獲得的金幣
+大幅增加"
+2196,296,ZH-CN,金币提升大,"战斗所获得的金币
+大幅增加"
+2197,296,KO-KR,골드 획득량 UP(대),"전투에서 획득하는 골드가
+상당히 늘어난다."
+2198,297,JP-JP,ドロップ率アップ小,"戦闘後　アイテムのドロップ確率が
+少し　上がる"
+2199,297,EN-GB,Rummager,Increases the likelihood of acquiring an item from battle.
+2200,297,FR-FR,Magouilleur,Augmente légèrement les chances d'obtenir un objet à l'issue du combat.
+2201,297,IT-IT,Frugata,Aumenta di poco le probabilità di ottenere un oggetto in battaglia.
+2202,297,DE-DE,Fledderer,"Erhöht die Wahrscheinlichkeit, in Kämpfen einen Gegenstand zu erhalten, geringfügig."
+2203,297,ES-ES,Rebusca,Aumenta ligeramente la probabilidad de conseguir un objeto del combate.
+2204,297,ZH-TW,道具掉落率提升‧小,"戰鬥後道具的掉落機率
+小幅增加"
+2205,297,ZH-CN,道具提升小,"战斗后道具的掉落概率
+小幅增加"
+2206,297,KO-KR,아이템 드롭 확률 UP(소),"전투 후 아이템 드롭 확률이
+조금 증가한다."
+2207,298,JP-JP,ドロップ率アップ中,戦闘後　アイテムのドロップ確率が　上がる
+2208,298,EN-GB,Scavenger,Somewhat increases the likelihood of acquiring an item from battle.
+2209,298,FR-FR,Profiteur,Augmente les chances d'obtenir un objet à l'issue du combat.
+2210,298,IT-IT,Accumulo,Aumenta le probabilità di ottenere un oggetto in battaglia.
+2211,298,DE-DE,Plünderer,"Erhöht die Wahrscheinlichkeit, in Kämpfen einen Gegenstand zu erhalten, ein wenig."
+2212,298,ES-ES,Saqueo,Aumenta bastante la probabilidad de conseguir un objeto del combate.
+2213,298,ZH-TW,道具掉落率提升‧中,戰鬥後道具的掉落機率增加
+2214,298,ZH-CN,道具提升中,战斗后道具的掉落概率增加
+2215,298,KO-KR,아이템 드롭 확률 UP(중),"전투 후 아이템 드롭 확률이
+증가한다."
+2216,299,JP-JP,ドロップ率アップ大,"戦闘後　アイテムのドロップ確率が
+かなり　上がる"
+2217,299,EN-GB,Hoarder,Greatly increases the likelihood of acquiring an item from battle.
+2218,299,FR-FR,Exploiteur,Augmente grandement les chances d'obtenir un objet à l'issue du combat.
+2219,299,IT-IT,Incetta,Aumenta di molto le probabilità di ottenere un oggetto in battaglia.
+2220,299,DE-DE,Sammelwütiger,"Erhöht die Wahrscheinlichkeit, in Kämpfen einen Gegenstand zu erhalten, erheblich."
+2221,299,ES-ES,Acaparación,Aumenta mucho la probabilidad de conseguir un objeto del combate.
+2222,299,ZH-TW,道具掉落率提升‧大,"戰鬥後道具的掉落機率
+大幅增加"
+2223,299,ZH-CN,道具提升大,"战斗后道具的掉落概率
+大幅增加"
+2224,299,KO-KR,아이템 드롭 확률 UP(대),"전투 후 아이템 드롭 확률이
+상당히 증가한다."
+2225,300,JP-JP,スカウトアップ,"スカウトアタックの成功率が
+たまに　上がる"
+2226,300,EN-GB,Scout's Honour,Sometimes increases the likelihood of a successful show of force.
+2227,300,FR-FR,Usage de la force,Augmente parfois les chances de réussite de Démonstration de force.
+2228,300,IT-IT,Uso della forza,A volte aumenta le probabilità di successo di una dimostrazione di forza.
+2229,300,DE-DE,Monsterversteher,Erhöht manchmal die Wahrscheinlichkeit einer erfolgreichen Kräftedemonstration.
+2230,300,ES-ES,Reclutamiento real,A veces aumenta la probabilidad de ejecutar con éxito una demostración de fuerza.
+2231,300,ZH-TW,馴服率提升,"馴服攻擊的成功率
+偶爾會提升"
+2232,300,ZH-CN,驯服提升,"驯服攻击的成功率
+偶尔会提升"
+2233,300,KO-KR,스카우트 성공률 UP,"가끔 스카우트 어택의
+성공률이 증가한다."
+2234,255,JP-JP,火ブレイク小,"火属性の攻撃のダメージが
+少し　上がる"
+2235,255,EN-GB,Crafty Frizzer,Slightly increases the damage inflicted by fire-elemental attacks.
+2236,255,FR-FR,Minidécupleur Flamme,Augmente légèrement les dégâts des attaques de feu.
+2237,255,IT-IT,Ingegno fiammeggiante,Aumenta di poco i danni inflitti dagli attacchi di fuoco.
+2238,255,DE-DE,Fauch-Profi,"Erhöht den Schaden, den Feuerangriffe verursachen, geringfügig."
+2239,255,ES-ES,Incendiario hábil,Aumenta ligeramente el daño infligido por los ataques elementales de fuego.
+2240,255,ZH-TW,火破‧小,"火屬性攻擊的傷害
+小幅提升"
+2241,255,ZH-CN,火之破防小,"火属性攻击的伤害
+小幅提升"
+2242,255,KO-KR,불 브레이크(소),"불 속성 공격의 대미지가
+조금 증가한다."
+2243,254,JP-JP,水ブレイク小,"水属性の攻撃のダメージが
+少し　上がる"
+2244,254,EN-GB,Crafty Splasher,Slightly increases the damage inflicted by water-elemental attacks.
+2245,254,FR-FR,Minidécupleur Plouf,Augmente légèrement les dégâts des attaques d'eau.
+2246,254,IT-IT,Ingegno oceanico,Aumenta di poco i danni inflitti dagli attacchi d'acqua.
+2247,254,DE-DE,Schütt-Profi,"Erhöht den Schaden, den Wasserangriffe verursachen, geringfügig."
+2248,254,ES-ES,Aspersor hábil,Aumenta ligeramente el daño infligido por los ataques elementales de agua.
+2249,254,ZH-TW,水破‧小,"水屬性攻擊的傷害
+小幅提升"
+2250,254,ZH-CN,水之破防小,"水属性攻击的伤害
+小幅提升"
+2251,254,KO-KR,물 브레이크(소),"물 속성 공격의 대미지가
+조금 증가한다."
+2252,261,JP-JP,風ブレイク小,"風属性の攻撃のダメージが
+少し　上がる"
+2253,261,EN-GB,Crafty Woosher,Slightly increases the damage inflicted by wind-elemental attacks.
+2254,261,FR-FR,Minidécupleur Tornade,Augmente légèrement les dégâts des attaques de vent.
+2255,261,IT-IT,Ingegno monsonico,Aumenta di poco i danni inflitti dagli attacchi di vento.
+2256,261,DE-DE,Säusel-Profi,"Erhöht den Schaden, den Windangriffe verursachen, geringfügig."
+2257,261,ES-ES,Ventilador hábil,Aumenta ligeramente el daño infligido por los ataques elementales de viento.
+2258,261,ZH-TW,風破‧小,"風屬性攻擊的傷害
+小幅提升"
+2259,261,ZH-CN,风之破防小,"风属性攻击的伤害
+小幅提升"
+2260,261,KO-KR,바람 브레이크(소),"바람 속성 공격의 대미지가
+조금 증가한다."
+2261,258,JP-JP,地ブレイク小,"地属性の攻撃のダメージが
+少し　上がる"
+2262,258,EN-GB,Crafty Cragger,Slightly increases the damage inflicted by earth-elemental attacks.
+2263,258,FR-FR,Minidécupleur Séisme,Augmente légèrement les dégâts des attaques de terre.
+2264,258,IT-IT,Ingegno sismico,Aumenta di poco i danni inflitti dagli attacchi di terra.
+2265,258,DE-DE,Bröckel-Profi,"Erhöht den Schaden, den Erdangriffe verursachen, geringfügig."
+2266,258,ES-ES,Telúrico hábil,Aumenta ligeramente el daño infligido por los ataques elementales de tierra.
+2267,258,ZH-TW,地破‧小,"地屬性攻擊的傷害
+小幅提升"
+2268,258,ZH-CN,地之破防小,"地属性攻击的伤害
+小幅提升"
+2269,258,KO-KR,땅 브레이크(소),"땅 속성 공격의 대미지가
+조금 증가한다."
+2270,248,JP-JP,爆発ブレイク小,"爆発属性の攻撃のダメージが
+少し　上がる"
+2271,248,EN-GB,Crafty Banger,Slightly increases the damage inflicted by explosive attacks.
+2272,248,FR-FR,Minidécupleur Bang,Augmente légèrement les dégâts des attaques d'explosion.
+2273,248,IT-IT,Ingegno esplosivo,Aumenta di poco i danni inflitti dagli attacchi esplosivi.
+2274,248,DE-DE,Peng-Profi,"Erhöht den Schaden, den explosive Angriffe verursachen, geringfügig."
+2275,248,ES-ES,Dinamitero hábil,Aumenta ligeramente el daño infligido por los ataques explosivos.
+2276,248,ZH-TW,爆炸破‧小,"爆炸屬性攻擊的傷害
+小幅提升"
+2277,248,ZH-CN,爆炸破防小,"爆炸属性攻击的伤害
+小幅提升"
+2278,248,KO-KR,폭발 브레이크(소),"폭발 속성 공격의 대미지가
+조금 증가한다."
+2279,245,JP-JP,氷結ブレイク小,"氷結属性の攻撃のダメージが
+少し　上がる"
+2280,245,EN-GB,Crafty Cracker,Slightly increases the damage inflicted by ice-elemental attacks.
+2281,245,FR-FR,Minidécupleur Glace,Augmente légèrement les dégâts des attaques de glace.
+2282,245,IT-IT,Ingegno glaciale,Aumenta di poco i danni inflitti dagli attacchi di ghiaccio.
+2283,245,DE-DE,Knirsch-Profi,"Erhöht den Schaden, den Eisangriffe verursachen, geringfügig."
+2284,245,ES-ES,Refrigerador hábil,Aumenta ligeramente el daño infligido por los ataques elementales de hielo.
+2285,245,ZH-TW,冰結破‧小,"冰結屬性攻擊的傷害
+小幅提升"
+2286,245,ZH-CN,冰结破防小,"冰结属性攻击的伤害
+小幅提升"
+2287,245,KO-KR,빙결 브레이크(소),"빙결 속성 공격의 대미지가
+조금 증가한다."
+2288,259,JP-JP,電撃ブレイク小,"電撃属性の攻撃のダメージが
+少し　上がる"
+2289,259,EN-GB,Crafty Zapper,Slightly increases the damage inflicted by electrical attacks.
+2290,259,FR-FR,Minidécupleur Foudre,Augmente légèrement les dégâts des attaques de foudre.
+2291,259,IT-IT,Ingegno fulminante,Aumenta di poco i danni inflitti dagli attacchi elettrici.
+2292,259,DE-DE,Zick-Profi,"Erhöht den Schaden, den Blitzangriffe verursachen, geringfügig."
+2293,259,ES-ES,Conductor hábil,Aumenta ligeramente el daño infligido por los ataques eléctricos.
+2294,259,ZH-TW,電擊破‧小,"電擊屬性攻擊的傷害
+小幅提升"
+2295,259,ZH-CN,电击破防小,"电击属性攻击的伤害
+小幅提升"
+2296,259,KO-KR,전격 브레이크(소),"전격 속성 공격의 대미지가
+조금 증가한다."
+2297,256,JP-JP,光ブレイク小,"光属性の攻撃のダメージが
+少し　上がる"
+2298,256,EN-GB,Crafty Sizzer,Slightly increases the damage inflicted by light-elemental attacks.
+2299,256,FR-FR,Minidécupleur Crame,Augmente légèrement les dégâts des attaques de lumière.
+2300,256,IT-IT,Ingegno accecante,Aumenta di poco i danni inflitti dagli attacchi di luce.
+2301,256,DE-DE,Knister-Profi,"Erhöht den Schaden, den Lichtangriffe verursachen, geringfügig."
+2302,256,ES-ES,Pirómano hábil,Aumenta ligeramente el daño infligido por los ataques elementales de luz.
+2303,256,ZH-TW,光破‧小,"光屬性攻擊的傷害
+小幅提升"
+2304,256,ZH-CN,光之破防小,"光属性攻击的伤害
+小幅提升"
+2305,256,KO-KR,빛 브레이크(소),"빛 속성 공격의 대미지가
+조금 증가한다."
+2306,109,JP-JP,光ブレイク大,"光属性の攻撃のダメージが
+かなり　上がる"
+2307,109,EN-GB,Ultra Crafty Sizzer,Greatly increases the damage inflicted by light-elemental attacks.
+2308,109,FR-FR,Ultradécupleur Crame,Augmente grandement les dégâts des attaques de lumière.
+2309,109,IT-IT,Ultra Ingegno accecante,Aumenta di molto i danni inflitti dagli attacchi di luce.
+2310,109,DE-DE,Ultra-Knister-Profi,"Erhöht den Schaden, den Lichtangriffe verursachen, erheblich."
+2311,109,ES-ES,Ultrapirómano hábil,Aumenta mucho el daño infligido por los ataques elementales de luz.
+2312,109,ZH-TW,光破‧大,"光屬性攻擊的傷害
+大幅提升"
+2313,109,ZH-CN,光之破防大,"光属性攻击的伤害
+大幅提升"
+2314,109,KO-KR,빛 브레이크(대),"빛 속성 공격의 대미지가
+상당히 증가한다."
+2315,250,JP-JP,闇ブレイク小,"闇属性の攻撃のダメージが
+少し　上がる"
+2316,250,EN-GB,Crafty Zammer,Slightly increases the damage inflicted by dark-elemental attacks.
+2317,250,FR-FR,Minidécupleur Élec,Augmente légèrement les dégâts des attaques de ténèbres.
+2318,250,IT-IT,Ingegno oscuro,Aumenta di poco i danni inflitti dagli attacchi di oscurità.
+2319,250,DE-DE,Gritz-Profi,"Erhöht den Schaden, den Dunkelheitsangriffe verursachen, geringfügig."
+2320,250,ES-ES,Lanzarrayos hábil,Aumenta ligeramente el daño infligido por los ataques elementales de oscuridad.
+2321,250,ZH-TW,闇破‧小,"闇屬性攻擊的傷害
+小幅提升"
+2322,250,ZH-CN,暗之破防小,"暗属性攻击的伤害
+小幅提升"
+2323,250,KO-KR,어둠 브레이크(소),"어둠 속성 공격의 대미지가
+조금 증가한다."
+2324,301,JP-JP,弱体化ブレイク小,"敵の　攻撃力　守備力　すばやさ
+かしこさを下げる攻撃が
+少し　効きやすくなる"
+2325,301,EN-GB,Crafty Debilitator,"Makes it slightly easier to reduce an enemy's attack, defence, agility or wisdom."
+2326,301,FR-FR,Minidécupleur Affaiblis.,"Rend légèrement plus efficaces les attaques réduisant l'attaque, la défense, l'agilité ou la sagesse de l'ennemi."
+2327,301,IT-IT,Ingegno debilitante,"Rende leggermente più facile ridurre l'Attacco, la Difesa, l'Agilità o la Saggezza di un nemico."
+2328,301,DE-DE,Schwachmacher-Profi,"Macht es geringfügig einfacher, den Angriff, die Abwehr, die Flinkheit oder die Weisheit eines Gegners zu reduzieren."
+2329,301,ES-ES,Debilitante hábil,"Facilita un poco reducir el ataque, la defensa, la agilidad o la sabiduría de un enemigo."
+2330,301,ZH-TW,弱化破‧小,"降低敵人攻擊力、守備力、
+速度、智力的攻擊
+其效果小幅提升"
+2331,301,ZH-CN,弱化破防小,"降低敌人攻击力、防御力、
+敏捷、智力的攻击
+其效果小幅提升"
+2332,301,KO-KR,약체화 브레이크(소),"적의 공격력, 수비력, 민첩함,
+총명함을 감소시키는 공격의
+성공 확률이 조금 증가한다."
+2333,302,JP-JP,幻惑ブレイク小,"幻惑状態にする攻撃が
+少し　効きやすくなる"
+2334,302,EN-GB,Crafty Dazzler,Makes it slightly easier to bedazzle the enemy.
+2335,302,FR-FR,Minidécupleur Éblouiss.,Rend légèrement plus efficaces les attaques provoquant l'éblouissement.
+2336,302,IT-IT,Ingegno abbagliante,Rende leggermente più facile abbagliare il nemico.
+2337,302,DE-DE,Fata-Morgana-Profi,"Macht es geringfügig einfacher, den Gegner zu blenden."
+2338,302,ES-ES,Ilusionista hábil,Facilita un poco deslumbrar al enemigo.
+2339,302,ZH-TW,迷幻破‧小,"造成迷幻狀態的攻擊
+其效果小幅提升"
+2340,302,ZH-CN,迷惑破防小,"造成迷惑状态的攻击
+其效果小幅提升"
+2341,302,KO-KR,환혹 브레이크(소),"환혹 상태로 만드는 공격의
+성공 확률이 조금 증가한다."
+2342,303,JP-JP,封じブレイク小,"封じ状態にする攻撃が
+少し　効きやすくなる"
+2343,303,EN-GB,Crafty Spellbinder,Makes it slightly easier to prevent spellcasting.
+2344,303,FR-FR,Minidécupleur Empêchement,Rend légèrement plus efficaces les attaques provoquant l'empêchement.
+2345,303,IT-IT,Ingegno antimagico,Rende leggermente più facile impedire di lanciare magie.
+2346,303,DE-DE,Zauberbanner-Profi,"Macht es geringfügig einfacher, Gegner am Zaubern zu hindern."
+2347,303,ES-ES,Hechizador hábil,Facilita un poco impedir lanzar conjuros.
+2348,303,ZH-TW,封印破‧小,"造成封印狀態的攻擊
+其效果小幅提升"
+2349,303,ZH-CN,封印破防小,"造成封印状态的攻击
+其效果小幅提升"
+2350,303,KO-KR,봉인 브레이크(소),"봉인 상태로 만드는 공격의
+성공 확률이 조금 증가한다."
+2351,304,JP-JP,MP吸収ブレイク小,"ＭＰを吸収する攻撃が
+少し　効きやすくなる"
+2352,304,EN-GB,Crafty Magic Drainer,Makes it slightly easier to absorb MP.
+2353,304,FR-FR,Minidécupleur Aspirmagie,Rend légèrement plus efficaces les attaques absorbant les PM.
+2354,304,IT-IT,Ingegno drenante,Rende leggermente più facile assorbire PM.
+2355,304,DE-DE,Magieentzug-Profi,"Macht es geringfügig einfacher, MP zu absorbieren."
+2356,304,ES-ES,Robamagia hábil,Facilita un poco absorber PM.
+2357,304,ZH-TW,ＭＰ吸收破‧小,"吸收ＭＰ的攻擊
+其效果小幅提升"
+2358,304,ZH-CN,ＭＰ吸收破防小,"吸收ＭＰ的攻击
+其效果小幅提升"
+2359,304,KO-KR,MP 흡수 브레이크(소),"MP를 흡수하는 공격의
+성공 확률이 조금 증가한다."
+2360,305,JP-JP,混乱ブレイク小,"混乱状態にする攻撃が
+少し　効きやすくなる"
+2361,305,EN-GB,Crafty Confuser,Makes it slightly easier to confuse the enemy.
+2362,305,FR-FR,Minidécupleur Confusion,Rend légèrement plus efficaces les attaques provoquant la confusion.
+2363,305,IT-IT,Ingegno confusionario,Rende leggermente più facile confondere il nemico.
+2364,305,DE-DE,Verwirrungs-Profi,"Macht es geringfügig einfacher, Gegner zu verwirren."
+2365,305,ES-ES,Confundidor hábil,Facilita un poco confundir al enemigo.
+2366,305,ZH-TW,混亂破‧小,"造成混亂狀態的攻擊
+其效果小幅提升"
+2367,305,ZH-CN,混乱破防小,"造成混乱状态的攻击
+其效果小幅提升"
+2368,305,KO-KR,혼란 브레이크(소),"혼란 상태로 만드는 공격의
+성공 확률이 조금 증가한다."
+2369,306,JP-JP,眠りブレイク小,"眠り状態にする攻撃が
+少し　効きやすくなる"
+2370,306,EN-GB,Crafty Sleeper,Makes it slightly easier to put the enemy to sleep.
+2371,306,FR-FR,Minidécupleur Sommeil,Rend légèrement plus efficaces les attaques provoquant le sommeil.
+2372,306,IT-IT,Ingegno soporifero,Rende leggermente più facile addormentare il nemico.
+2373,306,DE-DE,Schlaf-Profi,"Macht es geringfügig einfacher, Gegner in Schlaf zu versetzen."
+2374,306,ES-ES,Hipnotizador hábil,Facilita un poco dormir al enemigo.
+2375,306,ZH-TW,睡眠破‧小,"造成睡眠狀態的攻擊
+其效果小幅提升"
+2376,306,ZH-CN,沉睡破防小,"造成沉睡状态的攻击
+其效果小幅提升"
+2377,306,KO-KR,수면 브레이크(소),"수면 상태로 만드는 공격의
+성공 확률이 조금 증가한다."
+2378,307,JP-JP,マヒブレイク小,"マヒ状態にする攻撃が
+少し　効きやすくなる"
+2379,307,EN-GB,Crafty Paralyser,Makes it slightly easier to paralyse the enemy.
+2380,307,FR-FR,Minidécupleur Paralysie,Rend légèrement plus efficaces les attaques provoquant la paralysie.
+2381,307,IT-IT,Ingegno paralizzante,Rende leggermente più facile paralizzare il nemico.
+2382,307,DE-DE,Lähmungs-Profi,"Macht es geringfügig einfacher, Gegner zu lähmen."
+2383,307,ES-ES,Paralizador hábil,Facilita un poco paralizar al enemigo.
+2384,307,ZH-TW,麻痺破‧小,"造成麻痺狀態的攻擊
+其效果小幅提升"
+2385,307,ZH-CN,麻痹破防小,"造成麻痹状态的攻击
+其效果小幅提升"
+2386,307,KO-KR,마비 브레이크(소),"마비 상태로 만드는 공격의
+성공 확률이 조금 증가한다."
+2387,308,JP-JP,休みブレイク小,"休み状態にする攻撃が
+少し　効きやすくなる"
+2388,308,EN-GB,Crafty Stunner,Makes it slightly easier to stun the enemy.
+2389,308,FR-FR,Minidécupleur Étourdis.,Rend légèrement plus efficaces les attaques provoquant l'étourdissement.
+2390,308,IT-IT,Ingegno frastornante,Rende leggermente più facile stordire il nemico.
+2391,308,DE-DE,Betäubungs-Profi,"Macht es geringfügig einfacher, Gegner zu betäuben."
+2392,308,ES-ES,Aturdidor hábil,Facilita un poco aturdir al enemigo.
+2393,308,ZH-TW,休息破‧小,"造成休息狀態的攻擊
+其效果小幅提升"
+2394,308,ZH-CN,休息破防小,"造成休息状态的攻击
+其效果小幅提升"
+2395,308,KO-KR,휴식 브레이크(소),"휴식 상태로 만드는 공격의
+성공 확률이 조금 증가한다."
+2396,309,JP-JP,毒ブレイク小,"毒　猛毒状態にする攻撃が
+少し　効きやすくなる"
+2397,309,EN-GB,Crafty Poisoner,Makes it slightly easier to poison or severely poison the enemy.
+2398,309,FR-FR,Minidécupleur Empoisonn.,Rend légèrement plus efficaces les attaques provoquant l'empoisonnement ou l'empoisonnement sévère.
+2399,309,IT-IT,Ingegno velenoso,Rende leggermente più facile avvelenare o avvelenare gravemente il nemico.
+2400,309,DE-DE,Gift-Profi,"Macht es geringfügig einfacher, Gegner zu vergiften oder schwer zu vergiften."
+2401,309,ES-ES,Envenenador hábil,Facilita un poco envenenar o envenenar gravemente al enemigo.
+2402,309,ZH-TW,毒破‧小,"造成中毒、猛毒狀態的攻擊
+其效果小幅提升"
+2403,309,ZH-CN,剧毒破防小,"造成中毒、猛毒状态的攻击
+其效果小幅提升"
+2404,309,KO-KR,독 브레이크(소),"독, 맹독 상태로 만드는 공격의
+성공 확률이 조금 증가한다."
+2405,310,JP-JP,即死ブレイク小,"即死させる攻撃が
+少し　効きやすくなる"
+2406,310,EN-GB,Crafty Whacker,Makes it slightly easier to kill the enemy instantly.
+2407,310,FR-FR,Minidécupleur Mort subite,Rend légèrement plus efficaces les attaques provoquant la mort subite.
+2408,310,IT-IT,Ingegno letale,Rende leggermente più facile eliminare istantaneamente il nemico.
+2409,310,DE-DE,Wupp-Profi,"Macht es geringfügig einfacher, Gegner sofort zu töten."
+2410,310,ES-ES,Asesino hábil,Facilita un poco matar al instante al enemigo.
+2411,310,ZH-TW,即死破‧小,"造成即死的攻擊
+其效果小幅提升"
+2412,310,ZH-CN,即死破防小,"造成即死的攻击
+其效果小幅提升"
+2413,310,KO-KR,즉사 브레이크(소),"즉사시키는 공격의
+성공 확률이 조금 증가한다."
+2414,246,JP-JP,火ガード小,"火属性の攻撃に
+少し　強くなる"
+2415,246,EN-GB,Frizz Ward,Slightly increases resistance to fire-elemental attacks.
+2416,246,FR-FR,Miniprotection Flamme,Augmente légèrement la résistance aux attaques de feu.
+2417,246,IT-IT,Anti-Fiamma,Aumenta di poco la resistenza agli attacchi di fuoco.
+2418,246,DE-DE,Fauchresistenz,Erhöht die Resistenz gegen Feuerangriffe geringfügig.
+2419,246,ES-ES,Protección ignífuga,Aumenta ligeramente la resistencia a los ataques elementales de fuego.
+2420,246,ZH-TW,火防護‧小,"對火屬性攻擊的
+抗性小幅提升"
+2421,246,ZH-CN,火之防护小,"对火属性攻击的
+抗性小幅提升"
+2422,246,KO-KR,불 가드(소),"불 속성 공격에
+조금 강해진다."
+2423,253,JP-JP,水ガード小,"水属性の攻撃に
+少し　強くなる"
+2424,253,EN-GB,Splish Ward,Slightly increases resistance to water-elemental attacks.
+2425,253,FR-FR,Miniprotection Plouf,Augmente légèrement la résistance aux attaques d'eau.
+2426,253,IT-IT,Anti-Fluidi,Aumenta di poco la resistenza agli attacchi d'acqua.
+2427,253,DE-DE,Spritzresistenz,Erhöht die Resistenz gegen Wasserangriffe geringfügig.
+2428,253,ES-ES,Protección impermeable,Aumenta ligeramente la resistencia a los ataques elementales de agua.
+2429,253,ZH-TW,水防護‧小,"對水屬性攻擊的
+抗性小幅提升"
+2430,253,ZH-CN,水之防护小,"对水属性攻击的
+抗性小幅提升"
+2431,253,KO-KR,물 가드(소),"물 속성 공격에
+조금 강해진다."
+2432,260,JP-JP,風ガード小,"風属性の攻撃に
+少し　強くなる"
+2433,260,EN-GB,Woosh Ward,Slightly increases resistance to wind-elemental attacks.
+2434,260,FR-FR,Miniprotection Tornade,Augmente légèrement la résistance aux attaques de vent.
+2435,260,IT-IT,Anti-Vento,Aumenta di poco la resistenza agli attacchi di vento.
+2436,260,DE-DE,Säuselresistenz,Erhöht die Resistenz gegen Windangriffe geringfügig.
+2437,260,ES-ES,Protección antieólica,Aumenta ligeramente la resistencia a los ataques elementales de viento.
+2438,260,ZH-TW,風防護‧小,"對風屬性攻擊的
+抗性小幅提升"
+2439,260,ZH-CN,风之防护小,"对风属性攻击的
+抗性小幅提升"
+2440,260,KO-KR,바람 가드(소),"바람 속성 공격에
+조금 강해진다."
+2441,257,JP-JP,地ガード小,"地属性の攻撃に
+少し　強くなる"
+2442,257,EN-GB,Crag Ward,Slightly increases resistance to earth-elemental attacks.
+2443,257,FR-FR,Miniprotection Séisme,Augmente légèrement la résistance aux attaques de terre.
+2444,257,IT-IT,Anti-Roccia,Aumenta di poco la resistenza agli attacchi di terra.
+2445,257,DE-DE,Bröckelresistenz,Erhöht die Resistenz gegen Erdangriffe geringfügig.
+2446,257,ES-ES,Protección telúrica,Aumenta ligeramente la resistencia a los ataques elementales de tierra.
+2447,257,ZH-TW,地防護‧小,"對地屬性攻擊的
+抗性小幅提升"
+2448,257,ZH-CN,地之防护小,"对地属性攻击的
+抗性小幅提升"
+2449,257,KO-KR,땅 가드(소),"땅 속성 공격에
+조금 강해진다."
+2450,247,JP-JP,爆発ガード小,"爆発属性の攻撃に
+少し　強くなる"
+2451,247,EN-GB,Bang Ward,Slightly increases resistance to explosive attacks.
+2452,247,FR-FR,Miniprotection Bang,Augmente légèrement la résistance aux attaques explosives.
+2453,247,IT-IT,Anti-Bang,Aumenta di poco la resistenza agli attacchi esplosivi.
+2454,247,DE-DE,Pengresistenz,Erhöht die Resistenz gegen explosive Angriffe geringfügig.
+2455,247,ES-ES,Protección antiexplosiones,Aumenta ligeramente la resistencia a los ataques explosivos.
+2456,247,ZH-TW,爆炸防護‧小,"對爆炸屬性攻擊的
+抗性小幅提升"
+2457,247,ZH-CN,爆炸防护小,"对爆炸属性攻击的
+抗性小幅提升"
+2458,247,KO-KR,폭발 가드(소),"폭발 속성 공격에
+조금 강해진다."
+2459,244,JP-JP,氷結ガード小,"氷結属性の攻撃に
+少し　強くなる"
+2460,244,EN-GB,Crack Ward,Slightly increases resistance to ice-elemental attacks.
+2461,244,FR-FR,Miniprotection Glace,Augmente légèrement la résistance aux attaques de glace.
+2462,244,IT-IT,Anti-Gelo,Aumenta di poco la resistenza agli attacchi di ghiaccio.
+2463,244,DE-DE,Knirschresistenz,Erhöht die Resistenz gegen Eisangriffe geringfügig.
+2464,244,ES-ES,Protección térmica,Aumenta ligeramente la resistencia a los ataques elementales de hielo.
+2465,244,ZH-TW,冰結防護‧小,"對冰結屬性攻擊的
+抗性小幅提升"
+2466,244,ZH-CN,冰结防护小,"对冰结属性攻击的
+抗性小幅提升"
+2467,244,KO-KR,빙결 가드(소),"빙결 속성 공격에
+조금 강해진다."
+2468,252,JP-JP,電撃ガード小,"電撃属性の攻撃に
+少し　強くなる"
+2469,252,EN-GB,Zap Ward,Slightly increases resistance to electrical attacks.
+2470,252,FR-FR,Miniprotection Foudre,Augmente légèrement la résistance aux attaques de foudre.
+2471,252,IT-IT,Anti-Fulmine,Aumenta di poco la resistenza agli attacchi elettrici.
+2472,252,DE-DE,Zickresistenz,Erhöht die Resistenz gegen Blitzangriffe geringfügig.
+2473,252,ES-ES,Protección aislante,Aumenta ligeramente la resistencia a los ataques eléctricos.
+2474,252,ZH-TW,電擊防護‧小,"對電擊屬性攻擊的
+抗性小幅提升"
+2475,252,ZH-CN,电击防护小,"对电击属性攻击的
+抗性小幅提升"
+2476,252,KO-KR,전격 가드(소),"전격 속성 공격에
+조금 강해진다."
+2477,251,JP-JP,光ガード小,"光属性の攻撃に
+少し　強くなる"
+2478,251,EN-GB,Sizz Ward,Slightly increases resistance to light-elemental attacks.
+2479,251,FR-FR,Miniprotection Crame,Augmente légèrement la résistance aux attaques de lumière.
+2480,251,IT-IT,Anti-Fuoco,Aumenta di poco la resistenza agli attacchi di luce.
+2481,251,DE-DE,Knisterresistenz,Erhöht die Resistenz gegen Lichtangriffe geringfügig.
+2482,251,ES-ES,Protección antincendios,Aumenta ligeramente la resistencia a los ataques elementales de luz.
+2483,251,ZH-TW,光防護‧小,"對光屬性攻擊的
+抗性小幅提升"
+2484,251,ZH-CN,光之防护小,"对光属性攻击的
+抗性小幅提升"
+2485,251,KO-KR,빛 가드(소),"빛 속성 공격에
+조금 강해진다."
+2486,249,JP-JP,闇ガード小,"闇属性の攻撃に
+少し　強くなる"
+2487,249,EN-GB,Zam Ward,Slightly increases resistance to dark-elemental attacks.
+2488,249,FR-FR,Miniprotection Élec,Augmente légèrement la résistance aux attaques de ténèbres.
+2489,249,IT-IT,Anti-Elektron,Aumenta di poco la resistenza agli attacchi di oscurità.
+2490,249,DE-DE,Gritzresistenz,Erhöht die Resistenz gegen Dunkelheitsangriffe geringfügig.
+2491,249,ES-ES,Protección pararrayos,Aumenta ligeramente la resistencia a los ataques elementales de oscuridad.
+2492,249,ZH-TW,闇防護‧小,"對闇屬性攻擊的
+抗性小幅提升"
+2493,249,ZH-CN,暗之防护小,"对暗属性攻击的
+抗性小幅提升"
+2494,249,KO-KR,어둠 가드(소),"어둠 속성 공격에
+조금 강해진다."
+2495,197,JP-JP,弱体化ガード小,弱体化攻撃に　少し　強くなる
+2496,197,EN-GB,Tough Customer,Slightly increases resistance to debilitation.
+2497,197,FR-FR,Miniprotection Affaibli.,Augmente légèrement la résistance à l'affaiblissement.
+2498,197,IT-IT,Brutto cliente,Aumenta di poco la resistenza all'indebolimento.
+2499,197,DE-DE,Zäher Kunde,Erhöht die Entkräftungsresistenz geringfügig.
+2500,197,ES-ES,Inalterable,Aumenta ligeramente la resistencia a la debilitación.
+2501,197,ZH-TW,弱化防護‧小,對弱化攻擊的抗性小幅提升
+2502,197,ZH-CN,弱化防护小,对弱化攻击的抗性小幅提升
+2503,197,KO-KR,약체화 가드(소),약체화 공격에 조금 강해진다.
+2504,199,JP-JP,幻惑ガード小,幻惑状態に　少し　なりにくくなる
+2505,199,EN-GB,Visionary,Slightly increases resistance to bedazzlement.
+2506,199,FR-FR,Miniprotection Ébloui.,Augmente légèrement la résistance à l'éblouissement.
+2507,199,IT-IT,Visione,Aumenta di poco la resistenza all'abbagliamento.
+2508,199,DE-DE,Scharfseher,Erhöht die Blendungsresistenz geringfügig.
+2509,199,ES-ES,Visionario,Aumenta ligeramente la resistencia al deslumbramiento.
+2510,199,ZH-TW,迷幻防護‧小,對迷幻狀態的抗性小幅提升
+2511,199,ZH-CN,迷惑防护小,对迷惑状态的抗性小幅提升
+2512,199,KO-KR,환혹 가드(소),환혹 상태가 될 확률이 조금 감소한다.
+2513,201,JP-JP,封じガード小,封じ状態に　少し　なりにくくなる
+2514,201,EN-GB,Spellbinder,Slightly increases resistance to antimagic.
+2515,201,FR-FR,Miniprotection Empêch.,Augmente légèrement la résistance à l'empêchement.
+2516,201,IT-IT,Magia indomabile,Aumenta di poco la resistenza all'antimagia.
+2517,201,DE-DE,Anti-Antimagier,Erhöht die Antimagieresistenz geringfügig.
+2518,201,ES-ES,Hechizador,Aumenta ligeramente la resistencia a la antimagia.
+2519,201,ZH-TW,封印防護‧小,對封印狀態的抗性小幅提升
+2520,201,ZH-CN,封印防护小,对封印状态的抗性小幅提升
+2521,201,KO-KR,봉인 가드(소),봉인 상태가 될 확률이 조금 감소한다.
+2522,203,JP-JP,MP吸収ガード小,ＭＰを　少し吸収されにくくなる
+2523,203,EN-GB,Drain Blocker,Slightly increases resistance to MP absorption.
+2524,203,FR-FR,Miniprotection Aspirmagie,Augmente légèrement la résistance à l'aspirmagie.
+2525,203,IT-IT,Anti-Rubamagia,Aumenta di poco la resistenza all'assorbimento di PM.
+2526,203,DE-DE,Diebstahlsicherung,Erhöht die Resistenz gegen MP-Absorption geringfügig.
+2527,203,ES-ES,Antidrenaje,Aumenta ligeramente la resistencia a la absorción de PM.
+2528,203,ZH-TW,ＭＰ吸收防護‧小,對ＭＰ吸收的抗性小幅提升
+2529,203,ZH-CN,ＭＰ吸收防护小,对ＭＰ吸收的抗性小幅提升
+2530,203,KO-KR,MP 흡수 가드(소),MP가 흡수될 확률이 조금 감소한다.
+2531,189,JP-JP,混乱ガード小,混乱状態に　少し　なりにくくなる
+2532,189,EN-GB,Clear Thinker,Slightly increases resistance to confusion.
+2533,189,FR-FR,Miniprotection Confusion,Augmente légèrement la résistance à la confusion.
+2534,189,IT-IT,Pensiero lucido,Aumenta di poco la resistenza alla confusione.
+2535,189,DE-DE,Klarer Kopf,Erhöht die Verwirrungsresistenz geringfügig.
+2536,189,ES-ES,Mente despejada,Aumenta ligeramente la resistencia a la confusión.
+2537,189,ZH-TW,混亂防護‧小,對混亂狀態的抗性小幅提升
+2538,189,ZH-CN,混乱防护小,对混乱状态的抗性小幅提升
+2539,189,KO-KR,혼란 가드(소),혼란 상태가 될 확률이 조금 감소한다.
+2540,191,JP-JP,眠りガード小,眠り状態に　少し　なりにくくなる
+2541,191,EN-GB,Insomniac,Slightly increases resistance to being put to sleep.
+2542,191,FR-FR,Miniprotection Sommeil,Augmente légèrement la résistance à l'endormissement.
+2543,191,IT-IT,Insonnia,Aumenta di poco la resistenza al sonno.
+2544,191,DE-DE,Hellwach,Erhöht die Schlafresistenz geringfügig.
+2545,191,ES-ES,Insomnio,Aumenta ligeramente la resistencia a caer presa del sueño.
+2546,191,ZH-TW,睡眠防護‧小,對睡眠狀態的抗性小幅提升
+2547,191,ZH-CN,沉睡防护小,对沉睡状态的抗性小幅提升
+2548,191,KO-KR,수면 가드(소),수면 상태가 될 확률이 조금 감소한다.
+2549,193,JP-JP,マヒガード小,マヒ状態に　少し　なりにくくなる
+2550,193,EN-GB,Fidget,Slightly increases resistance to paralysis.
+2551,193,FR-FR,Miniprotection Paralysie,Augmente légèrement la résistance à la paralysie.
+2552,193,IT-IT,Irrequietezza,Aumenta di poco la resistenza alla paralisi.
+2553,193,DE-DE,Zappelphilipp,Erhöht die Lähmungsresistenz geringfügig.
+2554,193,ES-ES,Sanvito,Aumenta ligeramente la resistencia a la parálisis.
+2555,193,ZH-TW,麻痺防護‧小,對麻痺狀態的抗性小幅提升
+2556,193,ZH-CN,麻痹防护小,对麻痹状态的抗性小幅提升
+2557,193,KO-KR,마비 가드(소),마비 상태가 될 확률이 조금 감소한다.
+2558,188,JP-JP,休みガード小,休み状態に　少し　なりにくくなる
+2559,188,EN-GB,Granite Chin,Slightly increases resistance to being stunned.
+2560,188,FR-FR,Miniprotection Étourdiss.,Augmente légèrement la résistance à l'étourdissement.
+2561,188,IT-IT,Testa dura,Aumenta di poco la resistenza allo stordimento.
+2562,188,DE-DE,Hart im Nehmen,Erhöht die Betäubungsresistenz geringfügig.
+2563,188,ES-ES,Gesto imperturbable,Aumenta ligeramente la resistencia al aturdimiento.
+2564,188,ZH-TW,休息防護‧小,對休息狀態的抗性小幅提升
+2565,188,ZH-CN,休息防护小,对休息状态的抗性小幅提升
+2566,188,KO-KR,휴식 가드(소),휴식 상태가 될 확률이 조금 감소한다.
+2567,185,JP-JP,毒ガード小,毒　猛毒状態に　少し　なりにくくなる
+2568,185,EN-GB,Antitoxidant,Slightly increases resistance to poison and severe poison.
+2569,185,FR-FR,Miniprotection Empois.,Augmente légèrement la résistance à l'empoisonnement et à l'empoisonnement sévère.
+2570,185,IT-IT,Antitossine,Aumenta di poco la resistenza all'avvelenamento e all'avvelenamento grave.
+2571,185,DE-DE,Eiserner Magen,Erhöht die Resistenz gegen Vergiftung und schwere Vergiftung geringfügig.
+2572,185,ES-ES,Antitóxico,Aumenta ligeramente la resistencia al envenenamiento y el envenenamiento grave.
+2573,185,ZH-TW,毒防護‧小,對中毒、猛毒狀態的抗性小幅提升
+2574,185,ZH-CN,剧毒防护小,对中毒、猛毒状态的抗性小幅提升
+2575,185,KO-KR,독 가드(소),"독, 맹독 상태가 될 확률이 조금 감소한다."
+2576,195,JP-JP,即死ガード小,少し　即死しにくくなる
+2577,195,EN-GB,Death Defier,Slightly increases resistance to instant death.
+2578,195,FR-FR,Miniprotection Mort sub.,Augmente légèrement la résistance à la mort subite.
+2579,195,IT-IT,Contro-morte,Aumenta di poco la resistenza alla morte istantanea.
+2580,195,DE-DE,Todesverweigerer,Erhöht die Soforttodresistenz geringfügig.
+2581,195,ES-ES,Desafío a la muerte,Aumenta ligeramente la resistencia a la muerte instantánea.
+2582,195,ZH-TW,即死防護‧小,對即死的抗性小幅提升
+2583,195,ZH-CN,即死防护小,对即死的抗性小幅提升
+2584,195,KO-KR,즉사 가드(소),즉사할 확률이 조금 감소한다.
+2585,311,JP-JP,共闘_行動回数３,敵専用特性のため翻訳不要
+2586,311,EN-GB,Tactical Guru,(EN-GB)敵専用特性のため翻訳不要
+2587,311,FR-FR,Suprématie tactique,(FR-FR)敵専用特性のため翻訳不要
+2588,311,IT-IT,Monopolio tattico,(IT-IT)敵専用特性のため翻訳不要
+2589,311,DE-DE,Triumphaler Taktiker,(DE-DE)敵専用特性のため翻訳不要
+2590,311,ES-ES,Maestro táctico,(ES-ES)敵専用特性のため翻訳不要
+2591,311,ZH-TW,行動３次,(ZH-TW)敵専用特性のため翻訳不要
+2592,311,ZH-CN,行动３次,(ZH-CN)敵専用特性のため翻訳不要
+2593,311,KO-KR,3회 행동,(KO-KR)敵専用特性のため翻訳不要
+2594,312,JP-JP,共闘_やみのはどう,敵専用特性のため翻訳不要
+2595,312,EN-GB,Wave of Panic,(EN-GB)敵専用特性のため翻訳不要
+2596,312,FR-FR,Vague de panique,(FR-FR)敵専用特性のため翻訳不要
+2597,312,IT-IT,Vento di terrore,(IT-IT)敵専用特性のため翻訳不要
+2598,312,DE-DE,Welle der Panik,(DE-DE)敵専用特性のため翻訳不要
+2599,312,ES-ES,Onda perjudicial ocasional,(ES-ES)敵専用特性のため翻訳不要
+2600,312,ZH-TW,闇之波動,(ZH-TW)敵専用特性のため翻訳不要
+2601,312,ZH-CN,暗之波动,(ZH-CN)敵専用特性のため翻訳不要
+2602,312,KO-KR,어둠의 파동,(KO-KR)敵専用特性のため翻訳不要
+2603,313,JP-JP,共闘_いてつくはどう,敵専用特性のため翻訳不要
+2604,313,EN-GB,Disruptive Wave,(EN-GB)敵専用特性のため翻訳不要
+2605,313,FR-FR,Perturbonde,(FR-FR)敵専用特性のため翻訳不要
+2606,313,IT-IT,Onda distruttrice,(IT-IT)敵専用特性のため翻訳不要
+2607,313,DE-DE,Welle des Frosts,(DE-DE)敵専用特性のため翻訳不要
+2608,313,ES-ES,Onda perjudicial,(ES-ES)敵専用特性のため翻訳不要
+2609,313,ZH-TW,凍結波動,(ZH-TW)敵専用特性のため翻訳不要
+2610,313,ZH-CN,冻结波动,(ZH-CN)敵専用特性のため翻訳不要
+2611,313,KO-KR,얼어붙는 파동,(KO-KR)敵専用特性のため翻訳不要
+2612,314,JP-JP,共闘_自動HP回復,敵専用特性のため翻訳不要
+2613,314,EN-GB,Super Auto-Restora,(EN-GB)敵専用特性のため翻訳不要
+2614,314,FR-FR,Automédication +,(FR-FR)敵専用特性のため翻訳不要
+2615,314,IT-IT,Mega-autocura,(IT-IT)敵専用特性のため翻訳不要
+2616,314,DE-DE,Natürliche Gesundung X,(DE-DE)敵専用特性のため翻訳不要
+2617,314,ES-ES,Hiperautorrecuperación,(ES-ES)敵専用特性のため翻訳不要
+2618,314,ZH-TW,超ＨＰ自動恢復,(ZH-TW)敵専用特性のため翻訳不要
+2619,314,ZH-CN,超ＨＰ自动恢复,(ZH-CN)敵専用特性のため翻訳不要
+2620,314,KO-KR,슈퍼 자동 HP 회복,(KO-KR)敵専用特性のため翻訳不要
+2621,315,JP-JP,共闘_火ブレイク大,敵専用特性のため翻訳不要
+2622,315,EN-GB,Super Ultra Crafty Frizzer,(EN-GB)敵専用特性のため翻訳不要
+2623,315,FR-FR,Ultradécupleur Flamme +,(FR-FR)敵専用特性のため翻訳不要
+2624,315,IT-IT,Extra Ingegno infiammante,(IT-IT)敵専用特性のため翻訳不要
+2625,315,DE-DE,Ultra-Fauch-Profi X,(DE-DE)敵専用特性のため翻訳不要
+2626,315,ES-ES,Hiperincendiario hábil,(ES-ES)敵専用特性のため翻訳不要
+2627,315,ZH-TW,超火破‧大,(ZH-TW)敵専用特性のため翻訳不要
+2628,315,ZH-CN,超火之破防大,(ZH-CN)敵専用特性のため翻訳不要
+2629,315,KO-KR,슈퍼 불 브레이크(대),(KO-KR)敵専用特性のため翻訳不要
+2630,316,JP-JP,共闘_全ガードブレイク,敵専用特性のため翻訳不要
+2631,316,EN-GB,Super Crafty Devil,(EN-GB)敵専用特性のため翻訳不要
+2632,316,FR-FR,Attaque imparable +,(FR-FR)敵専用特性のため翻訳不要
+2633,316,IT-IT,Extra Ingegno Maximo,(IT-IT)敵専用特性のため翻訳不要
+2634,316,DE-DE,Allround-Profi X,(DE-DE)敵専用特性のため翻訳不要
+2635,316,ES-ES,Hiperdemonio hábil,(ES-ES)敵専用特性のため翻訳不要
+2636,316,ZH-TW,超全防護破,(ZH-TW)敵専用特性のため翻訳不要
+2637,316,ZH-CN,超全防护破防,(ZH-CN)敵専用特性のため翻訳不要
+2638,316,KO-KR,슈퍼 모든 가드 브레이크,(KO-KR)敵専用特性のため翻訳不要

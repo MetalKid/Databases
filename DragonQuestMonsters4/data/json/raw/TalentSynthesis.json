@@ -270,5 +270,37 @@
   {
     "TalentSynthesisId": 70,
     "TalentResultId": 6
+  },
+  {
+    "TalentSynthesisId": 71,
+    "TalentResultId": 318
+  },
+  {
+    "TalentSynthesisId": 72,
+    "TalentResultId": 319
+  },
+  {
+    "TalentSynthesisId": 73,
+    "TalentResultId": 320
+  },
+  {
+    "TalentSynthesisId": 74,
+    "TalentResultId": 321
+  },
+  {
+    "TalentSynthesisId": 75,
+    "TalentResultId": 322
+  },
+  {
+    "TalentSynthesisId": 76,
+    "TalentResultId": 323
+  },
+  {
+    "TalentSynthesisId": 77,
+    "TalentResultId": 324
+  },
+  {
+    "TalentSynthesisId": 78,
+    "TalentResultId": 325
   }
 ]

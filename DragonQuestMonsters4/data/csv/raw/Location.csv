@@ -7,19 +7,43 @@ LocationId,Name,JapaneseName,Identifier,MapId
 24,Boughborough - House #3,拠点 - 民家 - 2,boughborough-house-3,11
 25,Boughborough - House #4,拠点 - 民家 - 3,boughborough-house-4,12
 27,Boughborough - Medal Shop,拠点 - ちいさなメダル交換所,boughborough-medal-shop,14
+35,Grave Grove,タイボク - 竹林,grave-grove,28
 13,Item Shop,拠点 - 道具屋,item-shop,13
+36,"Lament's Roost, Entrance",魔界 - エリア,"laments-roost,-entrance",57
+37,"Lament's Roost, Level 1",魔界 - 愁嘆の魔巣 - 1F,"laments-roost,-level-1",41
+46,"Lament's Roost, Level 10",魔界 - 愁嘆の魔巣 - 10F,"laments-roost,-level-10",50
+47,"Lament's Roost, Level 11",魔界 - 愁嘆の魔巣 - 11F,"laments-roost,-level-11",51
+48,"Lament's Roost, Level 12",魔界 - 愁嘆の魔巣 - 12F,"laments-roost,-level-12",52
+49,"Lament's Roost, Level 13",魔界 - 愁嘆の魔巣 - 13F,"laments-roost,-level-13",53
+50,"Lament's Roost, Level 14",魔界 - 愁嘆の魔巣 - 14F,"laments-roost,-level-14",54
+51,"Lament's Roost, Level 15",魔界 - 愁嘆の魔巣 - 15F,"laments-roost,-level-15",55
+38,"Lament's Roost, Level 2",魔界 - 愁嘆の魔巣 - 2F,"laments-roost,-level-2",42
+39,"Lament's Roost, Level 3",魔界 - 愁嘆の魔巣 - 3F,"laments-roost,-level-3",43
+40,"Lament's Roost, Level 4",魔界 - 愁嘆の魔巣 - 4F,"laments-roost,-level-4",44
+41,"Lament's Roost, Level 5",魔界 - 愁嘆の魔巣 - 5F,"laments-roost,-level-5",45
+42,"Lament's Roost, Level 6",魔界 - 愁嘆の魔巣 - 6F,"laments-roost,-level-6",46
+43,"Lament's Roost, Level 7",魔界 - 愁嘆の魔巣 - 7F,"laments-roost,-level-7",47
+44,"Lament's Roost, Level 8",魔界 - 愁嘆の魔巣 - 8F,"laments-roost,-level-8",48
+45,"Lament's Roost, Level 9",魔界 - 愁嘆の魔巣 - 9F,"laments-roost,-level-9",49
+52,"Lament's Roost, Lucifus's Nest",魔界 - 愁嘆の魔巣 - 頂上,"laments-roost,-lucifuss-nest",56
 15,Mini Medal Swap Shop,拠点 - メダル交換所,mini-medal-swap-shop,14
 17,Paddock,拠点 - 牧場,paddock,5
-7,Shrine of Serenity,カレキ - 祠ダンジョン祭壇,shrine-of-serenity,16
-5,"Shrine of Serenity, Interior",カレキ - 祠ダンジョンB1F,shrine-of-serenity-interior,18
+5,"Shrine of Serenity, Interior",カレキ - 祠ダンジョンB1F,shrine-of-serenity-interior,16
+7,"Shrine of Serenity, the Avian Haven",カレキ - 祠ダンジョン祭壇,shrine-of-serenity,18
 6,"Shrine of Serenity, the Place of Peace",カレキ - 祠ダンジョンB2F,shrine-of-serenity-the-place-of-peace,17
+30,Soleil Sands,マルタ - 地上,soleil-sands,23
 16,Tavern,拠点 - 酒場,tavern,8
+53,The Mega Mole Hole,潜ダンジョン - フロア - 15,the-mega-mole-hole,72
 2,The Parchland,カレキ - 荒野,the-parchland,19
 10,The Petal Portals,拠点 - 扉の間,the-petal-portals,3
 4,The Sogswamp,カレキ - 湿原,the-sogswamp,19
 3,The Spelunk,カレキ - 洞窟ダンジョン,the-spelunk,15
 11,The Starry Shrine,拠点 - 星降りのほこら,the-starry-shrine,3
+34,"The Sunken Ship, Hidden Grotto",マルタ - 沈没船 - ボス,"the-sunken-ship,-hidden-grotto",22
+32,"The Sunken Ship, Lower Deck",マルタ - 沈没船 - 下層,"the-sunken-ship,-lower-deck",20
+33,"The Sunken Ship, Upper Deck",マルタ - 沈没船 - 上層,"the-sunken-ship,-upper-deck",21
 9,Throne Hall,拠点 - 玉座の間,throne-hall,4
+31,Tourbillon Seabed,マルタ - 海底,tourbillon-seabed,24
 8,Witherwood Castle,拠点 - 王城,witherwood-castle,2
 18,Witherwood Castle - Atrium,拠点 - 上層,witherwood-castle-atrium,2
 1,Witherwood Plains,カレキ - 平原,witherwood-plains,19

@@ -1,5 +1,100 @@
 [
   {
+    "Result": "Aamon",
+    "ResultNumber": 457,
+    "Parent1": "Baramos",
+    "Parent1Number": "541",
+    "Parent2": "Wrecktor",
+    "Parent2Number": "434"
+  },
+  {
+    "Result": "Abyss Diver",
+    "ResultNumber": 105,
+    "Parent1": "Dragon Family (D)",
+    "Parent2": "Nature Family (D)"
+  },
+  {
+    "Result": "Abyss Diver",
+    "ResultNumber": 105,
+    "Parent1": "Seasaur",
+    "Parent1Number": "81",
+    "Parent2": "Rottenweiler",
+    "Parent2Number": "485"
+  },
+  {
+    "Result": "Admirer",
+    "ResultNumber": 366,
+    "Parent1": "Material Family (B)",
+    "Parent2": "Undead Family (B)"
+  },
+  {
+    "Result": "Admirer",
+    "ResultNumber": 366,
+    "Parent1": "Mudraker",
+    "Parent1Number": "320",
+    "Parent2": "Grincinerator",
+    "Parent2Number": "516"
+  },
+  {
+    "Result": "Air Duckt",
+    "ResultNumber": 197,
+    "Parent1": "Nature Family (C)",
+    "Parent2": "Dragon Family (C)"
+  },
+  {
+    "Result": "Air Duckt",
+    "ResultNumber": 197,
+    "Parent1": "Quack Up",
+    "Parent1Number": "177",
+    "Parent2": "Night Sneaker",
+    "Parent2Number": "502"
+  },
+  {
+    "Result": "Alabast Dragon",
+    "ResultNumber": 133,
+    "Parent1": "Great Dragon",
+    "Parent1Number": "121",
+    "Parent2": "Emperor Slime",
+    "Parent2Number": "66"
+  },
+  {
+    "Result": "Alarmour",
+    "ResultNumber": 365,
+    "Parent1": "Harmour",
+    "Parent1Number": "331",
+    "Parent2": "Hades Helm",
+    "Parent2Number": "508"
+  },
+  {
+    "Result": "Alarmour",
+    "ResultNumber": 365,
+    "Parent1": "Material Family (B)",
+    "Parent2": "Demon Family (B)"
+  },
+  {
+    "Result": "Alizarin",
+    "ResultNumber": 132,
+    "Parent1": "Cactolotl",
+    "Parent1Number": "112",
+    "Parent2": "Fouler Jowler",
+    "Parent2Number": "295"
+  },
+  {
+    "Result": "Angel Slime",
+    "ResultNumber": 24,
+    "Parent1": "Healslime",
+    "Parent1Number": "10",
+    "Parent2": "Mitey Oak",
+    "Parent2Number": "167"
+  },
+  {
+    "Result": "Angel Slime",
+    "ResultNumber": 24,
+    "Parent1": "Marislime",
+    "Parent1Number": "12",
+    "Parent2": "Nature Family (Any)"
+  },
+  {
     "Result": "Antguzzler",
     "ResultNumber": 223,
     "Parent1": "Fat Rat",
@@ -8,10 +103,76 @@
     "Parent2Number": "156"
   },
   {
+    "Result": "Arachtagon",
+    "ResultNumber": 203,
+    "Parent1": "Armoured Scorpion",
+    "Parent1Number": "192",
+    "Parent2": "Jerkules",
+    "Parent2Number": "441"
+  },
+  {
+    "Result": "Archdemon",
+    "ResultNumber": 432,
+    "Parent1": "Demon Family (B)",
+    "Parent2": "Dragon Family (B)"
+  },
+  {
+    "Result": "Archdemon",
+    "ResultNumber": 432,
+    "Parent1": "Dessert Demon",
+    "Parent1Number": "394",
+    "Parent2": "Moosifer",
+    "Parent2Number": "420"
+  },
+  {
+    "Result": "Archdemon",
+    "ResultNumber": 432,
+    "Parent1": "Dessert Demon",
+    "Parent1Number": "394",
+    "Parent2": "Bobonga",
+    "Parent2Number": "116"
+  },
+  {
+    "Result": "Armoured Scorpion",
+    "ResultNumber": 192,
+    "Parent1": "Nature Family (C)",
+    "Parent2": "Material Family (C)"
+  },
+  {
+    "Result": "Armoured Scorpion",
+    "ResultNumber": 192,
+    "Parent1": "Scorpion",
+    "Parent1Number": "159",
+    "Parent2": "Knight Errant",
+    "Parent2Number": "419"
+  },
+  {
     "Result": "Armoured Wartoise",
     "ResultNumber": 79,
     "Parent1": "Dragon Family (F)",
     "Parent2": "Material Family (F)"
+  },
+  {
+    "Result": "Ashen Ashashin",
+    "ResultNumber": 422,
+    "Parent1": "Bamboo Bopper",
+    "Parent1Number": "400",
+    "Parent2": "Cursed Crooner",
+    "Parent2Number": "498"
+  },
+  {
+    "Result": "Ashen Ashashin",
+    "ResultNumber": 422,
+    "Parent1": "Demon Family (C)",
+    "Parent2": "Undead Family (C)"
+  },
+  {
+    "Result": "Atlas",
+    "ResultNumber": 443,
+    "Parent1": "Gigantes",
+    "Parent1Number": "436",
+    "Parent2": "Jerkules",
+    "Parent2Number": "441"
   },
   {
     "Result": "Avian Android",
@@ -35,6 +196,20 @@
     "Parent2Number": "76"
   },
   {
+    "Result": "Axesaurus",
+    "ResultNumber": 98,
+    "Parent1": "Dragon Family (D)",
+    "Parent2": "Beast Family (D)"
+  },
+  {
+    "Result": "Axesaurus",
+    "ResultNumber": 98,
+    "Parent1": "Stabosaur",
+    "Parent1Number": "92",
+    "Parent2": "Brownie",
+    "Parent2Number": "257"
+  },
+  {
     "Result": "Bad Apple",
     "ResultNumber": 161,
     "Parent1": "Mad Mollusk",
@@ -55,6 +230,62 @@
     "Parent2": "Dragon Family (G)"
   },
   {
+    "Result": "Bag o' Tricks",
+    "ResultNumber": 344,
+    "Parent1": "Goodybag",
+    "Parent1Number": "326",
+    "Parent2": "Sugarstar Slime",
+    "Parent2Number": "26"
+  },
+  {
+    "Result": "Baleen Mage",
+    "ResultNumber": 211,
+    "Parent1": "Cactolotl",
+    "Parent1Number": "112",
+    "Parent2": "Old Man of the Sea",
+    "Parent2Number": "427"
+  },
+  {
+    "Result": "Baleen Mage",
+    "ResultNumber": 211,
+    "Parent1": "Nature Family (B)",
+    "Parent2": "Demon Family (B)"
+  },
+  {
+    "Result": "Balhib",
+    "ResultNumber": 363,
+    "GrandParent1A": "Magmalice",
+    "GrandParent1ANumber": "347",
+    "GrandParent1B": "Firn Fiend",
+    "GrandParent1BNumber": "343",
+    "GrandParent2A": "Golem",
+    "GrandParent2ANumber": "364",
+    "GrandParent2B": "Coralossus",
+    "GrandParent2BNumber": "340"
+  },
+  {
+    "Result": "Bamboo Badboy",
+    "ResultNumber": 175,
+    "Parent1": "Leafy Larrikin",
+    "Parent1Number": "168",
+    "Parent2": "Bambooligan",
+    "Parent2Number": "306"
+  },
+  {
+    "Result": "Bamboo Bopper",
+    "ResultNumber": 400,
+    "Parent1": "Demon Family (E)",
+    "Parent2": "Nature Family (E)"
+  },
+  {
+    "Result": "Bamboo Bopper",
+    "ResultNumber": 400,
+    "Parent1": "Little Devil",
+    "Parent1Number": "390",
+    "Parent2": "Bambooligan",
+    "Parent2Number": "306"
+  },
+  {
     "Result": "Bambooligan",
     "ResultNumber": 306,
     "Parent1": "String Fella",
@@ -71,6 +302,236 @@
     "Parent2Number": "72"
   },
   {
+    "Result": "Baramos",
+    "ResultNumber": 541,
+    "Parent1": "The Garboyle",
+    "Parent1Number": "456",
+    "Parent2": "Boss Troll",
+    "Parent2Number": "416"
+  },
+  {
+    "Result": "Barbarus",
+    "ResultNumber": 140,
+    "Parent1": "Greygnarl",
+    "Parent1Number": "138",
+    "Parent2": "Equinox",
+    "Parent2Number": "298"
+  },
+  {
+    "Result": "Barbatos",
+    "ResultNumber": 453,
+    "Parent1": "Moosifer",
+    "Parent1Number": "420",
+    "Parent2": "Marquis de Léon",
+    "Parent2Number": "297"
+  },
+  {
+    "Result": "Baron von Bellycose",
+    "ResultNumber": 454,
+    "Parent1": "Delusionist",
+    "Parent1Number": "437",
+    "Parent2": "Baleen Mage",
+    "Parent2Number": "211"
+  },
+  {
+    "Result": "Baron von Bellycose",
+    "ResultNumber": 454,
+    "Parent1": "Delusionist",
+    "Parent1Number": "437",
+    "Parent2": "Cumulus Rex",
+    "Parent2Number": "361"
+  },
+  {
+    "Result": "Barracuda",
+    "ResultNumber": 178,
+    "Parent1": "Mouldfish",
+    "Parent1Number": "478",
+    "Parent2": "Drag Racer",
+    "Parent2Number": "85"
+  },
+  {
+    "Result": "Barracuda",
+    "ResultNumber": 178,
+    "Parent1": "Nature Family (E)",
+    "Parent2": "Beast Family (E)"
+  },
+  {
+    "Result": "Beanie Meanie",
+    "ResultNumber": 179,
+    "Parent1": "Cruelcumber",
+    "Parent1Number": "150",
+    "Parent2": "Monolog",
+    "Parent2Number": "475"
+  },
+  {
+    "Result": "Beastmaster",
+    "ResultNumber": 421,
+    "Parent1": "Demon Family (C)",
+    "Parent2": "Material Family (C)"
+  },
+  {
+    "Result": "Beastmaster",
+    "ResultNumber": 421,
+    "Parent1": "Silvapithecus",
+    "Parent1Number": "413",
+    "Parent2": "Moai Minstrel",
+    "Parent2Number": "339"
+  },
+  {
+    "Result": "Behemoth Slime",
+    "ResultNumber": 34,
+    "Parent1": "Slime",
+    "Parent1Number": "1",
+    "Parent2": "Slime",
+    "Parent2Number": "1"
+  },
+  {
+    "Result": "Behemoth Slime",
+    "ResultNumber": 34,
+    "Parent1": "Slime",
+    "Parent1Number": "1",
+    "Parent2": "Jargon",
+    "Parent2Number": "86"
+  },
+  {
+    "Result": "Behemoth Slime",
+    "ResultNumber": 34,
+    "Parent1": "Slime Family (E)",
+    "Parent2": "Beast Family (E)"
+  },
+  {
+    "Result": "Belial",
+    "ResultNumber": 452,
+    "Parent1": "Archdemon",
+    "Parent1Number": "432",
+    "Parent2": "Buffalogre",
+    "Parent2Number": "291"
+  },
+  {
+    "Result": "Beshemoth Slime",
+    "ResultNumber": 44,
+    "Parent1": "She-Slime",
+    "Parent1Number": "17",
+    "Parent2": "She-Slime",
+    "Parent2Number": "17"
+  },
+  {
+    "Result": "Beshemoth Slime",
+    "ResultNumber": 44,
+    "Parent1": "She-Slime",
+    "Parent1Number": "17",
+    "Parent2": "Behemoth Slime",
+    "Parent2Number": "34"
+  },
+  {
+    "Result": "Bilhaw",
+    "ResultNumber": 438,
+    "Parent1": "Demon Family (B)",
+    "Parent2": "Beast Family (B)"
+  },
+  {
+    "Result": "Bilhaw",
+    "ResultNumber": 438,
+    "Parent1": "Sintaur",
+    "Parent1Number": "423",
+    "Parent2": "Flapdragon",
+    "Parent2Number": "111"
+  },
+  {
+    "Result": "Bishop Ladja",
+    "ResultNumber": 547,
+    "GrandParent1A": "Slon the Rook",
+    "GrandParent1ANumber": "286",
+    "GrandParent1B": "Kon the Knight",
+    "GrandParent1BNumber": "288",
+    "GrandParent2A": "Haunted Housekeeper",
+    "GrandParent2ANumber": "518",
+    "GrandParent2B": "The Winter Queen",
+    "GrandParent2BNumber": "375"
+  },
+  {
+    "Result": "Bite Bulb",
+    "ResultNumber": 32,
+    "Parent1": "Fright Bulb",
+    "Parent1Number": "11",
+    "Parent2": "Leafy Larrikin",
+    "Parent2Number": "168"
+  },
+  {
+    "Result": "Bite Bulb",
+    "ResultNumber": 32,
+    "Parent1": "Slime Family (E)",
+    "Parent2": "Nature Family (E)"
+  },
+  {
+    "Result": "Bjørn",
+    "ResultNumber": 301,
+    "Parent1": "Eyevory Tusk-Tusk",
+    "Parent1Number": "290",
+    "Parent2": "Wyrmhole Dragon",
+    "Parent2Number": "139"
+  },
+  {
+    "Result": "Black Dragon",
+    "ResultNumber": 125,
+    "Parent1": "Great Argon Lizard",
+    "Parent1Number": "108",
+    "Parent2": "Bone Baron",
+    "Parent2Number": "520"
+  },
+  {
+    "Result": "Black Dragon",
+    "ResultNumber": 125,
+    "Parent1": "Liege Lizard",
+    "Parent1Number": "110",
+    "Parent2": "Ne'er-Do-Well",
+    "Parent2Number": "368"
+  },
+  {
+    "Result": "Blamara",
+    "ResultNumber": 542,
+    "Parent1": "Robbin' 'Ood",
+    "Parent1Number": "536",
+    "Parent2": "Gracos",
+    "Parent2Number": "446"
+  },
+  {
+    "Result": "Blizzybody",
+    "ResultNumber": 353,
+    "Parent1": "Frostburn",
+    "Parent1Number": "345",
+    "Parent2": "Gargoyle",
+    "Parent2Number": "262"
+  },
+  {
+    "Result": "Blizzybody",
+    "ResultNumber": 353,
+    "Parent1": "Material Family (C)",
+    "Parent2": "Undead Family (C)"
+  },
+  {
+    "Result": "Blizzybody",
+    "ResultNumber": 353,
+    "Parent1": "Slimecicle",
+    "Parent1Number": "41",
+    "Parent2": "Hypothermion",
+    "Parent2Number": "411"
+  },
+  {
+    "Result": "Bloodbonnets",
+    "ResultNumber": 431,
+    "Parent1": "Demon Family (C)",
+    "Parent2": "Beast Family (C)"
+  },
+  {
+    "Result": "Bloodbonnets",
+    "ResultNumber": 431,
+    "Parent1": "Winky",
+    "Parent1Number": "380",
+    "Parent2": "Scuttle Slime",
+    "Parent2Number": "40"
+  },
+  {
     "Result": "Bludgerigar",
     "ResultNumber": 154,
     "Parent1": "Mecha-Mynah",
@@ -79,16 +540,131 @@
     "Parent2Number": "229"
   },
   {
+    "Result": "Bobonga",
+    "ResultNumber": 116,
+    "Parent1": "Dragon Family (C)",
+    "Parent2": "Material Family (C)"
+  },
+  {
+    "Result": "Bobonga",
+    "ResultNumber": 116,
+    "Parent1": "Jargon",
+    "Parent1Number": "86",
+    "Parent2": "Jolly Slime",
+    "Parent2Number": "42"
+  },
+  {
     "Result": "Bodkin Archer",
     "ResultNumber": 389,
     "Parent1": "Demon Family (G)",
     "Parent2": "Material Family (G)"
   },
   {
+    "Result": "Bodkin Fletcher",
+    "ResultNumber": 406,
+    "Parent1": "Bodkin Archer",
+    "Parent1Number": "389",
+    "Parent2": "Cauldragon",
+    "Parent2Number": "87"
+  },
+  {
+    "Result": "Bomboulder",
+    "ResultNumber": 358,
+    "Parent1": "Material Family (C)",
+    "Parent2": "Beast Family (C)"
+  },
+  {
+    "Result": "Bomboulder",
+    "ResultNumber": 358,
+    "Parent1": "Rockbomb",
+    "Parent1Number": "333",
+    "Parent2": "Noble Gasbagon",
+    "Parent2Number": "104"
+  },
+  {
+    "Result": "Bona Constrictor",
+    "ResultNumber": 484,
+    "Parent1": "Skeleton",
+    "Parent1Number": "462",
+    "Parent2": "Flython",
+    "Parent2Number": "80"
+  },
+  {
+    "Result": "Bona Constrictor",
+    "ResultNumber": 484,
+    "Parent1": "Undead Family (E)",
+    "Parent2": "Dragon Family (E)"
+  },
+  {
+    "Result": "Bone Baron",
+    "ResultNumber": 520,
+    "Parent1": "Grim Rider",
+    "Parent1Number": "503",
+    "Parent2": "Fright Knight",
+    "Parent2Number": "514"
+  },
+  {
+    "Result": "Bone Baron",
+    "ResultNumber": 520,
+    "Parent1": "Undead Family (B)",
+    "Parent2": "Beast Family (B)"
+  },
+  {
+    "Result": "Bone Idol",
+    "ResultNumber": 504,
+    "Parent1": "Bona Constrictor",
+    "Parent1Number": "484",
+    "Parent2": "Beast Family (Any)"
+  },
+  {
+    "Result": "Bone Idol",
+    "ResultNumber": 504,
+    "Parent1": "Bona Constrictor",
+    "Parent1Number": "484",
+    "Parent2": "Dracky",
+    "Parent2Number": "383"
+  },
+  {
+    "Result": "Bone Idol",
+    "ResultNumber": 504,
+    "Parent1": "Undead Family (D)",
+    "Parent2": "Nature Family (D)"
+  },
+  {
+    "Result": "Bones of Baramos",
+    "ResultNumber": 534,
+    "Parent1": "Baramos",
+    "Parent1Number": "541",
+    "Parent2": "Drakenstein",
+    "Parent2Number": "521"
+  },
+  {
     "Result": "Bongo Drongo",
     "ResultNumber": 318,
     "Parent1": "Material Family (F)",
     "Parent2": "Undead Family (F)"
+  },
+  {
+    "Result": "Bongo Fandango",
+    "ResultNumber": 356,
+    "Parent1": "Bongo Drongo",
+    "Parent1Number": "318",
+    "Parent2": "Tundragster",
+    "Parent2Number": "102"
+  },
+  {
+    "Result": "Bongo Fandango",
+    "ResultNumber": 356,
+    "Parent1": "Material Family (C)",
+    "Parent2": "Slime Family (C)"
+  },
+  {
+    "Result": "Booga",
+    "ResultNumber": 455,
+    "Parent1": "Pruslas",
+    "Parent1Number": "444",
+    "Parent2": "Arachtagon",
+    "Parent2Number": "203"
   },
   {
     "Result": "Boppin' Badger",
@@ -105,12 +681,58 @@
     "Parent2Number": "11"
   },
   {
+    "Result": "Boreal Serpent",
+    "ResultNumber": 101,
+    "Parent1": "Ethereal Serpent",
+    "Parent1Number": "83",
+    "Parent2": "Chillanodon",
+    "Parent2Number": "89"
+  },
+  {
+    "Result": "Boss Troll",
+    "ResultNumber": 416,
+    "Parent1": "Ogre",
+    "Parent1Number": "402",
+    "Parent2": "Drakularge",
+    "Parent2Number": "91"
+  },
+  {
     "Result": "Box Slime",
     "ResultNumber": 22,
     "Parent1": "Bubble Slime",
     "Parent1Number": "9",
     "Parent2": "She-Slime",
     "Parent2Number": "17"
+  },
+  {
+    "Result": "Brimstone Bulb",
+    "ResultNumber": 193,
+    "Parent1": "Nature Family (C)",
+    "Parent2": "Undead Family (C)"
+  },
+  {
+    "Result": "Brimstone Bulb",
+    "ResultNumber": 193,
+    "Parent1": "Ornery Onion",
+    "Parent1Number": "146",
+    "Parent2": "Soulspawn",
+    "Parent2Number": "495"
+  },
+  {
+    "Result": "Brimstone Bulb",
+    "ResultNumber": 193,
+    "Parent1": "Ornery Onion",
+    "Parent1Number": "146",
+    "Parent2": "Kisser",
+    "Parent2Number": "414"
+  },
+  {
+    "Result": "Brownie",
+    "ResultNumber": 257,
+    "Parent1": "Hammerhood",
+    "Parent1Number": "226",
+    "Parent2": "Splatypunk",
+    "Parent2Number": "253"
   },
   {
     "Result": "Bubble Slime",
@@ -123,6 +745,28 @@
     "ResultNumber": 5,
     "Parent1": "Slime Family (G)",
     "Parent2": "Nature Family (G)"
+  },
+  {
+    "Result": "Buffalogre",
+    "ResultNumber": 291,
+    "Parent1": "Beast Family (B)",
+    "Parent2": "Material Family (B)"
+  },
+  {
+    "Result": "Buffalogre",
+    "ResultNumber": 291,
+    "Parent1": "Exterminape",
+    "Parent1Number": "275",
+    "Parent2": "Fowl Beast",
+    "Parent2Number": "199"
+  },
+  {
+    "Result": "Buffalogre",
+    "ResultNumber": 291,
+    "Parent1": "Fowl Beast",
+    "Parent1Number": "199",
+    "Parent2": "Crowgre",
+    "Parent2Number": "113"
   },
   {
     "Result": "Bullfinch",
@@ -146,6 +790,20 @@
     "Parent2Number": "69"
   },
   {
+    "Result": "Bunny Slime",
+    "ResultNumber": 39,
+    "Parent1": "Buddy Slime",
+    "Parent1Number": "5",
+    "Parent2": "Spiked Hare",
+    "Parent2Number": "248"
+  },
+  {
+    "Result": "Bunny Slime",
+    "ResultNumber": 39,
+    "Parent1": "Slime Family (D)",
+    "Parent2": "Beast Family (D)"
+  },
+  {
     "Result": "Burr Baby",
     "ResultNumber": 307,
     "Parent1": "Material Family (G)",
@@ -157,6 +815,32 @@
     "Parent1": "Burr Baby",
     "Parent1Number": "307",
     "Parent2": "Nature Family (Any)"
+  },
+  {
+    "Result": "Cactolotl",
+    "ResultNumber": 112,
+    "Parent1": "Dragon Family (C)",
+    "Parent2": "Nature Family (C)"
+  },
+  {
+    "Result": "Cactolotl",
+    "ResultNumber": 112,
+    "Parent1": "Drakularge",
+    "Parent1Number": "91",
+    "Parent2": "Tumbledweeb",
+    "Parent2Number": "182"
+  },
+  {
+    "Result": "Calasmos",
+    "ResultNumber": 569,
+    "GrandParent1A": "Mordegon, Lord of Shadows",
+    "GrandParent1ANumber": "553",
+    "GrandParent1B": "The Darkling",
+    "GrandParent1BNumber": "458",
+    "GrandParent2A": "Nelgel the Netherfiend",
+    "GrandParent2ANumber": "563",
+    "GrandParent2B": "Chiron",
+    "GrandParent2BNumber": "379"
   },
   {
     "Result": "Candy Cat",
@@ -197,6 +881,27 @@
     "Parent2Number": "146"
   },
   {
+    "Result": "Carnivine",
+    "ResultNumber": 188,
+    "Parent1": "Beanie Meanie",
+    "Parent1Number": "179",
+    "Parent2": "Undead Family (Any)"
+  },
+  {
+    "Result": "Carnivine",
+    "ResultNumber": 188,
+    "Parent1": "Nature Family (D)",
+    "Parent2": "Undead Family (D)"
+  },
+  {
+    "Result": "Carnivine",
+    "ResultNumber": 188,
+    "Parent1": "Treeface",
+    "Parent1Number": "483",
+    "Parent2": "Cannibox",
+    "Parent2Number": "323"
+  },
+  {
     "Result": "Cauldragon",
     "ResultNumber": 87,
     "Parent1": "Dragon Family (F)",
@@ -210,12 +915,210 @@
     "Parent2": "Undead Family (Any)"
   },
   {
+    "Result": "Chewlip",
+    "ResultNumber": 214,
+    "Parent1": "Carnivine",
+    "Parent1Number": "188",
+    "Parent2": "Goobonce",
+    "Parent2Number": "430"
+  },
+  {
+    "Result": "Chewlip",
+    "ResultNumber": 214,
+    "Parent1": "Carnivine",
+    "Parent1Number": "188",
+    "Parent2": "Bloodbonnets",
+    "Parent2Number": "431"
+  },
+  {
+    "Result": "Chewlip",
+    "ResultNumber": 214,
+    "Parent1": "Nature Family (B)",
+    "Parent2": "Undead Family (B)"
+  },
+  {
+    "Result": "Chihuawyrm",
+    "ResultNumber": 118,
+    "Parent1": "Dragon Family (B)",
+    "Parent2": "Beast Family (B)"
+  },
+  {
+    "Result": "Chihuawyrm",
+    "ResultNumber": 118,
+    "Parent1": "Spitzfire",
+    "Parent1Number": "107",
+    "Parent2": "Bongo Fandango",
+    "Parent2Number": "356"
+  },
+  {
+    "Result": "Chillanodon",
+    "ResultNumber": 89,
+    "Parent1": "Pteranodon",
+    "Parent1Number": "77",
+    "Parent2": "Snowmangler",
+    "Parent2Number": "14"
+  },
+  {
+    "Result": "Chimaera",
+    "ResultNumber": 174,
+    "Parent1": "Bullfinch",
+    "Parent1Number": "158",
+    "Parent2": "Gremlin",
+    "Parent2Number": "381"
+  },
+  {
+    "Result": "Chimaera",
+    "ResultNumber": 174,
+    "Parent1": "Nature Family (E)",
+    "Parent2": "Demon Family (E)"
+  },
+  {
+    "Result": "Chiron",
+    "ResultNumber": 379,
+    "Parent1": "Sagittar",
+    "Parent1Number": "371",
+    "Parent2": "Überkilling Machine",
+    "Parent2Number": "377"
+  },
+  {
+    "Result": "Clobster",
+    "ResultNumber": 205,
+    "Parent1": "Palooka Prawn",
+    "Parent1Number": "186",
+    "Parent2": "Golem",
+    "Parent2Number": "364"
+  },
+  {
+    "Result": "Clobster",
+    "ResultNumber": 205,
+    "Parent1": "Palooka Prawn",
+    "Parent1Number": "186",
+    "Parent2": "Soy Soldier",
+    "Parent2Number": "510"
+  },
+  {
+    "Result": "Clockwork Cuckoo",
+    "ResultNumber": 327,
+    "Parent1": "Mecha-Mynah",
+    "Parent1Number": "312",
+    "Parent2": "Cyclown",
+    "Parent2Number": "162"
+  },
+  {
     "Result": "Coconut Slime",
     "ResultNumber": 20,
     "Parent1": "Buddy Slime",
     "Parent1Number": "5",
     "Parent2": "Piña Marauder",
     "Parent2Number": "382"
+  },
+  {
+    "Result": "Coralossus",
+    "ResultNumber": 340,
+    "Parent1": "Gold Golem",
+    "Parent1Number": "316",
+    "Parent2": "Octopot",
+    "Parent2Number": "176"
+  },
+  {
+    "Result": "Coralossus",
+    "ResultNumber": 340,
+    "Parent1": "Material Family (D)",
+    "Parent2": "Dragon Family (D)"
+  },
+  {
+    "Result": "Corpse Corporal",
+    "ResultNumber": 517,
+    "Parent1": "Undead Family (C)",
+    "Parent2": "Beast Family (C)"
+  },
+  {
+    "Result": "Corpse Corporal",
+    "ResultNumber": 517,
+    "Parent1": "Walking Corpse",
+    "Parent1Number": "471",
+    "Parent2": "Crabber Dabber Doo",
+    "Parent2Number": "184"
+  },
+  {
+    "Result": "Corpse Corporal",
+    "ResultNumber": 517,
+    "Parent1": "Walking Corpse",
+    "Parent1Number": "471",
+    "Parent2": "Flatulent Ferret",
+    "Parent2Number": "263"
+  },
+  {
+    "Result": "Corpse Gladiator",
+    "ResultNumber": 506,
+    "Parent1": "Robo'sun",
+    "Parent1Number": "500",
+    "Parent2": "Lantenant",
+    "Parent2Number": "332"
+  },
+  {
+    "Result": "Corvus",
+    "ResultNumber": 554,
+    "GrandParent1A": "Barbarus",
+    "GrandParent1ANumber": "140",
+    "GrandParent1B": "Lieutenant Goresby-Purrvis",
+    "GrandParent1BNumber": "445",
+    "GrandParent2A": "Lieutenant Goreham-Hogg",
+    "GrandParent2ANumber": "449",
+    "GrandParent2B": "Lieutenant Hootingham-Gore",
+    "GrandParent2BNumber": "448"
+  },
+  {
+    "Result": "Cosmic Candislime",
+    "ResultNumber": 57,
+    "Parent1": "Sugarstar Slime",
+    "Parent1Number": "26",
+    "Parent2": "Admirer",
+    "Parent2Number": "366"
+  },
+  {
+    "Result": "Cosmic Chimaera",
+    "ResultNumber": 206,
+    "Parent1": "Chimaera",
+    "Parent1Number": "174",
+    "Parent2": "Drackyma",
+    "Parent2Number": "426"
+  },
+  {
+    "Result": "Cosmic Chimaera",
+    "ResultNumber": 206,
+    "Parent1": "Chimaera",
+    "Parent1Number": "174",
+    "Parent2": "Luneyetic",
+    "Parent2Number": "283"
+  },
+  {
+    "Result": "Cosmic Chimaera",
+    "ResultNumber": 206,
+    "Parent1": "Nature Family (B)",
+    "Parent2": "Beast Family (B)"
+  },
+  {
+    "Result": "Crabber Dabber Doo",
+    "ResultNumber": 184,
+    "Parent1": "Crabid",
+    "Parent1Number": "164",
+    "Parent2": "Drohl Diabolist",
+    "Parent2Number": "487"
+  },
+  {
+    "Result": "Crabber Dabber Doo",
+    "ResultNumber": 184,
+    "Parent1": "Nature Family (D)",
+    "Parent2": "Beast Family (D)"
+  },
+  {
+    "Result": "Crabble-Rouser",
+    "ResultNumber": 196,
+    "Parent1": "Smashin' Crab",
+    "Parent1Number": "172",
+    "Parent2": "Putric Stinkenheimer",
+    "Parent2Number": "494"
   },
   {
     "Result": "Crabid",
@@ -240,10 +1143,63 @@
     "Parent2Number": "318"
   },
   {
+    "Result": "Cross Bones",
+    "ResultNumber": 527,
+    "Parent1": "Robo'sun",
+    "Parent1Number": "500",
+    "Parent2": "Old Man of the Sea",
+    "Parent2Number": "427"
+  },
+  {
+    "Result": "Cross Bones",
+    "ResultNumber": 527,
+    "Parent1": "Undead Family (B)",
+    "Parent2": "Nature Family (B)"
+  },
+  {
+    "Result": "Cross Eye",
+    "ResultNumber": 256,
+    "Parent1": "Powie Yowie",
+    "Parent1Number": "237",
+    "Parent2": "Winky",
+    "Parent2Number": "380"
+  },
+  {
+    "Result": "Cross Eye",
+    "ResultNumber": 256,
+    "Parent1": "See Urchin",
+    "Parent1Number": "392",
+    "Parent2": "Beast Family (Any)"
+  },
+  {
+    "Result": "Crowgre",
+    "ResultNumber": 113,
+    "Parent1": "Liege Lizard",
+    "Parent1Number": "110",
+    "Parent2": "Gryphon",
+    "Parent2Number": "410"
+  },
+  {
     "Result": "Cruelcumber",
     "ResultNumber": 150,
     "Parent1": "Nature Family (G)",
     "Parent2": "Material Family (G)"
+  },
+  {
+    "Result": "Crystal Harmonyx",
+    "ResultNumber": 359,
+    "Parent1": "Flamethrower",
+    "Parent1Number": "355",
+    "Parent2": "Blizzybody",
+    "Parent2Number": "353"
+  },
+  {
+    "Result": "Crystal Harmonyx",
+    "ResultNumber": 359,
+    "Parent1": "Penny Pincher",
+    "Parent1Number": "350",
+    "Parent2": "Motley Foozler",
+    "Parent2Number": "523"
   },
   {
     "Result": "Cumaulus",
@@ -252,10 +1208,80 @@
     "Parent2": "Nature Family (G)"
   },
   {
+    "Result": "Cumulus Rex",
+    "ResultNumber": 361,
+    "Parent1": "Material Family (B)",
+    "Parent2": "Nature Family (B)"
+  },
+  {
+    "Result": "Cumulus Rex",
+    "ResultNumber": 361,
+    "Parent1": "Sky Fry",
+    "Parent1Number": "311",
+    "Parent2": "Professaurus",
+    "Parent2Number": "117"
+  },
+  {
+    "Result": "Cureslime",
+    "ResultNumber": 54,
+    "Parent1": "Man o' War",
+    "Parent1Number": "27",
+    "Parent2": "Ewwnicorn",
+    "Parent2Number": "270"
+  },
+  {
+    "Result": "Cureslime",
+    "ResultNumber": 54,
+    "Parent1": "Slime Family (C)",
+    "Parent2": "Nature Family (C)"
+  },
+  {
+    "Result": "Cursed Crooner",
+    "ResultNumber": 498,
+    "Parent1": "King Kelp",
+    "Parent1Number": "480",
+    "Parent2": "Hex Hellmet",
+    "Parent2Number": "488"
+  },
+  {
+    "Result": "Cyber Slime",
+    "ResultNumber": 38,
+    "Parent1": "Rubble Slime",
+    "Parent1Number": "28",
+    "Parent2": "Clockwork Cuckoo",
+    "Parent2Number": "327"
+  },
+  {
+    "Result": "Cyber Slime",
+    "ResultNumber": 38,
+    "Parent1": "Slime Family (D)",
+    "Parent2": "Material Family (D)"
+  },
+  {
     "Result": "Cyclown",
     "ResultNumber": 162,
     "Parent1": "Nature Family (F)",
     "Parent2": "Material Family (F)"
+  },
+  {
+    "Result": "Dame Cob",
+    "ResultNumber": 213,
+    "Parent1": "Odd Cob",
+    "Parent1Number": "163",
+    "Parent2": "Vampire Succubat",
+    "Parent2Number": "429"
+  },
+  {
+    "Result": "Damniuni",
+    "ResultNumber": 540,
+    "GrandParent1A": "Kamashki",
+    "GrandParent1ANumber": "537",
+    "GrandParent1B": "Klashmi",
+    "GrandParent1BNumber": "538",
+    "GrandParent2A": "Blamara",
+    "GrandParent2ANumber": "542",
+    "GrandParent2B": "Baron von Bellycose",
+    "GrandParent2BNumber": "454"
   },
   {
     "Result": "Damselfly",
@@ -281,6 +1307,114 @@
     "Parent2Number": "152"
   },
   {
+    "Result": "Dancing Flame",
+    "ResultNumber": 346,
+    "Parent1": "Hell Niño",
+    "Parent1Number": "335",
+    "Parent2": "Minidemon",
+    "Parent2Number": "409"
+  },
+  {
+    "Result": "Dancing Flame",
+    "ResultNumber": 346,
+    "Parent1": "Material Family (D)",
+    "Parent2": "Nature Family (D)"
+  },
+  {
+    "Result": "Dangelabra",
+    "ResultNumber": 412,
+    "Parent1": "Hangelabra",
+    "Parent1Number": "395",
+    "Parent2": "Float-o-Copier",
+    "Parent2Number": "491"
+  },
+  {
+    "Result": "Dark King Slime",
+    "ResultNumber": 48,
+    "Parent1": "Dark Slime",
+    "Parent1Number": "31",
+    "Parent2": "King Slime",
+    "Parent2Number": "35"
+  },
+  {
+    "Result": "Dark King Slime",
+    "ResultNumber": 48,
+    "Parent1": "Slime Family (C)",
+    "Parent2": "Demon Family (C)"
+  },
+  {
+    "Result": "Dark Sabrecat",
+    "ResultNumber": 287,
+    "Parent1": "Beast Family (B)",
+    "Parent2": "Undead Family (B)"
+  },
+  {
+    "Result": "Dark Sabrecat",
+    "ResultNumber": 287,
+    "Parent1": "Great Sabrecat",
+    "Parent1Number": "264",
+    "Parent2": "Ashen Ashashin",
+    "Parent2Number": "422"
+  },
+  {
+    "Result": "Dark Sabrecub",
+    "ResultNumber": 252,
+    "Parent1": "Beast Family (E)",
+    "Parent2": "Undead Family (E)"
+  },
+  {
+    "Result": "Dark Sabrecub",
+    "ResultNumber": 252,
+    "Parent1": "Great Sabrecub",
+    "Parent1Number": "232",
+    "Parent2": "Shadow",
+    "Parent2Number": "473"
+  },
+  {
+    "Result": "Dark Slime",
+    "ResultNumber": 31,
+    "Parent1": "Drake Slime",
+    "Parent1Number": "19",
+    "Parent2": "Succubat",
+    "Parent2Number": "391"
+  },
+  {
+    "Result": "Dark Slime",
+    "ResultNumber": 31,
+    "Parent1": "Slime Family (E)",
+    "Parent2": "Demon Family (E)"
+  },
+  {
+    "Result": "Delusionist",
+    "ResultNumber": 437,
+    "Parent1": "Beastmaster",
+    "Parent1Number": "421",
+    "Parent2": "Cosmic Candislime",
+    "Parent2Number": "57"
+  },
+  {
+    "Result": "Demon-at-Arms",
+    "ResultNumber": 525,
+    "Parent1": "Skeleton Swordsman",
+    "Parent1Number": "496",
+    "Parent2": "Sintaur",
+    "Parent2Number": "423"
+  },
+  {
+    "Result": "Demon-at-Arms",
+    "ResultNumber": 525,
+    "Parent1": "Skeleton Swordsman",
+    "Parent1Number": "496",
+    "Parent2": "Metal Heavy",
+    "Parent2Number": "349"
+  },
+  {
+    "Result": "Demon-at-Arms",
+    "ResultNumber": 525,
+    "Parent1": "Undead Family (B)",
+    "Parent2": "Demon Family (B)"
+  },
+  {
     "Result": "Dessert Demon",
     "ResultNumber": 394,
     "Parent1": "Imp",
@@ -289,10 +1423,102 @@
     "Parent2Number": "20"
   },
   {
+    "Result": "Dhoulmagus",
+    "ResultNumber": 557,
+    "Parent1": "Evil Sir Leopold",
+    "Parent1Number": "300",
+    "Parent2": "Don Mole",
+    "Parent2Number": "289"
+  },
+  {
+    "Result": "Diamond Slime",
+    "ResultNumber": 56,
+    "Parent1": "Metal King Slime",
+    "Parent1Number": "63",
+    "Parent2": "Goodybag",
+    "Parent2Number": "326"
+  },
+  {
+    "Result": "Diamond Slime",
+    "ResultNumber": 56,
+    "Parent1": "Metal King Slime",
+    "Parent1Number": "63",
+    "Parent2": "Scallop Slime",
+    "Parent2Number": "7"
+  },
+  {
+    "Result": "Discombombulator",
+    "ResultNumber": 505,
+    "Parent1": "Soft Serve Spook",
+    "Parent1Number": "468",
+    "Parent2": "Ticking Timeburrm",
+    "Parent2Number": "334"
+  },
+  {
+    "Result": "Discombombulator",
+    "ResultNumber": 505,
+    "Parent1": "Undead Family (D)",
+    "Parent2": "Slime Family (D)"
+  },
+  {
+    "Result": "Don Mole",
+    "ResultNumber": 289,
+    "Parent1": "Maniacal Mole",
+    "Parent1Number": "276",
+    "Parent2": "Greater Platypunk",
+    "Parent2Number": "281"
+  },
+  {
+    "Result": "Don Mole",
+    "ResultNumber": 289,
+    "Parent1": "Maniacal Mole",
+    "Parent1Number": "276",
+    "Parent2": "Hammerhood Honcho",
+    "Parent2Number": "274"
+  },
+  {
+    "Result": "Dora-in-Grey",
+    "ResultNumber": 526,
+    "Parent1": "Iron Maiden",
+    "Parent1Number": "492",
+    "Parent2": "Chewlip",
+    "Parent2Number": "214"
+  },
+  {
     "Result": "Dracky",
     "ResultNumber": 383,
     "Parent1": "Demon Family (G)",
     "Parent2": "Dragon Family (G)"
+  },
+  {
+    "Result": "Drackyma",
+    "ResultNumber": 426,
+    "Parent1": "Demon Family (C)",
+    "Parent2": "Slime Family (C)"
+  },
+  {
+    "Result": "Drackyma",
+    "ResultNumber": 426,
+    "Parent1": "Dracky",
+    "Parent1Number": "383",
+    "Parent2": "Horknight",
+    "Parent2Number": "187"
+  },
+  {
+    "Result": "Drackyma",
+    "ResultNumber": 426,
+    "Parent1": "Dracky",
+    "Parent1Number": "383",
+    "Parent2": "Dangelabra",
+    "Parent2Number": "412"
+  },
+  {
+    "Result": "Dracomech",
+    "ResultNumber": 374,
+    "Parent1": "Slaughtomaton",
+    "Parent1Number": "372",
+    "Parent2": "Mechan-o'-Wyrm",
+    "Parent2Number": "135"
   },
   {
     "Result": "Drag Racer",
@@ -309,12 +1535,111 @@
     "Parent2Number": "223"
   },
   {
+    "Result": "Drag-Goof",
+    "ResultNumber": 95,
+    "Parent1": "Croc-a-Bugle-Doo",
+    "Parent1Number": "82",
+    "Parent2": "Undead Family (Any)"
+  },
+  {
+    "Result": "Drag-Goof",
+    "ResultNumber": 95,
+    "Parent1": "Dragon Family (E)",
+    "Parent2": "Undead Family (E)"
+  },
+  {
+    "Result": "Drag-Goof",
+    "ResultNumber": 95,
+    "Parent1": "Seasaur",
+    "Parent1Number": "81",
+    "Parent2": "Guaardvark",
+    "Parent2Number": "241"
+  },
+  {
+    "Result": "Drag-Goon",
+    "ResultNumber": 115,
+    "Parent1": "Drag-Goof",
+    "Parent1Number": "95",
+    "Parent2": "Rotten Apple",
+    "Parent2Number": "181"
+  },
+  {
+    "Result": "Drag-Goon",
+    "ResultNumber": 115,
+    "Parent1": "Dragon Family (C)",
+    "Parent2": "Beast Family (C)"
+  },
+  {
+    "Result": "Dragon Rider",
+    "ResultNumber": 103,
+    "Parent1": "Dragon Family (D)",
+    "Parent2": "Demon Family (D)"
+  },
+  {
+    "Result": "Dragon Rider",
+    "ResultNumber": 103,
+    "Parent1": "Family Knight",
+    "Parent1Number": "580",
+    "Parent2": "Icy Dragling",
+    "Parent2Number": "75"
+  },
+  {
+    "Result": "Dragon Rider",
+    "ResultNumber": 103,
+    "Parent1": "Sizzard",
+    "Parent1Number": "96",
+    "Parent2": "Midnight Horknight",
+    "Parent2Number": "157"
+  },
+  {
+    "Result": "Dragon Slime",
+    "ResultNumber": 37,
+    "Parent1": "Drake Slime",
+    "Parent1Number": "19",
+    "Parent2": "Grinferno",
+    "Parent2Number": "481"
+  },
+  {
+    "Result": "Dragon Slime",
+    "ResultNumber": 37,
+    "Parent1": "Slime Family (D)",
+    "Parent2": "Dragon Family (D)"
+  },
+  {
+    "Result": "Dragon Zombie",
+    "ResultNumber": 501,
+    "Parent1": "Bona Constrictor",
+    "Parent1Number": "484",
+    "Parent2": "Green Dragon",
+    "Parent2Number": "94"
+  },
+  {
+    "Result": "Dragon Zombie",
+    "ResultNumber": 501,
+    "Parent1": "Undead Family (D)",
+    "Parent2": "Dragon Family (D)"
+  },
+  {
     "Result": "Dragonthorn",
     "ResultNumber": 70,
-    "Parent1": "Burr Baby",
-    "Parent1Number": "307",
-    "Parent2": "Pteranodon",
-    "Parent2Number": "77"
+    "Parent1": "Pteranodon",
+    "Parent1Number": "77",
+    "Parent2": "Burr Baby",
+    "Parent2Number": "307"
+  },
+  {
+    "Result": "Draguar",
+    "ResultNumber": 285,
+    "Parent1": "Beast Family (B)",
+    "Parent2": "Demon Family (B)"
+  },
+  {
+    "Result": "Draguar",
+    "ResultNumber": 285,
+    "Parent1": "Missing Lynx",
+    "Parent1Number": "261",
+    "Parent2": "Liege Lizard",
+    "Parent2Number": "110"
   },
   {
     "Result": "Drake Slime",
@@ -338,6 +1663,64 @@
     "Parent2Number": "73"
   },
   {
+    "Result": "Drakenstein",
+    "ResultNumber": 521,
+    "Parent1": "Dragon Zombie",
+    "Parent1Number": "501",
+    "Parent2": "Infanticore",
+    "Parent2Number": "284"
+  },
+  {
+    "Result": "Drakenstein",
+    "ResultNumber": 521,
+    "Parent1": "Undead Family (B)",
+    "Parent2": "Dragon Family (B)"
+  },
+  {
+    "Result": "Drakulard",
+    "ResultNumber": 120,
+    "Parent1": "Dragon Family (B)",
+    "Parent2": "Slime Family (B)"
+  },
+  {
+    "Result": "Drakulard",
+    "ResultNumber": 120,
+    "Parent1": "Drakularge",
+    "Parent1Number": "91",
+    "Parent2": "Jowler",
+    "Parent2Number": "282"
+  },
+  {
+    "Result": "Drakularge",
+    "ResultNumber": 91,
+    "Parent1": "Jargon",
+    "Parent1Number": "86",
+    "Parent2": "Goodybag",
+    "Parent2Number": "326"
+  },
+  {
+    "Result": "Dread Dragon",
+    "ResultNumber": 131,
+    "Parent1": "Green Dragon",
+    "Parent1Number": "94",
+    "Parent2": "Golem",
+    "Parent2Number": "364"
+  },
+  {
+    "Result": "Dread Dragooner",
+    "ResultNumber": 123,
+    "Parent1": "Dragon Family (B)",
+    "Parent2": "Undead Family (B)"
+  },
+  {
+    "Result": "Dread Dragooner",
+    "ResultNumber": 123,
+    "Parent1": "Dragon Rider",
+    "Parent1Number": "103",
+    "Parent2": "Corpse Corporal",
+    "Parent2Number": "517"
+  },
+  {
     "Result": "Dread Squirrel",
     "ResultNumber": 236,
     "Parent1": "Beast Family (F)",
@@ -351,6 +1734,20 @@
     "Parent2": "Nature Family (Any)"
   },
   {
+    "Result": "Drohl Diabolist",
+    "ResultNumber": 487,
+    "Parent1": "Drohl Drone",
+    "Parent1Number": "466",
+    "Parent2": "Prestidigitator",
+    "Parent2Number": "398"
+  },
+  {
+    "Result": "Drohl Diabolist",
+    "ResultNumber": 487,
+    "Parent1": "Undead Family (E)",
+    "Parent2": "Slime Family (E)"
+  },
+  {
     "Result": "Drohl Drone",
     "ResultNumber": 466,
     "Parent1": "Funghoul",
@@ -359,12 +1756,72 @@
     "Parent2Number": "151"
   },
   {
+    "Result": "Drygon",
+    "ResultNumber": 99,
+    "Parent1": "Dragon Family (D)",
+    "Parent2": "Undead Family (D)"
+  },
+  {
+    "Result": "Drygon",
+    "ResultNumber": 99,
+    "Parent1": "Vegandragora",
+    "Parent1Number": "74",
+    "Parent2": "Dark Sabrecub",
+    "Parent2Number": "252"
+  },
+  {
+    "Result": "Dullahan",
+    "ResultNumber": 512,
+    "Parent1": "Knight Errant",
+    "Parent1Number": "419",
+    "Parent2": "Ogre",
+    "Parent2Number": "402"
+  },
+  {
+    "Result": "Dullahan",
+    "ResultNumber": 512,
+    "Parent1": "Undead Family (C)",
+    "Parent2": "Material Family (C)"
+  },
+  {
+    "Result": "Dwight",
+    "ResultNumber": 535,
+    "Parent1": "Brownie",
+    "Parent1Number": "257",
+    "Parent2": "Slime Knight",
+    "Parent2Number": "16"
+  },
+  {
     "Result": "Eggsoskeleton",
     "ResultNumber": 303,
     "Parent1": "Mecha-Mynah",
     "Parent1Number": "312",
     "Parent2": "Bad Egg",
     "Parent2Number": "6"
+  },
+  {
+    "Result": "Elysian Dragling",
+    "ResultNumber": 128,
+    "Parent1": "Icy Dragling",
+    "Parent1Number": "75",
+    "Parent2": "Phoenix",
+    "Parent2Number": "218"
+  },
+  {
+    "Result": "Emperor Slime",
+    "ResultNumber": 66,
+    "Parent1": "Diamond Slime",
+    "Parent1Number": "56",
+    "Parent2": "King Jester Slime",
+    "Parent2Number": "55"
+  },
+  {
+    "Result": "Equinox",
+    "ResultNumber": 298,
+    "Parent1": "Tantamount",
+    "Parent1Number": "294",
+    "Parent2": "Black Dragon",
+    "Parent2Number": "125"
   },
   {
     "Result": "Erazor Blade",
@@ -380,6 +1837,24 @@
     "Parent2": "Material Family (Any)"
   },
   {
+    "Result": "Escudogre",
+    "ResultNumber": 330,
+    "Parent1": "Material Family (E)",
+    "Parent2": "Beast Family (E)"
+  },
+  {
+    "Result": "Estark",
+    "ResultNumber": 567,
+    "GrandParent1A": "Psaro the Manslayer",
+    "GrandParent1ANumber": "556",
+    "GrandParent1B": "Randolfo the Tyrant",
+    "GrandParent1BNumber": "564",
+    "GrandParent2A": "Nimzo",
+    "GrandParent2ANumber": "561",
+    "GrandParent2B": "Bjørn",
+    "GrandParent2BNumber": "301"
+  },
+  {
     "Result": "Ethereal Serpent",
     "ResultNumber": 83,
     "Parent1": "Flython",
@@ -388,10 +1863,79 @@
     "Parent2Number": "304"
   },
   {
+    "Result": "Evil Sir Leopold",
+    "ResultNumber": 300,
+    "Parent1": "Dark Sabrecat",
+    "Parent1Number": "287",
+    "Parent2": "Wight King",
+    "Parent2Number": "528"
+  },
+  {
+    "Result": "Ewwnicorn",
+    "ResultNumber": 270,
+    "Parent1": "Angel Slime",
+    "Parent1Number": "24",
+    "Parent2": "Beast Family (Any)"
+  },
+  {
+    "Result": "Ewwnicorn",
+    "ResultNumber": 270,
+    "Parent1": "Spiked Hare",
+    "Parent1Number": "248",
+    "Parent2": "Icy Dragling",
+    "Parent2Number": "75"
+  },
+  {
+    "Result": "Exterminape",
+    "ResultNumber": 275,
+    "Parent1": "Ursa Major",
+    "Parent1Number": "251",
+    "Parent2": "Silvapithecus",
+    "Parent2Number": "413"
+  },
+  {
+    "Result": "Eyevory Tusk-Tusk",
+    "ResultNumber": 290,
+    "Parent1": "Beast Family (B)",
+    "Parent2": "Nature Family (B)"
+  },
+  {
+    "Result": "Eyevory Tusk-Tusk",
+    "ResultNumber": 290,
+    "Parent1": "Napir",
+    "Parent1Number": "247",
+    "Parent2": "Moosifer",
+    "Parent2Number": "420"
+  },
+  {
+    "Result": "Fancy Slime Balls",
+    "ResultNumber": 49,
+    "Parent1": "Slime Balls",
+    "Parent1Number": "25",
+    "Parent2": "Funky Chicken",
+    "Parent2Number": "189"
+  },
+  {
+    "Result": "Fandangow",
+    "ResultNumber": 195,
+    "Parent1": "Cactiball",
+    "Parent1Number": "165",
+    "Parent2": "Funky Chicken",
+    "Parent2Number": "189"
+  },
+  {
     "Result": "Fat Rat",
     "ResultNumber": 227,
     "Parent1": "Beast Family (G)",
     "Parent2": "Undead Family (G)"
+  },
+  {
+    "Result": "Faux Dowager",
+    "ResultNumber": 439,
+    "Parent1": "Malgorhythm",
+    "Parent1Number": "428",
+    "Parent2": "Dame Cob",
+    "Parent2Number": "213"
   },
   {
     "Result": "Feral Slime",
@@ -408,10 +1952,127 @@
     "Parent2": "Nature Family (G)"
   },
   {
+    "Result": "Firebird",
+    "ResultNumber": 210,
+    "Parent1": "Hades Condor",
+    "Parent1Number": "201",
+    "Parent2": "Flamethrower",
+    "Parent2Number": "355"
+  },
+  {
+    "Result": "Firebird",
+    "ResultNumber": 210,
+    "Parent1": "Nature Family (B)",
+    "Parent2": "Dragon Family (B)"
+  },
+  {
     "Result": "Firespirit",
     "ResultNumber": 469,
     "Parent1": "Undead Family (G)",
     "Parent2": "Dragon Family (G)"
+  },
+  {
+    "Result": "Firn Fiend",
+    "ResultNumber": 343,
+    "Parent1": "Frostburn",
+    "Parent1Number": "345",
+    "Parent2": "Well Wisher",
+    "Parent2Number": "337"
+  },
+  {
+    "Result": "Firn Fiend",
+    "ResultNumber": 343,
+    "Parent1": "Rockbomb",
+    "Parent1Number": "333",
+    "Parent2": "Undead Family (Any)"
+  },
+  {
+    "Result": "Flamethrower",
+    "ResultNumber": 355,
+    "Parent1": "Dancing Flame",
+    "Parent1Number": "346",
+    "Parent2": "Gargoyle",
+    "Parent2Number": "262"
+  },
+  {
+    "Result": "Flamethrower",
+    "ResultNumber": 355,
+    "Parent1": "Material Family (C)",
+    "Parent2": "Dragon Family (C)"
+  },
+  {
+    "Result": "Flamethrower",
+    "ResultNumber": 355,
+    "Parent1": "Scuttle Slime",
+    "Parent1Number": "40",
+    "Parent2": "Hypothermion",
+    "Parent2Number": "411"
+  },
+  {
+    "Result": "Flapdragon",
+    "ResultNumber": 111,
+    "Parent1": "Dragon Family (C)",
+    "Parent2": "Undead Family (C)"
+  },
+  {
+    "Result": "Flapdragon",
+    "ResultNumber": 111,
+    "Parent1": "Flython",
+    "Parent1Number": "80",
+    "Parent2": "Gryphon",
+    "Parent2Number": "410"
+  },
+  {
+    "Result": "Flatulent Ferret",
+    "ResultNumber": 263,
+    "Parent1": "Beast Family (D)",
+    "Parent2": "Undead Family (D)"
+  },
+  {
+    "Result": "Flatulent Ferret",
+    "ResultNumber": 263,
+    "Parent1": "Funky Ferret",
+    "Parent1Number": "228",
+    "Parent2": "Fromage Fey",
+    "Parent2Number": "329"
+  },
+  {
+    "Result": "Float-o-Copier",
+    "ResultNumber": 491,
+    "Parent1": "Firespirit",
+    "Parent1Number": "469",
+    "Parent2": "Sugarstar Slime",
+    "Parent2Number": "26"
+  },
+  {
+    "Result": "Fluffy",
+    "ResultNumber": 565,
+    "Parent1": "Prism Peacock",
+    "Parent1Number": "221",
+    "Parent2": "Kamashki",
+    "Parent2Number": "537"
+  },
+  {
+    "Result": "Flutter Slime",
+    "ResultNumber": 47,
+    "Parent1": "Slime Family (C)",
+    "Parent2": "Dragon Family (C)"
+  },
+  {
+    "Result": "Flutter Slime",
+    "ResultNumber": 47,
+    "Parent1": "Wing Slime",
+    "Parent1Number": "8",
+    "Parent2": "Zaptile",
+    "Parent2Number": "183"
+  },
+  {
+    "Result": "Flutter Slime",
+    "ResultNumber": 47,
+    "Parent1": "Wing Slime",
+    "Parent1Number": "8",
+    "Parent2": "Bag o' Tricks",
+    "Parent2Number": "344"
   },
   {
     "Result": "Flython",
@@ -428,11 +2089,49 @@
     "Parent2": "Demon Family (F)"
   },
   {
+    "Result": "Foebergine",
+    "ResultNumber": 200,
+    "Parent1": "Nature Family (C)",
+    "Parent2": "Slime Family (C)"
+  },
+  {
+    "Result": "Foebergine",
+    "ResultNumber": 200,
+    "Parent1": "Woebergine",
+    "Parent1Number": "152",
+    "Parent2": "Screwy Squirrel",
+    "Parent2Number": "269"
+  },
+  {
     "Result": "Foo Dog",
     "ResultNumber": 315,
     "Parent1": "Putrefido",
     "Parent1Number": "459",
     "Parent2": "Material Family (Any)"
+  },
+  {
+    "Result": "Fouler Jowler",
+    "ResultNumber": 295,
+    "Parent1": "Jowler",
+    "Parent1Number": "282",
+    "Parent2": "King Slick Slime",
+    "Parent2Number": "60"
+  },
+  {
+    "Result": "Fowl Beast",
+    "ResultNumber": 199,
+    "Parent1": "Bullfinch",
+    "Parent1Number": "158",
+    "Parent2": "Red Mist",
+    "Parent2Number": "352"
+  },
+  {
+    "Result": "Freezing Fog",
+    "ResultNumber": 336,
+    "Parent1": "Cumaulus",
+    "Parent1Number": "304",
+    "Parent2": "Snowmangler",
+    "Parent2Number": "14"
   },
   {
     "Result": "Fright Bulb",
@@ -443,10 +2142,48 @@
     "Parent2Number": "152"
   },
   {
+    "Result": "Fright Knight",
+    "ResultNumber": 514,
+    "Parent1": "Skeleton Swordsman",
+    "Parent1Number": "496",
+    "Parent2": "Harmour",
+    "Parent2Number": "331"
+  },
+  {
+    "Result": "Frighturn",
+    "ResultNumber": 351,
+    "Parent1": "Urnexpected",
+    "Parent1Number": "314",
+    "Parent2": "Discombombulator",
+    "Parent2Number": "505"
+  },
+  {
+    "Result": "Fromage Fey",
+    "ResultNumber": 329,
+    "Parent1": "Fromage Fray",
+    "Parent1Number": "310",
+    "Parent2": "Drohl Diabolist",
+    "Parent2Number": "487"
+  },
+  {
     "Result": "Fromage Fray",
     "ResultNumber": 310,
     "Parent1": "Material Family (G)",
     "Parent2": "Beast Family (G)"
+  },
+  {
+    "Result": "Frostburn",
+    "ResultNumber": 345,
+    "Parent1": "Freezing Fog",
+    "Parent1Number": "336",
+    "Parent2": "Minidemon",
+    "Parent2Number": "409"
+  },
+  {
+    "Result": "Frostburn",
+    "ResultNumber": 345,
+    "Parent1": "Material Family (D)",
+    "Parent2": "Undead Family (D)"
   },
   {
     "Result": "Funghoul",
@@ -457,10 +2194,105 @@
     "Parent2Number": "146"
   },
   {
+    "Result": "Funky Chicken",
+    "ResultNumber": 189,
+    "Parent1": "Nature Family (D)",
+    "Parent2": "Slime Family (D)"
+  },
+  {
+    "Result": "Funky Chicken",
+    "ResultNumber": 189,
+    "Parent1": "Quack Up",
+    "Parent1Number": "177",
+    "Parent2": "Croc-a-Bugle-Doo",
+    "Parent2Number": "82"
+  },
+  {
+    "Result": "Funky Chicken",
+    "ResultNumber": 189,
+    "Parent1": "Smirking Serpent",
+    "Parent1Number": "579",
+    "Parent2": "Kingfuschia",
+    "Parent2Number": "153"
+  },
+  {
     "Result": "Funky Ferret",
     "ResultNumber": 228,
     "Parent1": "Beast Family (G)",
     "Parent2": "Dragon Family (G)"
+  },
+  {
+    "Result": "Fuzzy",
+    "ResultNumber": 559,
+    "Parent1": "Greater Platypink",
+    "Parent1Number": "302",
+    "Parent2": "Klashmi",
+    "Parent2Number": "538"
+  },
+  {
+    "Result": "Gander",
+    "ResultNumber": 425,
+    "Parent1": "Peeper",
+    "Parent1Number": "404",
+    "Parent2": "Grincinerator",
+    "Parent2Number": "516"
+  },
+  {
+    "Result": "Gangleclaw",
+    "ResultNumber": 215,
+    "Parent1": "Mangleclaw",
+    "Parent1Number": "185",
+    "Parent2": "Tyrannoceratops",
+    "Parent2Number": "114"
+  },
+  {
+    "Result": "Gangleclaw",
+    "ResultNumber": 215,
+    "Parent1": "Mangleclaw",
+    "Parent1Number": "185",
+    "Parent2": "Bomboulder",
+    "Parent2Number": "358"
+  },
+  {
+    "Result": "Gangleclaw",
+    "ResultNumber": 215,
+    "Parent1": "Nature Family (B)",
+    "Parent2": "Material Family (B)"
+  },
+  {
+    "Result": "Gargoyle",
+    "ResultNumber": 262,
+    "Parent1": "Beast Family (D)",
+    "Parent2": "Demon Family (D)"
+  },
+  {
+    "Result": "Gargoyle",
+    "ResultNumber": 262,
+    "Parent1": "Grublin",
+    "Parent1Number": "249",
+    "Parent2": "Quack Up",
+    "Parent2Number": "177"
+  },
+  {
+    "Result": "Garuda",
+    "ResultNumber": 173,
+    "Parent1": "Bullfinch",
+    "Parent1Number": "158",
+    "Parent2": "Dragon Family (Any)"
+  },
+  {
+    "Result": "Garuda",
+    "ResultNumber": 173,
+    "Parent1": "Bullfinch",
+    "Parent1Number": "158",
+    "Parent2": "Avian Android",
+    "Parent2Number": "319"
+  },
+  {
+    "Result": "Garuda",
+    "ResultNumber": 173,
+    "Parent1": "Nature Family (E)",
+    "Parent2": "Dragon Family (E)"
   },
   {
     "Result": "Gasbagon",
@@ -478,10 +2310,48 @@
     "Parent2": "Slime Family (Any)"
   },
   {
+    "Result": "Gem Slime",
+    "ResultNumber": 64,
+    "Parent1": "Metal King Slime",
+    "Parent1Number": "63",
+    "Parent2": "Balhib",
+    "Parent2Number": "363"
+  },
+  {
+    "Result": "Gemon",
+    "ResultNumber": 447,
+    "Parent1": "Gryphon",
+    "Parent1Number": "410",
+    "Parent2": "Dark Sabrecat",
+    "Parent2Number": "287"
+  },
+  {
     "Result": "Ghost",
     "ResultNumber": 464,
     "Parent1": "Undead Family (G)",
     "Parent2": "Slime Family (G)"
+  },
+  {
+    "Result": "Gigantes",
+    "ResultNumber": 436,
+    "Parent1": "Boss Troll",
+    "Parent1Number": "416",
+    "Parent2": "Luneyetic",
+    "Parent2Number": "283"
+  },
+  {
+    "Result": "Gigantes",
+    "ResultNumber": 436,
+    "Parent1": "Demon Family (B)",
+    "Parent2": "Slime Family (B)"
+  },
+  {
+    "Result": "Gize the Red",
+    "ResultNumber": 134,
+    "Parent1": "Hyperanemon",
+    "Parent1Number": "442",
+    "Parent2": "Mandrake Marshal",
+    "Parent2Number": "122"
   },
   {
     "Result": "Gloomy Grublin",
@@ -498,12 +2368,151 @@
     "Parent2Number": "86"
   },
   {
+    "Result": "Golem",
+    "ResultNumber": 364,
+    "Parent1": "Material Family (B)",
+    "Parent2": "Beast Family (B)"
+  },
+  {
+    "Result": "Golem",
+    "ResultNumber": 364,
+    "Parent1": "Stone Golem",
+    "Parent1Number": "341",
+    "Parent2": "Hippoblockomus",
+    "Parent2Number": "279"
+  },
+  {
+    "Result": "Goobonce",
+    "ResultNumber": 430,
+    "Parent1": "Demon Family (C)",
+    "Parent2": "Nature Family (C)"
+  },
+  {
+    "Result": "Goobonce",
+    "ResultNumber": 430,
+    "Parent1": "Peeper",
+    "Parent1Number": "404",
+    "Parent2": "Slimecicle",
+    "Parent2Number": "41"
+  },
+  {
+    "Result": "Goodybag",
+    "ResultNumber": 326,
+    "Parent1": "Coconut Slime",
+    "Parent1Number": "20",
+    "Parent2": "Material Family (Any)"
+  },
+  {
+    "Result": "Goodybag",
+    "ResultNumber": 326,
+    "Parent1": "Material Family (E)",
+    "Parent2": "Slime Family (E)"
+  },
+  {
+    "Result": "Goodybag",
+    "ResultNumber": 326,
+    "Parent1": "Scallop Slime",
+    "Parent1Number": "7",
+    "Parent2": "Jingle Bug",
+    "Parent2Number": "166"
+  },
+  {
+    "Result": "Goomulonimbus",
+    "ResultNumber": 62,
+    "Parent1": "Slime Family (B)",
+    "Parent2": "Demon Family (B)"
+  },
+  {
     "Result": "Goonache Goodie",
     "ResultNumber": 2,
     "Parent1": "Shell Slime",
     "Parent1Number": "4",
     "Parent2": "Fromage Fray",
     "Parent2Number": "310"
+  },
+  {
+    "Result": "Gracos",
+    "ResultNumber": 446,
+    "Parent1": "Merman",
+    "Parent1Number": "397",
+    "Parent2": "Belial",
+    "Parent2Number": "452"
+  },
+  {
+    "Result": "Grandpa Slime",
+    "ResultNumber": 68,
+    "Parent1": "Gem Slime",
+    "Parent1Number": "64",
+    "Parent2": "Emperor Slime",
+    "Parent2Number": "66"
+  },
+  {
+    "Result": "Graven Idol",
+    "ResultNumber": 348,
+    "Parent1": "Pocus Poppet",
+    "Parent1Number": "324",
+    "Parent2": "Crabber Dabber Doo",
+    "Parent2Number": "184"
+  },
+  {
+    "Result": "Great Argon Lizard",
+    "ResultNumber": 108,
+    "Parent1": "Axesaurus",
+    "Parent1Number": "98",
+    "Parent2": "Boss Troll",
+    "Parent2Number": "416"
+  },
+  {
+    "Result": "Great Argon Lizard",
+    "ResultNumber": 108,
+    "Parent1": "Axesaurus",
+    "Parent1Number": "98",
+    "Parent2": "Greater Dracky",
+    "Parent2Number": "393"
+  },
+  {
+    "Result": "Great Argon Lizard",
+    "ResultNumber": 108,
+    "Parent1": "Dragon Family (C)",
+    "Parent2": "Slime Family (C)"
+  },
+  {
+    "Result": "Great Dragon",
+    "ResultNumber": 121,
+    "Parent1": "Great Argon Lizard",
+    "Parent1Number": "108",
+    "Parent2": "Hyperanemon",
+    "Parent2Number": "442"
+  },
+  {
+    "Result": "Great Dragon",
+    "ResultNumber": 121,
+    "Parent1": "Liege Lizard",
+    "Parent1Number": "110",
+    "Parent2": "Gangleclaw",
+    "Parent2Number": "215"
+  },
+  {
+    "Result": "Great Keeper",
+    "ResultNumber": 369,
+    "Parent1": "Living Statue",
+    "Parent1Number": "338",
+    "Parent2": "Balhib",
+    "Parent2Number": "363"
+  },
+  {
+    "Result": "Great Sabrecat",
+    "ResultNumber": 264,
+    "Parent1": "Beast Family (D)",
+    "Parent2": "Nature Family (D)"
+  },
+  {
+    "Result": "Great Sabrecat",
+    "ResultNumber": 264,
+    "Parent1": "Great Sabrecub",
+    "Parent1Number": "232",
+    "Parent2": "Nail Blighter",
+    "Parent2Number": "169"
   },
   {
     "Result": "Great Sabrecub",
@@ -528,10 +2537,134 @@
     "Parent2Number": "88"
   },
   {
+    "Result": "Greater Platypink",
+    "ResultNumber": 302,
+    "GrandParent1A": "Greater Platypunk",
+    "GrandParent1ANumber": "281",
+    "GrandParent1B": "Platygoth",
+    "GrandParent1BNumber": "277",
+    "GrandParent2A": "Slime Snack",
+    "GrandParent2ANumber": "61",
+    "GrandParent2B": "Bunny Slime",
+    "GrandParent2BNumber": "39"
+  },
+  {
+    "Result": "Greater Platypunk",
+    "ResultNumber": 281,
+    "Parent1": "Platypunk",
+    "Parent1Number": "234",
+    "Parent2": "King Slime",
+    "Parent2Number": "35"
+  },
+  {
+    "Result": "Green Dragon",
+    "ResultNumber": 94,
+    "Parent1": "Small Fry",
+    "Parent1Number": "73",
+    "Parent2": "Ursa Major",
+    "Parent2Number": "251"
+  },
+  {
+    "Result": "Green Dragon",
+    "ResultNumber": 94,
+    "Parent1": "Small Fry",
+    "Parent1Number": "73",
+    "Parent2": "Small Fry",
+    "Parent2Number": "73"
+  },
+  {
     "Result": "Gremlin",
     "ResultNumber": 381,
     "Parent1": "Demon Family (G)",
     "Parent2": "Beast Family (G)"
+  },
+  {
+    "Result": "Greygnarl",
+    "ResultNumber": 138,
+    "Parent1": "Alabast Dragon",
+    "Parent1Number": "133",
+    "Parent2": "Slionheart",
+    "Parent2Number": "65"
+  },
+  {
+    "Result": "Grim Rider",
+    "ResultNumber": 503,
+    "Parent1": "Skullrider",
+    "Parent1Number": "474",
+    "Parent2": "Harmour",
+    "Parent2Number": "331"
+  },
+  {
+    "Result": "Grim Rider",
+    "ResultNumber": 503,
+    "Parent1": "Undead Family (D)",
+    "Parent2": "Beast Family (D)"
+  },
+  {
+    "Result": "Grincinerator",
+    "ResultNumber": 516,
+    "Parent1": "Grinferno",
+    "Parent1Number": "481",
+    "Parent2": "Dangelabra",
+    "Parent2Number": "412"
+  },
+  {
+    "Result": "Grincinerator",
+    "ResultNumber": 516,
+    "Parent1": "Undead Family (C)",
+    "Parent2": "Dragon Family (C)"
+  },
+  {
+    "Result": "Grinferno",
+    "ResultNumber": 481,
+    "Parent1": "Firespirit",
+    "Parent1Number": "469",
+    "Parent2": "Ruff Ruffian",
+    "Parent2Number": "240"
+  },
+  {
+    "Result": "Grinferno",
+    "ResultNumber": 481,
+    "Parent1": "Undead Family (E)",
+    "Parent2": "Beast Family (E)"
+  },
+  {
+    "Result": "Gripevine",
+    "ResultNumber": 220,
+    "Parent1": "Chewlip",
+    "Parent1Number": "214",
+    "Parent2": "Motley Foozler",
+    "Parent2Number": "523"
+  },
+  {
+    "Result": "Groovy Grouse",
+    "ResultNumber": 204,
+    "Parent1": "Funky Chicken",
+    "Parent1Number": "189",
+    "Parent2": "Mottle King Slime",
+    "Parent2Number": "52"
+  },
+  {
+    "Result": "Grublin",
+    "ResultNumber": 249,
+    "Parent1": "Gloomy Grublin",
+    "Parent1Number": "233",
+    "Parent2": "Feral Slime",
+    "Parent2Number": "13"
+  },
+  {
+    "Result": "Gryphon",
+    "ResultNumber": 410,
+    "Parent1": "Demon Family (D)",
+    "Parent2": "Nature Family (D)"
+  },
+  {
+    "Result": "Gryphon",
+    "ResultNumber": 410,
+    "Parent1": "Lump Shaman",
+    "Parent1Number": "403",
+    "Parent2": "Garuda",
+    "Parent2Number": "173"
   },
   {
     "Result": "Guaardvark",
@@ -555,12 +2688,80 @@
     "Parent2": "Beast Family (Any)"
   },
   {
+    "Result": "Gyldygga",
+    "ResultNumber": 373,
+    "Parent1": "Balhib",
+    "Parent1Number": "363",
+    "Parent2": "Buffalogre",
+    "Parent2Number": "291"
+  },
+  {
+    "Result": "Hacksaurus",
+    "ResultNumber": 124,
+    "Parent1": "Axesaurus",
+    "Parent1Number": "98",
+    "Parent2": "Exterminape",
+    "Parent2Number": "275"
+  },
+  {
+    "Result": "Hacksaurus",
+    "ResultNumber": 124,
+    "Parent1": "Dragon Family (B)",
+    "Parent2": "Material Family (B)"
+  },
+  {
+    "Result": "Hades Condor",
+    "ResultNumber": 201,
+    "Parent1": "Garuda",
+    "Parent1Number": "173",
+    "Parent2": "Dragon Slime",
+    "Parent2Number": "37"
+  },
+  {
+    "Result": "Hades Condor",
+    "ResultNumber": 201,
+    "Parent1": "Garuda",
+    "Parent1Number": "173",
+    "Parent2": "Abyss Diver",
+    "Parent2Number": "105"
+  },
+  {
+    "Result": "Hades Helm",
+    "ResultNumber": 508,
+    "Parent1": "Hex Hellmet",
+    "Parent1Number": "488",
+    "Parent2": "Hypothermion",
+    "Parent2Number": "411"
+  },
+  {
+    "Result": "Hades Helm",
+    "ResultNumber": 508,
+    "Parent1": "Undead Family (C)",
+    "Parent2": "Demon Family (C)"
+  },
+  {
+    "Result": "Ham Shamwitch",
+    "ResultNumber": 254,
+    "Parent1": "Sham Hatwitch",
+    "Parent1Number": "230",
+    "Parent2": "Drake Slime",
+    "Parent2Number": "19"
+  },
+  {
     "Result": "Hammerhood",
     "ResultNumber": 226,
     "Parent1": "Mischievous Mole",
     "Parent1Number": "224",
     "Parent2": "Stump Chump",
     "Parent2Number": "463"
+  },
+  {
+    "Result": "Hammerhood Honcho",
+    "ResultNumber": 274,
+    "Parent1": "Hammerhood",
+    "Parent1Number": "226",
+    "Parent2": "Greater Platypunk",
+    "Parent2Number": "281"
   },
   {
     "Result": "Hangelabra",
@@ -584,10 +2785,97 @@
     "Parent2Number": "467"
   },
   {
+    "Result": "Hard-Boiled Eggsoskeleton",
+    "ResultNumber": 362,
+    "Parent1": "Eggsoskeleton",
+    "Parent1Number": "303",
+    "Parent2": "Mottle She-Slime",
+    "Parent2Number": "53"
+  },
+  {
+    "Result": "Hard-Boiled Eggsoskeleton",
+    "ResultNumber": 362,
+    "Parent1": "Material Family (B)",
+    "Parent2": "Slime Family (B)"
+  },
+  {
+    "Result": "Hargon",
+    "ResultNumber": 558,
+    "GrandParent1A": "Atlas",
+    "GrandParent1ANumber": "443",
+    "GrandParent1B": "Pazuzu",
+    "GrandParent1BNumber": "451",
+    "GrandParent2A": "Belial",
+    "GrandParent2ANumber": "452",
+    "GrandParent2B": "Mariella",
+    "GrandParent2BNumber": "533"
+  },
+  {
+    "Result": "Harmour",
+    "ResultNumber": 331,
+    "Parent1": "Material Family (E)",
+    "Parent2": "Demon Family (E)"
+  },
+  {
+    "Result": "Harmour",
+    "ResultNumber": 331,
+    "Parent1": "Restless Armour",
+    "Parent1Number": "472",
+    "Parent2": "Demon Family (Any)"
+  },
+  {
+    "Result": "Haunted Housekeeper",
+    "ResultNumber": 518,
+    "Parent1": "Prestidigitator",
+    "Parent1Number": "398",
+    "Parent2": "Cross Bones",
+    "Parent2Number": "527"
+  },
+  {
+    "Result": "Headless Horseman",
+    "ResultNumber": 522,
+    "Parent1": "Dullahan",
+    "Parent1Number": "512",
+    "Parent2": "Grim Rider",
+    "Parent2Number": "503"
+  },
+  {
     "Result": "Healslime",
     "ResultNumber": 10,
     "Parent1": "Slime Family (G)",
     "Parent2": "Demon Family (G)"
+  },
+  {
+    "Result": "Hell Gladiator",
+    "ResultNumber": 531,
+    "Parent1": "Demon-at-Arms",
+    "Parent1Number": "525",
+    "Parent2": "Dread Dragooner",
+    "Parent2Number": "123"
+  },
+  {
+    "Result": "Hell Gladiator",
+    "ResultNumber": 531,
+    "Parent1": "Demon-at-Arms",
+    "Parent1Number": "525",
+    "Parent2": "Ne'er-Do-Well",
+    "Parent2Number": "368"
+  },
+  {
+    "Result": "Hell Niño",
+    "ResultNumber": 335,
+    "Parent1": "Cumaulus",
+    "Parent1Number": "304",
+    "Parent2": "Molten Slime",
+    "Parent2Number": "23"
+  },
+  {
+    "Result": "Hellbound Hair-Raiser",
+    "ResultNumber": 509,
+    "Parent1": "Hellbound Horror",
+    "Parent1Number": "479",
+    "Parent2": "Zaptile",
+    "Parent2Number": "183"
   },
   {
     "Result": "Hellbound Horror",
@@ -598,12 +2886,134 @@
     "Parent2Number": "389"
   },
   {
+    "Result": "Hellion",
+    "ResultNumber": 272,
+    "Parent1": "Infanticore",
+    "Parent1Number": "284",
+    "Parent2": "Skeleton Swordsman",
+    "Parent2Number": "496"
+  },
+  {
+    "Result": "Hellspawn",
+    "ResultNumber": 524,
+    "Parent1": "Soulspawn",
+    "Parent1Number": "495",
+    "Parent2": "Grincinerator",
+    "Parent2Number": "516"
+  },
+  {
+    "Result": "Hellspawn",
+    "ResultNumber": 524,
+    "Parent1": "Soulspawn",
+    "Parent1Number": "495",
+    "Parent2": "Gander",
+    "Parent2Number": "425"
+  },
+  {
+    "Result": "Hellspawn",
+    "ResultNumber": 524,
+    "Parent1": "Undead Family (B)",
+    "Parent2": "Slime Family (B)"
+  },
+  {
+    "Result": "Hex Hellmet",
+    "ResultNumber": 488,
+    "Parent1": "Hellbound Horror",
+    "Parent1Number": "479",
+    "Parent2": "Urnexpected",
+    "Parent2Number": "314"
+  },
+  {
+    "Result": "Hex Hellmet",
+    "ResultNumber": 488,
+    "Parent1": "Mouldfish",
+    "Parent1Number": "478",
+    "Parent2": "Material Family (Any)"
+  },
+  {
+    "Result": "Hex Hellmet",
+    "ResultNumber": 488,
+    "Parent1": "Undead Family (E)",
+    "Parent2": "Material Family (E)"
+  },
+  {
+    "Result": "Hippoblockomus",
+    "ResultNumber": 279,
+    "Parent1": "Beast Family (C)",
+    "Parent2": "Material Family (C)"
+  },
+  {
+    "Result": "Hippoblockomus",
+    "ResultNumber": 279,
+    "Parent1": "Night Emperor",
+    "Parent1Number": "271",
+    "Parent2": "Escudogre",
+    "Parent2Number": "330"
+  },
+  {
+    "Result": "Hocus-Poker",
+    "ResultNumber": 433,
+    "Parent1": "Demon Family (B)",
+    "Parent2": "Undead Family (B)"
+  },
+  {
+    "Result": "Hocus-Poker",
+    "ResultNumber": 433,
+    "Parent1": "Hellbound Hair-Raiser",
+    "Parent1Number": "509",
+    "Parent2": "Professaurus",
+    "Parent2Number": "117"
+  },
+  {
+    "Result": "Horknight",
+    "ResultNumber": 187,
+    "Parent1": "Grublin",
+    "Parent1Number": "249",
+    "Parent2": "Nature Family (Any)"
+  },
+  {
+    "Result": "Hulagan",
+    "ResultNumber": 401,
+    "Parent1": "Demon Family (E)",
+    "Parent2": "Beast Family (E)"
+  },
+  {
+    "Result": "Hulagan",
+    "ResultNumber": 401,
+    "Parent1": "Succubat",
+    "Parent1Number": "391",
+    "Parent2": "Cactiball",
+    "Parent2Number": "165"
+  },
+  {
     "Result": "Hunter Mech",
     "ResultNumber": 325,
     "Parent1": "Avian Android",
     "Parent1Number": "319",
     "Parent2": "Restless Armour",
     "Parent2Number": "472"
+  },
+  {
+    "Result": "Hyperanemon",
+    "ResultNumber": 442,
+    "Parent1": "Hypothermion",
+    "Parent1Number": "411",
+    "Parent2": "Hellion",
+    "Parent2Number": "272"
+  },
+  {
+    "Result": "Hypothermion",
+    "ResultNumber": 411,
+    "Parent1": "Demon Family (D)",
+    "Parent2": "Undead Family (D)"
+  },
+  {
+    "Result": "Hypothermion",
+    "ResultNumber": 411,
+    "Parent1": "Ogre",
+    "Parent1Number": "402",
+    "Parent2": "Dark Sabrecub",
+    "Parent2Number": "252"
   },
   {
     "Result": "Icy Dragling",
@@ -622,12 +3032,54 @@
     "Parent2Number": "310"
   },
   {
-    "Result": "Jargon",
-    "ResultNumber": 86,
-    "Parent1": "Komodo",
-    "Parent1Number": "71",
-    "Parent2": "Gasbagon",
-    "Parent2Number": "88"
+    "Result": "Indignus",
+    "ResultNumber": 130,
+    "Parent1": "Gize the Red",
+    "Parent1Number": "134",
+    "Parent2": "Dread Dragooner",
+    "Parent2Number": "123"
+  },
+  {
+    "Result": "Infanticore",
+    "ResultNumber": 284,
+    "Parent1": "Beast Family (C)",
+    "Parent2": "Dragon Family (C)"
+  },
+  {
+    "Result": "Infanticore",
+    "ResultNumber": 284,
+    "Parent1": "Missing Lynx",
+    "Parent1Number": "261",
+    "Parent2": "Chimaera",
+    "Parent2Number": "174"
+  },
+  {
+    "Result": "Iron Maiden",
+    "ResultNumber": 492,
+    "Parent1": "Succubat",
+    "Parent1Number": "391",
+    "Parent2": "Pocus Poppet",
+    "Parent2Number": "324"
+  },
+  {
+    "Result": "Iron Maiden",
+    "ResultNumber": 492,
+    "Parent1": "Undead Family (E)",
+    "Parent2": "Demon Family (E)"
+  },
+  {
+    "Result": "Jailcat",
+    "ResultNumber": 258,
+    "Parent1": "Beast Family (E)",
+    "Parent2": "Slime Family (E)"
+  },
+  {
+    "Result": "Jailcat",
+    "ResultNumber": 258,
+    "Parent1": "Candy Cat",
+    "Parent1Number": "229",
+    "Parent2": "Cannonbrawler",
+    "Parent2Number": "399"
   },
   {
     "Result": "Jargon",
@@ -637,11 +3089,162 @@
     "Parent2": "Material Family (Any)"
   },
   {
+    "Result": "Jargon",
+    "ResultNumber": 86,
+    "Parent1": "Komodo",
+    "Parent1Number": "71",
+    "Parent2": "Gasbagon",
+    "Parent2Number": "88"
+  },
+  {
+    "Result": "Jasper Unbound",
+    "ResultNumber": 560,
+    "Parent1": "Indignus",
+    "Parent1Number": "130",
+    "Parent2": "Tyriant",
+    "Parent2Number": "529"
+  },
+  {
+    "Result": "Jerkules",
+    "ResultNumber": 441,
+    "Parent1": "Demon Family (B)",
+    "Parent2": "Material Family (B)"
+  },
+  {
+    "Result": "Jerkules",
+    "ResultNumber": 441,
+    "Parent1": "Jockilles",
+    "Parent1Number": "417",
+    "Parent2": "Great Argon Lizard",
+    "Parent2Number": "108"
+  },
+  {
+    "Result": "Jerkules",
+    "ResultNumber": 441,
+    "Parent1": "Jockilles",
+    "Parent1Number": "417",
+    "Parent2": "Drag-Goon",
+    "Parent2Number": "115"
+  },
+  {
+    "Result": "Jester Slime",
+    "ResultNumber": 46,
+    "Parent1": "Dark Slime",
+    "Parent1Number": "31",
+    "Parent2": "Funky Chicken",
+    "Parent2Number": "189"
+  },
+  {
+    "Result": "Jester Slime",
+    "ResultNumber": 46,
+    "Parent1": "Slime Family (C)",
+    "Parent2": "Material Family (C)"
+  },
+  {
     "Result": "Jingle Bug",
     "ResultNumber": 166,
     "Parent1": "Eggsoskeleton",
     "Parent1Number": "303",
     "Parent2": "Nature Family (Any)"
+  },
+  {
+    "Result": "Jinkster",
+    "ResultNumber": 407,
+    "Parent1": "Demon Family (E)",
+    "Parent2": "Undead Family (E)"
+  },
+  {
+    "Result": "Jinkster",
+    "ResultNumber": 407,
+    "Parent1": "Hangelabra",
+    "Parent1Number": "395",
+    "Parent2": "Prestidigitator",
+    "Parent2Number": "398"
+  },
+  {
+    "Result": "Jockilles",
+    "ResultNumber": 417,
+    "Parent1": "Demon Family (D)",
+    "Parent2": "Dragon Family (D)"
+  },
+  {
+    "Result": "Jockilles",
+    "ResultNumber": 417,
+    "Parent1": "Juggular",
+    "Parent1Number": "405",
+    "Parent2": "Escudogre",
+    "Parent2Number": "330"
+  },
+  {
+    "Result": "Jolly Slime",
+    "ResultNumber": 42,
+    "Parent1": "Dark Slime",
+    "Parent1Number": "31",
+    "Parent2": "Jinkster",
+    "Parent2Number": "407"
+  },
+  {
+    "Result": "Jolly Slime",
+    "ResultNumber": 42,
+    "Parent1": "Rubble Slime",
+    "Parent1Number": "28",
+    "Parent2": "Demon Family (Any)"
+  },
+  {
+    "Result": "Jolly Slime",
+    "ResultNumber": 42,
+    "Parent1": "Slime Family (D)",
+    "Parent2": "Undead Family (D)"
+  },
+  {
+    "Result": "Jowler",
+    "ResultNumber": 282,
+    "Parent1": "Beast Family (C)",
+    "Parent2": "Nature Family (C)"
+  },
+  {
+    "Result": "Juggular",
+    "ResultNumber": 405,
+    "Parent1": "Demon Family (E)",
+    "Parent2": "Dragon Family (E)"
+  },
+  {
+    "Result": "Juggular",
+    "ResultNumber": 405,
+    "Parent1": "Dessert Demon",
+    "Parent1Number": "394",
+    "Parent2": "Robber Rabbit",
+    "Parent2Number": "245"
+  },
+  {
+    "Result": "Juggular",
+    "ResultNumber": 405,
+    "Parent1": "Soda Fiend",
+    "Parent1Number": "575",
+    "Parent2": "Weartiger",
+    "Parent2Number": "244"
+  },
+  {
+    "Result": "Jumping Jackal",
+    "ResultNumber": 250,
+    "Parent1": "Beast Family (E)",
+    "Parent2": "Material Family (E)"
+  },
+  {
+    "Result": "Jumping Jackal",
+    "ResultNumber": 250,
+    "Parent1": "Weartiger",
+    "Parent1Number": "244",
+    "Parent2": "Erazor Blade",
+    "Parent2Number": "322"
+  },
+  {
+    "Result": "Kamashki",
+    "ResultNumber": 537,
+    "Parent1": "Krystalinda",
+    "Parent1Number": "543",
+    "Parent2": "The Mono-Pod",
+    "Parent2Number": "217"
   },
   {
     "Result": "Khalamari Kid",
@@ -664,6 +3267,72 @@
     "Parent2": "Dragon Family (G)"
   },
   {
+    "Result": "Killing Machine",
+    "ResultNumber": 360,
+    "Parent1": "Hunter Mech",
+    "Parent1Number": "325",
+    "Parent2": "Lethal Armour",
+    "Parent2Number": "507"
+  },
+  {
+    "Result": "Killing Machine",
+    "ResultNumber": 360,
+    "Parent1": "Stainless Scrapper",
+    "Parent1Number": "354",
+    "Parent2": "Stainless Scrapper",
+    "Parent2Number": "354"
+  },
+  {
+    "Result": "King Bubble Slime",
+    "ResultNumber": 51,
+    "Parent1": "Bubble Slime",
+    "Parent1Number": "9",
+    "Parent2": "King Slime",
+    "Parent2Number": "35"
+  },
+  {
+    "Result": "King Bubble Slime",
+    "ResultNumber": 51,
+    "Parent1": "Slime Family (C)",
+    "Parent2": "Undead Family (C)"
+  },
+  {
+    "Result": "King Cureslime",
+    "ResultNumber": 59,
+    "Parent1": "Cureslime",
+    "Parent1Number": "54",
+    "Parent2": "King Slime",
+    "Parent2Number": "35"
+  },
+  {
+    "Result": "King Cureslime",
+    "ResultNumber": 59,
+    "Parent1": "Slime Family (B)",
+    "Parent2": "Beast Family (B)"
+  },
+  {
+    "Result": "King Hydra",
+    "ResultNumber": 129,
+    "Parent1": "Orochi",
+    "Parent1Number": "126",
+    "Parent2": "Tentacular",
+    "Parent2Number": "216"
+  },
+  {
+    "Result": "King Jester Slime",
+    "ResultNumber": 55,
+    "Parent1": "Dark King Slime",
+    "Parent1Number": "48",
+    "Parent2": "Jester Slime",
+    "Parent2Number": "46"
+  },
+  {
+    "Result": "King Jester Slime",
+    "ResultNumber": 55,
+    "Parent1": "Slime Family (B)",
+    "Parent2": "Undead Family (B)"
+  },
+  {
     "Result": "King Kelp",
     "ResultNumber": 480,
     "Parent1": "Fromage Fray",
@@ -679,6 +3348,60 @@
     "Parent2Number": "152"
   },
   {
+    "Result": "King Korol",
+    "ResultNumber": 137,
+    "Parent1": "Hargon",
+    "Parent1Number": "558",
+    "Parent2": "Rashaverak",
+    "Parent2Number": "127"
+  },
+  {
+    "Result": "King Slick Slime",
+    "ResultNumber": 60,
+    "Parent1": "King Bubble Slime",
+    "Parent1Number": "51",
+    "Parent2": "Slick Slime",
+    "Parent2Number": "30"
+  },
+  {
+    "Result": "King Slick Slime",
+    "ResultNumber": 60,
+    "Parent1": "Slime Family (B)",
+    "Parent2": "Material Family (B)"
+  },
+  {
+    "Result": "King Slime",
+    "ResultNumber": 35,
+    "Parent1": "Behemoth Slime",
+    "Parent1Number": "34",
+    "Parent2": "Behemoth Slime",
+    "Parent2Number": "34"
+  },
+  {
+    "Result": "King Slime",
+    "ResultNumber": 35,
+    "Parent1": "Behemoth Slime",
+    "Parent1Number": "34",
+    "Parent2": "Gold Golem",
+    "Parent2Number": "316"
+  },
+  {
+    "Result": "King Slime",
+    "ResultNumber": 35,
+    "Parent1": "V. Great Drackyma",
+    "Parent1Number": "578",
+    "Parent2": "Behemoth Slime",
+    "Parent2Number": "34"
+  },
+  {
+    "Result": "King Squid",
+    "ResultNumber": 207,
+    "Parent1": "Octopot",
+    "Parent1Number": "176",
+    "Parent2": "Overtoad",
+    "Parent2Number": "194"
+  },
+  {
     "Result": "Kingfuschia",
     "ResultNumber": 153,
     "Parent1": "Bludgerigar",
@@ -687,10 +3410,78 @@
     "Parent2Number": "74"
   },
   {
+    "Result": "Kisser",
+    "ResultNumber": 414,
+    "Parent1": "Demon Family (D)",
+    "Parent2": "Slime Family (D)"
+  },
+  {
+    "Result": "Kisser",
+    "ResultNumber": 414,
+    "Parent1": "Lips",
+    "Parent1Number": "388",
+    "Parent2": "Morphean Mushroom",
+    "Parent2Number": "490"
+  },
+  {
+    "Result": "Klashmi",
+    "ResultNumber": 538,
+    "Parent1": "Vampire Succubat",
+    "Parent1Number": "429",
+    "Parent2": "Mariella",
+    "Parent2Number": "533"
+  },
+  {
+    "Result": "Knight Abhorrent",
+    "ResultNumber": 450,
+    "Parent1": "Knight Errant",
+    "Parent1Number": "419",
+    "Parent2": "Bone Baron",
+    "Parent2Number": "520"
+  },
+  {
+    "Result": "Knight Errant",
+    "ResultNumber": 419,
+    "Parent1": "Demon Family (D)",
+    "Parent2": "Material Family (D)"
+  },
+  {
+    "Result": "Knight Errant",
+    "ResultNumber": 419,
+    "Parent1": "Juggular",
+    "Parent1Number": "405",
+    "Parent2": "Restless Armour",
+    "Parent2Number": "472"
+  },
+  {
     "Result": "Komodo",
     "ResultNumber": 71,
     "Parent1": "Dragon Family (G)",
     "Parent2": "Beast Family (G)"
+  },
+  {
+    "Result": "Kon the Knight",
+    "ResultNumber": 288,
+    "Parent1": "Revaulting Horse",
+    "Parent1Number": "266",
+    "Parent2": "Orobas",
+    "Parent2Number": "440"
+  },
+  {
+    "Result": "Kriller Killer",
+    "ResultNumber": 190,
+    "Parent1": "Palooka Prawn",
+    "Parent1Number": "186",
+    "Parent2": "Merman",
+    "Parent2Number": "397"
+  },
+  {
+    "Result": "Krystalinda",
+    "ResultNumber": 543,
+    "Parent1": "The Winter Queen",
+    "Parent1Number": "375",
+    "Parent2": "Dora-in-Grey",
+    "Parent2Number": "526"
   },
   {
     "Result": "Lampling",
@@ -701,6 +3492,20 @@
     "Parent2Number": "461"
   },
   {
+    "Result": "Lantenant",
+    "ResultNumber": 332,
+    "Parent1": "Bambooligan",
+    "Parent1Number": "306",
+    "Parent2": "Hangelabra",
+    "Parent2Number": "395"
+  },
+  {
+    "Result": "Lantenant",
+    "ResultNumber": 332,
+    "Parent1": "Material Family (E)",
+    "Parent2": "Undead Family (E)"
+  },
+  {
     "Result": "Leafy Larrikin",
     "ResultNumber": 168,
     "Parent1": "Ornery Onion",
@@ -709,12 +3514,74 @@
     "Parent2Number": "465"
   },
   {
+    "Result": "Lethal Armour",
+    "ResultNumber": 507,
+    "Parent1": "Restless Armour",
+    "Parent1Number": "472",
+    "Parent2": "Axesaurus",
+    "Parent2Number": "98"
+  },
+  {
+    "Result": "Liege Lizard",
+    "ResultNumber": 110,
+    "Parent1": "Dragon Family (C)",
+    "Parent2": "Demon Family (C)"
+  },
+  {
+    "Result": "Liege Lizard",
+    "ResultNumber": 110,
+    "Parent1": "Mandrake Major",
+    "Parent1Number": "97",
+    "Parent2": "Kriller Killer",
+    "Parent2Number": "190"
+  },
+  {
+    "Result": "Lieutenant Goreham-Hogg",
+    "ResultNumber": 449,
+    "Parent1": "Slon the Rook",
+    "Parent1Number": "286",
+    "Parent2": "Headless Horseman",
+    "Parent2Number": "522"
+  },
+  {
+    "Result": "Lieutenant Goresby-Purrvis",
+    "ResultNumber": 445,
+    "Parent1": "Dark Sabrecat",
+    "Parent1Number": "287",
+    "Parent2": "Ronin Raccoon",
+    "Parent2Number": "299"
+  },
+  {
+    "Result": "Lieutenant Hootingham-Gore",
+    "ResultNumber": 448,
+    "Parent1": "Gangleclaw",
+    "Parent1Number": "215",
+    "Parent2": "Wight King",
+    "Parent2Number": "528"
+  },
+  {
+    "Result": "Lint Varmint",
+    "ResultNumber": 278,
+    "Parent1": "Rotten Cotton",
+    "Parent1Number": "259",
+    "Parent2": "Night Mayor",
+    "Parent2Number": "515"
+  },
+  {
     "Result": "Lips",
     "ResultNumber": 388,
     "Parent1": "Mad Mollusk",
     "Parent1Number": "151",
     "Parent2": "Toady",
     "Parent2Number": "156"
+  },
+  {
+    "Result": "Liquid Metal Slime",
+    "ResultNumber": 50,
+    "Parent1": "Metal Slime",
+    "Parent1Number": "33",
+    "Parent2": "Metal Slime",
+    "Parent2Number": "33"
   },
   {
     "Result": "Little Devil",
@@ -731,10 +3598,54 @@
     "Parent2Number": "389"
   },
   {
+    "Result": "Living Statue",
+    "ResultNumber": 338,
+    "Parent1": "Mad Moai",
+    "Parent1Number": "321",
+    "Parent2": "Jockilles",
+    "Parent2Number": "417"
+  },
+  {
+    "Result": "Lucifus, Eagle of Death",
+    "ResultNumber": 570,
+    "GrandParent1A": "Lucifus, the Fallen Eagle",
+    "GrandParent1ANumber": "549",
+    "GrandParent1B": "Zoma",
+    "GrandParent1BNumber": "571",
+    "GrandParent2A": "Estark",
+    "GrandParent2ANumber": "567",
+    "GrandParent2B": "Nokturnus",
+    "GrandParent2BNumber": "572"
+  },
+  {
+    "Result": "Lucifus, the Fallen Eagle",
+    "ResultNumber": 549,
+    "Parent1": "The Archeagle Lucifus",
+    "Parent1Number": "552",
+    "Parent2": "Thespidor Revival",
+    "Parent2Number": "546"
+  },
+  {
+    "Result": "Luminous Lampling",
+    "ResultNumber": 328,
+    "Parent1": "Lampling",
+    "Parent1Number": "313",
+    "Parent2": "Marislime",
+    "Parent2Number": "12"
+  },
+  {
+    "Result": "Luminous Lampling",
+    "ResultNumber": 328,
+    "Parent1": "Material Family (E)",
+    "Parent2": "Nature Family (E)"
+  },
+  {
     "Result": "Lump Shaman",
-    "ResultNumber": 376,
-    "Parent1": "Demon Family (G)",
-    "Parent2": "Undead Family (G)"
+    "ResultNumber": 403,
+    "Parent1": "Lump Wizard",
+    "Parent1Number": "384",
+    "Parent2": "Pocus Poppet",
+    "Parent2Number": "324"
   },
   {
     "Result": "Lump Wizard",
@@ -751,6 +3662,20 @@
     "Parent2Number": "10"
   },
   {
+    "Result": "Luneyetic",
+    "ResultNumber": 283,
+    "Parent1": "Beast Family (C)",
+    "Parent2": "Undead Family (C)"
+  },
+  {
+    "Result": "Luneyetic",
+    "ResultNumber": 283,
+    "Parent1": "Cross Eye",
+    "Parent1Number": "256",
+    "Parent2": "Moai Minstrel",
+    "Parent2Number": "339"
+  },
+  {
     "Result": "Mad Moai",
     "ResultNumber": 321,
     "Parent1": "Material Family (F)",
@@ -763,6 +3688,103 @@
     "Parent2": "Undead Family (G)"
   },
   {
+    "Result": "Magmalice",
+    "ResultNumber": 347,
+    "Parent1": "Dancing Flame",
+    "Parent1Number": "346",
+    "Parent2": "Well Wisher",
+    "Parent2Number": "337"
+  },
+  {
+    "Result": "Magmalice",
+    "ResultNumber": 347,
+    "Parent1": "Rockbomb",
+    "Parent1Number": "333",
+    "Parent2": "Dragon Family (Any)"
+  },
+  {
+    "Result": "Malgorhythm",
+    "ResultNumber": 428,
+    "Parent1": "Hulagan",
+    "Parent1Number": "401",
+    "Parent2": "Dark King Slime",
+    "Parent2Number": "48"
+  },
+  {
+    "Result": "Malroth",
+    "ResultNumber": 548,
+    "Parent1": "Hargon",
+    "Parent1Number": "558",
+    "Parent2": "The True Dragonlord",
+    "Parent2Number": "141"
+  },
+  {
+    "Result": "Man o' War",
+    "ResultNumber": 27,
+    "Parent1": "Healslime",
+    "Parent1Number": "10",
+    "Parent2": "See Urchin",
+    "Parent2Number": "392"
+  },
+  {
+    "Result": "Man o' War",
+    "ResultNumber": 27,
+    "Parent1": "Slime Family (E)",
+    "Parent2": "Undead Family (E)"
+  },
+  {
+    "Result": "Mandrake Major",
+    "ResultNumber": 97,
+    "Parent1": "Dragon Family (E)",
+    "Parent2": "Demon Family (E)"
+  },
+  {
+    "Result": "Mandrake Major",
+    "ResultNumber": 97,
+    "Parent1": "Raptile",
+    "Parent1Number": "84",
+    "Parent2": "Warhog",
+    "Parent2Number": "242"
+  },
+  {
+    "Result": "Mandrake Marshal",
+    "ResultNumber": 122,
+    "Parent1": "Dragon Family (B)",
+    "Parent2": "Demon Family (B)"
+  },
+  {
+    "Result": "Mandrake Marshal",
+    "ResultNumber": 122,
+    "Parent1": "Mandrake Major",
+    "Parent1Number": "97",
+    "Parent2": "Notso Macho",
+    "Parent2Number": "280"
+  },
+  {
+    "Result": "Mangleclaw",
+    "ResultNumber": 185,
+    "Parent1": "Chimaera",
+    "Parent1Number": "174",
+    "Parent2": "Firn Fiend",
+    "Parent2Number": "343"
+  },
+  {
+    "Result": "Maniacal Mole",
+    "ResultNumber": 276,
+    "Parent1": "Mischievous Mole",
+    "Parent1Number": "224",
+    "Parent2": "Stainless Scrapper",
+    "Parent2Number": "354"
+  },
+  {
+    "Result": "Mariella",
+    "ResultNumber": 533,
+    "Parent1": "Dora-in-Grey",
+    "Parent1Number": "526",
+    "Parent2": "Crystal Harmonyx",
+    "Parent2Number": "359"
+  },
+  {
     "Result": "Marislime",
     "ResultNumber": 12,
     "Parent1": "Scallop Slime",
@@ -771,16 +3793,98 @@
     "Parent2Number": "156"
   },
   {
+    "Result": "Marquis de Léon",
+    "ResultNumber": 297,
+    "Parent1": "Hellion",
+    "Parent1Number": "272",
+    "Parent2": "Fouler Jowler",
+    "Parent2Number": "295"
+  },
+  {
     "Result": "Mecha-Mynah",
     "ResultNumber": 312,
     "Parent1": "Material Family (G)",
     "Parent2": "Dragon Family (G)"
   },
   {
+    "Result": "Mechan-o'-Wyrm",
+    "ResultNumber": 135,
+    "Parent1": "Metal Dragon",
+    "Parent1Number": "106",
+    "Parent2": "Balhib",
+    "Parent2Number": "363"
+  },
+  {
+    "Result": "Meowgician",
+    "ResultNumber": 255,
+    "Parent1": "Beast Family (E)",
+    "Parent2": "Demon Family (E)"
+  },
+  {
+    "Result": "Meowgician",
+    "ResultNumber": 255,
+    "Parent1": "Vampire Cat",
+    "Parent1Number": "239",
+    "Parent2": "Lump Wizard",
+    "Parent2Number": "384"
+  },
+  {
     "Result": "Merman",
     "ResultNumber": 397,
     "Parent1": "Demon Family (F)",
     "Parent2": "Dragon Family (F)"
+  },
+  {
+    "Result": "Metal Dragon",
+    "ResultNumber": 106,
+    "Parent1": "Dragon Family (D)",
+    "Parent2": "Material Family (D)"
+  },
+  {
+    "Result": "Metal Dragon",
+    "ResultNumber": 106,
+    "Parent1": "Green Dragon",
+    "Parent1Number": "94",
+    "Parent2": "Metal Slime",
+    "Parent2Number": "33"
+  },
+  {
+    "Result": "Metal Heavy",
+    "ResultNumber": 349,
+    "Parent1": "Magmalice",
+    "Parent1Number": "347",
+    "Parent2": "Firn Fiend",
+    "Parent2Number": "343"
+  },
+  {
+    "Result": "Metal King Slime",
+    "ResultNumber": 63,
+    "Parent1": "Liquid Metal Slime",
+    "Parent1Number": "50",
+    "Parent2": "Liquid Metal Slime",
+    "Parent2Number": "50"
+  },
+  {
+    "Result": "Metal Scorpion",
+    "ResultNumber": 219,
+    "Parent1": "Armoured Scorpion",
+    "Parent1Number": "192",
+    "Parent2": "Metal King Slime",
+    "Parent2Number": "63"
+  },
+  {
+    "Result": "Metal Slime Knight",
+    "ResultNumber": 43,
+    "Parent1": "Slime Family (D)",
+    "Parent2": "Demon Family (D)"
+  },
+  {
+    "Result": "Metal Slime Knight",
+    "ResultNumber": 43,
+    "Parent1": "Slime Knight",
+    "Parent1Number": "16",
+    "Parent2": "Metal Slime",
+    "Parent2Number": "33"
   },
   {
     "Result": "Midnight Horknight",
@@ -790,10 +3894,40 @@
     "Parent2": "Nature Family (Any)"
   },
   {
+    "Result": "Mimic",
+    "ResultNumber": 357,
+    "Parent1": "Cannibox",
+    "Parent1Number": "323",
+    "Parent2": "Rotten Apple",
+    "Parent2Number": "181"
+  },
+  {
+    "Result": "Minidemon",
+    "ResultNumber": 409,
+    "Parent1": "Demon Family (E)",
+    "Parent2": "Slime Family (E)"
+  },
+  {
+    "Result": "Minidemon",
+    "ResultNumber": 409,
+    "Parent1": "Imp",
+    "Parent1Number": "385",
+    "Parent2": "Feral Slime",
+    "Parent2Number": "13"
+  },
+  {
     "Result": "Mischievous Mole",
     "ResultNumber": 224,
     "Parent1": "Beast Family (G)",
     "Parent2": "Material Family (G)"
+  },
+  {
+    "Result": "Missing Lynx",
+    "ResultNumber": 261,
+    "Parent1": "Great Sabrecat",
+    "Parent1Number": "264",
+    "Parent2": "Garuda",
+    "Parent2Number": "173"
   },
   {
     "Result": "Mitey Oak",
@@ -808,6 +3942,42 @@
     "Parent1Number": "463",
     "Parent2": "Bad Egg",
     "Parent2Number": "6"
+  },
+  {
+    "Result": "Moai Minstrel",
+    "ResultNumber": 339,
+    "Parent1": "Mad Moai",
+    "Parent1Number": "321",
+    "Parent2": "Jinkster",
+    "Parent2Number": "407"
+  },
+  {
+    "Result": "Moai Minstrel",
+    "ResultNumber": 339,
+    "Parent1": "Material Family (D)",
+    "Parent2": "Demon Family (D)"
+  },
+  {
+    "Result": "Mohawker",
+    "ResultNumber": 293,
+    "Parent1": "Beast Family (B)",
+    "Parent2": "Slime Family (B)"
+  },
+  {
+    "Result": "Mohawker",
+    "ResultNumber": 293,
+    "Parent1": "Hippoblockomus",
+    "Parent1Number": "279",
+    "Parent2": "Wild Slime",
+    "Parent2Number": "36"
+  },
+  {
+    "Result": "Mohawker",
+    "ResultNumber": 293,
+    "Parent1": "Orc King",
+    "Parent1Number": "273",
+    "Parent2": "Wild Slime",
+    "Parent2Number": "36"
   },
   {
     "Result": "Molten Slime",
@@ -831,6 +4001,90 @@
     "Parent1Number": "463",
     "Parent2": "Lunatick",
     "Parent2Number": "386"
+  },
+  {
+    "Result": "Moosifer",
+    "ResultNumber": 420,
+    "Parent1": "Demon Family (C)",
+    "Parent2": "Dragon Family (C)"
+  },
+  {
+    "Result": "Moosifer",
+    "ResultNumber": 420,
+    "Parent1": "Samigina",
+    "Parent1Number": "418",
+    "Parent2": "Ogre",
+    "Parent2Number": "402"
+  },
+  {
+    "Result": "Mordegon, Lord of Shadows",
+    "ResultNumber": 553,
+    "GrandParent1A": "Jasper Unbound",
+    "GrandParent1ANumber": "560",
+    "GrandParent1B": "Alizarin",
+    "GrandParent1BNumber": "132",
+    "GrandParent2A": "Gyldygga",
+    "GrandParent2ANumber": "373",
+    "GrandParent2B": "Booga",
+    "GrandParent2BNumber": "455"
+  },
+  {
+    "Result": "Morphean Mushroom",
+    "ResultNumber": 490,
+    "Parent1": "Funghoul",
+    "Parent1Number": "460",
+    "Parent2": "Napir",
+    "Parent2Number": "247"
+  },
+  {
+    "Result": "Morphean Mushroom",
+    "ResultNumber": 490,
+    "Parent1": "Undead Family (E)",
+    "Parent2": "Nature Family (E)"
+  },
+  {
+    "Result": "Mortamor",
+    "ResultNumber": 555,
+    "Parent1": "Murdaw",
+    "Parent1Number": "562",
+    "Parent2": "Überkilling Machine",
+    "Parent2Number": "377"
+  },
+  {
+    "Result": "Motley Foozler",
+    "ResultNumber": 523,
+    "Parent1": "Skellyfish",
+    "Parent1Number": "513",
+    "Parent2": "Scourgette",
+    "Parent2Number": "198"
+  },
+  {
+    "Result": "Motley Foozler",
+    "ResultNumber": 523,
+    "Parent1": "Undead Family (B)",
+    "Parent2": "Material Family (B)"
+  },
+  {
+    "Result": "Mottle King Slime",
+    "ResultNumber": 52,
+    "Parent1": "Mottle Slime",
+    "Parent1Number": "21",
+    "Parent2": "King Slime",
+    "Parent2Number": "35"
+  },
+  {
+    "Result": "Mottle She-Slime",
+    "ResultNumber": 53,
+    "Parent1": "Mottle Slime",
+    "Parent1Number": "21",
+    "Parent2": "Beshemoth Slime",
+    "Parent2Number": "44"
+  },
+  {
+    "Result": "Mottle She-Slime",
+    "ResultNumber": 53,
+    "Parent1": "Slime Family (C)",
+    "Parent2": "Beast Family (C)"
   },
   {
     "Result": "Mottle Slime",
@@ -894,6 +4148,29 @@
     "Parent2Number": "305"
   },
   {
+    "Result": "Murdaw",
+    "ResultNumber": 562,
+    "Parent1": "Hell Gladiator",
+    "Parent1Number": "531",
+    "Parent2": "Baramos",
+    "Parent2Number": "541"
+  },
+  {
+    "Result": "Nail Blighter",
+    "ResultNumber": 169,
+    "Parent1": "Crabid",
+    "Parent1Number": "164",
+    "Parent2": "Demon Family (Any)"
+  },
+  {
+    "Result": "Nail Blighter",
+    "ResultNumber": 169,
+    "Parent1": "Merman",
+    "Parent1Number": "397",
+    "Parent2": "Jumping Jackal",
+    "Parent2Number": "250"
+  },
+  {
     "Result": "Napir",
     "ResultNumber": 247,
     "Parent1": "Tongue Fu Fighter",
@@ -906,6 +4183,152 @@
     "ResultNumber": 69,
     "Parent1": "Dragon Family (G)",
     "Parent2": "Material Family (G)"
+  },
+  {
+    "Result": "Ne'er-Do-Well",
+    "ResultNumber": 368,
+    "Parent1": "Well Wisher",
+    "Parent1Number": "337",
+    "Parent2": "Frighturn",
+    "Parent2Number": "351"
+  },
+  {
+    "Result": "Nelgel the Netherfiend",
+    "ResultNumber": 563,
+    "Parent1": "Corvus",
+    "Parent1Number": "554",
+    "Parent2": "Razerburn",
+    "Parent2Number": "550"
+  },
+  {
+    "Result": "Night Clubber",
+    "ResultNumber": 435,
+    "Parent1": "Gigantes",
+    "Parent1Number": "436",
+    "Parent2": "Great Argon Lizard",
+    "Parent2Number": "108"
+  },
+  {
+    "Result": "Night Emperor",
+    "ResultNumber": 271,
+    "Parent1": "Beast Family (D)",
+    "Parent2": "Dragon Family (D)"
+  },
+  {
+    "Result": "Night Emperor",
+    "ResultNumber": 271,
+    "Parent1": "Vampire Cat",
+    "Parent1Number": "239",
+    "Parent2": "Dark Slime",
+    "Parent2Number": "31"
+  },
+  {
+    "Result": "Night Knight",
+    "ResultNumber": 530,
+    "Parent1": "Fright Knight",
+    "Parent1Number": "514",
+    "Parent2": "Alarmour",
+    "Parent2Number": "365"
+  },
+  {
+    "Result": "Night Mayor",
+    "ResultNumber": 515,
+    "Parent1": "Hex Hellmet",
+    "Parent1Number": "488",
+    "Parent2": "Living Statue",
+    "Parent2Number": "338"
+  },
+  {
+    "Result": "Night Mayor",
+    "ResultNumber": 515,
+    "Parent1": "Hex Hellmet",
+    "Parent1Number": "488",
+    "Parent2": "Sculptrice",
+    "Parent2Number": "415"
+  },
+  {
+    "Result": "Night Sneaker",
+    "ResultNumber": 502,
+    "Parent1": "Skipper",
+    "Parent1Number": "465",
+    "Parent2": "Luminous Lampling",
+    "Parent2Number": "328"
+  },
+  {
+    "Result": "Night Sneaker",
+    "ResultNumber": 502,
+    "Parent1": "Undead Family (D)",
+    "Parent2": "Material Family (D)"
+  },
+  {
+    "Result": "Nimzo",
+    "ResultNumber": 561,
+    "Parent1": "King Korol",
+    "Parent1Number": "137",
+    "Parent2": "Bishop Ladja",
+    "Parent2Number": "547"
+  },
+  {
+    "Result": "Noble Gasbagon",
+    "ResultNumber": 104,
+    "Parent1": "Dragon Family (D)",
+    "Parent2": "Slime Family (D)"
+  },
+  {
+    "Result": "Noble Gasbagon",
+    "ResultNumber": 104,
+    "Parent1": "Gasbagon",
+    "Parent1Number": "88",
+    "Parent2": "Ham Shamwitch",
+    "Parent2Number": "254"
+  },
+  {
+    "Result": "Nokturnus",
+    "ResultNumber": 572,
+    "GrandParent1A": "Mortamor",
+    "GrandParent1ANumber": "555",
+    "GrandParent1B": "The Lord of the Dragovians",
+    "GrandParent1BNumber": "143",
+    "GrandParent2A": "Indignus",
+    "GrandParent2ANumber": "130",
+    "GrandParent2B": "Psaro the Manslayer",
+    "GrandParent2BNumber": "556"
+  },
+  {
+    "Result": "Notso Macho",
+    "ResultNumber": 280,
+    "Parent1": "Beast Family (C)",
+    "Parent2": "Demon Family (C)"
+  },
+  {
+    "Result": "Notso Macho",
+    "ResultNumber": 280,
+    "Parent1": "Panda Pilgrim",
+    "Parent1Number": "268",
+    "Parent2": "Drakularge",
+    "Parent2Number": "91"
+  },
+  {
+    "Result": "Notso Macho",
+    "ResultNumber": 280,
+    "Parent1": "Sea Dog",
+    "Parent1Number": "267",
+    "Parent2": "Juggular",
+    "Parent2Number": "405"
+  },
+  {
+    "Result": "Octopot",
+    "ResultNumber": 176,
+    "Parent1": "Khalamari Kid",
+    "Parent1Number": "155",
+    "Parent2": "Snail Slime",
+    "Parent2Number": "15"
+  },
+  {
+    "Result": "Octopot",
+    "ResultNumber": 176,
+    "Parent1": "Nature Family (E)",
+    "Parent2": "Material Family (E)"
   },
   {
     "Result": "Odd Cob",
@@ -927,6 +4350,28 @@
     "Parent1": "Woebergine",
     "Parent1Number": "152",
     "Parent2": "Undead Family (Any)"
+  },
+  {
+    "Result": "Ogre",
+    "ResultNumber": 402,
+    "Parent1": "Cannonbrawler",
+    "Parent1Number": "399",
+    "Parent2": "Hammerhood",
+    "Parent2Number": "226"
+  },
+  {
+    "Result": "Ogre",
+    "ResultNumber": 402,
+    "Parent1": "Demon Family (E)",
+    "Parent2": "Material Family (E)"
+  },
+  {
+    "Result": "Old Man of the Sea",
+    "ResultNumber": 427,
+    "Parent1": "Wizened Wizard",
+    "Parent1Number": "408",
+    "Parent2": "Spinchilla",
+    "Parent2Number": "180"
   },
   {
     "Result": "Onion Slime",
@@ -957,16 +4402,204 @@
     "Parent2Number": "150"
   },
   {
+    "Result": "Orc King",
+    "ResultNumber": 273,
+    "Parent1": "Beast Family (C)",
+    "Parent2": "Slime Family (C)"
+  },
+  {
+    "Result": "Orc King",
+    "ResultNumber": 273,
+    "Parent1": "Orc",
+    "Parent1Number": "238",
+    "Parent2": "Spinchilla",
+    "Parent2Number": "180"
+  },
+  {
+    "Result": "Orgodemir",
+    "ResultNumber": 545,
+    "GrandParent1A": "The Time Being",
+    "GrandParent1ANumber": "424",
+    "GrandParent1B": "Slaughtomaton",
+    "GrandParent1BNumber": "372",
+    "GrandParent2A": "Gracos",
+    "GrandParent2ANumber": "446",
+    "GrandParent2B": "Baron von Bellycose",
+    "GrandParent2BNumber": "454"
+  },
+  {
     "Result": "Ornery Onion",
     "ResultNumber": 146,
     "Parent1": "Nature Family (G)",
     "Parent2": "Beast Family (G)"
   },
   {
+    "Result": "Orobas",
+    "ResultNumber": 440,
+    "Parent1": "Demon Family (B)",
+    "Parent2": "Nature Family (B)"
+  },
+  {
+    "Result": "Orobas",
+    "ResultNumber": 440,
+    "Parent1": "Samigina",
+    "Parent1Number": "418",
+    "Parent2": "Hellion",
+    "Parent2Number": "272"
+  },
+  {
+    "Result": "Orochi",
+    "ResultNumber": 126,
+    "Parent1": "Wyrtoise",
+    "Parent1Number": "109",
+    "Parent2": "Infanticore",
+    "Parent2Number": "284"
+  },
+  {
+    "Result": "Overkilling Machine",
+    "ResultNumber": 370,
+    "Parent1": "Killing Machine",
+    "Parent1Number": "360",
+    "Parent2": "Killing Machine",
+    "Parent2Number": "360"
+  },
+  {
+    "Result": "Overkilling Machine",
+    "ResultNumber": 370,
+    "Parent1": "Killing Machine",
+    "Parent1Number": "360",
+    "Parent2": "Hell Gladiator",
+    "Parent2Number": "531"
+  },
+  {
+    "Result": "Overtoad",
+    "ResultNumber": 194,
+    "Parent1": "Toady",
+    "Parent1Number": "156",
+    "Parent2": "Spinchilla",
+    "Parent2Number": "180"
+  },
+  {
+    "Result": "Palooka Prawn",
+    "ResultNumber": 186,
+    "Parent1": "Nature Family (D)",
+    "Parent2": "Material Family (D)"
+  },
+  {
+    "Result": "Palooka Prawn",
+    "ResultNumber": 186,
+    "Parent1": "Smashin' Crab",
+    "Parent1Number": "172",
+    "Parent2": "Material Family (Any)"
+  },
+  {
+    "Result": "Panda Pilgrim",
+    "ResultNumber": 268,
+    "Parent1": "Ursa Major",
+    "Parent1Number": "251",
+    "Parent2": "Bamboo Badboy",
+    "Parent2Number": "175"
+  },
+  {
+    "Result": "Pasty Pastry",
+    "ResultNumber": 45,
+    "Parent1": "Goonache Goodie",
+    "Parent1Number": "2",
+    "Parent2": "Slimecicle",
+    "Parent2Number": "41"
+  },
+  {
+    "Result": "Pasty Pastry",
+    "ResultNumber": 45,
+    "Parent1": "Goonache Goodie",
+    "Parent1Number": "2",
+    "Parent2": "Shivery Shrubbery",
+    "Parent2Number": "342"
+  },
+  {
+    "Result": "Pazuzu",
+    "ResultNumber": 451,
+    "Parent1": "Silvapithecus",
+    "Parent1Number": "413",
+    "Parent2": "Hellspawn",
+    "Parent2Number": "524"
+  },
+  {
+    "Result": "Peeper",
+    "ResultNumber": 404,
+    "Parent1": "Winky",
+    "Parent1Number": "380",
+    "Parent2": "Pocus Poppet",
+    "Parent2Number": "324"
+  },
+  {
+    "Result": "Penny Pincher",
+    "ResultNumber": 350,
+    "Parent1": "Bag o' Tricks",
+    "Parent1Number": "344",
+    "Parent2": "Mimic",
+    "Parent2Number": "357"
+  },
+  {
+    "Result": "Penny Pincher",
+    "ResultNumber": 350,
+    "Parent1": "Eggsoskeleton-Man",
+    "Parent1Number": "577",
+    "Parent2": "Bag o' Tricks",
+    "Parent2Number": "344"
+  },
+  {
+    "Result": "Phantom Fencer",
+    "ResultNumber": 489,
+    "Parent1": "Erazor Blade",
+    "Parent1Number": "322",
+    "Parent2": "Undead Family (Any)"
+  },
+  {
+    "Result": "Phantom Fencer",
+    "ResultNumber": 489,
+    "Parent1": "Shadow",
+    "Parent1Number": "473",
+    "Parent2": "Stabosaur",
+    "Parent2Number": "92"
+  },
+  {
+    "Result": "Phantom Swordsman",
+    "ResultNumber": 511,
+    "Parent1": "Phantom Fencer",
+    "Parent1Number": "489",
+    "Parent2": "Samigina",
+    "Parent2Number": "418"
+  },
+  {
+    "Result": "Phoenix",
+    "ResultNumber": 218,
+    "Parent1": "Hades Condor",
+    "Parent1Number": "201",
+    "Parent2": "Great Dragon",
+    "Parent2Number": "121"
+  },
+  {
+    "Result": "Phoenix",
+    "ResultNumber": 218,
+    "Parent1": "Hades Condor",
+    "Parent1Number": "201",
+    "Parent2": "King Cureslime",
+    "Parent2Number": "59"
+  },
+  {
     "Result": "Piña Marauder",
     "ResultNumber": 382,
     "Parent1": "Demon Family (G)",
     "Parent2": "Nature Family (G)"
+  },
+  {
+    "Result": "Platygoth",
+    "ResultNumber": 277,
+    "Parent1": "Splatypunk",
+    "Parent1Number": "253",
+    "Parent2": "Scummy Mummy",
+    "Parent2Number": "493"
   },
   {
     "Result": "Platypunk",
@@ -1022,16 +4655,136 @@
     "Parent2Number": "464"
   },
   {
+    "Result": "Prism Peacock",
+    "ResultNumber": 221,
+    "GrandParent1A": "Firebird",
+    "GrandParent1ANumber": "210",
+    "GrandParent1B": "Snowbird",
+    "GrandParent1BNumber": "212",
+    "GrandParent2A": "Gangleclaw",
+    "GrandParent2ANumber": "215",
+    "GrandParent2B": "Phoenix",
+    "GrandParent2BNumber": "218"
+  },
+  {
+    "Result": "Professaurus",
+    "ResultNumber": 117,
+    "Parent1": "Drag-Goof",
+    "Parent1Number": "95",
+    "Parent2": "Wight Prince",
+    "Parent2Number": "499"
+  },
+  {
+    "Result": "Pruslas",
+    "ResultNumber": 444,
+    "Parent1": "Night Clubber",
+    "Parent1Number": "435",
+    "Parent2": "Drakulard",
+    "Parent2Number": "120"
+  },
+  {
+    "Result": "Psaro the Manslayer",
+    "ResultNumber": 556,
+    "GrandParent1A": "Aamon",
+    "GrandParent1ANumber": "457",
+    "GrandParent1B": "Pruslas",
+    "GrandParent1BNumber": "444",
+    "GrandParent2A": "Rashaverak",
+    "GrandParent2ANumber": "127",
+    "GrandParent2B": "Barbatos",
+    "GrandParent2BNumber": "453"
+  },
+  {
     "Result": "Pteranodon",
     "ResultNumber": 77,
     "Parent1": "Dragon Family (G)",
     "Parent2": "Demon Family (G)"
   },
   {
+    "Result": "Puffpoise",
+    "ResultNumber": 170,
+    "Parent1": "Barracuda",
+    "Parent1Number": "178",
+    "Parent2": "Burr Baby",
+    "Parent2Number": "307"
+  },
+  {
+    "Result": "Purrgatroyd",
+    "ResultNumber": 296,
+    "Parent1": "Ronin Raccoon",
+    "Parent1Number": "299",
+    "Parent2": "Robbin' 'Ood",
+    "Parent2Number": "536"
+  },
+  {
     "Result": "Putrefido",
     "ResultNumber": 459,
     "Parent1": "Undead Family (G)",
     "Parent2": "Beast Family (G)"
+  },
+  {
+    "Result": "Putric Stinkenheimer",
+    "ResultNumber": 494,
+    "Parent1": "Corpse Corporal",
+    "Parent1Number": "517",
+    "Parent2": "Fromage Fey",
+    "Parent2Number": "329"
+  },
+  {
+    "Result": "Quack Up",
+    "ResultNumber": 177,
+    "Parent1": "Nature Family (E)",
+    "Parent2": "Undead Family (E)"
+  },
+  {
+    "Result": "Quack Up",
+    "ResultNumber": 177,
+    "Parent1": "Vampire Cat",
+    "Parent1Number": "239",
+    "Parent2": "Platypup",
+    "Parent2Number": "235"
+  },
+  {
+    "Result": "Quartzer Pounder",
+    "ResultNumber": 378,
+    "Parent1": "Crystal Harmonyx",
+    "Parent1Number": "359",
+    "Parent2": "Dracomech",
+    "Parent2Number": "374"
+  },
+  {
+    "Result": "Ramia",
+    "ResultNumber": 573,
+    "Parent1": "Xenlon",
+    "Parent1Number": "142",
+    "Parent2": "The Archeagle Lucifus",
+    "Parent2Number": "552"
+  },
+  {
+    "Result": "Randolfo the Tyrant",
+    "ResultNumber": 564,
+    "GrandParent1A": "Aamon",
+    "GrandParent1ANumber": "457",
+    "GrandParent1B": "Wyrmhole Dragon",
+    "GrandParent1BNumber": "139",
+    "GrandParent2A": "Marquis de Léon",
+    "GrandParent2ANumber": "297",
+    "GrandParent2B": "Razerburn",
+    "GrandParent2BNumber": "550"
+  },
+  {
+    "Result": "Rantingen Raven",
+    "ResultNumber": 202,
+    "Parent1": "Nature Family (C)",
+    "Parent2": "Beast Family (C)"
+  },
+  {
+    "Result": "Rantingen Raven",
+    "ResultNumber": 202,
+    "Parent1": "Stark Raven",
+    "Parent1Number": "144",
+    "Parent2": "Dragon Zombie",
+    "Parent2Number": "501"
   },
   {
     "Result": "Raptile",
@@ -1055,6 +4808,44 @@
     "Parent2": "Nature Family (Any)"
   },
   {
+    "Result": "Rashaverak",
+    "ResultNumber": 127,
+    "Parent1": "Drakulard",
+    "Parent1Number": "120",
+    "Parent2": "Hellspawn",
+    "Parent2Number": "524"
+  },
+  {
+    "Result": "Razerburn",
+    "ResultNumber": 550,
+    "Parent1": "Purrgatroyd",
+    "Parent1Number": "296",
+    "Parent2": "Mohawker",
+    "Parent2Number": "293"
+  },
+  {
+    "Result": "Rebjørn",
+    "ResultNumber": 292,
+    "Parent1": "Bjørn",
+    "Parent1Number": "301",
+    "Parent2": "Bad Egg",
+    "Parent2Number": "6"
+  },
+  {
+    "Result": "Red Mist",
+    "ResultNumber": 352,
+    "Parent1": "Material Family (C)",
+    "Parent2": "Demon Family (C)"
+  },
+  {
+    "Result": "Red Mist",
+    "ResultNumber": 352,
+    "Parent1": "Smog",
+    "Parent1Number": "317",
+    "Parent2": "Flatulent Ferret",
+    "Parent2Number": "263"
+  },
+  {
     "Result": "Restless Armour",
     "ResultNumber": 472,
     "Parent1": "Bambooligan",
@@ -1068,6 +4859,44 @@
     "Parent1Number": "16",
     "Parent2": "Bambooligan",
     "Parent2Number": "306"
+  },
+  {
+    "Result": "Revaulting Horse",
+    "ResultNumber": 266,
+    "Parent1": "Jumping Jackal",
+    "Parent1Number": "250",
+    "Parent2": "Tortoceratops",
+    "Parent2Number": "93"
+  },
+  {
+    "Result": "Rhapthorne",
+    "ResultNumber": 544,
+    "Parent1": "Dhoulmagus",
+    "Parent1Number": "557",
+    "Parent2": "Gemon",
+    "Parent2Number": "447"
+  },
+  {
+    "Result": "Ripped Rabbit",
+    "ResultNumber": 260,
+    "Parent1": "Robber Rabbit",
+    "Parent1Number": "245",
+    "Parent2": "Wild Slime",
+    "Parent2Number": "36"
+  },
+  {
+    "Result": "Riptide",
+    "ResultNumber": 119,
+    "Parent1": "Dragon Family (B)",
+    "Parent2": "Nature Family (B)"
+  },
+  {
+    "Result": "Riptide",
+    "ResultNumber": 119,
+    "Parent1": "See Slug",
+    "Parent1Number": "191",
+    "Parent2": "Nail Blighter",
+    "Parent2Number": "169"
   },
   {
     "Result": "Robber Rabbit",
@@ -1091,6 +4920,96 @@
     "Parent2Number": "224"
   },
   {
+    "Result": "Robbin' 'Ood",
+    "ResultNumber": 536,
+    "Parent1": "Dwight",
+    "Parent1Number": "535",
+    "Parent2": "Hammerhood Honcho",
+    "Parent2Number": "274"
+  },
+  {
+    "Result": "Robo'sun",
+    "ResultNumber": 500,
+    "Parent1": "Skeleton Soldier",
+    "Parent1Number": "482",
+    "Parent2": "Cannonbrawler",
+    "Parent2Number": "399"
+  },
+  {
+    "Result": "Rockbomb",
+    "ResultNumber": 333,
+    "Parent1": "Mad Moai",
+    "Parent1Number": "321",
+    "Parent2": "Gasbagon",
+    "Parent2Number": "88"
+  },
+  {
+    "Result": "Rockbomb",
+    "ResultNumber": 333,
+    "Parent1": "Material Family (E)",
+    "Parent2": "Dragon Family (E)"
+  },
+  {
+    "Result": "Ronin Raccoon",
+    "ResultNumber": 299,
+    "Parent1": "Panda Pilgrim",
+    "Parent1Number": "268",
+    "Parent2": "Mandrake Marshal",
+    "Parent2Number": "122"
+  },
+  {
+    "Result": "Rotten Apple",
+    "ResultNumber": 181,
+    "Parent1": "Bad Apple",
+    "Parent1Number": "161",
+    "Parent2": "Peeper",
+    "Parent2Number": "404"
+  },
+  {
+    "Result": "Rotten Apple",
+    "ResultNumber": 181,
+    "Parent1": "Bad Apple",
+    "Parent1Number": "161",
+    "Parent2": "Bite Bulb",
+    "Parent2Number": "32"
+  },
+  {
+    "Result": "Rotten Apple",
+    "ResultNumber": 181,
+    "Parent1": "Nature Family (D)",
+    "Parent2": "Demon Family (D)"
+  },
+  {
+    "Result": "Rotten Cotton",
+    "ResultNumber": 259,
+    "Parent1": "Feralball",
+    "Parent1Number": "231",
+    "Parent2": "Powie Yowie",
+    "Parent2Number": "237"
+  },
+  {
+    "Result": "Rottenweiler",
+    "ResultNumber": 485,
+    "Parent1": "Putrefido",
+    "Parent1Number": "459",
+    "Parent2": "Pocus Poppet",
+    "Parent2Number": "324"
+  },
+  {
+    "Result": "Rubble Slime",
+    "ResultNumber": 28,
+    "Parent1": "Onion Slime",
+    "Parent1Number": "18",
+    "Parent2": "Muddy Hand",
+    "Parent2Number": "476"
+  },
+  {
+    "Result": "Rubble Slime",
+    "ResultNumber": 28,
+    "Parent1": "Slime Family (E)",
+    "Parent2": "Dragon Family (E)"
+  },
+  {
     "Result": "Ruff Ruffian",
     "ResultNumber": 240,
     "Parent1": "Beast Family (F)",
@@ -1109,6 +5028,25 @@
     "ResultNumber": 308,
     "Parent1": "Material Family (G)",
     "Parent2": "Undead Family (G)"
+  },
+  {
+    "Result": "Sagittar",
+    "ResultNumber": 371,
+    "GrandParent1A": "The Trauminator",
+    "GrandParent1ANumber": "376",
+    "GrandParent1B": "Overkilling Machine",
+    "GrandParent1BNumber": "370",
+    "GrandParent2A": "Dracomech",
+    "GrandParent2ANumber": "374",
+    "GrandParent2B": "Bilhaw",
+    "GrandParent2BNumber": "438"
+  },
+  {
+    "Result": "Samigina",
+    "ResultNumber": 418,
+    "Parent1": "Jumping Jackal",
+    "Parent1Number": "250",
+    "Parent2": "Demon Family (Any)"
   },
   {
     "Result": "Scallop Slime",
@@ -1145,10 +5083,92 @@
     "Parent2": "Dragon Family (F)"
   },
   {
+    "Result": "Scourgette",
+    "ResultNumber": 198,
+    "Parent1": "Cruelcumber",
+    "Parent1Number": "150",
+    "Parent2": "Cursed Crooner",
+    "Parent2Number": "498"
+  },
+  {
+    "Result": "Scourgette",
+    "ResultNumber": 198,
+    "Parent1": "Nature Family (C)",
+    "Parent2": "Demon Family (C)"
+  },
+  {
+    "Result": "Screwy Squirrel",
+    "ResultNumber": 269,
+    "Parent1": "Beast Family (D)",
+    "Parent2": "Slime Family (D)"
+  },
+  {
+    "Result": "Screwy Squirrel",
+    "ResultNumber": 269,
+    "Parent1": "Dread Squirrel",
+    "Parent1Number": "236",
+    "Parent2": "Ticking Timeburrm",
+    "Parent2Number": "334"
+  },
+  {
+    "Result": "Scruffy",
+    "ResultNumber": 566,
+    "Parent1": "Grandpa Slime",
+    "Parent1Number": "68",
+    "Parent2": "Blamara",
+    "Parent2Number": "542"
+  },
+  {
+    "Result": "Sculptrice",
+    "ResultNumber": 415,
+    "Parent1": "Silvapithecus",
+    "Parent1Number": "413",
+    "Parent2": "Foo Dog",
+    "Parent2Number": "315"
+  },
+  {
+    "Result": "Scummy Mummy",
+    "ResultNumber": 493,
+    "Parent1": "Mummy Boy",
+    "Parent1Number": "477",
+    "Parent2": "Bodkin Fletcher",
+    "Parent2Number": "406"
+  },
+  {
+    "Result": "Scuttle Slime",
+    "ResultNumber": 40,
+    "Parent1": "Slime Family (D)",
+    "Parent2": "Nature Family (D)"
+  },
+  {
+    "Result": "Scuttle Slime",
+    "ResultNumber": 40,
+    "Parent1": "Snail Slime",
+    "Parent1Number": "15",
+    "Parent2": "Hell Niño",
+    "Parent2Number": "335"
+  },
+  {
+    "Result": "Sea Dog",
+    "ResultNumber": 267,
+    "Parent1": "Ruff Ruffian",
+    "Parent1Number": "240",
+    "Parent2": "Wooper Trooper",
+    "Parent2Number": "171"
+  },
+  {
     "Result": "Seasaur",
     "ResultNumber": 81,
     "Parent1": "Dragon Family (F)",
     "Parent2": "Nature Family (F)"
+  },
+  {
+    "Result": "See Slug",
+    "ResultNumber": 191,
+    "Parent1": "Thaumatosaurus",
+    "Parent1Number": "100",
+    "Parent2": "See Urchin",
+    "Parent2Number": "392"
   },
   {
     "Result": "See Urchin",
@@ -1162,6 +5182,14 @@
     "Parent1": "Lunatick",
     "Parent1Number": "386",
     "Parent2": "Nature Family (Any)"
+  },
+  {
+    "Result": "Serket",
+    "ResultNumber": 208,
+    "Parent1": "Kriller Killer",
+    "Parent1Number": "190",
+    "Parent2": "Cactolotl",
+    "Parent2Number": "112"
   },
   {
     "Result": "Shadow",
@@ -1202,10 +5230,111 @@
     "Parent2Number": "469"
   },
   {
+    "Result": "Shivery Shrubbery",
+    "ResultNumber": 342,
+    "Parent1": "Freezing Fog",
+    "Parent1Number": "336",
+    "Parent2": "Leafy Larrikin",
+    "Parent2Number": "168"
+  },
+  {
+    "Result": "Shivery Shrubbery",
+    "ResultNumber": 342,
+    "Parent1": "Material Family (D)",
+    "Parent2": "Slime Family (D)"
+  },
+  {
+    "Result": "Shogum",
+    "ResultNumber": 58,
+    "Parent1": "Metal Slime Knight",
+    "Parent1Number": "43",
+    "Parent2": "Fright Knight",
+    "Parent2Number": "514"
+  },
+  {
+    "Result": "Shogum",
+    "ResultNumber": 58,
+    "Parent1": "Slime Family (B)",
+    "Parent2": "Dragon Family (B)"
+  },
+  {
+    "Result": "Silvapithecus",
+    "ResultNumber": 413,
+    "Parent1": "Demon Family (D)",
+    "Parent2": "Beast Family (D)"
+  },
+  {
+    "Result": "Silvapithecus",
+    "ResultNumber": 413,
+    "Parent1": "Minidemon",
+    "Parent1Number": "409",
+    "Parent2": "Meowgician",
+    "Parent2Number": "255"
+  },
+  {
+    "Result": "Sintaur",
+    "ResultNumber": 423,
+    "Parent1": "Revaulting Horse",
+    "Parent1Number": "266",
+    "Parent2": "Axesaurus",
+    "Parent2Number": "98"
+  },
+  {
+    "Result": "Sizzard",
+    "ResultNumber": 96,
+    "Parent1": "Dragon Family (E)",
+    "Parent2": "Slime Family (E)"
+  },
+  {
+    "Result": "Sizzard",
+    "ResultNumber": 96,
+    "Parent1": "Small Fry",
+    "Parent1Number": "73",
+    "Parent2": "Marislime",
+    "Parent2Number": "12"
+  },
+  {
     "Result": "Skeleton",
     "ResultNumber": 462,
     "Parent1": "Undead Family (G)",
     "Parent2": "Demon Family (G)"
+  },
+  {
+    "Result": "Skeleton Soldier",
+    "ResultNumber": 482,
+    "Parent1": "Skeleton",
+    "Parent1Number": "462",
+    "Parent2": "Erazor Blade",
+    "Parent2Number": "322"
+  },
+  {
+    "Result": "Skeleton Swordsman",
+    "ResultNumber": 496,
+    "Parent1": "Skeleton Soldier",
+    "Parent1Number": "482",
+    "Parent2": "Demon Family (Any)"
+  },
+  {
+    "Result": "Skeleton Swordsman",
+    "ResultNumber": 496,
+    "Parent1": "Skeleton Soldier",
+    "Parent1Number": "482",
+    "Parent2": "Phantom Fencer",
+    "Parent2Number": "489"
+  },
+  {
+    "Result": "Skellyfish",
+    "ResultNumber": 513,
+    "Parent1": "Bone Idol",
+    "Parent1Number": "504",
+    "Parent2": "Man o' War",
+    "Parent2Number": "27"
+  },
+  {
+    "Result": "Skellyfish",
+    "ResultNumber": 513,
+    "Parent1": "Undead Family (C)",
+    "Parent2": "Slime Family (C)"
   },
   {
     "Result": "Skipper",
@@ -1230,10 +5359,36 @@
     "Parent2Number": "464"
   },
   {
+    "Result": "Slaughtomaton",
+    "ResultNumber": 372,
+    "Parent1": "Metal Heavy",
+    "Parent1Number": "349",
+    "Parent2": "Killing Machine",
+    "Parent2Number": "360"
+  },
+  {
+    "Result": "Slaughtomaton",
+    "ResultNumber": 372,
+    "Parent1": "Metal Heavy",
+    "Parent1Number": "349",
+    "Parent2": "Wight Prowler",
+    "Parent2Number": "519"
+  },
+  {
     "Result": "Slick Slime",
-    "ResultNumber": 27,
-    "Parent1": "Slime Family (G)",
-    "Parent2": "Beast Family (G)"
+    "ResultNumber": 30,
+    "Parent1": "Bubble Slime",
+    "Parent1Number": "9",
+    "Parent2": "Molten Slime",
+    "Parent2Number": "23"
+  },
+  {
+    "Result": "Slime Balls",
+    "ResultNumber": 25,
+    "Parent1": "Slime Stack",
+    "Parent1Number": "3",
+    "Parent2": "Boppin' Badger",
+    "Parent2Number": "246"
   },
   {
     "Result": "Slime Knight",
@@ -1250,16 +5405,70 @@
     "Parent2Number": "233"
   },
   {
+    "Result": "Slime Snack",
+    "ResultNumber": 61,
+    "Parent1": "Slime Family (B)",
+    "Parent2": "Nature Family (B)"
+  },
+  {
+    "Result": "Slime Snack",
+    "ResultNumber": 61,
+    "Parent1": "Slime Stack",
+    "Parent1Number": "3",
+    "Parent2": "Pasty Pastry",
+    "Parent2Number": "45"
+  },
+  {
     "Result": "Slime Stack",
     "ResultNumber": 3,
     "Parent1": "Slime Family (G)",
     "Parent2": "Beast Family (G)"
   },
   {
+    "Result": "Slimecicle",
+    "ResultNumber": 41,
+    "Parent1": "Snail Slime",
+    "Parent1Number": "15",
+    "Parent2": "Freezing Fog",
+    "Parent2Number": "336"
+  },
+  {
+    "Result": "Slionheart",
+    "ResultNumber": 65,
+    "Parent1": "Shogum",
+    "Parent1Number": "58",
+    "Parent2": "Great Keeper",
+    "Parent2Number": "369"
+  },
+  {
+    "Result": "Slionheart",
+    "ResultNumber": 65,
+    "Parent1": "Shogum",
+    "Parent1Number": "58",
+    "Parent2": "Superior Slime",
+    "Parent2Number": "67"
+  },
+  {
+    "Result": "Slon the Rook",
+    "ResultNumber": 286,
+    "Parent1": "Thwarthog",
+    "Parent1Number": "265",
+    "Parent2": "Drag-Goon",
+    "Parent2Number": "115"
+  },
+  {
     "Result": "Small Fry",
     "ResultNumber": 73,
     "Parent1": "Dragon Family (G)",
     "Parent2": "Slime Family (G)"
+  },
+  {
+    "Result": "Smashin' Crab",
+    "ResultNumber": 172,
+    "Parent1": "Crabid",
+    "Parent1Number": "164",
+    "Parent2": "Mummy Boy",
+    "Parent2Number": "477"
   },
   {
     "Result": "Smog",
@@ -1284,6 +5493,36 @@
     "Parent2": "Material Family (F)"
   },
   {
+    "Result": "Snipevine",
+    "ResultNumber": 222,
+    "Parent1": "Gripevine",
+    "Parent1Number": "220",
+    "Parent2": "King Jester Slime",
+    "Parent2Number": "55"
+  },
+  {
+    "Result": "Snowbird",
+    "ResultNumber": 212,
+    "Parent1": "Hades Condor",
+    "Parent1Number": "201",
+    "Parent2": "Blizzybody",
+    "Parent2Number": "353"
+  },
+  {
+    "Result": "Snowgre",
+    "ResultNumber": 367,
+    "Parent1": "Coralossus",
+    "Parent1Number": "340",
+    "Parent2": "Blizzybody",
+    "Parent2Number": "353"
+  },
+  {
+    "Result": "Snowgre",
+    "ResultNumber": 367,
+    "Parent1": "Material Family (B)",
+    "Parent2": "Dragon Family (B)"
+  },
+  {
     "Result": "Snowmangler",
     "ResultNumber": 14,
     "Parent1": "Slime Family (F)",
@@ -1298,12 +5537,144 @@
     "Parent2Number": "2"
   },
   {
+    "Result": "Soulspawn",
+    "ResultNumber": 495,
+    "Parent1": "Hex Hellmet",
+    "Parent1Number": "488",
+    "Parent2": "Sky Fry",
+    "Parent2Number": "311"
+  },
+  {
+    "Result": "Soulspawn",
+    "ResultNumber": 495,
+    "Parent1": "King Guzzle Slime",
+    "Parent1Number": "574",
+    "Parent2": "Ghost",
+    "Parent2Number": "464"
+  },
+  {
+    "Result": "Soulspawn",
+    "ResultNumber": 495,
+    "Parent1": "Undead Family (D)",
+    "Parent2": "Demon Family (D)"
+  },
+  {
+    "Result": "Soy Soldier",
+    "ResultNumber": 510,
+    "Parent1": "Beanie Meanie",
+    "Parent1Number": "179",
+    "Parent2": "Drygon",
+    "Parent2Number": "99"
+  },
+  {
+    "Result": "Soy Soldier",
+    "ResultNumber": 510,
+    "Parent1": "Undead Family (C)",
+    "Parent2": "Nature Family (C)"
+  },
+  {
+    "Result": "Spiked Hare",
+    "ResultNumber": 248,
+    "Parent1": "Bunicorn",
+    "Parent1Number": "225",
+    "Parent2": "Little Devil",
+    "Parent2Number": "390"
+  },
+  {
+    "Result": "Spinchilla",
+    "ResultNumber": 180,
+    "Parent1": "Cyclown",
+    "Parent1Number": "162",
+    "Parent2": "Wyrtle",
+    "Parent2Number": "90"
+  },
+  {
+    "Result": "Spiny Slime",
+    "ResultNumber": 29,
+    "Parent1": "Box Slime",
+    "Parent1Number": "22",
+    "Parent2": "Cactiball",
+    "Parent2Number": "165"
+  },
+  {
+    "Result": "Spiny Slime",
+    "ResultNumber": 29,
+    "Parent1": "Slime Family (E)",
+    "Parent2": "Material Family (E)"
+  },
+  {
+    "Result": "Spitzfire",
+    "ResultNumber": 107,
+    "Parent1": "Ethereal Serpent",
+    "Parent1Number": "83",
+    "Parent2": "Sea Dog",
+    "Parent2Number": "267"
+  },
+  {
+    "Result": "Splatypunk",
+    "ResultNumber": 253,
+    "Parent1": "Beast Family (E)",
+    "Parent2": "Dragon Family (E)"
+  },
+  {
+    "Result": "Splatypunk",
+    "ResultNumber": 253,
+    "Parent1": "Platypunk",
+    "Parent1Number": "234",
+    "Parent2": "Guaardvark",
+    "Parent2Number": "241"
+  },
+  {
+    "Result": "Stabosaur",
+    "ResultNumber": 92,
+    "Parent1": "Dragon Family (E)",
+    "Parent2": "Material Family (E)"
+  },
+  {
+    "Result": "Stabosaur",
+    "ResultNumber": 92,
+    "Parent1": "Nardragon",
+    "Parent1Number": "69",
+    "Parent2": "Erazor Blade",
+    "Parent2Number": "322"
+  },
+  {
+    "Result": "Stainless Scrapper",
+    "ResultNumber": 354,
+    "Parent1": "Cyber Slime",
+    "Parent1Number": "38",
+    "Parent2": "Erazor Blade",
+    "Parent2Number": "322"
+  },
+  {
+    "Result": "Stainless Scrapper",
+    "ResultNumber": 354,
+    "Parent1": "Hunter Mech",
+    "Parent1Number": "325",
+    "Parent2": "Knight Errant",
+    "Parent2Number": "419"
+  },
+  {
+    "Result": "Stainless Scrapper",
+    "ResultNumber": 354,
+    "Parent1": "Material Family (C)",
+    "Parent2": "Nature Family (C)"
+  },
+  {
     "Result": "Stark Raven",
     "ResultNumber": 144,
     "Parent1": "Bludgerigar",
     "Parent1Number": "154",
     "Parent2": "Skeleton",
     "Parent2Number": "462"
+  },
+  {
+    "Result": "Stone Golem",
+    "ResultNumber": 341,
+    "Parent1": "Gold Golem",
+    "Parent1Number": "316",
+    "Parent2": "Rubble Slime",
+    "Parent2Number": "28"
   },
   {
     "Result": "String Fella",
@@ -1332,10 +5703,48 @@
     "Parent2Number": "380"
   },
   {
+    "Result": "Sugarstar Slime",
+    "ResultNumber": 26,
+    "Parent1": "Drake Slime",
+    "Parent1Number": "19",
+    "Parent2": "Scarfish",
+    "Parent2Number": "470"
+  },
+  {
+    "Result": "Superior Slime",
+    "ResultNumber": 67,
+    "Parent1": "Wild Slime",
+    "Parent1Number": "36",
+    "Parent2": "Great Dragon",
+    "Parent2Number": "121"
+  },
+  {
     "Result": "Swarmtroop",
     "ResultNumber": 147,
     "Parent1": "Nature Family (G)",
     "Parent2": "Demon Family (G)"
+  },
+  {
+    "Result": "Tantamount",
+    "ResultNumber": 294,
+    "Parent1": "Beast Family (B)",
+    "Parent2": "Dragon Family (B)"
+  },
+  {
+    "Result": "Tantamount",
+    "ResultNumber": 294,
+    "Parent1": "Ewwnicorn",
+    "Parent1Number": "270",
+    "Parent2": "Flamethrower",
+    "Parent2Number": "355"
+  },
+  {
+    "Result": "Tantamount",
+    "ResultNumber": 294,
+    "Parent1": "Ewwnicorn",
+    "Parent1Number": "270",
+    "Parent2": "Rantingen Raven",
+    "Parent2Number": "202"
   },
   {
     "Result": "Teeny Sanguini",
@@ -1344,6 +5753,180 @@
     "Parent1Number": "383",
     "Parent2": "Platypunk",
     "Parent2Number": "234"
+  },
+  {
+    "Result": "Tentacular",
+    "ResultNumber": 216,
+    "Parent1": "King Squid",
+    "Parent1Number": "207",
+    "Parent2": "Jerkules",
+    "Parent2Number": "441"
+  },
+  {
+    "Result": "Thaumatosaurus",
+    "ResultNumber": 100,
+    "Parent1": "Seasaur",
+    "Parent1Number": "81",
+    "Parent2": "Spinchilla",
+    "Parent2Number": "180"
+  },
+  {
+    "Result": "The Almighty",
+    "ResultNumber": 568,
+    "Parent1": "Orgodemir",
+    "Parent1Number": "545",
+    "Parent2": "Damniuni",
+    "Parent2Number": "540"
+  },
+  {
+    "Result": "The Archeagle Lucifus",
+    "ResultNumber": 552,
+    "GrandParent1A": "The Archeagle Michelos",
+    "GrandParent1ANumber": "551",
+    "GrandParent1B": "Fluffy",
+    "GrandParent1BNumber": "565",
+    "GrandParent2A": "Scruffy",
+    "GrandParent2ANumber": "566",
+    "GrandParent2B": "Fuzzy",
+    "GrandParent2BNumber": "559"
+  },
+  {
+    "Result": "The Archeagle Michelos",
+    "ResultNumber": 551,
+    "Parent1": "Prism Peacock",
+    "Parent1Number": "221",
+    "Parent2": "The Mono-Pod",
+    "Parent2Number": "217"
+  },
+  {
+    "Result": "The Darkling",
+    "ResultNumber": 458,
+    "Parent1": "Scruffy",
+    "Parent1Number": "566",
+    "Parent2": "Quartzer Pounder",
+    "Parent2Number": "378"
+  },
+  {
+    "Result": "The Dragonlord",
+    "ResultNumber": 136,
+    "Parent1": "Cosmic Chimaera",
+    "Parent1Number": "206",
+    "Parent2": "Knight Abhorrent",
+    "Parent2Number": "450"
+  },
+  {
+    "Result": "The Dragonlord",
+    "ResultNumber": 136,
+    "Parent1": "Demon-at-Arms",
+    "Parent1Number": "525",
+    "Parent2": "Great Dragon",
+    "Parent2Number": "121"
+  },
+  {
+    "Result": "The Garboyle",
+    "ResultNumber": 456,
+    "Parent1": "Sculptrice",
+    "Parent1Number": "415",
+    "Parent2": "Umbra",
+    "Parent2Number": "532"
+  },
+  {
+    "Result": "The Lord of the Dragovians",
+    "ResultNumber": 143,
+    "GrandParent1A": "The True Dragonlord",
+    "GrandParent1ANumber": "141",
+    "GrandParent1B": "Alabast Dragon",
+    "GrandParent1BNumber": "133",
+    "GrandParent2A": "Rhapthorne",
+    "GrandParent2ANumber": "544",
+    "GrandParent2B": "The Almighty",
+    "GrandParent2BNumber": "568"
+  },
+  {
+    "Result": "The Mono-Pod",
+    "ResultNumber": 217,
+    "Parent1": "Tuffpoise",
+    "Parent1Number": "209",
+    "Parent2": "Elysian Dragling",
+    "Parent2Number": "128"
+  },
+  {
+    "Result": "The Time Being",
+    "ResultNumber": 424,
+    "Parent1": "Beastmaster",
+    "Parent1Number": "421",
+    "Parent2": "Luneyetic",
+    "Parent2Number": "283"
+  },
+  {
+    "Result": "The Trauminator",
+    "ResultNumber": 376,
+    "Parent1": "Killing Machine",
+    "Parent1Number": "360",
+    "Parent2": "Metal Scorpion",
+    "Parent2Number": "219"
+  },
+  {
+    "Result": "The True Dragonlord",
+    "ResultNumber": 141,
+    "Parent1": "The Dragonlord",
+    "Parent1Number": "136",
+    "Parent2": "Dread Dragon",
+    "Parent2Number": "131"
+  },
+  {
+    "Result": "The Winter Queen",
+    "ResultNumber": 375,
+    "GrandParent1A": "Blizzybody",
+    "GrandParent1ANumber": "353",
+    "GrandParent1B": "Flamethrower",
+    "GrandParent1BNumber": "355",
+    "GrandParent2A": "Faux Dowager",
+    "GrandParent2ANumber": "439",
+    "GrandParent2B": "Dwight",
+    "GrandParent2BNumber": "535"
+  },
+  {
+    "Result": "Thespidor",
+    "ResultNumber": 539,
+    "GrandParent1A": "Tumbledweeb",
+    "GrandParent1ANumber": "182",
+    "GrandParent1B": "Corpse Gladiator",
+    "GrandParent1BNumber": "506",
+    "GrandParent2A": "Lint Varmint",
+    "GrandParent2ANumber": "278",
+    "GrandParent2B": "Malgorhythm",
+    "GrandParent2BNumber": "428"
+  },
+  {
+    "Result": "Thespidor Revival",
+    "ResultNumber": 546,
+    "Parent1": "Thespidor",
+    "Parent1Number": "539",
+    "Parent2": "Quartzer Pounder",
+    "Parent2Number": "378"
+  },
+  {
+    "Result": "Thwarthog",
+    "ResultNumber": 265,
+    "Parent1": "Beast Family (D)",
+    "Parent2": "Material Family (D)"
+  },
+  {
+    "Result": "Thwarthog",
+    "ResultNumber": 265,
+    "Parent1": "Warhog",
+    "Parent1Number": "242",
+    "Parent2": "Mandrake Major",
+    "Parent2Number": "97"
+  },
+  {
+    "Result": "Ticking Timeburrm",
+    "ResultNumber": 334,
+    "Parent1": "Burr Baby",
+    "Parent1Number": "307",
+    "Parent2": "Rockbomb",
+    "Parent2Number": "333"
   },
   {
     "Result": "Toady",
@@ -1362,12 +5945,118 @@
     "Parent2Number": "388"
   },
   {
+    "Result": "Tortoceratops",
+    "ResultNumber": 93,
+    "Parent1": "Armoured Wartoise",
+    "Parent1Number": "79",
+    "Parent2": "Drag Racer",
+    "Parent2Number": "85"
+  },
+  {
+    "Result": "Tortoceratops",
+    "ResultNumber": 93,
+    "Parent1": "Dragon Family (E)",
+    "Parent2": "Beast Family (E)"
+  },
+  {
+    "Result": "Treeface",
+    "ResultNumber": 483,
+    "Parent1": "Stump Chump",
+    "Parent1Number": "463",
+    "Parent2": "Bad Apple",
+    "Parent2Number": "161"
+  },
+  {
+    "Result": "Tuffpoise",
+    "ResultNumber": 209,
+    "Parent1": "Nature Family (B)",
+    "Parent2": "Slime Family (B)"
+  },
+  {
+    "Result": "Tuffpoise",
+    "ResultNumber": 209,
+    "Parent1": "Puffpoise",
+    "Parent1Number": "170",
+    "Parent2": "Fandangow",
+    "Parent2Number": "195"
+  },
+  {
+    "Result": "Tumbledweeb",
+    "ResultNumber": 182,
+    "Parent1": "Cactiball",
+    "Parent1Number": "165",
+    "Parent2": "Drygon",
+    "Parent2Number": "99"
+  },
+  {
+    "Result": "Tundragster",
+    "ResultNumber": 102,
+    "Parent1": "Drag Racer",
+    "Parent1Number": "85",
+    "Parent2": "Shivery Shrubbery",
+    "Parent2Number": "342"
+  },
+  {
+    "Result": "Tyrannoceratops",
+    "ResultNumber": 114,
+    "Parent1": "Tortoceratops",
+    "Parent1Number": "93",
+    "Parent2": "Magmalice",
+    "Parent2Number": "347"
+  },
+  {
+    "Result": "Tyriant",
+    "ResultNumber": 529,
+    "Parent1": "Night Knight",
+    "Parent1Number": "530",
+    "Parent2": "Serket",
+    "Parent2Number": "208"
+  },
+  {
+    "Result": "Überkilling Machine",
+    "ResultNumber": 377,
+    "Parent1": "Overkilling Machine",
+    "Parent1Number": "370",
+    "Parent2": "Hacksaurus",
+    "Parent2Number": "124"
+  },
+  {
+    "Result": "Umbra",
+    "ResultNumber": 532,
+    "Parent1": "Shadow",
+    "Parent1Number": "473",
+    "Parent2": "Demon-at-Arms",
+    "Parent2Number": "525"
+  },
+  {
     "Result": "Urnexpected",
     "ResultNumber": 314,
     "Parent1": "Eggsoskeleton",
     "Parent1Number": "303",
     "Parent2": "Dancing Devil",
     "Parent2Number": "396"
+  },
+  {
+    "Result": "Ursa Major",
+    "ResultNumber": 251,
+    "Parent1": "Beast Family (E)",
+    "Parent2": "Nature Family (E)"
+  },
+  {
+    "Result": "Ursa Major",
+    "ResultNumber": 251,
+    "Parent1": "Fizzy Fuzzball",
+    "Parent1Number": "576",
+    "Parent2": "Dessert Demon",
+    "Parent2Number": "394"
+  },
+  {
+    "Result": "Ursa Major",
+    "ResultNumber": 251,
+    "Parent1": "Weartiger",
+    "Parent1Number": "244",
+    "Parent2": "Bullfinch",
+    "Parent2Number": "158"
   },
   {
     "Result": "Vampire Cat",
@@ -1381,6 +6070,14 @@
     "Parent1": "Candy Cat",
     "Parent1Number": "229",
     "Parent2": "Dragon Family (Any)"
+  },
+  {
+    "Result": "Vampire Succubat",
+    "ResultNumber": 429,
+    "Parent1": "Succubat",
+    "Parent1Number": "391",
+    "Parent2": "Red Mist",
+    "Parent2Number": "352"
   },
   {
     "Result": "Vegandragora",
@@ -1425,6 +6122,68 @@
     "Parent2Number": "477"
   },
   {
+    "Result": "Well Wisher",
+    "ResultNumber": 337,
+    "Parent1": "Material Family (D)",
+    "Parent2": "Beast Family (D)"
+  },
+  {
+    "Result": "Well Wisher",
+    "ResultNumber": 337,
+    "Parent1": "Urnexpected",
+    "Parent1Number": "314",
+    "Parent2": "Nail Blighter",
+    "Parent2Number": "169"
+  },
+  {
+    "Result": "Wight King",
+    "ResultNumber": 528,
+    "Parent1": "Wight Prince",
+    "Parent1Number": "499",
+    "Parent2": "Dread Dragooner",
+    "Parent2Number": "123"
+  },
+  {
+    "Result": "Wight Prince",
+    "ResultNumber": 499,
+    "Parent1": "Skeleton Soldier",
+    "Parent1Number": "482",
+    "Parent2": "Lump Shaman",
+    "Parent2Number": "403"
+  },
+  {
+    "Result": "Wight Prowler",
+    "ResultNumber": 519,
+    "Parent1": "Wight Watchman",
+    "Parent1Number": "497",
+    "Parent2": "Brimstone Bulb",
+    "Parent2Number": "193"
+  },
+  {
+    "Result": "Wight Prowler",
+    "ResultNumber": 519,
+    "Parent1": "Wight Watchman",
+    "Parent1Number": "497",
+    "Parent2": "Graven Idol",
+    "Parent2Number": "348"
+  },
+  {
+    "Result": "Wight Watchman",
+    "ResultNumber": 497,
+    "Parent1": "Hellbound Horror",
+    "Parent1Number": "479",
+    "Parent2": "Nail Blighter",
+    "Parent2Number": "169"
+  },
+  {
+    "Result": "Wild Slime",
+    "ResultNumber": 36,
+    "Parent1": "Feral Slime",
+    "Parent1Number": "13",
+    "Parent2": "Jailcat",
+    "Parent2Number": "258"
+  },
+  {
     "Result": "Will-o'-the-Whips",
     "ResultNumber": 467,
     "Parent1": "Firespirit",
@@ -1447,11 +6206,132 @@
     "Parent2": "Slime Family (G)"
   },
   {
+    "Result": "Wisp-o'-Smoke",
+    "ResultNumber": 486,
+    "Parent1": "Will-o'-the-Whips",
+    "Parent1Number": "467",
+    "Parent2": "Man o' War",
+    "Parent2Number": "27"
+  },
+  {
+    "Result": "Wizened Wizard",
+    "ResultNumber": 408,
+    "Parent1": "Prestidigitator",
+    "Parent1Number": "398",
+    "Parent2": "Undead Family (Any)"
+  },
+  {
+    "Result": "Wizened Wizard",
+    "ResultNumber": 408,
+    "Parent1": "Prestidigitator",
+    "Parent1Number": "398",
+    "Parent2": "Shell Slime",
+    "Parent2Number": "4"
+  },
+  {
     "Result": "Woebergine",
     "ResultNumber": 152,
     "Parent1": "Ornery Onion",
     "Parent1Number": "146",
     "Parent2": "String Fella",
     "Parent2Number": "305"
+  },
+  {
+    "Result": "Wooper Trooper",
+    "ResultNumber": 171,
+    "Parent1": "Nature Family (E)",
+    "Parent2": "Slime Family (E)"
+  },
+  {
+    "Result": "Wooper Trooper",
+    "ResultNumber": 171,
+    "Parent1": "Suckling Ocker",
+    "Parent1Number": "160",
+    "Parent2": "Gloomy Grublin",
+    "Parent2Number": "233"
+  },
+  {
+    "Result": "Wrecktor",
+    "ResultNumber": 434,
+    "Parent1": "Hocus-Poker",
+    "Parent1Number": "433",
+    "Parent2": "The Time Being",
+    "Parent2Number": "424"
+  },
+  {
+    "Result": "Wrecktor",
+    "ResultNumber": 434,
+    "Parent1": "Hocus-Poker",
+    "Parent1Number": "433",
+    "Parent2": "Demon-at-Arms",
+    "Parent2Number": "525"
+  },
+  {
+    "Result": "Wyrmhole Dragon",
+    "ResultNumber": 139,
+    "Parent1": "Barbarus",
+    "Parent1Number": "140",
+    "Parent2": "Fuzzy",
+    "Parent2Number": "559"
+  },
+  {
+    "Result": "Wyrtle",
+    "ResultNumber": 90,
+    "Parent1": "Armoured Wartoise",
+    "Parent1Number": "79",
+    "Parent2": "Suckling Ocker",
+    "Parent2Number": "160"
+  },
+  {
+    "Result": "Wyrtle",
+    "ResultNumber": 90,
+    "Parent1": "Dragon Family (E)",
+    "Parent2": "Nature Family (E)"
+  },
+  {
+    "Result": "Wyrtoise",
+    "ResultNumber": 109,
+    "Parent1": "Wyrtle",
+    "Parent1Number": "90",
+    "Parent2": "Overtoad",
+    "Parent2Number": "194"
+  },
+  {
+    "Result": "Xenlon",
+    "ResultNumber": 142,
+    "GrandParent1A": "The Lord of the Dragovians",
+    "GrandParent1ANumber": "143",
+    "GrandParent1B": "Greygnarl",
+    "GrandParent1BNumber": "138",
+    "GrandParent2A": "Phoenix",
+    "GrandParent2ANumber": "218",
+    "GrandParent2B": "Boreal Serpent",
+    "GrandParent2BNumber": "101"
+  },
+  {
+    "Result": "Zaptile",
+    "ResultNumber": 183,
+    "Parent1": "Nature Family (D)",
+    "Parent2": "Dragon Family (D)"
+  },
+  {
+    "Result": "Zaptile",
+    "ResultNumber": 183,
+    "Parent1": "Raptile",
+    "Parent1Number": "84",
+    "Parent2": "Wisp-o'-Smoke",
+    "Parent2Number": "486"
+  },
+  {
+    "Result": "Zoma",
+    "ResultNumber": 571,
+    "GrandParent1A": "Calasmos",
+    "GrandParent1ANumber": "569",
+    "GrandParent1B": "Malroth",
+    "GrandParent1BNumber": "548",
+    "GrandParent2A": "King Hydra",
+    "GrandParent2ANumber": "129",
+    "GrandParent2B": "Bones of Baramos",
+    "GrandParent2BNumber": "534"
   }
 ]

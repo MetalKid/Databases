@@ -56,11 +56,137 @@
     "MapId": 14
   },
   {
+    "LocationId": 35,
+    "Name": "Grave Grove",
+    "JapaneseName": "タイボク - 竹林",
+    "Identifier": "grave-grove",
+    "MapId": 28
+  },
+  {
     "LocationId": 13,
     "Name": "Item Shop",
     "JapaneseName": "拠点 - 道具屋",
     "Identifier": "item-shop",
     "MapId": 13
+  },
+  {
+    "LocationId": 36,
+    "Name": "Lament's Roost, Entrance",
+    "JapaneseName": "魔界 - エリア",
+    "Identifier": "laments-roost,-entrance",
+    "MapId": 57
+  },
+  {
+    "LocationId": 37,
+    "Name": "Lament's Roost, Level 1",
+    "JapaneseName": "魔界 - 愁嘆の魔巣 - 1F",
+    "Identifier": "laments-roost,-level-1",
+    "MapId": 41
+  },
+  {
+    "LocationId": 46,
+    "Name": "Lament's Roost, Level 10",
+    "JapaneseName": "魔界 - 愁嘆の魔巣 - 10F",
+    "Identifier": "laments-roost,-level-10",
+    "MapId": 50
+  },
+  {
+    "LocationId": 47,
+    "Name": "Lament's Roost, Level 11",
+    "JapaneseName": "魔界 - 愁嘆の魔巣 - 11F",
+    "Identifier": "laments-roost,-level-11",
+    "MapId": 51
+  },
+  {
+    "LocationId": 48,
+    "Name": "Lament's Roost, Level 12",
+    "JapaneseName": "魔界 - 愁嘆の魔巣 - 12F",
+    "Identifier": "laments-roost,-level-12",
+    "MapId": 52
+  },
+  {
+    "LocationId": 49,
+    "Name": "Lament's Roost, Level 13",
+    "JapaneseName": "魔界 - 愁嘆の魔巣 - 13F",
+    "Identifier": "laments-roost,-level-13",
+    "MapId": 53
+  },
+  {
+    "LocationId": 50,
+    "Name": "Lament's Roost, Level 14",
+    "JapaneseName": "魔界 - 愁嘆の魔巣 - 14F",
+    "Identifier": "laments-roost,-level-14",
+    "MapId": 54
+  },
+  {
+    "LocationId": 51,
+    "Name": "Lament's Roost, Level 15",
+    "JapaneseName": "魔界 - 愁嘆の魔巣 - 15F",
+    "Identifier": "laments-roost,-level-15",
+    "MapId": 55
+  },
+  {
+    "LocationId": 38,
+    "Name": "Lament's Roost, Level 2",
+    "JapaneseName": "魔界 - 愁嘆の魔巣 - 2F",
+    "Identifier": "laments-roost,-level-2",
+    "MapId": 42
+  },
+  {
+    "LocationId": 39,
+    "Name": "Lament's Roost, Level 3",
+    "JapaneseName": "魔界 - 愁嘆の魔巣 - 3F",
+    "Identifier": "laments-roost,-level-3",
+    "MapId": 43
+  },
+  {
+    "LocationId": 40,
+    "Name": "Lament's Roost, Level 4",
+    "JapaneseName": "魔界 - 愁嘆の魔巣 - 4F",
+    "Identifier": "laments-roost,-level-4",
+    "MapId": 44
+  },
+  {
+    "LocationId": 41,
+    "Name": "Lament's Roost, Level 5",
+    "JapaneseName": "魔界 - 愁嘆の魔巣 - 5F",
+    "Identifier": "laments-roost,-level-5",
+    "MapId": 45
+  },
+  {
+    "LocationId": 42,
+    "Name": "Lament's Roost, Level 6",
+    "JapaneseName": "魔界 - 愁嘆の魔巣 - 6F",
+    "Identifier": "laments-roost,-level-6",
+    "MapId": 46
+  },
+  {
+    "LocationId": 43,
+    "Name": "Lament's Roost, Level 7",
+    "JapaneseName": "魔界 - 愁嘆の魔巣 - 7F",
+    "Identifier": "laments-roost,-level-7",
+    "MapId": 47
+  },
+  {
+    "LocationId": 44,
+    "Name": "Lament's Roost, Level 8",
+    "JapaneseName": "魔界 - 愁嘆の魔巣 - 8F",
+    "Identifier": "laments-roost,-level-8",
+    "MapId": 48
+  },
+  {
+    "LocationId": 45,
+    "Name": "Lament's Roost, Level 9",
+    "JapaneseName": "魔界 - 愁嘆の魔巣 - 9F",
+    "Identifier": "laments-roost,-level-9",
+    "MapId": 49
+  },
+  {
+    "LocationId": 52,
+    "Name": "Lament's Roost, Lucifus's Nest",
+    "JapaneseName": "魔界 - 愁嘆の魔巣 - 頂上",
+    "Identifier": "laments-roost,-lucifuss-nest",
+    "MapId": 56
   },
   {
     "LocationId": 15,
@@ -77,17 +203,17 @@
     "MapId": 5
   },
   {
-    "LocationId": 7,
-    "Name": "Shrine of Serenity",
-    "JapaneseName": "カレキ - 祠ダンジョン祭壇",
-    "Identifier": "shrine-of-serenity",
-    "MapId": 16
-  },
-  {
     "LocationId": 5,
     "Name": "Shrine of Serenity, Interior",
     "JapaneseName": "カレキ - 祠ダンジョンB1F",
     "Identifier": "shrine-of-serenity-interior",
+    "MapId": 16
+  },
+  {
+    "LocationId": 7,
+    "Name": "Shrine of Serenity, the Avian Haven",
+    "JapaneseName": "カレキ - 祠ダンジョン祭壇",
+    "Identifier": "shrine-of-serenity",
     "MapId": 18
   },
   {
@@ -98,11 +224,25 @@
     "MapId": 17
   },
   {
+    "LocationId": 30,
+    "Name": "Soleil Sands",
+    "JapaneseName": "マルタ - 地上",
+    "Identifier": "soleil-sands",
+    "MapId": 23
+  },
+  {
     "LocationId": 16,
     "Name": "Tavern",
     "JapaneseName": "拠点 - 酒場",
     "Identifier": "tavern",
     "MapId": 8
+  },
+  {
+    "LocationId": 53,
+    "Name": "The Mega Mole Hole",
+    "JapaneseName": "潜ダンジョン - フロア - 15",
+    "Identifier": "the-mega-mole-hole",
+    "MapId": 72
   },
   {
     "LocationId": 2,
@@ -140,11 +280,39 @@
     "MapId": 3
   },
   {
+    "LocationId": 34,
+    "Name": "The Sunken Ship, Hidden Grotto",
+    "JapaneseName": "マルタ - 沈没船 - ボス",
+    "Identifier": "the-sunken-ship,-hidden-grotto",
+    "MapId": 22
+  },
+  {
+    "LocationId": 32,
+    "Name": "The Sunken Ship, Lower Deck",
+    "JapaneseName": "マルタ - 沈没船 - 下層",
+    "Identifier": "the-sunken-ship,-lower-deck",
+    "MapId": 20
+  },
+  {
+    "LocationId": 33,
+    "Name": "The Sunken Ship, Upper Deck",
+    "JapaneseName": "マルタ - 沈没船 - 上層",
+    "Identifier": "the-sunken-ship,-upper-deck",
+    "MapId": 21
+  },
+  {
     "LocationId": 9,
     "Name": "Throne Hall",
     "JapaneseName": "拠点 - 玉座の間",
     "Identifier": "throne-hall",
     "MapId": 4
+  },
+  {
+    "LocationId": 31,
+    "Name": "Tourbillon Seabed",
+    "JapaneseName": "マルタ - 海底",
+    "Identifier": "tourbillon-seabed",
+    "MapId": 24
   },
   {
     "LocationId": 8,

@@ -1,1260 +1,2870 @@
 [
   {
     "MonsterItemDropId": 1,
-    "MonsterId": 109,
-    "ItemId": 1,
+    "MonsterId": 104,
+    "ItemId": 92,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 2,
-    "MonsterId": 109,
-    "ItemId": 70,
+    "MonsterId": 104,
+    "ItemId": 139,
     "IsRare": true,
-    "Rate": 5.000
+    "Rate": 3.000
   },
   {
     "MonsterItemDropId": 3,
-    "MonsterId": 223,
-    "ItemId": 5,
+    "MonsterId": 105,
+    "ItemId": 1,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 4,
-    "MonsterId": 223,
-    "ItemId": 36,
+    "MonsterId": 105,
+    "ItemId": 70,
     "IsRare": true,
     "Rate": 5.000
   },
   {
     "MonsterItemDropId": 5,
-    "MonsterId": 127,
-    "ItemId": 2,
+    "MonsterId": 107,
+    "ItemId": 103,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 6,
-    "MonsterId": 127,
-    "ItemId": 36,
+    "MonsterId": 107,
+    "ItemId": 28,
     "IsRare": true,
-    "Rate": 5.000
+    "Rate": 4.000
   },
   {
     "MonsterItemDropId": 7,
-    "MonsterId": 162,
-    "ItemId": 2,
+    "MonsterId": 109,
+    "ItemId": 5,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 8,
-    "MonsterId": 162,
-    "ItemId": 30,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 9,
-    "MonsterId": 221,
-    "ItemId": 41,
-    "IsRare": true,
-    "Rate": 4.000
-  },
-  {
-    "MonsterItemDropId": 10,
-    "MonsterId": 199,
-    "ItemId": 71,
-    "IsRare": true,
-    "Rate": 4.000
-  },
-  {
-    "MonsterItemDropId": 11,
-    "MonsterId": 128,
-    "ItemId": 8,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 12,
-    "MonsterId": 128,
-    "ItemId": 56,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 13,
-    "MonsterId": 161,
-    "ItemId": 9,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 14,
-    "MonsterId": 161,
-    "ItemId": 60,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 15,
-    "MonsterId": 252,
-    "ItemId": 9,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 16,
-    "MonsterId": 252,
-    "ItemId": 33,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 17,
-    "MonsterId": 171,
-    "ItemId": 9,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 18,
-    "MonsterId": 171,
-    "ItemId": 29,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 19,
-    "MonsterId": 116,
-    "ItemId": 9,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 20,
-    "MonsterId": 116,
-    "ItemId": 49,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 21,
-    "MonsterId": 157,
-    "ItemId": 9,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 22,
-    "MonsterId": 157,
+    "MonsterId": 109,
     "ItemId": 36,
     "IsRare": true,
     "Rate": 5.000
   },
   {
+    "MonsterItemDropId": 9,
+    "MonsterId": 110,
+    "ItemId": 2,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 10,
+    "MonsterId": 110,
+    "ItemId": 36,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 11,
+    "MonsterId": 111,
+    "ItemId": 2,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 12,
+    "MonsterId": 111,
+    "ItemId": 30,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 13,
+    "MonsterId": 112,
+    "ItemId": 91,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 14,
+    "MonsterId": 112,
+    "ItemId": 152,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 15,
+    "MonsterId": 115,
+    "ItemId": 100,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 16,
+    "MonsterId": 115,
+    "ItemId": 137,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 17,
+    "MonsterId": 118,
+    "ItemId": 108,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 18,
+    "MonsterId": 118,
+    "ItemId": 41,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 19,
+    "MonsterId": 119,
+    "ItemId": 91,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 20,
+    "MonsterId": 119,
+    "ItemId": 71,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 21,
+    "MonsterId": 120,
+    "ItemId": 8,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 22,
+    "MonsterId": 120,
+    "ItemId": 56,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
     "MonsterItemDropId": 23,
-    "MonsterId": 269,
-    "ItemId": 7,
+    "MonsterId": 125,
+    "ItemId": 9,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 24,
-    "MonsterId": 269,
-    "ItemId": 45,
+    "MonsterId": 125,
+    "ItemId": 60,
     "IsRare": true,
     "Rate": 5.000
   },
   {
     "MonsterItemDropId": 25,
-    "MonsterId": 257,
-    "ItemId": 4,
+    "MonsterId": 127,
+    "ItemId": 101,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 26,
-    "MonsterId": 257,
-    "ItemId": 73,
+    "MonsterId": 127,
+    "ItemId": 40,
     "IsRare": true,
-    "Rate": 5.000
+    "Rate": 4.000
   },
   {
     "MonsterItemDropId": 27,
-    "MonsterId": 231,
-    "ItemId": 1,
+    "MonsterId": 131,
+    "ItemId": 94,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 28,
-    "MonsterId": 231,
-    "ItemId": 74,
+    "MonsterId": 131,
+    "ItemId": 43,
     "IsRare": true,
-    "Rate": 5.000
+    "Rate": 4.000
   },
   {
     "MonsterItemDropId": 29,
-    "MonsterId": 238,
-    "ItemId": 1,
+    "MonsterId": 134,
+    "ItemId": 100,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 30,
-    "MonsterId": 238,
-    "ItemId": 50,
+    "MonsterId": 134,
+    "ItemId": 146,
     "IsRare": true,
-    "Rate": 5.000
+    "Rate": 4.000
   },
   {
     "MonsterItemDropId": 31,
-    "MonsterId": 141,
-    "ItemId": 4,
+    "MonsterId": 135,
+    "ItemId": 9,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 32,
-    "MonsterId": 141,
-    "ItemId": 54,
+    "MonsterId": 135,
+    "ItemId": 33,
     "IsRare": true,
     "Rate": 5.000
   },
   {
     "MonsterItemDropId": 33,
-    "MonsterId": 154,
-    "ItemId": 4,
+    "MonsterId": 136,
+    "ItemId": 9,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 34,
-    "MonsterId": 154,
-    "ItemId": 28,
+    "MonsterId": 136,
+    "ItemId": 29,
     "IsRare": true,
     "Rate": 5.000
   },
   {
     "MonsterItemDropId": 35,
-    "MonsterId": 313,
-    "ItemId": 15,
+    "MonsterId": 139,
+    "ItemId": 9,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 36,
-    "MonsterId": 313,
-    "ItemId": 30,
+    "MonsterId": 139,
+    "ItemId": 49,
     "IsRare": true,
     "Rate": 5.000
   },
   {
     "MonsterItemDropId": 37,
     "MonsterId": 140,
-    "ItemId": 4,
+    "ItemId": 9,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 38,
     "MonsterId": 140,
-    "ItemId": 55,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 39,
-    "MonsterId": 211,
-    "ItemId": 77,
-    "IsRare": true,
-    "Rate": 4.000
-  },
-  {
-    "MonsterItemDropId": 40,
-    "MonsterId": 254,
-    "ItemId": 1,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 41,
-    "MonsterId": 254,
-    "ItemId": 50,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 42,
-    "MonsterId": 264,
-    "ItemId": 43,
-    "IsRare": true,
-    "Rate": 4.000
-  },
-  {
-    "MonsterItemDropId": 43,
-    "MonsterId": 256,
-    "ItemId": 78,
-    "IsRare": true,
-    "Rate": 4.000
-  },
-  {
-    "MonsterItemDropId": 44,
-    "MonsterId": 320,
-    "ItemId": 17,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 45,
-    "MonsterId": 320,
     "ItemId": 36,
     "IsRare": true,
     "Rate": 5.000
   },
   {
+    "MonsterItemDropId": 39,
+    "MonsterId": 141,
+    "ItemId": 7,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 40,
+    "MonsterId": 141,
+    "ItemId": 45,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 41,
+    "MonsterId": 142,
+    "ItemId": 4,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 42,
+    "MonsterId": 142,
+    "ItemId": 73,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 43,
+    "MonsterId": 148,
+    "ItemId": 1,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 44,
+    "MonsterId": 148,
+    "ItemId": 74,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 45,
+    "MonsterId": 150,
+    "ItemId": 109,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
     "MonsterItemDropId": 46,
-    "MonsterId": 169,
-    "ItemId": 79,
+    "MonsterId": 150,
+    "ItemId": 146,
     "IsRare": true,
     "Rate": 4.000
   },
   {
     "MonsterItemDropId": 47,
-    "MonsterId": 138,
+    "MonsterId": 151,
     "ItemId": 1,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 48,
-    "MonsterId": 138,
-    "ItemId": 80,
+    "MonsterId": 151,
+    "ItemId": 50,
     "IsRare": true,
-    "Rate": 4.000
+    "Rate": 5.000
   },
   {
     "MonsterItemDropId": 49,
-    "MonsterId": 306,
-    "ItemId": 9,
+    "MonsterId": 153,
+    "ItemId": 8,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 50,
-    "MonsterId": 306,
-    "ItemId": 70,
+    "MonsterId": 153,
+    "ItemId": 135,
     "IsRare": true,
-    "Rate": 5.000
+    "Rate": 4.000
   },
   {
     "MonsterItemDropId": 51,
-    "MonsterId": 166,
+    "MonsterId": 155,
     "ItemId": 4,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 52,
-    "MonsterId": 166,
-    "ItemId": 58,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 53,
-    "MonsterId": 187,
-    "ItemId": 1,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 54,
-    "MonsterId": 187,
-    "ItemId": 35,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 55,
-    "MonsterId": 271,
-    "ItemId": 4,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 56,
-    "MonsterId": 271,
+    "MonsterId": 155,
     "ItemId": 54,
     "IsRare": true,
     "Rate": 5.000
   },
   {
-    "MonsterItemDropId": 57,
-    "MonsterId": 130,
+    "MonsterItemDropId": 53,
+    "MonsterId": 158,
     "ItemId": 4,
     "IsRare": false,
     "Rate": 8.000
   },
   {
+    "MonsterItemDropId": 54,
+    "MonsterId": 158,
+    "ItemId": 28,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 55,
+    "MonsterId": 159,
+    "ItemId": 94,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 56,
+    "MonsterId": 159,
+    "ItemId": 33,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 57,
+    "MonsterId": 164,
+    "ItemId": 15,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
     "MonsterItemDropId": 58,
-    "MonsterId": 130,
-    "ItemId": 31,
+    "MonsterId": 164,
+    "ItemId": 30,
     "IsRare": true,
     "Rate": 5.000
   },
   {
     "MonsterItemDropId": 59,
-    "MonsterId": 234,
+    "MonsterId": 165,
     "ItemId": 4,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 60,
+    "MonsterId": 165,
+    "ItemId": 55,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 61,
+    "MonsterId": 166,
+    "ItemId": 94,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 62,
+    "MonsterId": 166,
+    "ItemId": 62,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 63,
+    "MonsterId": 168,
+    "ItemId": 4,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 64,
+    "MonsterId": 168,
+    "ItemId": 154,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 65,
+    "MonsterId": 173,
+    "ItemId": 92,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 66,
+    "MonsterId": 173,
+    "ItemId": 77,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 67,
+    "MonsterId": 179,
+    "ItemId": 1,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 68,
+    "MonsterId": 179,
+    "ItemId": 50,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 69,
+    "MonsterId": 183,
+    "ItemId": 101,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 70,
+    "MonsterId": 183,
+    "ItemId": 142,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 71,
+    "MonsterId": 185,
+    "ItemId": 99,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 72,
+    "MonsterId": 185,
+    "ItemId": 43,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 73,
+    "MonsterId": 189,
+    "ItemId": 94,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 74,
+    "MonsterId": 189,
+    "ItemId": 78,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 75,
+    "MonsterId": 193,
+    "ItemId": 17,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 76,
+    "MonsterId": 193,
+    "ItemId": 36,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 77,
+    "MonsterId": 197,
+    "ItemId": 109,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 78,
+    "MonsterId": 197,
+    "ItemId": 79,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 79,
+    "MonsterId": 198,
+    "ItemId": 1,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 80,
+    "MonsterId": 198,
+    "ItemId": 150,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 81,
+    "MonsterId": 199,
+    "ItemId": 9,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 82,
+    "MonsterId": 199,
+    "ItemId": 70,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 83,
+    "MonsterId": 201,
+    "ItemId": 110,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 84,
+    "MonsterId": 201,
+    "ItemId": 151,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 85,
+    "MonsterId": 205,
+    "ItemId": 4,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 86,
+    "MonsterId": 205,
+    "ItemId": 58,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 87,
+    "MonsterId": 210,
+    "ItemId": 1,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 88,
+    "MonsterId": 210,
+    "ItemId": 35,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 89,
+    "MonsterId": 214,
+    "ItemId": 95,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 90,
+    "MonsterId": 214,
+    "ItemId": 154,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 91,
+    "MonsterId": 221,
+    "ItemId": 18,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 92,
+    "MonsterId": 221,
+    "ItemId": 149,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 93,
+    "MonsterId": 222,
+    "ItemId": 4,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 94,
+    "MonsterId": 222,
+    "ItemId": 54,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 95,
+    "MonsterId": 223,
+    "ItemId": 10,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 96,
+    "MonsterId": 223,
+    "ItemId": 153,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 97,
+    "MonsterId": 226,
+    "ItemId": 92,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 98,
+    "MonsterId": 226,
+    "ItemId": 137,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 99,
+    "MonsterId": 229,
+    "ItemId": 104,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 100,
+    "MonsterId": 229,
+    "ItemId": 141,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 101,
+    "MonsterId": 231,
+    "ItemId": 4,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 102,
+    "MonsterId": 231,
+    "ItemId": 31,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 103,
+    "MonsterId": 232,
+    "ItemId": 104,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 104,
+    "MonsterId": 232,
+    "ItemId": 138,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 105,
+    "MonsterId": 234,
+    "ItemId": 4,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 106,
     "MonsterId": 234,
     "ItemId": 78,
     "IsRare": true,
     "Rate": 4.000
   },
   {
-    "MonsterItemDropId": 61,
-    "MonsterId": 505,
-    "ItemId": 16,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 62,
-    "MonsterId": 505,
-    "ItemId": 51,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 63,
-    "MonsterId": 239,
-    "ItemId": 2,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 64,
-    "MonsterId": 239,
-    "ItemId": 51,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 65,
-    "MonsterId": 273,
-    "ItemId": 4,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 66,
-    "MonsterId": 273,
-    "ItemId": 32,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 67,
-    "MonsterId": 224,
-    "ItemId": 2,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 68,
-    "MonsterId": 224,
-    "ItemId": 39,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 69,
-    "MonsterId": 101,
-    "ItemId": 1,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 70,
-    "MonsterId": 101,
-    "ItemId": 37,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 71,
-    "MonsterId": 245,
-    "ItemId": 10,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 72,
-    "MonsterId": 245,
-    "ItemId": 57,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 73,
-    "MonsterId": 243,
-    "ItemId": 1,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 74,
-    "MonsterId": 243,
-    "ItemId": 37,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 75,
-    "MonsterId": 236,
-    "ItemId": 1,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 76,
-    "MonsterId": 236,
-    "ItemId": 57,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 77,
-    "MonsterId": 126,
-    "ItemId": 2,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 78,
-    "MonsterId": 126,
-    "ItemId": 46,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 79,
-    "MonsterId": 417,
-    "ItemId": 81,
-    "IsRare": true,
-    "Rate": 4.000
-  },
-  {
-    "MonsterItemDropId": 80,
-    "MonsterId": 115,
-    "ItemId": 51,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 81,
-    "MonsterId": 212,
-    "ItemId": 82,
-    "IsRare": true,
-    "Rate": 4.000
-  },
-  {
-    "MonsterItemDropId": 82,
-    "MonsterId": 195,
-    "ItemId": 2,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 83,
-    "MonsterId": 195,
-    "ItemId": 61,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 84,
-    "MonsterId": 147,
-    "ItemId": 83,
-    "IsRare": true,
-    "Rate": 4.000
-  },
-  {
-    "MonsterItemDropId": 85,
-    "MonsterId": 267,
-    "ItemId": 2,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 86,
-    "MonsterId": 267,
-    "ItemId": 84,
-    "IsRare": true,
-    "Rate": 4.000
-  },
-  {
-    "MonsterItemDropId": 87,
-    "MonsterId": 149,
-    "ItemId": 4,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 88,
-    "MonsterId": 149,
-    "ItemId": 38,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 89,
-    "MonsterId": 121,
-    "ItemId": 48,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 90,
-    "MonsterId": 110,
-    "ItemId": 84,
-    "IsRare": true,
-    "Rate": 4.000
-  },
-  {
-    "MonsterItemDropId": 91,
-    "MonsterId": 229,
-    "ItemId": 9,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 92,
-    "MonsterId": 229,
-    "ItemId": 31,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 93,
-    "MonsterId": 205,
-    "ItemId": 1,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 94,
-    "MonsterId": 205,
-    "ItemId": 48,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 95,
-    "MonsterId": 206,
-    "ItemId": 4,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 96,
-    "MonsterId": 206,
-    "ItemId": 47,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 97,
-    "MonsterId": 230,
-    "ItemId": 9,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 98,
-    "MonsterId": 230,
-    "ItemId": 49,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 99,
-    "MonsterId": 263,
-    "ItemId": 8,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 100,
-    "MonsterId": 263,
-    "ItemId": 54,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 101,
-    "MonsterId": 103,
-    "ItemId": 5,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 102,
-    "MonsterId": 103,
-    "ItemId": 47,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 103,
-    "MonsterId": 119,
-    "ItemId": 9,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 104,
-    "MonsterId": 119,
-    "ItemId": 33,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 105,
-    "MonsterId": 155,
-    "ItemId": 2,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 106,
-    "MonsterId": 155,
-    "ItemId": 29,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
     "MonsterItemDropId": 107,
-    "MonsterId": 131,
-    "ItemId": 63,
+    "MonsterId": 237,
+    "ItemId": 20,
     "IsRare": false,
-    "Rate": 70.000
+    "Rate": 8.000
   },
   {
     "MonsterItemDropId": 108,
-    "MonsterId": 131,
-    "ItemId": 85,
+    "MonsterId": 237,
+    "ItemId": 135,
     "IsRare": true,
-    "Rate": 30.000
+    "Rate": 4.000
   },
   {
     "MonsterItemDropId": 109,
-    "MonsterId": 158,
-    "ItemId": 6,
+    "MonsterId": 239,
+    "ItemId": 109,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 110,
-    "MonsterId": 158,
-    "ItemId": 52,
+    "MonsterId": 239,
+    "ItemId": 43,
     "IsRare": true,
-    "Rate": 5.000
+    "Rate": 4.000
   },
   {
     "MonsterItemDropId": 111,
-    "MonsterId": 142,
-    "ItemId": 5,
+    "MonsterId": 240,
+    "ItemId": 96,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 112,
-    "MonsterId": 142,
-    "ItemId": 59,
+    "MonsterId": 240,
+    "ItemId": 79,
     "IsRare": true,
-    "Rate": 5.000
+    "Rate": 4.000
   },
   {
     "MonsterItemDropId": 113,
-    "MonsterId": 183,
-    "ItemId": 4,
+    "MonsterId": 241,
+    "ItemId": 16,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 114,
-    "MonsterId": 183,
-    "ItemId": 58,
+    "MonsterId": 241,
+    "ItemId": 51,
     "IsRare": true,
     "Rate": 5.000
   },
   {
     "MonsterItemDropId": 115,
-    "MonsterId": 202,
-    "ItemId": 71,
-    "IsRare": true,
-    "Rate": 4.000
-  },
-  {
-    "MonsterItemDropId": 116,
-    "MonsterId": 222,
-    "ItemId": 8,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 117,
-    "MonsterId": 222,
-    "ItemId": 45,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 118,
-    "MonsterId": 201,
-    "ItemId": 86,
-    "IsRare": true,
-    "Rate": 4.000
-  },
-  {
-    "MonsterItemDropId": 119,
-    "MonsterId": 260,
-    "ItemId": 8,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 120,
-    "MonsterId": 260,
-    "ItemId": 39,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 121,
-    "MonsterId": 104,
-    "ItemId": 4,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 122,
-    "MonsterId": 104,
-    "ItemId": 37,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 123,
-    "MonsterId": 122,
-    "ItemId": 34,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 124,
-    "MonsterId": 198,
-    "ItemId": 87,
-    "IsRare": true,
-    "Rate": 4.000
-  },
-  {
-    "MonsterItemDropId": 125,
-    "MonsterId": 204,
-    "ItemId": 4,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 126,
-    "MonsterId": 204,
-    "ItemId": 61,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 127,
-    "MonsterId": 106,
-    "ItemId": 5,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 128,
-    "MonsterId": 106,
-    "ItemId": 53,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 129,
-    "MonsterId": 219,
-    "ItemId": 4,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 130,
-    "MonsterId": 219,
-    "ItemId": 30,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 131,
-    "MonsterId": 194,
-    "ItemId": 8,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 132,
-    "MonsterId": 194,
-    "ItemId": 45,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 133,
-    "MonsterId": 178,
-    "ItemId": 10,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 134,
-    "MonsterId": 178,
-    "ItemId": 88,
-    "IsRare": true,
-    "Rate": 4.000
-  },
-  {
-    "MonsterItemDropId": 135,
-    "MonsterId": 160,
-    "ItemId": 4,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 136,
-    "MonsterId": 160,
-    "ItemId": 62,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 137,
-    "MonsterId": 259,
-    "ItemId": 8,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 138,
-    "MonsterId": 259,
-    "ItemId": 38,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 139,
-    "MonsterId": 218,
-    "ItemId": 1,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 140,
-    "MonsterId": 218,
-    "ItemId": 34,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 141,
-    "MonsterId": 208,
-    "ItemId": 7,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 142,
-    "MonsterId": 208,
-    "ItemId": 52,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 143,
-    "MonsterId": 188,
-    "ItemId": 4,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 144,
-    "MonsterId": 188,
-    "ItemId": 62,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 145,
-    "MonsterId": 132,
+    "MonsterId": 245,
     "ItemId": 2,
     "IsRare": false,
     "Rate": 8.000
   },
   {
-    "MonsterItemDropId": 146,
-    "MonsterId": 132,
-    "ItemId": 29,
+    "MonsterItemDropId": 116,
+    "MonsterId": 245,
+    "ItemId": 51,
     "IsRare": true,
     "Rate": 5.000
   },
   {
-    "MonsterItemDropId": 147,
-    "MonsterId": 191,
-    "ItemId": 8,
+    "MonsterItemDropId": 117,
+    "MonsterId": 246,
+    "ItemId": 4,
     "IsRare": false,
     "Rate": 8.000
   },
   {
-    "MonsterItemDropId": 148,
-    "MonsterId": 191,
-    "ItemId": 60,
+    "MonsterItemDropId": 118,
+    "MonsterId": 246,
+    "ItemId": 32,
     "IsRare": true,
     "Rate": 5.000
   },
   {
-    "MonsterItemDropId": 149,
-    "MonsterId": 120,
-    "ItemId": 5,
+    "MonsterItemDropId": 119,
+    "MonsterId": 250,
+    "ItemId": 2,
     "IsRare": false,
     "Rate": 8.000
   },
   {
-    "MonsterItemDropId": 150,
-    "MonsterId": 120,
-    "ItemId": 61,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 151,
-    "MonsterId": 186,
-    "ItemId": 73,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 152,
-    "MonsterId": 664,
-    "ItemId": 1,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 153,
-    "MonsterId": 664,
-    "ItemId": 58,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 154,
-    "MonsterId": 644,
-    "ItemId": 1,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 155,
-    "MonsterId": 644,
+    "MonsterItemDropId": 120,
+    "MonsterId": 250,
     "ItemId": 44,
     "IsRare": true,
     "Rate": 5.000
   },
   {
-    "MonsterItemDropId": 156,
-    "MonsterId": 674,
-    "ItemId": 63,
-    "IsRare": false,
-    "Rate": 70.000
-  },
-  {
-    "MonsterItemDropId": 157,
-    "MonsterId": 674,
-    "ItemId": 43,
-    "IsRare": true,
-    "Rate": 30.000
-  },
-  {
-    "MonsterItemDropId": 158,
-    "MonsterId": 665,
-    "ItemId": 4,
+    "MonsterItemDropId": 121,
+    "MonsterId": 252,
+    "ItemId": 94,
     "IsRare": false,
     "Rate": 8.000
   },
   {
-    "MonsterItemDropId": 159,
-    "MonsterId": 665,
-    "ItemId": 59,
+    "MonsterItemDropId": 122,
+    "MonsterId": 252,
+    "ItemId": 71,
     "IsRare": true,
-    "Rate": 5.000
+    "Rate": 4.000
   },
   {
-    "MonsterItemDropId": 160,
-    "MonsterId": 669,
-    "ItemId": 4,
+    "MonsterItemDropId": 123,
+    "MonsterId": 253,
+    "ItemId": 91,
     "IsRare": false,
     "Rate": 8.000
   },
   {
-    "MonsterItemDropId": 161,
-    "MonsterId": 669,
-    "ItemId": 32,
+    "MonsterItemDropId": 124,
+    "MonsterId": 253,
+    "ItemId": 155,
     "IsRare": true,
-    "Rate": 5.000
+    "Rate": 4.000
   },
   {
-    "MonsterItemDropId": 162,
-    "MonsterId": 643,
-    "ItemId": 8,
+    "MonsterItemDropId": 125,
+    "MonsterId": 256,
+    "ItemId": 105,
     "IsRare": false,
     "Rate": 8.000
   },
   {
-    "MonsterItemDropId": 163,
-    "MonsterId": 643,
-    "ItemId": 56,
+    "MonsterItemDropId": 126,
+    "MonsterId": 256,
+    "ItemId": 86,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 127,
+    "MonsterId": 258,
+    "ItemId": 2,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 128,
+    "MonsterId": 258,
+    "ItemId": 39,
     "IsRare": true,
     "Rate": 5.000
   },
   {
-    "MonsterItemDropId": 164,
-    "MonsterId": 663,
+    "MonsterItemDropId": 129,
+    "MonsterId": 259,
     "ItemId": 1,
     "IsRare": false,
     "Rate": 8.000
   },
   {
-    "MonsterItemDropId": 165,
-    "MonsterId": 663,
-    "ItemId": 28,
+    "MonsterItemDropId": 130,
+    "MonsterId": 259,
+    "ItemId": 37,
     "IsRare": true,
     "Rate": 5.000
   },
   {
-    "MonsterItemDropId": 166,
-    "MonsterId": 645,
-    "ItemId": 4,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 167,
-    "MonsterId": 645,
-    "ItemId": 55,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 168,
-    "MonsterId": 655,
-    "ItemId": 1,
-    "IsRare": false,
-    "Rate": 8.000
-  },
-  {
-    "MonsterItemDropId": 169,
-    "MonsterId": 655,
-    "ItemId": 40,
-    "IsRare": true,
-    "Rate": 4.000
-  },
-  {
-    "MonsterItemDropId": 170,
-    "MonsterId": 661,
-    "ItemId": 60,
-    "IsRare": true,
-    "Rate": 5.000
-  },
-  {
-    "MonsterItemDropId": 171,
-    "MonsterId": 668,
-    "ItemId": 89,
-    "IsRare": true,
-    "Rate": 4.000
-  },
-  {
-    "MonsterItemDropId": 172,
-    "MonsterId": 647,
+    "MonsterItemDropId": 131,
+    "MonsterId": 261,
     "ItemId": 10,
     "IsRare": false,
     "Rate": 8.000
   },
   {
-    "MonsterItemDropId": 173,
-    "MonsterId": 647,
-    "ItemId": 59,
+    "MonsterItemDropId": 132,
+    "MonsterId": 261,
+    "ItemId": 57,
     "IsRare": true,
     "Rate": 5.000
   },
   {
-    "MonsterItemDropId": 174,
-    "MonsterId": 653,
-    "ItemId": 3,
+    "MonsterItemDropId": 133,
+    "MonsterId": 263,
+    "ItemId": 20,
     "IsRare": false,
     "Rate": 8.000
   },
   {
-    "MonsterItemDropId": 175,
-    "MonsterId": 653,
-    "ItemId": 87,
+    "MonsterItemDropId": 134,
+    "MonsterId": 263,
+    "ItemId": 148,
     "IsRare": true,
     "Rate": 4.000
   },
   {
-    "MonsterItemDropId": 176,
-    "MonsterId": 646,
-    "ItemId": 4,
+    "MonsterItemDropId": 135,
+    "MonsterId": 266,
+    "ItemId": 1,
     "IsRare": false,
     "Rate": 8.000
   },
   {
-    "MonsterItemDropId": 177,
-    "MonsterId": 646,
+    "MonsterItemDropId": 136,
+    "MonsterId": 266,
+    "ItemId": 37,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 137,
+    "MonsterId": 267,
+    "ItemId": 1,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 138,
+    "MonsterId": 267,
+    "ItemId": 57,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 139,
+    "MonsterId": 268,
+    "ItemId": 2,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 140,
+    "MonsterId": 268,
     "ItemId": 46,
     "IsRare": true,
     "Rate": 5.000
   },
   {
-    "MonsterItemDropId": 178,
-    "MonsterId": 650,
-    "ItemId": 32,
+    "MonsterItemDropId": 141,
+    "MonsterId": 270,
+    "ItemId": 100,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 142,
+    "MonsterId": 270,
+    "ItemId": 37,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 143,
+    "MonsterId": 271,
+    "ItemId": 95,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 144,
+    "MonsterId": 271,
+    "ItemId": 53,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 145,
+    "MonsterId": 272,
+    "ItemId": 108,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 146,
+    "MonsterId": 272,
+    "ItemId": 74,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 147,
+    "MonsterId": 275,
+    "ItemId": 105,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 148,
+    "MonsterId": 275,
+    "ItemId": 153,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 149,
+    "MonsterId": 276,
+    "ItemId": 91,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 150,
+    "MonsterId": 276,
+    "ItemId": 155,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 151,
+    "MonsterId": 277,
+    "ItemId": 103,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 152,
+    "MonsterId": 277,
+    "ItemId": 136,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 153,
+    "MonsterId": 278,
+    "ItemId": 103,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 154,
+    "MonsterId": 278,
+    "ItemId": 145,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 155,
+    "MonsterId": 282,
+    "ItemId": 92,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 156,
+    "MonsterId": 282,
+    "ItemId": 81,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 157,
+    "MonsterId": 284,
+    "ItemId": 106,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 158,
+    "MonsterId": 284,
+    "ItemId": 77,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 159,
+    "MonsterId": 291,
+    "ItemId": 91,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 160,
+    "MonsterId": 291,
+    "ItemId": 51,
     "IsRare": true,
     "Rate": 5.000
   },
   {
+    "MonsterItemDropId": 161,
+    "MonsterId": 292,
+    "ItemId": 2,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 162,
+    "MonsterId": 292,
+    "ItemId": 73,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 163,
+    "MonsterId": 296,
+    "ItemId": 92,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 164,
+    "MonsterId": 296,
+    "ItemId": 82,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 165,
+    "MonsterId": 301,
+    "ItemId": 91,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 166,
+    "MonsterId": 301,
+    "ItemId": 42,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 167,
+    "MonsterId": 302,
+    "ItemId": 2,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 168,
+    "MonsterId": 302,
+    "ItemId": 61,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 169,
+    "MonsterId": 303,
+    "ItemId": 106,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 170,
+    "MonsterId": 303,
+    "ItemId": 147,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 171,
+    "MonsterId": 307,
+    "ItemId": 94,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 172,
+    "MonsterId": 307,
+    "ItemId": 149,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 173,
+    "MonsterId": 314,
+    "ItemId": 110,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 174,
+    "MonsterId": 314,
+    "ItemId": 144,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 175,
+    "MonsterId": 315,
+    "ItemId": 2,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 176,
+    "MonsterId": 315,
+    "ItemId": 79,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 177,
+    "MonsterId": 316,
+    "ItemId": 2,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 178,
+    "MonsterId": 316,
+    "ItemId": 135,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
     "MonsterItemDropId": 179,
-    "MonsterId": 657,
-    "ItemId": 5,
+    "MonsterId": 317,
+    "ItemId": 4,
     "IsRare": false,
     "Rate": 8.000
   },
   {
     "MonsterItemDropId": 180,
-    "MonsterId": 657,
+    "MonsterId": 317,
+    "ItemId": 38,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 181,
+    "MonsterId": 320,
+    "ItemId": 15,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 182,
+    "MonsterId": 320,
+    "ItemId": 35,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 183,
+    "MonsterId": 323,
+    "ItemId": 94,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 184,
+    "MonsterId": 323,
+    "ItemId": 48,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 185,
+    "MonsterId": 325,
+    "ItemId": 92,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 186,
+    "MonsterId": 325,
+    "ItemId": 135,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 187,
+    "MonsterId": 327,
+    "ItemId": 9,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 188,
+    "MonsterId": 327,
+    "ItemId": 31,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 189,
+    "MonsterId": 328,
+    "ItemId": 1,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 190,
+    "MonsterId": 328,
+    "ItemId": 48,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 191,
+    "MonsterId": 329,
+    "ItemId": 4,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 192,
+    "MonsterId": 329,
+    "ItemId": 47,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 193,
+    "MonsterId": 333,
+    "ItemId": 94,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 194,
+    "MonsterId": 333,
+    "ItemId": 149,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 195,
+    "MonsterId": 334,
+    "ItemId": 94,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 196,
+    "MonsterId": 334,
+    "ItemId": 78,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 197,
+    "MonsterId": 341,
+    "ItemId": 94,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 198,
+    "MonsterId": 341,
+    "ItemId": 152,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 199,
+    "MonsterId": 343,
+    "ItemId": 9,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 200,
+    "MonsterId": 343,
+    "ItemId": 49,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 201,
+    "MonsterId": 344,
+    "ItemId": 109,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 202,
+    "MonsterId": 344,
+    "ItemId": 147,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 203,
+    "MonsterId": 345,
+    "ItemId": 10,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 204,
+    "MonsterId": 345,
+    "ItemId": 143,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 205,
+    "MonsterId": 349,
+    "ItemId": 109,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 206,
+    "MonsterId": 349,
+    "ItemId": 136,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 207,
+    "MonsterId": 351,
+    "ItemId": 8,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 208,
+    "MonsterId": 351,
+    "ItemId": 54,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 209,
+    "MonsterId": 354,
+    "ItemId": 5,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 210,
+    "MonsterId": 354,
+    "ItemId": 47,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 211,
+    "MonsterId": 356,
+    "ItemId": 92,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 212,
+    "MonsterId": 356,
+    "ItemId": 78,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 213,
+    "MonsterId": 360,
+    "ItemId": 9,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 214,
+    "MonsterId": 360,
+    "ItemId": 33,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 215,
+    "MonsterId": 363,
+    "ItemId": 18,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 216,
+    "MonsterId": 363,
+    "ItemId": 81,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 217,
+    "MonsterId": 365,
+    "ItemId": 2,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 218,
+    "MonsterId": 365,
+    "ItemId": 29,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 219,
+    "MonsterId": 367,
+    "ItemId": 63,
+    "IsRare": false,
+    "Rate": 70.000
+  },
+  {
+    "MonsterItemDropId": 220,
+    "MonsterId": 367,
+    "ItemId": 146,
+    "IsRare": true,
+    "Rate": 30.000
+  },
+  {
+    "MonsterItemDropId": 221,
+    "MonsterId": 370,
+    "ItemId": 108,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 222,
+    "MonsterId": 370,
+    "ItemId": 40,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 223,
+    "MonsterId": 371,
+    "ItemId": 6,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 224,
+    "MonsterId": 371,
+    "ItemId": 52,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 225,
+    "MonsterId": 374,
+    "ItemId": 5,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 226,
+    "MonsterId": 374,
+    "ItemId": 59,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 227,
+    "MonsterId": 377,
+    "ItemId": 94,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 228,
+    "MonsterId": 377,
+    "ItemId": 154,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 229,
+    "MonsterId": 378,
+    "ItemId": 4,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 230,
+    "MonsterId": 378,
+    "ItemId": 58,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 231,
+    "MonsterId": 379,
+    "ItemId": 92,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 232,
+    "MonsterId": 379,
+    "ItemId": 71,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 233,
+    "MonsterId": 381,
+    "ItemId": 94,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 234,
+    "MonsterId": 381,
+    "ItemId": 151,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 235,
+    "MonsterId": 382,
+    "ItemId": 8,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 236,
+    "MonsterId": 382,
+    "ItemId": 45,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 237,
+    "MonsterId": 383,
+    "ItemId": 110,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 238,
+    "MonsterId": 383,
+    "ItemId": 86,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 239,
+    "MonsterId": 384,
+    "ItemId": 100,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 240,
+    "MonsterId": 384,
+    "ItemId": 41,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 241,
+    "MonsterId": 386,
+    "ItemId": 99,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 242,
+    "MonsterId": 386,
+    "ItemId": 137,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 243,
+    "MonsterId": 387,
+    "ItemId": 99,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 244,
+    "MonsterId": 387,
+    "ItemId": 146,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 245,
+    "MonsterId": 388,
+    "ItemId": 108,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 246,
+    "MonsterId": 388,
+    "ItemId": 138,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 247,
+    "MonsterId": 391,
+    "ItemId": 95,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 248,
+    "MonsterId": 391,
+    "ItemId": 140,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 249,
+    "MonsterId": 393,
+    "ItemId": 94,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 250,
+    "MonsterId": 393,
+    "ItemId": 82,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 251,
+    "MonsterId": 394,
+    "ItemId": 8,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 252,
+    "MonsterId": 394,
+    "ItemId": 39,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 253,
+    "MonsterId": 406,
+    "ItemId": 4,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 254,
+    "MonsterId": 406,
+    "ItemId": 37,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 255,
+    "MonsterId": 407,
+    "ItemId": 93,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 256,
+    "MonsterId": 407,
+    "ItemId": 153,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 257,
+    "MonsterId": 409,
+    "ItemId": 111,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 258,
+    "MonsterId": 409,
+    "ItemId": 137,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 259,
+    "MonsterId": 411,
+    "ItemId": 18,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 260,
+    "MonsterId": 411,
+    "ItemId": 82,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 261,
+    "MonsterId": 413,
+    "ItemId": 96,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 262,
+    "MonsterId": 413,
+    "ItemId": 77,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 263,
+    "MonsterId": 415,
+    "ItemId": 92,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 264,
+    "MonsterId": 415,
+    "ItemId": 139,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 265,
+    "MonsterId": 416,
+    "ItemId": 110,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 266,
+    "MonsterId": 416,
+    "ItemId": 89,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 267,
+    "MonsterId": 418,
+    "ItemId": 91,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 268,
+    "MonsterId": 418,
+    "ItemId": 34,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 269,
+    "MonsterId": 419,
+    "ItemId": 94,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 270,
+    "MonsterId": 419,
+    "ItemId": 87,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 271,
+    "MonsterId": 424,
+    "ItemId": 4,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 272,
+    "MonsterId": 424,
+    "ItemId": 61,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 273,
+    "MonsterId": 427,
+    "ItemId": 5,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 274,
+    "MonsterId": 427,
+    "ItemId": 53,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 275,
+    "MonsterId": 429,
+    "ItemId": 4,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 276,
+    "MonsterId": 429,
+    "ItemId": 30,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 277,
+    "MonsterId": 431,
+    "ItemId": 63,
+    "IsRare": false,
+    "Rate": 70.000
+  },
+  {
+    "MonsterItemDropId": 278,
+    "MonsterId": 431,
+    "ItemId": 139,
+    "IsRare": true,
+    "Rate": 30.000
+  },
+  {
+    "MonsterItemDropId": 279,
+    "MonsterId": 436,
+    "ItemId": 8,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 280,
+    "MonsterId": 436,
+    "ItemId": 45,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 281,
+    "MonsterId": 440,
+    "ItemId": 10,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 282,
+    "MonsterId": 440,
+    "ItemId": 143,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 283,
+    "MonsterId": 442,
+    "ItemId": 10,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 284,
+    "MonsterId": 442,
+    "ItemId": 40,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 285,
+    "MonsterId": 444,
+    "ItemId": 10,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 286,
+    "MonsterId": 444,
+    "ItemId": 148,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 287,
+    "MonsterId": 446,
+    "ItemId": 4,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 288,
+    "MonsterId": 446,
+    "ItemId": 62,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 289,
+    "MonsterId": 448,
+    "ItemId": 8,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 290,
+    "MonsterId": 448,
+    "ItemId": 38,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 291,
+    "MonsterId": 450,
+    "ItemId": 93,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 292,
+    "MonsterId": 450,
+    "ItemId": 144,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 293,
+    "MonsterId": 452,
+    "ItemId": 1,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 294,
+    "MonsterId": 452,
+    "ItemId": 34,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 295,
+    "MonsterId": 457,
+    "ItemId": 93,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 296,
+    "MonsterId": 457,
+    "ItemId": 151,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 297,
+    "MonsterId": 458,
+    "ItemId": 7,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 298,
+    "MonsterId": 458,
+    "ItemId": 52,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 299,
+    "MonsterId": 460,
+    "ItemId": 108,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 300,
+    "MonsterId": 460,
+    "ItemId": 43,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 301,
+    "MonsterId": 461,
+    "ItemId": 91,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 302,
+    "MonsterId": 461,
+    "ItemId": 79,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 303,
+    "MonsterId": 464,
+    "ItemId": 4,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 304,
+    "MonsterId": 464,
+    "ItemId": 62,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 305,
+    "MonsterId": 466,
+    "ItemId": 2,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 306,
+    "MonsterId": 466,
+    "ItemId": 29,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 307,
+    "MonsterId": 468,
+    "ItemId": 2,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 308,
+    "MonsterId": 468,
+    "ItemId": 89,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 309,
+    "MonsterId": 469,
+    "ItemId": 8,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 310,
+    "MonsterId": 469,
+    "ItemId": 60,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 311,
+    "MonsterId": 471,
+    "ItemId": 5,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 312,
+    "MonsterId": 471,
+    "ItemId": 61,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 313,
+    "MonsterId": 473,
+    "ItemId": 10,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 314,
+    "MonsterId": 473,
+    "ItemId": 144,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 315,
+    "MonsterId": 478,
+    "ItemId": 19,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 316,
+    "MonsterId": 478,
+    "ItemId": 35,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 317,
+    "MonsterId": 479,
+    "ItemId": 94,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 318,
+    "MonsterId": 479,
+    "ItemId": 73,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 319,
+    "MonsterId": 501,
+    "ItemId": 110,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 320,
+    "MonsterId": 501,
+    "ItemId": 150,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 321,
+    "MonsterId": 502,
+    "ItemId": 1,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 322,
+    "MonsterId": 502,
+    "ItemId": 58,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 323,
+    "MonsterId": 505,
+    "ItemId": 92,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 324,
+    "MonsterId": 505,
+    "ItemId": 143,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 325,
+    "MonsterId": 507,
+    "ItemId": 19,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 326,
+    "MonsterId": 507,
+    "ItemId": 87,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 327,
+    "MonsterId": 511,
+    "ItemId": 1,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 328,
+    "MonsterId": 511,
+    "ItemId": 44,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 329,
+    "MonsterId": 514,
+    "ItemId": 2,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 330,
+    "MonsterId": 514,
+    "ItemId": 60,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 331,
+    "MonsterId": 515,
+    "ItemId": 3,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 332,
+    "MonsterId": 515,
+    "ItemId": 46,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 333,
+    "MonsterId": 519,
+    "ItemId": 63,
+    "IsRare": false,
+    "Rate": 70.000
+  },
+  {
+    "MonsterItemDropId": 334,
+    "MonsterId": 519,
+    "ItemId": 43,
+    "IsRare": true,
+    "Rate": 30.000
+  },
+  {
+    "MonsterItemDropId": 335,
+    "MonsterId": 523,
+    "ItemId": 4,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 336,
+    "MonsterId": 523,
+    "ItemId": 59,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 337,
+    "MonsterId": 527,
+    "ItemId": 4,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 338,
+    "MonsterId": 527,
+    "ItemId": 32,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 339,
+    "MonsterId": 532,
+    "ItemId": 99,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 340,
+    "MonsterId": 532,
+    "ItemId": 154,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 341,
+    "MonsterId": 537,
+    "ItemId": 92,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 342,
+    "MonsterId": 537,
+    "ItemId": 142,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 343,
+    "MonsterId": 538,
+    "ItemId": 8,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 344,
+    "MonsterId": 538,
+    "ItemId": 56,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 345,
+    "MonsterId": 542,
+    "ItemId": 100,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 346,
+    "MonsterId": 542,
+    "ItemId": 145,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 347,
+    "MonsterId": 543,
+    "ItemId": 18,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 348,
+    "MonsterId": 543,
+    "ItemId": 81,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 349,
+    "MonsterId": 545,
+    "ItemId": 15,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 350,
+    "MonsterId": 545,
+    "ItemId": 81,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 351,
+    "MonsterId": 549,
+    "ItemId": 1,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 352,
+    "MonsterId": 549,
+    "ItemId": 28,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 353,
+    "MonsterId": 552,
+    "ItemId": 99,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 354,
+    "MonsterId": 552,
+    "ItemId": 140,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 355,
+    "MonsterId": 553,
+    "ItemId": 99,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 356,
+    "MonsterId": 553,
+    "ItemId": 86,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 357,
+    "MonsterId": 558,
+    "ItemId": 96,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 358,
+    "MonsterId": 558,
+    "ItemId": 146,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 359,
+    "MonsterId": 560,
+    "ItemId": 15,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 360,
+    "MonsterId": 560,
+    "ItemId": 150,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 361,
+    "MonsterId": 562,
+    "ItemId": 4,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 362,
+    "MonsterId": 562,
+    "ItemId": 55,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 363,
+    "MonsterId": 569,
+    "ItemId": 99,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 364,
+    "MonsterId": 569,
+    "ItemId": 42,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 365,
+    "MonsterId": 571,
+    "ItemId": 109,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 366,
+    "MonsterId": 571,
+    "ItemId": 137,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 367,
+    "MonsterId": 576,
+    "ItemId": 63,
+    "IsRare": false,
+    "Rate": 70.000
+  },
+  {
+    "MonsterItemDropId": 368,
+    "MonsterId": 576,
+    "ItemId": 138,
+    "IsRare": true,
+    "Rate": 30.000
+  },
+  {
+    "MonsterItemDropId": 369,
+    "MonsterId": 580,
+    "ItemId": 3,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 370,
+    "MonsterId": 580,
+    "ItemId": 148,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 371,
+    "MonsterId": 582,
+    "ItemId": 92,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 372,
+    "MonsterId": 582,
+    "ItemId": 87,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 373,
+    "MonsterId": 583,
+    "ItemId": 2,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 374,
+    "MonsterId": 583,
+    "ItemId": 50,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 375,
+    "MonsterId": 584,
+    "ItemId": 2,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 376,
+    "MonsterId": 584,
+    "ItemId": 89,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 377,
+    "MonsterId": 585,
+    "ItemId": 1,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 378,
+    "MonsterId": 585,
+    "ItemId": 40,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 379,
+    "MonsterId": 587,
+    "ItemId": 94,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 380,
+    "MonsterId": 587,
+    "ItemId": 60,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 381,
+    "MonsterId": 589,
+    "ItemId": 94,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 382,
+    "MonsterId": 589,
+    "ItemId": 152,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 383,
+    "MonsterId": 594,
+    "ItemId": 105,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 384,
+    "MonsterId": 594,
+    "ItemId": 89,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 385,
+    "MonsterId": 599,
+    "ItemId": 94,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 386,
+    "MonsterId": 599,
+    "ItemId": 70,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 387,
+    "MonsterId": 600,
+    "ItemId": 10,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 388,
+    "MonsterId": 600,
+    "ItemId": 59,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 389,
+    "MonsterId": 604,
+    "ItemId": 97,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 390,
+    "MonsterId": 604,
+    "ItemId": 140,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 391,
+    "MonsterId": 611,
+    "ItemId": 109,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 392,
+    "MonsterId": 611,
+    "ItemId": 141,
+    "IsRare": true,
+    "Rate": 3.000
+  },
+  {
+    "MonsterItemDropId": 393,
+    "MonsterId": 615,
+    "ItemId": 91,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 394,
+    "MonsterId": 615,
+    "ItemId": 77,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 395,
+    "MonsterId": 619,
+    "ItemId": 3,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 396,
+    "MonsterId": 619,
+    "ItemId": 87,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 397,
+    "MonsterId": 625,
+    "ItemId": 102,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 398,
+    "MonsterId": 625,
+    "ItemId": 147,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 399,
+    "MonsterId": 636,
+    "ItemId": 17,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 400,
+    "MonsterId": 636,
+    "ItemId": 41,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 401,
+    "MonsterId": 640,
+    "ItemId": 91,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 402,
+    "MonsterId": 640,
+    "ItemId": 73,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 403,
+    "MonsterId": 641,
+    "ItemId": 5,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 404,
+    "MonsterId": 641,
+    "ItemId": 153,
+    "IsRare": true,
+    "Rate": 4.000
+  },
+  {
+    "MonsterItemDropId": 405,
+    "MonsterId": 643,
+    "ItemId": 4,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 406,
+    "MonsterId": 643,
+    "ItemId": 46,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 407,
+    "MonsterId": 658,
+    "ItemId": 99,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 408,
+    "MonsterId": 658,
+    "ItemId": 32,
+    "IsRare": true,
+    "Rate": 5.000
+  },
+  {
+    "MonsterItemDropId": 409,
+    "MonsterId": 659,
+    "ItemId": 5,
+    "IsRare": false,
+    "Rate": 8.000
+  },
+  {
+    "MonsterItemDropId": 410,
+    "MonsterId": 659,
     "ItemId": 47,
     "IsRare": true,
     "Rate": 5.000

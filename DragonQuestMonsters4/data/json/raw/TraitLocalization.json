@@ -12976,5 +12976,5486 @@
     "LanguageCode": "KO-KR",
     "Name": "분노의 샘",
     "Description": "전투 중 가끔 격노 게이지가 상승한다."
+  },
+  {
+    "TraitLocalizationId": 1856,
+    "TraitId": 274,
+    "LanguageCode": "JP-JP",
+    "Name": "バトルマニア",
+    "Description": "自分の行動で　敵を死亡させたとき\nもう１回行動する\n発動するのは　各ラウンドに一度だけ"
+  },
+  {
+    "TraitLocalizationId": 1857,
+    "TraitId": 274,
+    "LanguageCode": "EN-GB",
+    "Name": "Bloodlust",
+    "Description": "If the monster's action causes the death of an enemy, it can perform another action. Only activates once per round."
+  },
+  {
+    "TraitLocalizationId": 1858,
+    "TraitId": 274,
+    "LanguageCode": "FR-FR",
+    "Name": "Esprit de compétition",
+    "Description": "Agit une fois de plus, quand une de ses actions provoque la mort d'un ennemi. Ne se déclenche qu'une fois par round."
+  },
+  {
+    "TraitLocalizationId": 1859,
+    "TraitId": 274,
+    "LanguageCode": "IT-IT",
+    "Name": "Fervore guerriero",
+    "Description": "Quando elimina un nemico con un'azione, il mostro può agire di nuovo.\nSi attiva solo una volta per round."
+  },
+  {
+    "TraitLocalizationId": 1860,
+    "TraitId": 274,
+    "LanguageCode": "DE-DE",
+    "Name": "Kampfgeist",
+    "Description": "Kann beim Niederstrecken eines Gegners noch einmal in Aktion treten. Funktioniert nur ein Mal pro Runde."
+  },
+  {
+    "TraitLocalizationId": 1861,
+    "TraitId": 274,
+    "LanguageCode": "ES-ES",
+    "Name": "Frenesí de combate",
+    "Description": "Cuando las acciones del monstruo provoquen la muerte de un enemigo, se suma una acción adicional. Solo se activa una vez por ronda."
+  },
+  {
+    "TraitLocalizationId": 1862,
+    "TraitId": 274,
+    "LanguageCode": "ZH-TW",
+    "Name": "戰鬥狂",
+    "Description": "因自身的行動導致敵人死亡時\n可再行動１次\n每回合僅限生效１次"
+  },
+  {
+    "TraitLocalizationId": 1863,
+    "TraitId": 274,
+    "LanguageCode": "ZH-CN",
+    "Name": "战斗狂",
+    "Description": "因自身的行动导致敌人死亡时\n可再行动１次\n每回合仅限生效１次"
+  },
+  {
+    "TraitLocalizationId": 1864,
+    "TraitId": 274,
+    "LanguageCode": "KO-KR",
+    "Name": "배틀 마니아",
+    "Description": "자신의 행동으로 적이 사망했을 때\n한 번 더 행동할 수 있다.\n각 라운드에 1회 한정."
+  },
+  {
+    "TraitLocalizationId": 1865,
+    "TraitId": 275,
+    "LanguageCode": "JP-JP",
+    "Name": "聖なる護り",
+    "Description": "戦闘開始時　たまに\n自分に　ミラクルバリアと　まもりの霧を使う"
+  },
+  {
+    "TraitLocalizationId": 1866,
+    "TraitId": 275,
+    "LanguageCode": "EN-GB",
+    "Name": "Instavincibility",
+    "Description": "Monster sometimes uses Buffer Zone and Mist Me on itself at the start of battle."
+  },
+  {
+    "TraitLocalizationId": 1867,
+    "TraitId": 275,
+    "LanguageCode": "FR-FR",
+    "Name": "Égide sacrée",
+    "Description": "Utilise parfois Barrière magique et Brume de bataille sur soi-même en début de combat."
+  },
+  {
+    "TraitLocalizationId": 1868,
+    "TraitId": 275,
+    "LanguageCode": "IT-IT",
+    "Name": "Difesa sacra",
+    "Description": "All'inizio della battaglia, a volte lancia Barriera miracolosa e Nebbiamica su sé stesso."
+  },
+  {
+    "TraitLocalizationId": 1869,
+    "TraitId": 275,
+    "LanguageCode": "DE-DE",
+    "Name": "Heiliger Schutz",
+    "Description": "Wirkt manchmal zu Beginn eines Kampfes <DE99>Rundumschutz<DE66> und <DE99>Konfuselnebel<DE66> auf sich selbst."
+  },
+  {
+    "TraitLocalizationId": 1870,
+    "TraitId": 275,
+    "LanguageCode": "ES-ES",
+    "Name": "Manto sacro",
+    "Description": "A veces lanza Barrera mágica y Niebla al comienzo del combate."
+  },
+  {
+    "TraitLocalizationId": 1871,
+    "TraitId": 275,
+    "LanguageCode": "ZH-TW",
+    "Name": "神聖守護",
+    "Description": "戰鬥開始時偶爾會\n對自己使用奇蹟屏障與守護之霧"
+  },
+  {
+    "TraitLocalizationId": 1872,
+    "TraitId": 275,
+    "LanguageCode": "ZH-CN",
+    "Name": "神圣守护",
+    "Description": "战斗开始时偶尔会\n对自己使用奇迹屏障与守护之雾"
+  },
+  {
+    "TraitLocalizationId": 1873,
+    "TraitId": 275,
+    "LanguageCode": "KO-KR",
+    "Name": "성스러운 수호",
+    "Description": "전투 시작 시 가끔\n자신에게 미라클 배리어와 수호의 안개를 사용한다."
+  },
+  {
+    "TraitLocalizationId": 1874,
+    "TraitId": 234,
+    "LanguageCode": "JP-JP",
+    "Name": "いてつくはどう",
+    "Description": "戦闘中　たまに\nいてつくはどうを使う"
+  },
+  {
+    "TraitLocalizationId": 1875,
+    "TraitId": 234,
+    "LanguageCode": "EN-GB",
+    "Name": "Rando-Disrupt",
+    "Description": "Sometimes uses Disruptive Wave during battle."
+  },
+  {
+    "TraitLocalizationId": 1876,
+    "TraitId": 234,
+    "LanguageCode": "FR-FR",
+    "Name": "Perturbonde",
+    "Description": "Utilise parfois Perturbonde en cours de combat."
+  },
+  {
+    "TraitLocalizationId": 1877,
+    "TraitId": 234,
+    "LanguageCode": "IT-IT",
+    "Name": "Onda distruttrice casuale",
+    "Description": "A volte usa Onda distruttrice durante la battaglia."
+  },
+  {
+    "TraitLocalizationId": 1878,
+    "TraitId": 234,
+    "LanguageCode": "DE-DE",
+    "Name": "Welle des Frosts",
+    "Description": "Benutzt manchmal während des Kampfes <DE99>Störwelle<DE66>."
+  },
+  {
+    "TraitLocalizationId": 1879,
+    "TraitId": 234,
+    "LanguageCode": "ES-ES",
+    "Name": "Onda purificadora ocasional",
+    "Description": "A veces usa Onda perjudicial durante el combate."
+  },
+  {
+    "TraitLocalizationId": 1880,
+    "TraitId": 234,
+    "LanguageCode": "ZH-TW",
+    "Name": "凍結波動",
+    "Description": "戰鬥中偶爾會\n發動凍結波動"
+  },
+  {
+    "TraitLocalizationId": 1881,
+    "TraitId": 234,
+    "LanguageCode": "ZH-CN",
+    "Name": "冻结波动",
+    "Description": "战斗中偶尔会\n发动冻结波动"
+  },
+  {
+    "TraitLocalizationId": 1882,
+    "TraitId": 234,
+    "LanguageCode": "KO-KR",
+    "Name": "얼어붙는 파동",
+    "Description": "전투 중 가끔\n얼어붙는 파동을 사용한다."
+  },
+  {
+    "TraitLocalizationId": 1883,
+    "TraitId": 276,
+    "LanguageCode": "JP-JP",
+    "Name": "おもてなし",
+    "Description": "戦闘中　たまに\n仲間の誰かに　なにか良い効果を与える"
+  },
+  {
+    "TraitLocalizationId": 1884,
+    "TraitId": 276,
+    "LanguageCode": "EN-GB",
+    "Name": "Charitable Status",
+    "Description": "Sometimes applies some kind of beneficial status to an ally during battle."
+  },
+  {
+    "TraitLocalizationId": 1885,
+    "TraitId": 276,
+    "LanguageCode": "FR-FR",
+    "Name": "Hospitalité",
+    "Description": "Octroie parfois un effet bénéfique à un allié au hasard en cours de combat."
+  },
+  {
+    "TraitLocalizationId": 1886,
+    "TraitId": 276,
+    "LanguageCode": "IT-IT",
+    "Name": "Regalino",
+    "Description": "Durante la battaglia, a volte conferisce un effetto positivo a un alleato."
+  },
+  {
+    "TraitLocalizationId": 1887,
+    "TraitId": 276,
+    "LanguageCode": "DE-DE",
+    "Name": "Freundschaftsdienst",
+    "Description": "Verleiht einem Verbündeten während des Kampfes manchmal positive Statuseffekte."
+  },
+  {
+    "TraitLocalizationId": 1888,
+    "TraitId": 276,
+    "LanguageCode": "ES-ES",
+    "Name": "Compostura",
+    "Description": "A veces potencia a algún aliado de alguna forma durante el combate."
+  },
+  {
+    "TraitLocalizationId": 1889,
+    "TraitId": 276,
+    "LanguageCode": "ZH-TW",
+    "Name": "款待",
+    "Description": "戰鬥時偶爾會\n賦予任一夥伴某種正面效果"
+  },
+  {
+    "TraitLocalizationId": 1890,
+    "TraitId": 276,
+    "LanguageCode": "ZH-CN",
+    "Name": "款待",
+    "Description": "战斗时偶尔会\n赋予任一伙伴某种正面效果"
+  },
+  {
+    "TraitLocalizationId": 1891,
+    "TraitId": 276,
+    "LanguageCode": "KO-KR",
+    "Name": "대접",
+    "Description": "전투 중 가끔\n동료 중 하나에게 무작위로 좋은 효과를 부여한다."
+  },
+  {
+    "TraitLocalizationId": 1892,
+    "TraitId": 277,
+    "LanguageCode": "JP-JP",
+    "Name": "フットワーク",
+    "Description": "戦闘中　たまに\n自分の　すばやさと　回避率を上げる"
+  },
+  {
+    "TraitLocalizationId": 1893,
+    "TraitId": 277,
+    "LanguageCode": "EN-GB",
+    "Name": "Quick Trick",
+    "Description": "Monster sometimes increases its own agility and evasion."
+  },
+  {
+    "TraitLocalizationId": 1894,
+    "TraitId": 277,
+    "LanguageCode": "FR-FR",
+    "Name": "Jeu de jambes",
+    "Description": "Augmente parfois son agilité et son esquive en cours de combat."
+  },
+  {
+    "TraitLocalizationId": 1895,
+    "TraitId": 277,
+    "LanguageCode": "IT-IT",
+    "Name": "Fretta e furia",
+    "Description": "Durante la battaglia, a volte aumenta la propria Agilità e Schivata."
+  },
+  {
+    "TraitLocalizationId": 1896,
+    "TraitId": 277,
+    "LanguageCode": "DE-DE",
+    "Name": "Fußarbeit",
+    "Description": "Erhöht manchmal während des Kampfes die eigene Flinkheit und Ausweichchance."
+  },
+  {
+    "TraitLocalizationId": 1897,
+    "TraitId": 277,
+    "LanguageCode": "ES-ES",
+    "Name": "Pies ligeros",
+    "Description": "A veces aumenta su propia agilidad y evasión."
+  },
+  {
+    "TraitLocalizationId": 1898,
+    "TraitId": 277,
+    "LanguageCode": "ZH-TW",
+    "Name": "步法",
+    "Description": "戰鬥時偶爾會\n提升自己的速度和閃避率"
+  },
+  {
+    "TraitLocalizationId": 1899,
+    "TraitId": 277,
+    "LanguageCode": "ZH-CN",
+    "Name": "步法",
+    "Description": "战斗时偶尔会\n提升自己的敏捷和闪避率"
+  },
+  {
+    "TraitLocalizationId": 1900,
+    "TraitId": 277,
+    "LanguageCode": "KO-KR",
+    "Name": "풋워크",
+    "Description": "전투 중 가끔\n자신의 민첩함과 회피율을 증가시킨다."
+  },
+  {
+    "TraitLocalizationId": 1901,
+    "TraitId": 239,
+    "LanguageCode": "JP-JP",
+    "Name": "メタルボディ",
+    "Description": "受けるダメージが　１/３になるが\n特技の消費ＭＰが　２倍になる"
+  },
+  {
+    "TraitLocalizationId": 1902,
+    "TraitId": 239,
+    "LanguageCode": "EN-GB",
+    "Name": "Metal Skin",
+    "Description": "Reduces damage received by 1/3, but doubles the MP consumption of spells and abilities."
+  },
+  {
+    "TraitLocalizationId": 1903,
+    "TraitId": 239,
+    "LanguageCode": "FR-FR",
+    "Name": "Cuir d'acier",
+    "Description": "Réduit d'un tiers les dégâts subis, mais double le coût en PM des compétences."
+  },
+  {
+    "TraitLocalizationId": 1904,
+    "TraitId": 239,
+    "LanguageCode": "IT-IT",
+    "Name": "Pelle metallica",
+    "Description": "Riduce i danni subiti a un terzo, ma raddoppia il consumo di PM per gli incantesimi e le tecniche."
+  },
+  {
+    "TraitLocalizationId": 1905,
+    "TraitId": 239,
+    "LanguageCode": "DE-DE",
+    "Name": "Metallhaut",
+    "Description": "Reduziert den erlittenen Schaden um ein Drittel, verdoppelt aber dafür die MP-Kosten von Zaubern und Fähigkeiten."
+  },
+  {
+    "TraitLocalizationId": 1906,
+    "TraitId": 239,
+    "LanguageCode": "ES-ES",
+    "Name": "Piel de acero",
+    "Description": "Reduce el daño sufrido en un tercio, pero duplica el consumo de PM de todas las habilidades y conjuros conocidos."
+  },
+  {
+    "TraitLocalizationId": 1907,
+    "TraitId": 239,
+    "LanguageCode": "ZH-TW",
+    "Name": "金屬軀體",
+    "Description": "受到的傷害降為１/３\n但特技所消耗的ＭＰ變成２倍"
+  },
+  {
+    "TraitLocalizationId": 1908,
+    "TraitId": 239,
+    "LanguageCode": "ZH-CN",
+    "Name": "金属身躯",
+    "Description": "受到的伤害降为１/３\n但特技所消耗的ＭＰ变成２倍"
+  },
+  {
+    "TraitLocalizationId": 1909,
+    "TraitId": 239,
+    "LanguageCode": "KO-KR",
+    "Name": "메탈 보디",
+    "Description": "받는 대미지가 1/3로 줄어들지만\n특기의 소비 MP가 2배로 늘어난다."
+  },
+  {
+    "TraitLocalizationId": 1910,
+    "TraitId": 278,
+    "LanguageCode": "JP-JP",
+    "Name": "デスボディ",
+    "Description": "直接攻撃してきた敵を\nたまに　ＨＰ１にする"
+  },
+  {
+    "TraitLocalizationId": 1911,
+    "TraitId": 278,
+    "LanguageCode": "EN-GB",
+    "Name": "Deathly Skin",
+    "Description": "Sometimes reduces an enemy's HP to 1 if it lands a direct attack."
+  },
+  {
+    "TraitLocalizationId": 1912,
+    "TraitId": 278,
+    "LanguageCode": "FR-FR",
+    "Name": "Aura mortelle",
+    "Description": "Réduit parfois à 1 les PV des ennemis qui lui portent des attaques directes."
+  },
+  {
+    "TraitLocalizationId": 1913,
+    "TraitId": 278,
+    "LanguageCode": "IT-IT",
+    "Name": "Pelle mortale",
+    "Description": "A volte porta a 1 i PV di un nemico che sferra un attacco diretto."
+  },
+  {
+    "TraitLocalizationId": 1914,
+    "TraitId": 278,
+    "LanguageCode": "DE-DE",
+    "Name": "Tödliche Haut",
+    "Description": "Setzt die LP eines direkt angreifenden Gegners manchmal auf 1."
+  },
+  {
+    "TraitLocalizationId": 1915,
+    "TraitId": 278,
+    "LanguageCode": "ES-ES",
+    "Name": "Cuerpo inerte",
+    "Description": "A veces reduce a 1 PV a los enemigos que ejecutan ataques directos."
+  },
+  {
+    "TraitLocalizationId": 1916,
+    "TraitId": 278,
+    "LanguageCode": "ZH-TW",
+    "Name": "死亡軀體",
+    "Description": "偶爾會使直接攻擊自己的\n敵人的ＨＰ變為１"
+  },
+  {
+    "TraitLocalizationId": 1917,
+    "TraitId": 278,
+    "LanguageCode": "ZH-CN",
+    "Name": "死亡身躯",
+    "Description": "偶尔会使直接攻击自己的\n敌人的ＨＰ变为１"
+  },
+  {
+    "TraitLocalizationId": 1918,
+    "TraitId": 278,
+    "LanguageCode": "KO-KR",
+    "Name": "데스 보디",
+    "Description": "직접 공격해 온 적의 HP를\n가끔 1로 만든다."
+  },
+  {
+    "TraitLocalizationId": 1919,
+    "TraitId": 279,
+    "LanguageCode": "JP-JP",
+    "Name": "みかわしアップ小",
+    "Description": "敵からの攻撃を\n少し　かわしやすくなる"
+  },
+  {
+    "TraitLocalizationId": 1920,
+    "TraitId": 279,
+    "LanguageCode": "EN-GB",
+    "Name": "Artful Dodger",
+    "Description": "Makes it slightly easier to avoid enemy attacks."
+  },
+  {
+    "TraitLocalizationId": 1921,
+    "TraitId": 279,
+    "LanguageCode": "FR-FR",
+    "Name": "Double esquive",
+    "Description": "Augmente légèrement les chances d'esquiver les attaques ennemies."
+  },
+  {
+    "TraitLocalizationId": 1922,
+    "TraitId": 279,
+    "LanguageCode": "IT-IT",
+    "Name": "Evasione totale",
+    "Description": "Rende un po' più facile schivare gli attacchi nemici."
+  },
+  {
+    "TraitLocalizationId": 1923,
+    "TraitId": 279,
+    "LanguageCode": "DE-DE",
+    "Name": "Wendiges Wiesel",
+    "Description": "Macht es geringfügig leichter, Angriffen auszuweichen."
+  },
+  {
+    "TraitLocalizationId": 1924,
+    "TraitId": 279,
+    "LanguageCode": "ES-ES",
+    "Name": "Evasor hábil",
+    "Description": "Permite evitar un poco más fácilmente los ataques enemigos."
+  },
+  {
+    "TraitLocalizationId": 1925,
+    "TraitId": 279,
+    "LanguageCode": "ZH-TW",
+    "Name": "閃避提升‧小",
+    "Description": "小幅提升閃躲\n敵人攻擊的機率"
+  },
+  {
+    "TraitLocalizationId": 1926,
+    "TraitId": 279,
+    "LanguageCode": "ZH-CN",
+    "Name": "闪避提升小",
+    "Description": "小幅提升闪躲\n敌人攻击的概率"
+  },
+  {
+    "TraitLocalizationId": 1927,
+    "TraitId": 279,
+    "LanguageCode": "KO-KR",
+    "Name": "회피 UP(소)",
+    "Description": "적의 공격을\n조금 피하기 쉬워진다."
+  },
+  {
+    "TraitLocalizationId": 1928,
+    "TraitId": 280,
+    "LanguageCode": "JP-JP",
+    "Name": "会心率アップ小",
+    "Description": "会心のいちげきが\n少し　出やすくなる"
+  },
+  {
+    "TraitLocalizationId": 1929,
+    "TraitId": 280,
+    "LanguageCode": "EN-GB",
+    "Name": "Critical Favourite",
+    "Description": "Makes it slightly easier to inflict critical hits."
+  },
+  {
+    "TraitLocalizationId": 1930,
+    "TraitId": 280,
+    "LanguageCode": "FR-FR",
+    "Name": "Pluie de critiques",
+    "Description": "Augmente légèrement les chances d'effectuer des coups critiques."
+  },
+  {
+    "TraitLocalizationId": 1931,
+    "TraitId": 280,
+    "LanguageCode": "IT-IT",
+    "Name": "Favore critico",
+    "Description": "Rende un po' più facile sferrare colpi critici."
+  },
+  {
+    "TraitLocalizationId": 1932,
+    "TraitId": 280,
+    "LanguageCode": "DE-DE",
+    "Name": "Liebling der Kritik",
+    "Description": "Macht es geringfügig leichter, kritische Treffer zu landen."
+  },
+  {
+    "TraitLocalizationId": 1933,
+    "TraitId": 280,
+    "LanguageCode": "ES-ES",
+    "Name": "Favorecedor crítico",
+    "Description": "Permite ejecutar golpes críticos un poco más fácilmente."
+  },
+  {
+    "TraitLocalizationId": 1934,
+    "TraitId": 280,
+    "LanguageCode": "ZH-TW",
+    "Name": "會心率提升‧小",
+    "Description": "小幅提升觸發\n會心一擊的機率"
+  },
+  {
+    "TraitLocalizationId": 1935,
+    "TraitId": 280,
+    "LanguageCode": "ZH-CN",
+    "Name": "会心率提升小",
+    "Description": "小幅提升触发\n会心一击的概率"
+  },
+  {
+    "TraitLocalizationId": 1936,
+    "TraitId": 280,
+    "LanguageCode": "KO-KR",
+    "Name": "회심률 UP(소)",
+    "Description": "회심의 일격이\n조금 발생하기 쉬워진다."
+  },
+  {
+    "TraitLocalizationId": 1937,
+    "TraitId": 281,
+    "LanguageCode": "JP-JP",
+    "Name": "呪文会心率アップ小",
+    "Description": "魔力の暴走が\n少し　発生しやすくなる"
+  },
+  {
+    "TraitLocalizationId": 1938,
+    "TraitId": 281,
+    "LanguageCode": "EN-GB",
+    "Name": "Critical Thinker",
+    "Description": "Makes it slightly easier to cast critical spells."
+  },
+  {
+    "TraitLocalizationId": 1939,
+    "TraitId": 281,
+    "LanguageCode": "FR-FR",
+    "Name": "Pensée critique",
+    "Description": "Augmente légèrement les chances de lancer des sorts critiques."
+  },
+  {
+    "TraitLocalizationId": 1940,
+    "TraitId": 281,
+    "LanguageCode": "IT-IT",
+    "Name": "Pensatore critico",
+    "Description": "Rende un po' più facile lanciare incantesimi critici."
+  },
+  {
+    "TraitLocalizationId": 1941,
+    "TraitId": 281,
+    "LanguageCode": "DE-DE",
+    "Name": "Zunehmende Kritik",
+    "Description": "Macht es geringfügig leichter, kritische Zauber zu wirken."
+  },
+  {
+    "TraitLocalizationId": 1942,
+    "TraitId": 281,
+    "LanguageCode": "ES-ES",
+    "Name": "Pensamiento crítico",
+    "Description": "Permite lanzar conjuros críticos un poco más fácilmente."
+  },
+  {
+    "TraitLocalizationId": 1943,
+    "TraitId": 281,
+    "LanguageCode": "ZH-TW",
+    "Name": "魔力失控率提升‧小",
+    "Description": "小幅提升觸發\n魔力失控的機率"
+  },
+  {
+    "TraitLocalizationId": 1944,
+    "TraitId": 281,
+    "LanguageCode": "ZH-CN",
+    "Name": "魔力失控率提升小",
+    "Description": "小幅提升触发\n魔力失控的概率"
+  },
+  {
+    "TraitLocalizationId": 1945,
+    "TraitId": 281,
+    "LanguageCode": "KO-KR",
+    "Name": "마력 폭주율 UP(소)",
+    "Description": "마력의 폭주가\n조금 발생하기 쉬워진다."
+  },
+  {
+    "TraitLocalizationId": 1946,
+    "TraitId": 282,
+    "LanguageCode": "JP-JP",
+    "Name": "しょうひＭＰせつやく",
+    "Description": "消費ＭＰが　３/４になる"
+  },
+  {
+    "TraitLocalizationId": 1947,
+    "TraitId": 282,
+    "LanguageCode": "EN-GB",
+    "Name": "Castcutter",
+    "Description": "Reduces MP consumption by 1/4."
+  },
+  {
+    "TraitLocalizationId": 1948,
+    "TraitId": 282,
+    "LanguageCode": "FR-FR",
+    "Name": "Promo magique",
+    "Description": "Réduit d'un quart les coûts en PM."
+  },
+  {
+    "TraitLocalizationId": 1949,
+    "TraitId": 282,
+    "LanguageCode": "IT-IT",
+    "Name": "Sconto magico",
+    "Description": "Riduce il consumo di PM del 25%."
+  },
+  {
+    "TraitLocalizationId": 1950,
+    "TraitId": 282,
+    "LanguageCode": "DE-DE",
+    "Name": "Zauberknauser",
+    "Description": "Senkt den MP-Verbrauch um ein Viertel."
+  },
+  {
+    "TraitLocalizationId": 1951,
+    "TraitId": 282,
+    "LanguageCode": "ES-ES",
+    "Name": "Oferta mágica",
+    "Description": "Reduce en un cuarto el consumo de PM."
+  },
+  {
+    "TraitLocalizationId": 1952,
+    "TraitId": 282,
+    "LanguageCode": "ZH-TW",
+    "Name": "節省ＭＰ消耗",
+    "Description": "消耗ＭＰ降為３/４"
+  },
+  {
+    "TraitLocalizationId": 1953,
+    "TraitId": 282,
+    "LanguageCode": "ZH-CN",
+    "Name": "节省ＭＰ消耗",
+    "Description": "消耗ＭＰ降为３/４"
+  },
+  {
+    "TraitLocalizationId": 1954,
+    "TraitId": 282,
+    "LanguageCode": "KO-KR",
+    "Name": "소비 MP 절약",
+    "Description": "소비 MP가 3/4으로 줄어든다."
+  },
+  {
+    "TraitLocalizationId": 1955,
+    "TraitId": 241,
+    "LanguageCode": "JP-JP",
+    "Name": "スライムキラー",
+    "Description": "スライム系のモンスターに\n与えるダメージが増える\n相手のすべての耐性値を\n少し下げて判定する"
+  },
+  {
+    "TraitLocalizationId": 1956,
+    "TraitId": 241,
+    "LanguageCode": "EN-GB",
+    "Name": "Slimesbane",
+    "Description": "Increases damage inflicted on monsters from the slime family and slightly lowers all resistances."
+  },
+  {
+    "TraitLocalizationId": 1957,
+    "TraitId": 241,
+    "LanguageCode": "FR-FR",
+    "Name": "Fléau des gluants",
+    "Description": "Augmente les dégâts infligés aux monstres de la famille des gluants, et réduit légèrement toutes leurs résistances."
+  },
+  {
+    "TraitLocalizationId": 1958,
+    "TraitId": 241,
+    "LanguageCode": "IT-IT",
+    "Name": "Ammazzaslime",
+    "Description": "Aumenta i danni inflitti ai mostri appartenenti alla famiglia degli Slime e riduce leggermente tutte le resistenze."
+  },
+  {
+    "TraitLocalizationId": 1959,
+    "TraitId": 241,
+    "LanguageCode": "DE-DE",
+    "Name": "Schleimspalter",
+    "Description": "Fügt Monstern der Schleimfamilie erhöhten Schaden zu und reduziert alle Resistenzen geringfügig."
+  },
+  {
+    "TraitLocalizationId": 1960,
+    "TraitId": 241,
+    "LanguageCode": "ES-ES",
+    "Name": "Dañalimos",
+    "Description": "Aumenta el daño infligido a monstruos de la familia de los limos y reduce ligeramente todas las resistencias."
+  },
+  {
+    "TraitLocalizationId": 1961,
+    "TraitId": 241,
+    "LanguageCode": "ZH-TW",
+    "Name": "史萊姆剋星",
+    "Description": "對史萊姆系怪物\n造成的傷害增加\n判定對手當前\n所有抗性值小幅降低"
+  },
+  {
+    "TraitLocalizationId": 1962,
+    "TraitId": 241,
+    "LanguageCode": "ZH-CN",
+    "Name": "史莱姆杀手",
+    "Description": "对史莱姆系怪物\n造成的伤害增加\n将对手当前所有抗性值\n视为小幅降低"
+  },
+  {
+    "TraitLocalizationId": 1963,
+    "TraitId": 241,
+    "LanguageCode": "KO-KR",
+    "Name": "슬라임 킬러",
+    "Description": "슬라임계 몬스터에게\n가하는 대미지가 증가한다.\n상대의 모든 내성치를\n일부 무시한다."
+  },
+  {
+    "TraitLocalizationId": 1964,
+    "TraitId": 59,
+    "LanguageCode": "JP-JP",
+    "Name": "ドラゴンキラー",
+    "Description": "ドラゴン系のモンスターに\n与えるダメージが増える\n相手のすべての耐性値を\n少し下げて判定する"
+  },
+  {
+    "TraitLocalizationId": 1965,
+    "TraitId": 59,
+    "LanguageCode": "EN-GB",
+    "Name": "Dragonsbane",
+    "Description": "Increases damage inflicted on monsters from the dragon family and slightly lowers all resistances."
+  },
+  {
+    "TraitLocalizationId": 1966,
+    "TraitId": 59,
+    "LanguageCode": "FR-FR",
+    "Name": "Fléau des dragons",
+    "Description": "Augmente les dégâts infligés aux monstres de la famille des dragons, et réduit légèrement toutes leurs résistances."
+  },
+  {
+    "TraitLocalizationId": 1967,
+    "TraitId": 59,
+    "LanguageCode": "IT-IT",
+    "Name": "Ammazzadraghi",
+    "Description": "Aumenta i danni inflitti ai mostri appartenenti alla famiglia dei draghi e riduce leggermente tutte le resistenze."
+  },
+  {
+    "TraitLocalizationId": 1968,
+    "TraitId": 59,
+    "LanguageCode": "DE-DE",
+    "Name": "Drachenspalter",
+    "Description": "Fügt Monstern der Drachenfamilie erhöhten Schaden zu und reduziert alle Resistenzen geringfügig."
+  },
+  {
+    "TraitLocalizationId": 1969,
+    "TraitId": 59,
+    "LanguageCode": "ES-ES",
+    "Name": "Dañadragones",
+    "Description": "Aumenta el daño infligido a monstruos de la familia de los dragones y reduce ligeramente todas las resistencias."
+  },
+  {
+    "TraitLocalizationId": 1970,
+    "TraitId": 59,
+    "LanguageCode": "ZH-TW",
+    "Name": "龍族剋星",
+    "Description": "對龍系怪物\n造成的傷害增加\n判定對手當前\n所有抗性值小幅降低"
+  },
+  {
+    "TraitLocalizationId": 1971,
+    "TraitId": 59,
+    "LanguageCode": "ZH-CN",
+    "Name": "龙杀手",
+    "Description": "对龙系怪物\n造成的伤害增加\n将对手当前所有抗性值\n视为小幅降低"
+  },
+  {
+    "TraitLocalizationId": 1972,
+    "TraitId": 59,
+    "LanguageCode": "KO-KR",
+    "Name": "드래곤 킬러",
+    "Description": "드래곤계 몬스터에게\n가하는 대미지가 증가한다.\n상대의 모든 내성치를\n일부 무시한다."
+  },
+  {
+    "TraitLocalizationId": 1973,
+    "TraitId": 52,
+    "LanguageCode": "JP-JP",
+    "Name": "魔獣キラー",
+    "Description": "魔獣系のモンスターに\n与えるダメージが増える\n相手のすべての耐性値を\n少し下げて判定する"
+  },
+  {
+    "TraitLocalizationId": 1974,
+    "TraitId": 52,
+    "LanguageCode": "EN-GB",
+    "Name": "Beastsbane",
+    "Description": "Increases damage inflicted on monsters from the beast family and slightly lowers all resistances."
+  },
+  {
+    "TraitLocalizationId": 1975,
+    "TraitId": 52,
+    "LanguageCode": "FR-FR",
+    "Name": "Fléau des bêtes",
+    "Description": "Augmente les dégâts infligés aux monstres de la famille des bêtes, et réduit légèrement toutes leurs résistances."
+  },
+  {
+    "TraitLocalizationId": 1976,
+    "TraitId": 52,
+    "LanguageCode": "IT-IT",
+    "Name": "Ammazzabelve",
+    "Description": "Aumenta i danni inflitti ai mostri appartenenti alla famiglia delle belve e riduce leggermente tutte le resistenze."
+  },
+  {
+    "TraitLocalizationId": 1977,
+    "TraitId": 52,
+    "LanguageCode": "DE-DE",
+    "Name": "Bestienspalter",
+    "Description": "Fügt Monstern der Bestienfamilie erhöhten Schaden zu und reduziert alle Resistenzen geringfügig."
+  },
+  {
+    "TraitLocalizationId": 1978,
+    "TraitId": 52,
+    "LanguageCode": "ES-ES",
+    "Name": "Dañabestias",
+    "Description": "Aumenta el daño infligido a monstruos de la familia de las bestias y reduce ligeramente todas las resistencias."
+  },
+  {
+    "TraitLocalizationId": 1979,
+    "TraitId": 52,
+    "LanguageCode": "ZH-TW",
+    "Name": "魔獸剋星",
+    "Description": "對魔獸系怪物\n造成的傷害增加\n判定對手當前\n所有抗性值小幅降低"
+  },
+  {
+    "TraitLocalizationId": 1980,
+    "TraitId": 52,
+    "LanguageCode": "ZH-CN",
+    "Name": "魔兽杀手",
+    "Description": "对魔兽系怪物\n造成的伤害增加\n将对手当前所有抗性值\n视为小幅降低"
+  },
+  {
+    "TraitLocalizationId": 1981,
+    "TraitId": 52,
+    "LanguageCode": "KO-KR",
+    "Name": "마수 킬러",
+    "Description": "마수계 몬스터에게\n가하는 대미지가 증가한다.\n상대의 모든 내성치를\n일부 무시한다."
+  },
+  {
+    "TraitLocalizationId": 1982,
+    "TraitId": 58,
+    "LanguageCode": "JP-JP",
+    "Name": "自然キラー",
+    "Description": "自然系のモンスターに\n与えるダメージが増える\n相手のすべての耐性値を\n少し下げて判定する"
+  },
+  {
+    "TraitLocalizationId": 1983,
+    "TraitId": 58,
+    "LanguageCode": "EN-GB",
+    "Name": "Naturesbane",
+    "Description": "Increases damage inflicted on monsters from the nature family and slightly lowers all resistances."
+  },
+  {
+    "TraitLocalizationId": 1984,
+    "TraitId": 58,
+    "LanguageCode": "FR-FR",
+    "Name": "Fléau des naturels",
+    "Description": "Augmente les dégâts infligés aux monstres de la famille des naturels, et réduit légèrement toutes leurs résistances."
+  },
+  {
+    "TraitLocalizationId": 1985,
+    "TraitId": 58,
+    "LanguageCode": "IT-IT",
+    "Name": "Ammazzanaturali",
+    "Description": "Aumenta i danni inflitti ai mostri appartenenti alla famiglia dei naturali e riduce leggermente tutte le resistenze."
+  },
+  {
+    "TraitLocalizationId": 1986,
+    "TraitId": 58,
+    "LanguageCode": "DE-DE",
+    "Name": "Naturspalter",
+    "Description": "Fügt Monstern der Naturfamilie erhöhten Schaden zu und reduziert alle Resistenzen geringfügig."
+  },
+  {
+    "TraitLocalizationId": 1987,
+    "TraitId": 58,
+    "LanguageCode": "ES-ES",
+    "Name": "Dañanaturales",
+    "Description": "Aumenta el daño infligido a monstruos de la familia natural y reduce ligeramente todas las resistencias."
+  },
+  {
+    "TraitLocalizationId": 1988,
+    "TraitId": 58,
+    "LanguageCode": "ZH-TW",
+    "Name": "自然剋星",
+    "Description": "對自然系怪物\n造成的傷害增加\n判定對手當前\n所有抗性值小幅降低"
+  },
+  {
+    "TraitLocalizationId": 1989,
+    "TraitId": 58,
+    "LanguageCode": "ZH-CN",
+    "Name": "自然杀手",
+    "Description": "对自然系怪物\n造成的伤害增加\n将对手当前所有抗性值\n视为小幅降低"
+  },
+  {
+    "TraitLocalizationId": 1990,
+    "TraitId": 58,
+    "LanguageCode": "KO-KR",
+    "Name": "자연 킬러",
+    "Description": "자연계 몬스터에게\n가하는 대미지가 증가한다.\n상대의 모든 내성치를\n일부 무시한다."
+  },
+  {
+    "TraitLocalizationId": 1991,
+    "TraitId": 240,
+    "LanguageCode": "JP-JP",
+    "Name": "悪魔キラー",
+    "Description": "悪魔系のモンスターに\n与えるダメージが増える\n相手のすべての耐性値を\n少し下げて判定する"
+  },
+  {
+    "TraitLocalizationId": 1992,
+    "TraitId": 240,
+    "LanguageCode": "EN-GB",
+    "Name": "Demonsbane",
+    "Description": "Increases damage inflicted on monsters from the demon family and slightly lowers all resistances."
+  },
+  {
+    "TraitLocalizationId": 1993,
+    "TraitId": 240,
+    "LanguageCode": "FR-FR",
+    "Name": "Fléau des démons",
+    "Description": "Augmente les dégâts infligés aux monstres de la famille des démons, et réduit légèrement toutes leurs résistances."
+  },
+  {
+    "TraitLocalizationId": 1994,
+    "TraitId": 240,
+    "LanguageCode": "IT-IT",
+    "Name": "Ammazzademoni",
+    "Description": "Aumenta i danni inflitti ai mostri appartenenti alla famiglia dei demoni e riduce leggermente tutte le resistenze."
+  },
+  {
+    "TraitLocalizationId": 1995,
+    "TraitId": 240,
+    "LanguageCode": "DE-DE",
+    "Name": "Dämonenspalter",
+    "Description": "Fügt Monstern der Dämonenfamilie erhöhten Schaden zu und reduziert alle Resistenzen geringfügig."
+  },
+  {
+    "TraitLocalizationId": 1996,
+    "TraitId": 240,
+    "LanguageCode": "ES-ES",
+    "Name": "Dañademonios",
+    "Description": "Aumenta el daño infligido a monstruos de la familia de los demonios y reduce ligeramente todas las resistencias."
+  },
+  {
+    "TraitLocalizationId": 1997,
+    "TraitId": 240,
+    "LanguageCode": "ZH-TW",
+    "Name": "惡魔剋星",
+    "Description": "對惡魔系怪物\n造成的傷害增加\n判定對手當前\n所有抗性值小幅降低"
+  },
+  {
+    "TraitLocalizationId": 1998,
+    "TraitId": 240,
+    "LanguageCode": "ZH-CN",
+    "Name": "恶魔杀手",
+    "Description": "对恶魔系怪物\n造成的伤害增加\n将对手当前所有抗性值\n视为小幅降低"
+  },
+  {
+    "TraitLocalizationId": 1999,
+    "TraitId": 240,
+    "LanguageCode": "KO-KR",
+    "Name": "악마 킬러",
+    "Description": "악마계 몬스터에게\n가하는 대미지가 증가한다.\n상대의 모든 내성치를\n일부 무시한다."
+  },
+  {
+    "TraitLocalizationId": 2000,
+    "TraitId": 53,
+    "LanguageCode": "JP-JP",
+    "Name": "ゾンビキラー",
+    "Description": "ゾンビ系のモンスターに\n与えるダメージが増える\n相手のすべての耐性値を\n少し下げて判定する"
+  },
+  {
+    "TraitLocalizationId": 2001,
+    "TraitId": 53,
+    "LanguageCode": "EN-GB",
+    "Name": "Zombiesbane",
+    "Description": "Increases damage inflicted on monsters from the undead family and slightly lowers all resistances."
+  },
+  {
+    "TraitLocalizationId": 2002,
+    "TraitId": 53,
+    "LanguageCode": "FR-FR",
+    "Name": "Fléau des zombies",
+    "Description": "Augmente les dégâts infligés aux monstres de la famille des morts-vivants, et réduit légèrement toutes leurs résistances."
+  },
+  {
+    "TraitLocalizationId": 2003,
+    "TraitId": 53,
+    "LanguageCode": "IT-IT",
+    "Name": "Ammazzazombie",
+    "Description": "Aumenta i danni inflitti ai mostri appartenenti alla famiglia dei non-morti e riduce leggermente tutte le resistenze."
+  },
+  {
+    "TraitLocalizationId": 2004,
+    "TraitId": 53,
+    "LanguageCode": "DE-DE",
+    "Name": "Zombiespalter",
+    "Description": "Fügt Monstern der Untotenfamilie erhöhten Schaden zu und reduziert alle Resistenzen geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2005,
+    "TraitId": 53,
+    "LanguageCode": "ES-ES",
+    "Name": "Dañazombis",
+    "Description": "Aumenta el daño infligido a monstruos de la familia de los no muertos y reduce ligeramente todas las resistencias."
+  },
+  {
+    "TraitLocalizationId": 2006,
+    "TraitId": 53,
+    "LanguageCode": "ZH-TW",
+    "Name": "喪屍剋星",
+    "Description": "對喪屍系怪物\n造成的傷害增加\n判定對手當前\n所有抗性值小幅降低"
+  },
+  {
+    "TraitLocalizationId": 2007,
+    "TraitId": 53,
+    "LanguageCode": "ZH-CN",
+    "Name": "僵尸杀手",
+    "Description": "对僵尸系怪物\n造成的伤害增加\n将对手当前所有抗性值\n视为小幅降低"
+  },
+  {
+    "TraitLocalizationId": 2008,
+    "TraitId": 53,
+    "LanguageCode": "KO-KR",
+    "Name": "좀비 킬러",
+    "Description": "좀비계 몬스터에게\n가하는 대미지가 증가한다.\n상대의 모든 내성치를\n일부 무시한다."
+  },
+  {
+    "TraitLocalizationId": 2009,
+    "TraitId": 54,
+    "LanguageCode": "JP-JP",
+    "Name": "物質キラー",
+    "Description": "物質系のモンスターに\n与えるダメージが増える\n相手のすべての耐性値を\n少し下げて判定する"
+  },
+  {
+    "TraitLocalizationId": 2010,
+    "TraitId": 54,
+    "LanguageCode": "EN-GB",
+    "Name": "Matterbane",
+    "Description": "Increases damage inflicted on monsters from the material family and slightly lowers all resistances."
+  },
+  {
+    "TraitLocalizationId": 2011,
+    "TraitId": 54,
+    "LanguageCode": "FR-FR",
+    "Name": "Fléau des matières",
+    "Description": "Augmente les dégâts infligés aux monstres de la famille des matières, et réduit légèrement toutes leurs résistances."
+  },
+  {
+    "TraitLocalizationId": 2012,
+    "TraitId": 54,
+    "LanguageCode": "IT-IT",
+    "Name": "Ammazzamateriali",
+    "Description": "Aumenta i danni inflitti ai mostri appartenenti alla famiglia dei materiali e riduce leggermente tutte le resistenze."
+  },
+  {
+    "TraitLocalizationId": 2013,
+    "TraitId": 54,
+    "LanguageCode": "DE-DE",
+    "Name": "Materialspalter",
+    "Description": "Fügt Monstern der Materialfamilie erhöhten Schaden zu und reduziert alle Resistenzen geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2014,
+    "TraitId": 54,
+    "LanguageCode": "ES-ES",
+    "Name": "Dañamaterias",
+    "Description": "Aumenta el daño infligido a monstruos de la familia material y reduce ligeramente todas las resistencias."
+  },
+  {
+    "TraitLocalizationId": 2015,
+    "TraitId": 54,
+    "LanguageCode": "ZH-TW",
+    "Name": "物質剋星",
+    "Description": "對物質系怪物\n造成的傷害增加\n判定對手當前\n所有抗性值小幅降低"
+  },
+  {
+    "TraitLocalizationId": 2016,
+    "TraitId": 54,
+    "LanguageCode": "ZH-CN",
+    "Name": "物质杀手",
+    "Description": "对物质系怪物\n造成的伤害增加\n将对手当前所有抗性值\n视为小幅降低"
+  },
+  {
+    "TraitLocalizationId": 2017,
+    "TraitId": 54,
+    "LanguageCode": "KO-KR",
+    "Name": "물질 킬러",
+    "Description": "물질계 몬스터에게\n가하는 대미지가 증가한다.\n상대의 모든 내성치를\n일부 무시한다."
+  },
+  {
+    "TraitLocalizationId": 2018,
+    "TraitId": 243,
+    "LanguageCode": "JP-JP",
+    "Name": "ハテナキラー",
+    "Description": "？？？系のモンスターに\n与えるダメージが増える\n相手のすべての耐性値を\n少し下げて判定する"
+  },
+  {
+    "TraitLocalizationId": 2019,
+    "TraitId": 243,
+    "LanguageCode": "EN-GB",
+    "Name": "Bossesbane",
+    "Description": "Increases damage inflicted on monsters from the ??? family and slightly lowers all resistances."
+  },
+  {
+    "TraitLocalizationId": 2020,
+    "TraitId": 243,
+    "LanguageCode": "FR-FR",
+    "Name": "Fléau des ???",
+    "Description": "Augmente les dégâts infligés aux monstres de la famille des ???, et réduit légèrement toutes leurs résistances."
+  },
+  {
+    "TraitLocalizationId": 2021,
+    "TraitId": 243,
+    "LanguageCode": "IT-IT",
+    "Name": "Ammazzaboss",
+    "Description": "Aumenta i danni inflitti ai mostri appartenenti alla famiglia ??? e riduce leggermente tutte le resistenze."
+  },
+  {
+    "TraitLocalizationId": 2022,
+    "TraitId": 243,
+    "LanguageCode": "DE-DE",
+    "Name": "Bossspalter",
+    "Description": "Fügt Monstern der ???-Familie erhöhten Schaden zu und reduziert alle Resistenzen geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2023,
+    "TraitId": 243,
+    "LanguageCode": "ES-ES",
+    "Name": "Dañajefes",
+    "Description": "Aumenta el daño infligido a monstruos de la familia ¿? y reduce ligeramente todas las resistencias."
+  },
+  {
+    "TraitLocalizationId": 2024,
+    "TraitId": 243,
+    "LanguageCode": "ZH-TW",
+    "Name": "？？？剋星",
+    "Description": "對？？？系怪物\n造成的傷害增加\n判定對手當前\n所有抗性值小幅降低"
+  },
+  {
+    "TraitLocalizationId": 2025,
+    "TraitId": 243,
+    "LanguageCode": "ZH-CN",
+    "Name": "？？？杀手",
+    "Description": "对？？？系怪物\n造成的伤害增加\n将对手当前所有抗性值\n视为小幅降低"
+  },
+  {
+    "TraitLocalizationId": 2026,
+    "TraitId": 243,
+    "LanguageCode": "KO-KR",
+    "Name": "??? 킬러",
+    "Description": "???계 몬스터에게\n가하는 대미지가 증가한다.\n상대의 모든 내성치를\n일부 무시한다."
+  },
+  {
+    "TraitLocalizationId": 2027,
+    "TraitId": 232,
+    "LanguageCode": "JP-JP",
+    "Name": "超スライムキラー",
+    "Description": "スライム系のモンスターに\n与えるダメージが　かなり増える\n相手のすべての耐性値を\n下げて判定する"
+  },
+  {
+    "TraitLocalizationId": 2028,
+    "TraitId": 232,
+    "LanguageCode": "EN-GB",
+    "Name": "Über Slimesbane",
+    "Description": "Greatly increases damage inflicted on monsters from the slime family and lowers all resistances."
+  },
+  {
+    "TraitLocalizationId": 2029,
+    "TraitId": 232,
+    "LanguageCode": "FR-FR",
+    "Name": "Calamité des gluants",
+    "Description": "Augmente grandement les dégâts infligés aux monstres de la famille des gluants, et réduit toutes leurs résistances."
+  },
+  {
+    "TraitLocalizationId": 2030,
+    "TraitId": 232,
+    "LanguageCode": "IT-IT",
+    "Name": "Iper Ammazzaslime",
+    "Description": "Aumenta di molto i danni inflitti ai mostri appartenenti alla famiglia degli Slime e riduce tutte le resistenze."
+  },
+  {
+    "TraitLocalizationId": 2031,
+    "TraitId": 232,
+    "LanguageCode": "DE-DE",
+    "Name": "Schlecklicher Schleimspalter",
+    "Description": "Fügt Monstern der Schleimfamilie erheblich höheren Schaden zu und reduziert alle Resistenzen ein wenig."
+  },
+  {
+    "TraitLocalizationId": 2032,
+    "TraitId": 232,
+    "LanguageCode": "ES-ES",
+    "Name": "Ultradañalimos",
+    "Description": "Aumenta mucho el daño infligido a monstruos de la familia de los limos y reduce todas las resistencias."
+  },
+  {
+    "TraitLocalizationId": 2033,
+    "TraitId": 232,
+    "LanguageCode": "ZH-TW",
+    "Name": "超史萊姆剋星",
+    "Description": "對史萊姆系怪物\n造成的傷害大幅增加\n判定對手當前\n所有抗性值降低"
+  },
+  {
+    "TraitLocalizationId": 2034,
+    "TraitId": 232,
+    "LanguageCode": "ZH-CN",
+    "Name": "超史莱姆杀手",
+    "Description": "对史莱姆系怪物\n造成的伤害大幅增加\n将对手当前所有抗性值\n视为降低"
+  },
+  {
+    "TraitLocalizationId": 2035,
+    "TraitId": 232,
+    "LanguageCode": "KO-KR",
+    "Name": "슈퍼 슬라임 킬러",
+    "Description": "슬라임계 몬스터에게\n가하는 대미지가 상당히 증가한다.\n상대의 모든 내성치를\n상당량 무시한다."
+  },
+  {
+    "TraitLocalizationId": 2036,
+    "TraitId": 55,
+    "LanguageCode": "JP-JP",
+    "Name": "超ドラゴンキラー",
+    "Description": "ドラゴン系のモンスターに\n与えるダメージが　かなり増える\n相手のすべての耐性値を\n下げて判定する"
+  },
+  {
+    "TraitLocalizationId": 2037,
+    "TraitId": 55,
+    "LanguageCode": "EN-GB",
+    "Name": "Über Dragonsbane",
+    "Description": "Greatly increases damage inflicted on monsters from the dragon family and lowers all resistances."
+  },
+  {
+    "TraitLocalizationId": 2038,
+    "TraitId": 55,
+    "LanguageCode": "FR-FR",
+    "Name": "Calamité des dragons",
+    "Description": "Augmente grandement les dégâts infligés aux monstres de la famille des dragons, et réduit toutes leurs résistances."
+  },
+  {
+    "TraitLocalizationId": 2039,
+    "TraitId": 55,
+    "LanguageCode": "IT-IT",
+    "Name": "Iper Ammazzadraghi",
+    "Description": "Aumenta di molto i danni inflitti ai mostri appartenenti alla famiglia dei draghi e riduce tutte le resistenze."
+  },
+  {
+    "TraitLocalizationId": 2040,
+    "TraitId": 55,
+    "LanguageCode": "DE-DE",
+    "Name": "Drakonischer Drachenspalter",
+    "Description": "Fügt Monstern der Drachenfamilie erheblich höheren Schaden zu und reduziert alle Resistenzen ein wenig."
+  },
+  {
+    "TraitLocalizationId": 2041,
+    "TraitId": 55,
+    "LanguageCode": "ES-ES",
+    "Name": "Ultradañadragones",
+    "Description": "Aumenta mucho el daño infligido a monstruos de la familia de los dragones y reduce todas las resistencias."
+  },
+  {
+    "TraitLocalizationId": 2042,
+    "TraitId": 55,
+    "LanguageCode": "ZH-TW",
+    "Name": "超龍族剋星",
+    "Description": "對龍系怪物\n造成的傷害大幅增加\n判定對手當前\n所有抗性值降低"
+  },
+  {
+    "TraitLocalizationId": 2043,
+    "TraitId": 55,
+    "LanguageCode": "ZH-CN",
+    "Name": "超龙杀手",
+    "Description": "对龙系怪物\n造成的伤害大幅增加\n将对手当前所有抗性值\n视为降低"
+  },
+  {
+    "TraitLocalizationId": 2044,
+    "TraitId": 55,
+    "LanguageCode": "KO-KR",
+    "Name": "슈퍼 드래곤 킬러",
+    "Description": "드래곤계 몬스터에게\n가하는 대미지가 상당히 증가한다.\n상대의 모든 내성치를\n상당량 무시한다."
+  },
+  {
+    "TraitLocalizationId": 2045,
+    "TraitId": 60,
+    "LanguageCode": "JP-JP",
+    "Name": "超ゾンビキラー",
+    "Description": "ゾンビ系のモンスターに\n与えるダメージが　かなり増える\n相手のすべての耐性値を\n下げて判定する"
+  },
+  {
+    "TraitLocalizationId": 2046,
+    "TraitId": 60,
+    "LanguageCode": "EN-GB",
+    "Name": "Über Zombiesbane",
+    "Description": "Greatly increases damage inflicted on monsters from the undead family and lowers all resistances."
+  },
+  {
+    "TraitLocalizationId": 2047,
+    "TraitId": 60,
+    "LanguageCode": "FR-FR",
+    "Name": "Calamité des zombies",
+    "Description": "Augmente grandement les dégâts infligés aux monstres de la famille des morts-vivants, et réduit toutes leurs résistances."
+  },
+  {
+    "TraitLocalizationId": 2048,
+    "TraitId": 60,
+    "LanguageCode": "IT-IT",
+    "Name": "Iper Ammazzazombie",
+    "Description": "Aumenta di molto i danni inflitti ai mostri appartenenti alla famiglia dei non-morti e riduce tutte le resistenze."
+  },
+  {
+    "TraitLocalizationId": 2049,
+    "TraitId": 60,
+    "LanguageCode": "DE-DE",
+    "Name": "Zerstörerischer Zombiespalter",
+    "Description": "Fügt Monstern der Untotenfamilie erheblich höheren Schaden zu und reduziert alle Resistenzen ein wenig."
+  },
+  {
+    "TraitLocalizationId": 2050,
+    "TraitId": 60,
+    "LanguageCode": "ES-ES",
+    "Name": "Ultradañazombis",
+    "Description": "Aumenta mucho el daño infligido a monstruos de la familia de los no muertos y reduce todas las resistencias."
+  },
+  {
+    "TraitLocalizationId": 2051,
+    "TraitId": 60,
+    "LanguageCode": "ZH-TW",
+    "Name": "超喪屍剋星",
+    "Description": "對喪屍系怪物\n造成的傷害大幅增加\n判定對手當前\n所有抗性值降低"
+  },
+  {
+    "TraitLocalizationId": 2052,
+    "TraitId": 60,
+    "LanguageCode": "ZH-CN",
+    "Name": "超僵尸杀手",
+    "Description": "对僵尸系怪物\n造成的伤害大幅增加\n将对手当前所有抗性值\n视为降低"
+  },
+  {
+    "TraitLocalizationId": 2053,
+    "TraitId": 60,
+    "LanguageCode": "KO-KR",
+    "Name": "슈퍼 좀비 킬러",
+    "Description": "좀비계 몬스터에게\n가하는 대미지가 상당히 증가한다.\n상대의 모든 내성치를\n상당량 무시한다."
+  },
+  {
+    "TraitLocalizationId": 2054,
+    "TraitId": 61,
+    "LanguageCode": "JP-JP",
+    "Name": "超物質キラー",
+    "Description": "物質系のモンスターに\n与えるダメージが　かなり増える\n相手のすべての耐性値を\n下げて判定する"
+  },
+  {
+    "TraitLocalizationId": 2055,
+    "TraitId": 61,
+    "LanguageCode": "EN-GB",
+    "Name": "Über Matterbane",
+    "Description": "Greatly increases damage inflicted on monsters from the material family and lowers all resistances."
+  },
+  {
+    "TraitLocalizationId": 2056,
+    "TraitId": 61,
+    "LanguageCode": "FR-FR",
+    "Name": "Calamité des matières",
+    "Description": "Augmente grandement les dégâts infligés aux monstres de la famille des matières, et réduit toutes leurs résistances."
+  },
+  {
+    "TraitLocalizationId": 2057,
+    "TraitId": 61,
+    "LanguageCode": "IT-IT",
+    "Name": "Iper Ammazzamateriali",
+    "Description": "Aumenta di molto i danni inflitti ai mostri appartenenti alla famiglia dei materiali e riduce tutte le resistenze."
+  },
+  {
+    "TraitLocalizationId": 2058,
+    "TraitId": 61,
+    "LanguageCode": "DE-DE",
+    "Name": "Machtvoller Materialspalter",
+    "Description": "Fügt Monstern der Materialfamilie erheblich höheren Schaden zu und reduziert alle Resistenzen ein wenig."
+  },
+  {
+    "TraitLocalizationId": 2059,
+    "TraitId": 61,
+    "LanguageCode": "ES-ES",
+    "Name": "Ultradañamaterias",
+    "Description": "Aumenta mucho el daño infligido a monstruos de la familia material y reduce todas las resistencias."
+  },
+  {
+    "TraitLocalizationId": 2060,
+    "TraitId": 61,
+    "LanguageCode": "ZH-TW",
+    "Name": "超物質剋星",
+    "Description": "對物質系怪物\n造成的傷害大幅增加\n判定對手當前\n所有抗性值降低"
+  },
+  {
+    "TraitLocalizationId": 2061,
+    "TraitId": 61,
+    "LanguageCode": "ZH-CN",
+    "Name": "超物质杀手",
+    "Description": "对物质系怪物\n造成的伤害大幅增加\n将对手当前所有抗性值\n视为降低"
+  },
+  {
+    "TraitLocalizationId": 2062,
+    "TraitId": 61,
+    "LanguageCode": "KO-KR",
+    "Name": "슈퍼 물질 킬러",
+    "Description": "물질계 몬스터에게\n가하는 대미지가 상당히 증가한다.\n상대의 모든 내성치를\n상당량 무시한다."
+  },
+  {
+    "TraitLocalizationId": 2063,
+    "TraitId": 231,
+    "LanguageCode": "JP-JP",
+    "Name": "超ハテナキラー",
+    "Description": "？？？系のモンスターに\n与えるダメージが　かなり増える\n相手のすべての耐性値を\n下げて判定する"
+  },
+  {
+    "TraitLocalizationId": 2064,
+    "TraitId": 231,
+    "LanguageCode": "EN-GB",
+    "Name": "Über Bossesbane",
+    "Description": "Greatly increases damage inflicted on monsters from the ??? family and lowers all resistances."
+  },
+  {
+    "TraitLocalizationId": 2065,
+    "TraitId": 231,
+    "LanguageCode": "FR-FR",
+    "Name": "Calamité des ???",
+    "Description": "Augmente grandement les dégâts infligés aux monstres de la famille des ???, et réduit toutes leurs résistances."
+  },
+  {
+    "TraitLocalizationId": 2066,
+    "TraitId": 231,
+    "LanguageCode": "IT-IT",
+    "Name": "Iper Ammazzaboss",
+    "Description": "Aumenta di molto i danni inflitti ai mostri appartenenti alla famiglia ??? e riduce tutte le resistenze."
+  },
+  {
+    "TraitLocalizationId": 2067,
+    "TraitId": 231,
+    "LanguageCode": "DE-DE",
+    "Name": "Beispielloser Bossspalter",
+    "Description": "Fügt Monstern der ???-Familie erheblich höheren Schaden zu und reduziert alle Resistenzen ein wenig."
+  },
+  {
+    "TraitLocalizationId": 2068,
+    "TraitId": 231,
+    "LanguageCode": "ES-ES",
+    "Name": "Ultradañajefes",
+    "Description": "Aumenta mucho el daño infligido a monstruos de la familia ¿? y reduce todas las resistencias."
+  },
+  {
+    "TraitLocalizationId": 2069,
+    "TraitId": 231,
+    "LanguageCode": "ZH-TW",
+    "Name": "超？？？剋星",
+    "Description": "對？？？系怪物\n造成的傷害大幅增加\n判定對手當前\n所有抗性值降低"
+  },
+  {
+    "TraitLocalizationId": 2070,
+    "TraitId": 231,
+    "LanguageCode": "ZH-CN",
+    "Name": "超？？？杀手",
+    "Description": "对？？？系怪物\n造成的伤害大幅增加\n将对手当前所有抗性值\n视为降低"
+  },
+  {
+    "TraitLocalizationId": 2071,
+    "TraitId": 231,
+    "LanguageCode": "KO-KR",
+    "Name": "슈퍼 ??? 킬러",
+    "Description": "???계 몬스터에게\n가하는 대미지가 상당히 증가한다.\n상대의 모든 내성치를\n상당량 무시한다."
+  },
+  {
+    "TraitLocalizationId": 2072,
+    "TraitId": 283,
+    "LanguageCode": "JP-JP",
+    "Name": "大剣豪",
+    "Description": "直接攻撃をしたとき\n相手のすべての耐性値を\n下げて判定する"
+  },
+  {
+    "TraitLocalizationId": 2073,
+    "TraitId": 283,
+    "LanguageCode": "EN-GB",
+    "Name": "Irresistant Strike",
+    "Description": "Direct attacks lower all enemy resistances."
+  },
+  {
+    "TraitLocalizationId": 2074,
+    "TraitId": 283,
+    "LanguageCode": "FR-FR",
+    "Name": "Épéiste émérite",
+    "Description": "Permet aux attaques directes de réduire toutes les résistances de l'ennemi."
+  },
+  {
+    "TraitLocalizationId": 2075,
+    "TraitId": 283,
+    "LanguageCode": "IT-IT",
+    "Name": "Spada suprema",
+    "Description": "Gli attacchi diretti riducono tutti i valori di resistenza del nemico."
+  },
+  {
+    "TraitLocalizationId": 2076,
+    "TraitId": 283,
+    "LanguageCode": "DE-DE",
+    "Name": "Schwertmeister",
+    "Description": "Direkte Angriffe reduzieren alle Resistenzen des Gegners ein wenig."
+  },
+  {
+    "TraitLocalizationId": 2077,
+    "TraitId": 283,
+    "LanguageCode": "ES-ES",
+    "Name": "Espada certera",
+    "Description": "Los ataques directos reducen todas las resistencias del enemigo."
+  },
+  {
+    "TraitLocalizationId": 2078,
+    "TraitId": 283,
+    "LanguageCode": "ZH-TW",
+    "Name": "大劍豪",
+    "Description": "發動直接攻擊時\n降低目標所有抗性值\n進行攻擊判定"
+  },
+  {
+    "TraitLocalizationId": 2079,
+    "TraitId": 283,
+    "LanguageCode": "ZH-CN",
+    "Name": "大剑豪",
+    "Description": "发动直接攻击时\n将对手当前所有抗性值\n视为降低"
+  },
+  {
+    "TraitLocalizationId": 2080,
+    "TraitId": 283,
+    "LanguageCode": "KO-KR",
+    "Name": "대검호",
+    "Description": "직접 공격을 했을 때\n상대의 모든 내성치를\n상당량 무시한다."
+  },
+  {
+    "TraitLocalizationId": 2081,
+    "TraitId": 284,
+    "LanguageCode": "JP-JP",
+    "Name": "大賢者",
+    "Description": "呪文攻撃をしたとき\n相手のすべての耐性値を\n下げて判定する"
+  },
+  {
+    "TraitLocalizationId": 2082,
+    "TraitId": 284,
+    "LanguageCode": "EN-GB",
+    "Name": "Irresistant Spell",
+    "Description": "Attacking spells lower all enemy resistances."
+  },
+  {
+    "TraitLocalizationId": 2083,
+    "TraitId": 284,
+    "LanguageCode": "FR-FR",
+    "Name": "Sage émérite",
+    "Description": "Permet aux sorts offensifs de réduire toutes les résistances de l'ennemi."
+  },
+  {
+    "TraitLocalizationId": 2084,
+    "TraitId": 284,
+    "LanguageCode": "IT-IT",
+    "Name": "Saggezza suprema",
+    "Description": "Gli attacchi magici riducono tutti i valori di resistenza del nemico."
+  },
+  {
+    "TraitLocalizationId": 2085,
+    "TraitId": 284,
+    "LanguageCode": "DE-DE",
+    "Name": "Erzmagier",
+    "Description": "Angriffe mit Zaubern reduzieren alle Resistenzen des Gegners ein wenig."
+  },
+  {
+    "TraitLocalizationId": 2086,
+    "TraitId": 284,
+    "LanguageCode": "ES-ES",
+    "Name": "Saber acertado",
+    "Description": "Los ataques de conjuro reducen todas las resistencias del enemigo."
+  },
+  {
+    "TraitLocalizationId": 2087,
+    "TraitId": 284,
+    "LanguageCode": "ZH-TW",
+    "Name": "大賢者",
+    "Description": "發動咒文攻擊時\n降低目標所有抗性值\n進行攻擊判定"
+  },
+  {
+    "TraitLocalizationId": 2088,
+    "TraitId": 284,
+    "LanguageCode": "ZH-CN",
+    "Name": "大贤者",
+    "Description": "发动咒文攻击时\n将对手当前所有抗性值\n视为降低"
+  },
+  {
+    "TraitLocalizationId": 2089,
+    "TraitId": 284,
+    "LanguageCode": "KO-KR",
+    "Name": "대현자",
+    "Description": "주문 공격을 했을 때\n상대의 모든 내성치를\n상당량 무시한다."
+  },
+  {
+    "TraitLocalizationId": 2090,
+    "TraitId": 285,
+    "LanguageCode": "JP-JP",
+    "Name": "神の踊り手",
+    "Description": "踊り攻撃をしたとき\n相手のすべての耐性値を\n下げて判定する"
+  },
+  {
+    "TraitLocalizationId": 2091,
+    "TraitId": 285,
+    "LanguageCode": "EN-GB",
+    "Name": "Irresistant Dance",
+    "Description": "Dancing attacks lower all enemy resistances."
+  },
+  {
+    "TraitLocalizationId": 2092,
+    "TraitId": 285,
+    "LanguageCode": "FR-FR",
+    "Name": "Danseur divin",
+    "Description": "Permet aux danses offensives de réduire toutes les résistances de l'ennemi."
+  },
+  {
+    "TraitLocalizationId": 2093,
+    "TraitId": 285,
+    "LanguageCode": "IT-IT",
+    "Name": "Danza suprema",
+    "Description": "Gli attacchi di danza riducono tutti i valori di resistenza del nemico."
+  },
+  {
+    "TraitLocalizationId": 2094,
+    "TraitId": 285,
+    "LanguageCode": "DE-DE",
+    "Name": "Tanzvirtuose",
+    "Description": "Angriffe mit Tänzen reduzieren alle Resistenzen des Gegners ein wenig."
+  },
+  {
+    "TraitLocalizationId": 2095,
+    "TraitId": 285,
+    "LanguageCode": "ES-ES",
+    "Name": "Fervor divino",
+    "Description": "Los ataques de baile reducen todas las resistencias del enemigo."
+  },
+  {
+    "TraitLocalizationId": 2096,
+    "TraitId": 285,
+    "LanguageCode": "ZH-TW",
+    "Name": "神之舞者",
+    "Description": "發動舞蹈攻擊時\n降低目標所有抗性值\n進行攻擊判定"
+  },
+  {
+    "TraitLocalizationId": 2097,
+    "TraitId": 285,
+    "LanguageCode": "ZH-CN",
+    "Name": "神之舞者",
+    "Description": "发动舞蹈攻击时\n将对手当前所有抗性值\n视为降低"
+  },
+  {
+    "TraitLocalizationId": 2098,
+    "TraitId": 285,
+    "LanguageCode": "KO-KR",
+    "Name": "신의 무희",
+    "Description": "춤 공격을 했을 때\n상대의 모든 내성치를\n상당량 무시한다."
+  },
+  {
+    "TraitLocalizationId": 2099,
+    "TraitId": 286,
+    "LanguageCode": "JP-JP",
+    "Name": "神の息吹",
+    "Description": "ブレス攻撃をしたとき\n相手のすべての耐性値を\n下げて判定する"
+  },
+  {
+    "TraitLocalizationId": 2100,
+    "TraitId": 286,
+    "LanguageCode": "EN-GB",
+    "Name": "Irresistant Breath",
+    "Description": "Breath attacks lower all enemy resistances."
+  },
+  {
+    "TraitLocalizationId": 2101,
+    "TraitId": 286,
+    "LanguageCode": "FR-FR",
+    "Name": "Souffle sacré",
+    "Description": "Permet aux souffles offensifs de réduire toutes les résistances de l'ennemi."
+  },
+  {
+    "TraitLocalizationId": 2102,
+    "TraitId": 286,
+    "LanguageCode": "IT-IT",
+    "Name": "Alito supremo",
+    "Description": "Gli attacchi da respiro riducono tutti i valori di resistenza del nemico."
+  },
+  {
+    "TraitLocalizationId": 2103,
+    "TraitId": 286,
+    "LanguageCode": "DE-DE",
+    "Name": "Atemberaubung",
+    "Description": "Odemangriffe reduzieren alle Resistenzen des Gegners ein wenig."
+  },
+  {
+    "TraitLocalizationId": 2104,
+    "TraitId": 286,
+    "LanguageCode": "ES-ES",
+    "Name": "Aliento hechizador",
+    "Description": "Los ataques de aliento reducen todas las resistencias del enemigo."
+  },
+  {
+    "TraitLocalizationId": 2105,
+    "TraitId": 286,
+    "LanguageCode": "ZH-TW",
+    "Name": "神之氣息",
+    "Description": "發動吐息攻擊時\n降低目標所有抗性值\n進行攻擊判定"
+  },
+  {
+    "TraitLocalizationId": 2106,
+    "TraitId": 286,
+    "LanguageCode": "ZH-CN",
+    "Name": "神之气息",
+    "Description": "发动吐息攻击时\n将对手当前所有抗性值\n视为降低"
+  },
+  {
+    "TraitLocalizationId": 2107,
+    "TraitId": 286,
+    "LanguageCode": "KO-KR",
+    "Name": "신의 숨결",
+    "Description": "브레스 공격을 했을 때\n상대의 모든 내성치를\n상당량 무시한다."
+  },
+  {
+    "TraitLocalizationId": 2108,
+    "TraitId": 287,
+    "LanguageCode": "JP-JP",
+    "Name": "心眼",
+    "Description": "敵の防御　みがわりを\n無視して　攻撃できる"
+  },
+  {
+    "TraitLocalizationId": 2109,
+    "TraitId": 287,
+    "LanguageCode": "EN-GB",
+    "Name": "Indefensibly Ignorant",
+    "Description": "Allows monster to attack while ignoring the fact an enemy is defending or avoiding attacks."
+  },
+  {
+    "TraitLocalizationId": 2110,
+    "TraitId": 287,
+    "LanguageCode": "FR-FR",
+    "Name": "Troisième œil",
+    "Description": "Permet au monstre d'ignorer la défense et Altruisme de l'ennemi."
+  },
+  {
+    "TraitLocalizationId": 2111,
+    "TraitId": 287,
+    "LanguageCode": "IT-IT",
+    "Name": "Previsione",
+    "Description": "Gli attacchi ignorano la Difesa e la Protezione degli alleati del nemico."
+  },
+  {
+    "TraitLocalizationId": 2112,
+    "TraitId": 287,
+    "LanguageCode": "DE-DE",
+    "Name": "Inneres Auge",
+    "Description": "Erlaubt es Angriffen, die Abwehr und Selbstlosigkeit des Gegners zu umgehen."
+  },
+  {
+    "TraitLocalizationId": 2113,
+    "TraitId": 287,
+    "LanguageCode": "ES-ES",
+    "Name": "Ojo interior",
+    "Description": "Ignora la defensa y guardia del enemigo al atacar."
+  },
+  {
+    "TraitLocalizationId": 2114,
+    "TraitId": 287,
+    "LanguageCode": "ZH-TW",
+    "Name": "心眼",
+    "Description": "可無視敵人的防禦、替身效果\n進行攻擊"
+  },
+  {
+    "TraitLocalizationId": 2115,
+    "TraitId": 287,
+    "LanguageCode": "ZH-CN",
+    "Name": "心眼",
+    "Description": "可无视敌人的防御、替身效果\n进行攻击"
+  },
+  {
+    "TraitLocalizationId": 2116,
+    "TraitId": 287,
+    "LanguageCode": "KO-KR",
+    "Name": "심안",
+    "Description": "적의 대신 맞기를\n무시하고 공격할 수 있다."
+  },
+  {
+    "TraitLocalizationId": 2117,
+    "TraitId": 288,
+    "LanguageCode": "JP-JP",
+    "Name": "再生",
+    "Description": "死亡したとき\n２ラウンド後の最後に\nＨＰ１で　復活する"
+  },
+  {
+    "TraitLocalizationId": 2118,
+    "TraitId": 288,
+    "LanguageCode": "EN-GB",
+    "Name": "Suspended Reanimation",
+    "Description": "If the monster dies, it is resurrected 2 rounds later at the end of the round, and with 1 HP."
+  },
+  {
+    "TraitLocalizationId": 2119,
+    "TraitId": 288,
+    "LanguageCode": "FR-FR",
+    "Name": "Régénération",
+    "Description": "Ressuscite avec 1 PV à la fin du round, deux rounds plus tard, si le monstre meurt."
+  },
+  {
+    "TraitLocalizationId": 2120,
+    "TraitId": 288,
+    "LanguageCode": "IT-IT",
+    "Name": "Rinascita",
+    "Description": "Quando muore, resuscita con 1 PV alla fine del round dopo il successivo."
+  },
+  {
+    "TraitLocalizationId": 2121,
+    "TraitId": 288,
+    "LanguageCode": "DE-DE",
+    "Name": "Wiederauferstehung",
+    "Description": "Wenn dieses Monster einen tödlichen Treffer einsteckt, wird es am Ende der übernächsten Runde mit 1<nbsp>LP wiederbelebt."
+  },
+  {
+    "TraitLocalizationId": 2122,
+    "TraitId": 288,
+    "LanguageCode": "ES-ES",
+    "Name": "Resurrección",
+    "Description": "Cuando el monstruo muere, resucita dos turnos más tarde con 1 PV al final de la ronda."
+  },
+  {
+    "TraitLocalizationId": 2123,
+    "TraitId": 288,
+    "LanguageCode": "ZH-TW",
+    "Name": "重生",
+    "Description": "死亡時會在２回合後的\n回合結束時\n以ＨＰ１的狀態復活"
+  },
+  {
+    "TraitLocalizationId": 2124,
+    "TraitId": 288,
+    "LanguageCode": "ZH-CN",
+    "Name": "重生",
+    "Description": "死亡时会在２回合后的\n回合结束时\n以ＨＰ１的状态复活"
+  },
+  {
+    "TraitLocalizationId": 2125,
+    "TraitId": 288,
+    "LanguageCode": "KO-KR",
+    "Name": "재생",
+    "Description": "사망 후 다다음 라운드가\n끝날 때 HP 1로 부활한다."
+  },
+  {
+    "TraitLocalizationId": 2126,
+    "TraitId": 289,
+    "LanguageCode": "JP-JP",
+    "Name": "聖なる癒し",
+    "Description": "死亡したとき\n仲間の誰かの　ＨＰを全回復し\n悪い状態を治す"
+  },
+  {
+    "TraitLocalizationId": 2127,
+    "TraitId": 289,
+    "LanguageCode": "EN-GB",
+    "Name": "Random Act of Kindness",
+    "Description": "If the monster dies, it fully heals a single ally and cures all its status ailments."
+  },
+  {
+    "TraitLocalizationId": 2128,
+    "TraitId": 289,
+    "LanguageCode": "FR-FR",
+    "Name": "Guérison sacrée",
+    "Description": "Restaure tous les PV d'un allié au hasard et soigne toutes ses altérations d'état si le monstre meurt."
+  },
+  {
+    "TraitLocalizationId": 2129,
+    "TraitId": 289,
+    "LanguageCode": "IT-IT",
+    "Name": "Cura sacra",
+    "Description": "Quando muore, ripristina completamente i PV di un alleato e cura le sue alterazioni di stato."
+  },
+  {
+    "TraitLocalizationId": 2130,
+    "TraitId": 289,
+    "LanguageCode": "DE-DE",
+    "Name": "Heilige Heilung",
+    "Description": "Wenn dieses Monster einen tödlichen Treffer einsteckt, heilt es sämtliche LP eines Verbündeten und all seine Statusleiden."
+  },
+  {
+    "TraitLocalizationId": 2131,
+    "TraitId": 289,
+    "LanguageCode": "ES-ES",
+    "Name": "Sanación celestial",
+    "Description": "Cuando el monstruo muere, cura por completo los PV de un aliado y sus estados perniciosos."
+  },
+  {
+    "TraitLocalizationId": 2132,
+    "TraitId": 289,
+    "LanguageCode": "ZH-TW",
+    "Name": "神聖療癒",
+    "Description": "死亡時會完全恢復\n一個夥伴的ＨＰ\n並解除負面狀態"
+  },
+  {
+    "TraitLocalizationId": 2133,
+    "TraitId": 289,
+    "LanguageCode": "ZH-CN",
+    "Name": "神圣疗愈",
+    "Description": "死亡时会完全恢复\n一个伙伴的ＨＰ\n并解除负面状态"
+  },
+  {
+    "TraitLocalizationId": 2134,
+    "TraitId": 289,
+    "LanguageCode": "KO-KR",
+    "Name": "성스러운 치유",
+    "Description": "사망했을 때 동료 중 하나의\nHP를 완전 회복시키고\n나쁜 상태를 회복한다."
+  },
+  {
+    "TraitLocalizationId": 2135,
+    "TraitId": 290,
+    "LanguageCode": "JP-JP",
+    "Name": "死の瘴気",
+    "Description": "敵が　毒または猛毒状態による\n毒のダメージを　受けるとき\nたまに　即死させる"
+  },
+  {
+    "TraitLocalizationId": 2136,
+    "TraitId": 290,
+    "LanguageCode": "EN-GB",
+    "Name": "Stench of Death",
+    "Description": "Sometimes causes instant death when inflicting poison-based damage on an enemy that is already poisoned or severely poisoned."
+  },
+  {
+    "TraitLocalizationId": 2137,
+    "TraitId": 290,
+    "LanguageCode": "FR-FR",
+    "Name": "Miasmes mortels",
+    "Description": "Provoque parfois la mort subite de l'ennemi, quand celui-ci subit des dégâts dus à l'empoisonnement ou à l'empoisonnement sévère."
+  },
+  {
+    "TraitLocalizationId": 2138,
+    "TraitId": 290,
+    "LanguageCode": "IT-IT",
+    "Name": "Miasma mortale",
+    "Description": "Quando il nemico subisce danni da veleno a causa di avvelenamento o avvelenamento grave, a volte muore all'istante."
+  },
+  {
+    "TraitLocalizationId": 2139,
+    "TraitId": 290,
+    "LanguageCode": "DE-DE",
+    "Name": "Tödliches Miasma",
+    "Description": "Tötet einen vergifteten oder schwer vergifteten Gegner manchmal sofort, wenn dieser Giftschaden erleidet."
+  },
+  {
+    "TraitLocalizationId": 2140,
+    "TraitId": 290,
+    "LanguageCode": "ES-ES",
+    "Name": "Neblina mortal",
+    "Description": "A veces provoca muerte instantánea cuando el enemigo sufre daño por veneno debido a envenenamiento leve o grave."
+  },
+  {
+    "TraitLocalizationId": 2141,
+    "TraitId": 290,
+    "LanguageCode": "ZH-TW",
+    "Name": "死亡瘴氣",
+    "Description": "敵人因中毒或猛毒狀態\n承受毒傷害時\n偶爾能使其即死"
+  },
+  {
+    "TraitLocalizationId": 2142,
+    "TraitId": 290,
+    "LanguageCode": "ZH-CN",
+    "Name": "死亡瘴气",
+    "Description": "敌人因中毒或猛毒状态\n承受毒伤害时\n偶尔能使其即死"
+  },
+  {
+    "TraitLocalizationId": 2143,
+    "TraitId": 290,
+    "LanguageCode": "KO-KR",
+    "Name": "죽음의 독기",
+    "Description": "적이 독 또는 맹독 상태에 의해\n독 대미지를 입을 때\n가끔 즉사시킨다."
+  },
+  {
+    "TraitLocalizationId": 2144,
+    "TraitId": 291,
+    "LanguageCode": "JP-JP",
+    "Name": "経験値アップ小",
+    "Description": "戦闘で手に入る経験値が\n少し　増える"
+  },
+  {
+    "TraitLocalizationId": 2145,
+    "TraitId": 291,
+    "LanguageCode": "EN-GB",
+    "Name": "Iota of Experience",
+    "Description": "Slightly increases the amount of experience points earned from battle."
+  },
+  {
+    "TraitLocalizationId": 2146,
+    "TraitId": 291,
+    "LanguageCode": "FR-FR",
+    "Name": "Expérience inédite",
+    "Description": "Augmente légèrement le nombre de points d'expérience gagnés en combat."
+  },
+  {
+    "TraitLocalizationId": 2147,
+    "TraitId": 291,
+    "LanguageCode": "IT-IT",
+    "Name": "Esperienza lieve",
+    "Description": "Aumenta di poco la quantità di Punti Esperienza ottenuti in battaglia."
+  },
+  {
+    "TraitLocalizationId": 2148,
+    "TraitId": 291,
+    "LanguageCode": "DE-DE",
+    "Name": "Körnchen Erfahrung",
+    "Description": "Erhöht die Anzahl der in Kämpfen verdienten Erfahrungspunkte geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2149,
+    "TraitId": 291,
+    "LanguageCode": "ES-ES",
+    "Name": "Experiencia mínima",
+    "Description": "Aumenta ligeramente los puntos de experiencia obtenidos del combate."
+  },
+  {
+    "TraitLocalizationId": 2150,
+    "TraitId": 291,
+    "LanguageCode": "ZH-TW",
+    "Name": "經驗值提升‧小",
+    "Description": "戰鬥所獲得的經驗值\n小幅增加"
+  },
+  {
+    "TraitLocalizationId": 2151,
+    "TraitId": 291,
+    "LanguageCode": "ZH-CN",
+    "Name": "经验值提升小",
+    "Description": "战斗所获得的经验值\n小幅增加"
+  },
+  {
+    "TraitLocalizationId": 2152,
+    "TraitId": 291,
+    "LanguageCode": "KO-KR",
+    "Name": "경험치 획득량 UP(소)",
+    "Description": "전투에서 획득하는 경험치가\n조금 늘어난다."
+  },
+  {
+    "TraitLocalizationId": 2153,
+    "TraitId": 292,
+    "LanguageCode": "JP-JP",
+    "Name": "経験値アップ中",
+    "Description": "戦闘で手に入る経験値が　増える"
+  },
+  {
+    "TraitLocalizationId": 2154,
+    "TraitId": 292,
+    "LanguageCode": "EN-GB",
+    "Name": "Modicum of Experience",
+    "Description": "Increases the amount of experience points earned from battle."
+  },
+  {
+    "TraitLocalizationId": 2155,
+    "TraitId": 292,
+    "LanguageCode": "FR-FR",
+    "Name": "Expérience marquante",
+    "Description": "Augmente le nombre de points d'expérience gagnés en combat."
+  },
+  {
+    "TraitLocalizationId": 2156,
+    "TraitId": 292,
+    "LanguageCode": "IT-IT",
+    "Name": "Esperienza significativa",
+    "Description": "Aumenta la quantità di Punti Esperienza ottenuti in battaglia."
+  },
+  {
+    "TraitLocalizationId": 2157,
+    "TraitId": 292,
+    "LanguageCode": "DE-DE",
+    "Name": "Quäntchen Erfahrung",
+    "Description": "Erhöht die Anzahl der in Kämpfen verdienten Erfahrungspunkte ein wenig."
+  },
+  {
+    "TraitLocalizationId": 2158,
+    "TraitId": 292,
+    "LanguageCode": "ES-ES",
+    "Name": "Experiencia media",
+    "Description": "Aumenta bastante los puntos de experiencia obtenidos del combate."
+  },
+  {
+    "TraitLocalizationId": 2159,
+    "TraitId": 292,
+    "LanguageCode": "ZH-TW",
+    "Name": "經驗值提升‧中",
+    "Description": "戰鬥所獲得的經驗值增加"
+  },
+  {
+    "TraitLocalizationId": 2160,
+    "TraitId": 292,
+    "LanguageCode": "ZH-CN",
+    "Name": "经验值提升中",
+    "Description": "战斗所获得的经验值增加"
+  },
+  {
+    "TraitLocalizationId": 2161,
+    "TraitId": 292,
+    "LanguageCode": "KO-KR",
+    "Name": "경험치 획득량 UP(중)",
+    "Description": "전투에서 획득하는 경험치가\n늘어난다."
+  },
+  {
+    "TraitLocalizationId": 2162,
+    "TraitId": 293,
+    "LanguageCode": "JP-JP",
+    "Name": "経験値アップ大",
+    "Description": "戦闘で手に入る経験値が\nかなり　増える"
+  },
+  {
+    "TraitLocalizationId": 2163,
+    "TraitId": 293,
+    "LanguageCode": "EN-GB",
+    "Name": "Wealth of Experience",
+    "Description": "Greatly increases the amount of experience points earned from battle."
+  },
+  {
+    "TraitLocalizationId": 2164,
+    "TraitId": 293,
+    "LanguageCode": "FR-FR",
+    "Name": "Expérience exceptionnelle",
+    "Description": "Augmente grandement le nombre de points d'expérience gagnés en combat."
+  },
+  {
+    "TraitLocalizationId": 2165,
+    "TraitId": 293,
+    "LanguageCode": "IT-IT",
+    "Name": "Esperienza eccezionale",
+    "Description": "Aumenta di molto la quantità di Punti Esperienza ottenuti in battaglia."
+  },
+  {
+    "TraitLocalizationId": 2166,
+    "TraitId": 293,
+    "LanguageCode": "DE-DE",
+    "Name": "Fülle an Erfahrung",
+    "Description": "Erhöht die Anzahl der in Kämpfen verdienten Erfahrungspunkte erheblich."
+  },
+  {
+    "TraitLocalizationId": 2167,
+    "TraitId": 293,
+    "LanguageCode": "ES-ES",
+    "Name": "Experiencia avanzada",
+    "Description": "Aumenta mucho los puntos de experiencia obtenidos del combate."
+  },
+  {
+    "TraitLocalizationId": 2168,
+    "TraitId": 293,
+    "LanguageCode": "ZH-TW",
+    "Name": "經驗值提升‧大",
+    "Description": "戰鬥所獲得的經驗值\n大幅增加"
+  },
+  {
+    "TraitLocalizationId": 2169,
+    "TraitId": 293,
+    "LanguageCode": "ZH-CN",
+    "Name": "经验值提升大",
+    "Description": "战斗所获得的经验值\n大幅增加"
+  },
+  {
+    "TraitLocalizationId": 2170,
+    "TraitId": 293,
+    "LanguageCode": "KO-KR",
+    "Name": "경험치 획득량 UP(대)",
+    "Description": "전투에서 획득하는 경험치가\n상당히 늘어난다."
+  },
+  {
+    "TraitLocalizationId": 2171,
+    "TraitId": 294,
+    "LanguageCode": "JP-JP",
+    "Name": "ゴールドアップ小",
+    "Description": "戦闘で手に入るゴールドが\n少し　増える"
+  },
+  {
+    "TraitLocalizationId": 2172,
+    "TraitId": 294,
+    "LanguageCode": "EN-GB",
+    "Name": "Gold Panner",
+    "Description": "Slightly increases the amount of gold coins acquired from battle."
+  },
+  {
+    "TraitLocalizationId": 2173,
+    "TraitId": 294,
+    "LanguageCode": "FR-FR",
+    "Name": "Prospecteur",
+    "Description": "Augmente légèrement le nombre de pièces d'or obtenues en combat."
+  },
+  {
+    "TraitLocalizationId": 2174,
+    "TraitId": 294,
+    "LanguageCode": "IT-IT",
+    "Name": "Cercadoro",
+    "Description": "Aumenta di poco la quantità di monete d'oro ottenute in battaglia."
+  },
+  {
+    "TraitLocalizationId": 2175,
+    "TraitId": 294,
+    "LanguageCode": "DE-DE",
+    "Name": "Goldwäscher",
+    "Description": "Erhöht die Anzahl der in Kämpfen erbeuteten Goldmünzen geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2176,
+    "TraitId": 294,
+    "LanguageCode": "ES-ES",
+    "Name": "Algo de oro",
+    "Description": "Aumenta ligeramente la cantidad de monedas de oro obtenidas del combate."
+  },
+  {
+    "TraitLocalizationId": 2177,
+    "TraitId": 294,
+    "LanguageCode": "ZH-TW",
+    "Name": "金幣增加‧小",
+    "Description": "戰鬥所獲得的金幣\n小幅增加"
+  },
+  {
+    "TraitLocalizationId": 2178,
+    "TraitId": 294,
+    "LanguageCode": "ZH-CN",
+    "Name": "金币提升小",
+    "Description": "战斗所获得的金币\n小幅增加"
+  },
+  {
+    "TraitLocalizationId": 2179,
+    "TraitId": 294,
+    "LanguageCode": "KO-KR",
+    "Name": "골드 획득량 UP(소)",
+    "Description": "전투에서 획득하는 골드가\n조금 늘어난다."
+  },
+  {
+    "TraitLocalizationId": 2180,
+    "TraitId": 295,
+    "LanguageCode": "JP-JP",
+    "Name": "ゴールドアップ中",
+    "Description": "戦闘で手に入るゴールドが　増える"
+  },
+  {
+    "TraitLocalizationId": 2181,
+    "TraitId": 295,
+    "LanguageCode": "EN-GB",
+    "Name": "Gold Digger",
+    "Description": "Increases the amount of gold coins acquired from battle."
+  },
+  {
+    "TraitLocalizationId": 2182,
+    "TraitId": 295,
+    "LanguageCode": "FR-FR",
+    "Name": "Orpailleur",
+    "Description": "Augmente le nombre de pièces d'or obtenues en combat."
+  },
+  {
+    "TraitLocalizationId": 2183,
+    "TraitId": 295,
+    "LanguageCode": "IT-IT",
+    "Name": "Battiloro",
+    "Description": "Aumenta la quantità di monete d'oro ottenute in battaglia."
+  },
+  {
+    "TraitLocalizationId": 2184,
+    "TraitId": 295,
+    "LanguageCode": "DE-DE",
+    "Name": "Goldschürfer",
+    "Description": "Erhöht die Anzahl der in Kämpfen erbeuteten Goldmünzen ein wenig."
+  },
+  {
+    "TraitLocalizationId": 2185,
+    "TraitId": 295,
+    "LanguageCode": "ES-ES",
+    "Name": "Más oro",
+    "Description": "Aumenta bastante la cantidad de monedas de oro obtenidas del combate."
+  },
+  {
+    "TraitLocalizationId": 2186,
+    "TraitId": 295,
+    "LanguageCode": "ZH-TW",
+    "Name": "金幣增加‧中",
+    "Description": "戰鬥所獲得的金幣增加"
+  },
+  {
+    "TraitLocalizationId": 2187,
+    "TraitId": 295,
+    "LanguageCode": "ZH-CN",
+    "Name": "金币提升中",
+    "Description": "战斗所获得的金币增加"
+  },
+  {
+    "TraitLocalizationId": 2188,
+    "TraitId": 295,
+    "LanguageCode": "KO-KR",
+    "Name": "골드 획득량 UP(중)",
+    "Description": "전투에서 획득하는 골드가\n늘어난다."
+  },
+  {
+    "TraitLocalizationId": 2189,
+    "TraitId": 296,
+    "LanguageCode": "JP-JP",
+    "Name": "ゴールドアップ大",
+    "Description": "戦闘で手に入るゴールドが\nかなり　増える"
+  },
+  {
+    "TraitLocalizationId": 2190,
+    "TraitId": 296,
+    "LanguageCode": "EN-GB",
+    "Name": "Gold Miner",
+    "Description": "Greatly increases the amount of gold coins acquired from battle."
+  },
+  {
+    "TraitLocalizationId": 2191,
+    "TraitId": 296,
+    "LanguageCode": "FR-FR",
+    "Name": "Mineur",
+    "Description": "Augmente grandement le nombre de pièces d'or obtenues en combat."
+  },
+  {
+    "TraitLocalizationId": 2192,
+    "TraitId": 296,
+    "LanguageCode": "IT-IT",
+    "Name": "Scavadoro",
+    "Description": "Aumenta di molto la quantità di monete d'oro ottenute in battaglia."
+  },
+  {
+    "TraitLocalizationId": 2193,
+    "TraitId": 296,
+    "LanguageCode": "DE-DE",
+    "Name": "Goldgräber",
+    "Description": "Erhöht die Anzahl der in Kämpfen erbeuteten Goldmünzen erheblich."
+  },
+  {
+    "TraitLocalizationId": 2194,
+    "TraitId": 296,
+    "LanguageCode": "ES-ES",
+    "Name": "Filón de oro",
+    "Description": "Aumenta mucho la cantidad de monedas de oro obtenidas del combate."
+  },
+  {
+    "TraitLocalizationId": 2195,
+    "TraitId": 296,
+    "LanguageCode": "ZH-TW",
+    "Name": "金幣增加‧大",
+    "Description": "戰鬥所獲得的金幣\n大幅增加"
+  },
+  {
+    "TraitLocalizationId": 2196,
+    "TraitId": 296,
+    "LanguageCode": "ZH-CN",
+    "Name": "金币提升大",
+    "Description": "战斗所获得的金币\n大幅增加"
+  },
+  {
+    "TraitLocalizationId": 2197,
+    "TraitId": 296,
+    "LanguageCode": "KO-KR",
+    "Name": "골드 획득량 UP(대)",
+    "Description": "전투에서 획득하는 골드가\n상당히 늘어난다."
+  },
+  {
+    "TraitLocalizationId": 2198,
+    "TraitId": 297,
+    "LanguageCode": "JP-JP",
+    "Name": "ドロップ率アップ小",
+    "Description": "戦闘後　アイテムのドロップ確率が\n少し　上がる"
+  },
+  {
+    "TraitLocalizationId": 2199,
+    "TraitId": 297,
+    "LanguageCode": "EN-GB",
+    "Name": "Rummager",
+    "Description": "Increases the likelihood of acquiring an item from battle."
+  },
+  {
+    "TraitLocalizationId": 2200,
+    "TraitId": 297,
+    "LanguageCode": "FR-FR",
+    "Name": "Magouilleur",
+    "Description": "Augmente légèrement les chances d'obtenir un objet à l'issue du combat."
+  },
+  {
+    "TraitLocalizationId": 2201,
+    "TraitId": 297,
+    "LanguageCode": "IT-IT",
+    "Name": "Frugata",
+    "Description": "Aumenta di poco le probabilità di ottenere un oggetto in battaglia."
+  },
+  {
+    "TraitLocalizationId": 2202,
+    "TraitId": 297,
+    "LanguageCode": "DE-DE",
+    "Name": "Fledderer",
+    "Description": "Erhöht die Wahrscheinlichkeit, in Kämpfen einen Gegenstand zu erhalten, geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2203,
+    "TraitId": 297,
+    "LanguageCode": "ES-ES",
+    "Name": "Rebusca",
+    "Description": "Aumenta ligeramente la probabilidad de conseguir un objeto del combate."
+  },
+  {
+    "TraitLocalizationId": 2204,
+    "TraitId": 297,
+    "LanguageCode": "ZH-TW",
+    "Name": "道具掉落率提升‧小",
+    "Description": "戰鬥後道具的掉落機率\n小幅增加"
+  },
+  {
+    "TraitLocalizationId": 2205,
+    "TraitId": 297,
+    "LanguageCode": "ZH-CN",
+    "Name": "道具提升小",
+    "Description": "战斗后道具的掉落概率\n小幅增加"
+  },
+  {
+    "TraitLocalizationId": 2206,
+    "TraitId": 297,
+    "LanguageCode": "KO-KR",
+    "Name": "아이템 드롭 확률 UP(소)",
+    "Description": "전투 후 아이템 드롭 확률이\n조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2207,
+    "TraitId": 298,
+    "LanguageCode": "JP-JP",
+    "Name": "ドロップ率アップ中",
+    "Description": "戦闘後　アイテムのドロップ確率が　上がる"
+  },
+  {
+    "TraitLocalizationId": 2208,
+    "TraitId": 298,
+    "LanguageCode": "EN-GB",
+    "Name": "Scavenger",
+    "Description": "Somewhat increases the likelihood of acquiring an item from battle."
+  },
+  {
+    "TraitLocalizationId": 2209,
+    "TraitId": 298,
+    "LanguageCode": "FR-FR",
+    "Name": "Profiteur",
+    "Description": "Augmente les chances d'obtenir un objet à l'issue du combat."
+  },
+  {
+    "TraitLocalizationId": 2210,
+    "TraitId": 298,
+    "LanguageCode": "IT-IT",
+    "Name": "Accumulo",
+    "Description": "Aumenta le probabilità di ottenere un oggetto in battaglia."
+  },
+  {
+    "TraitLocalizationId": 2211,
+    "TraitId": 298,
+    "LanguageCode": "DE-DE",
+    "Name": "Plünderer",
+    "Description": "Erhöht die Wahrscheinlichkeit, in Kämpfen einen Gegenstand zu erhalten, ein wenig."
+  },
+  {
+    "TraitLocalizationId": 2212,
+    "TraitId": 298,
+    "LanguageCode": "ES-ES",
+    "Name": "Saqueo",
+    "Description": "Aumenta bastante la probabilidad de conseguir un objeto del combate."
+  },
+  {
+    "TraitLocalizationId": 2213,
+    "TraitId": 298,
+    "LanguageCode": "ZH-TW",
+    "Name": "道具掉落率提升‧中",
+    "Description": "戰鬥後道具的掉落機率增加"
+  },
+  {
+    "TraitLocalizationId": 2214,
+    "TraitId": 298,
+    "LanguageCode": "ZH-CN",
+    "Name": "道具提升中",
+    "Description": "战斗后道具的掉落概率增加"
+  },
+  {
+    "TraitLocalizationId": 2215,
+    "TraitId": 298,
+    "LanguageCode": "KO-KR",
+    "Name": "아이템 드롭 확률 UP(중)",
+    "Description": "전투 후 아이템 드롭 확률이\n증가한다."
+  },
+  {
+    "TraitLocalizationId": 2216,
+    "TraitId": 299,
+    "LanguageCode": "JP-JP",
+    "Name": "ドロップ率アップ大",
+    "Description": "戦闘後　アイテムのドロップ確率が\nかなり　上がる"
+  },
+  {
+    "TraitLocalizationId": 2217,
+    "TraitId": 299,
+    "LanguageCode": "EN-GB",
+    "Name": "Hoarder",
+    "Description": "Greatly increases the likelihood of acquiring an item from battle."
+  },
+  {
+    "TraitLocalizationId": 2218,
+    "TraitId": 299,
+    "LanguageCode": "FR-FR",
+    "Name": "Exploiteur",
+    "Description": "Augmente grandement les chances d'obtenir un objet à l'issue du combat."
+  },
+  {
+    "TraitLocalizationId": 2219,
+    "TraitId": 299,
+    "LanguageCode": "IT-IT",
+    "Name": "Incetta",
+    "Description": "Aumenta di molto le probabilità di ottenere un oggetto in battaglia."
+  },
+  {
+    "TraitLocalizationId": 2220,
+    "TraitId": 299,
+    "LanguageCode": "DE-DE",
+    "Name": "Sammelwütiger",
+    "Description": "Erhöht die Wahrscheinlichkeit, in Kämpfen einen Gegenstand zu erhalten, erheblich."
+  },
+  {
+    "TraitLocalizationId": 2221,
+    "TraitId": 299,
+    "LanguageCode": "ES-ES",
+    "Name": "Acaparación",
+    "Description": "Aumenta mucho la probabilidad de conseguir un objeto del combate."
+  },
+  {
+    "TraitLocalizationId": 2222,
+    "TraitId": 299,
+    "LanguageCode": "ZH-TW",
+    "Name": "道具掉落率提升‧大",
+    "Description": "戰鬥後道具的掉落機率\n大幅增加"
+  },
+  {
+    "TraitLocalizationId": 2223,
+    "TraitId": 299,
+    "LanguageCode": "ZH-CN",
+    "Name": "道具提升大",
+    "Description": "战斗后道具的掉落概率\n大幅增加"
+  },
+  {
+    "TraitLocalizationId": 2224,
+    "TraitId": 299,
+    "LanguageCode": "KO-KR",
+    "Name": "아이템 드롭 확률 UP(대)",
+    "Description": "전투 후 아이템 드롭 확률이\n상당히 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2225,
+    "TraitId": 300,
+    "LanguageCode": "JP-JP",
+    "Name": "スカウトアップ",
+    "Description": "スカウトアタックの成功率が\nたまに　上がる"
+  },
+  {
+    "TraitLocalizationId": 2226,
+    "TraitId": 300,
+    "LanguageCode": "EN-GB",
+    "Name": "Scout's Honour",
+    "Description": "Sometimes increases the likelihood of a successful show of force."
+  },
+  {
+    "TraitLocalizationId": 2227,
+    "TraitId": 300,
+    "LanguageCode": "FR-FR",
+    "Name": "Usage de la force",
+    "Description": "Augmente parfois les chances de réussite de Démonstration de force."
+  },
+  {
+    "TraitLocalizationId": 2228,
+    "TraitId": 300,
+    "LanguageCode": "IT-IT",
+    "Name": "Uso della forza",
+    "Description": "A volte aumenta le probabilità di successo di una dimostrazione di forza."
+  },
+  {
+    "TraitLocalizationId": 2229,
+    "TraitId": 300,
+    "LanguageCode": "DE-DE",
+    "Name": "Monsterversteher",
+    "Description": "Erhöht manchmal die Wahrscheinlichkeit einer erfolgreichen Kräftedemonstration."
+  },
+  {
+    "TraitLocalizationId": 2230,
+    "TraitId": 300,
+    "LanguageCode": "ES-ES",
+    "Name": "Reclutamiento real",
+    "Description": "A veces aumenta la probabilidad de ejecutar con éxito una demostración de fuerza."
+  },
+  {
+    "TraitLocalizationId": 2231,
+    "TraitId": 300,
+    "LanguageCode": "ZH-TW",
+    "Name": "馴服率提升",
+    "Description": "馴服攻擊的成功率\n偶爾會提升"
+  },
+  {
+    "TraitLocalizationId": 2232,
+    "TraitId": 300,
+    "LanguageCode": "ZH-CN",
+    "Name": "驯服提升",
+    "Description": "驯服攻击的成功率\n偶尔会提升"
+  },
+  {
+    "TraitLocalizationId": 2233,
+    "TraitId": 300,
+    "LanguageCode": "KO-KR",
+    "Name": "스카우트 성공률 UP",
+    "Description": "가끔 스카우트 어택의\n성공률이 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2234,
+    "TraitId": 255,
+    "LanguageCode": "JP-JP",
+    "Name": "火ブレイク小",
+    "Description": "火属性の攻撃のダメージが\n少し　上がる"
+  },
+  {
+    "TraitLocalizationId": 2235,
+    "TraitId": 255,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Frizzer",
+    "Description": "Slightly increases the damage inflicted by fire-elemental attacks."
+  },
+  {
+    "TraitLocalizationId": 2236,
+    "TraitId": 255,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Flamme",
+    "Description": "Augmente légèrement les dégâts des attaques de feu."
+  },
+  {
+    "TraitLocalizationId": 2237,
+    "TraitId": 255,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno fiammeggiante",
+    "Description": "Aumenta di poco i danni inflitti dagli attacchi di fuoco."
+  },
+  {
+    "TraitLocalizationId": 2238,
+    "TraitId": 255,
+    "LanguageCode": "DE-DE",
+    "Name": "Fauch-Profi",
+    "Description": "Erhöht den Schaden, den Feuerangriffe verursachen, geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2239,
+    "TraitId": 255,
+    "LanguageCode": "ES-ES",
+    "Name": "Incendiario hábil",
+    "Description": "Aumenta ligeramente el daño infligido por los ataques elementales de fuego."
+  },
+  {
+    "TraitLocalizationId": 2240,
+    "TraitId": 255,
+    "LanguageCode": "ZH-TW",
+    "Name": "火破‧小",
+    "Description": "火屬性攻擊的傷害\n小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2241,
+    "TraitId": 255,
+    "LanguageCode": "ZH-CN",
+    "Name": "火之破防小",
+    "Description": "火属性攻击的伤害\n小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2242,
+    "TraitId": 255,
+    "LanguageCode": "KO-KR",
+    "Name": "불 브레이크(소)",
+    "Description": "불 속성 공격의 대미지가\n조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2243,
+    "TraitId": 254,
+    "LanguageCode": "JP-JP",
+    "Name": "水ブレイク小",
+    "Description": "水属性の攻撃のダメージが\n少し　上がる"
+  },
+  {
+    "TraitLocalizationId": 2244,
+    "TraitId": 254,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Splasher",
+    "Description": "Slightly increases the damage inflicted by water-elemental attacks."
+  },
+  {
+    "TraitLocalizationId": 2245,
+    "TraitId": 254,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Plouf",
+    "Description": "Augmente légèrement les dégâts des attaques d'eau."
+  },
+  {
+    "TraitLocalizationId": 2246,
+    "TraitId": 254,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno oceanico",
+    "Description": "Aumenta di poco i danni inflitti dagli attacchi d'acqua."
+  },
+  {
+    "TraitLocalizationId": 2247,
+    "TraitId": 254,
+    "LanguageCode": "DE-DE",
+    "Name": "Schütt-Profi",
+    "Description": "Erhöht den Schaden, den Wasserangriffe verursachen, geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2248,
+    "TraitId": 254,
+    "LanguageCode": "ES-ES",
+    "Name": "Aspersor hábil",
+    "Description": "Aumenta ligeramente el daño infligido por los ataques elementales de agua."
+  },
+  {
+    "TraitLocalizationId": 2249,
+    "TraitId": 254,
+    "LanguageCode": "ZH-TW",
+    "Name": "水破‧小",
+    "Description": "水屬性攻擊的傷害\n小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2250,
+    "TraitId": 254,
+    "LanguageCode": "ZH-CN",
+    "Name": "水之破防小",
+    "Description": "水属性攻击的伤害\n小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2251,
+    "TraitId": 254,
+    "LanguageCode": "KO-KR",
+    "Name": "물 브레이크(소)",
+    "Description": "물 속성 공격의 대미지가\n조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2252,
+    "TraitId": 261,
+    "LanguageCode": "JP-JP",
+    "Name": "風ブレイク小",
+    "Description": "風属性の攻撃のダメージが\n少し　上がる"
+  },
+  {
+    "TraitLocalizationId": 2253,
+    "TraitId": 261,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Woosher",
+    "Description": "Slightly increases the damage inflicted by wind-elemental attacks."
+  },
+  {
+    "TraitLocalizationId": 2254,
+    "TraitId": 261,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Tornade",
+    "Description": "Augmente légèrement les dégâts des attaques de vent."
+  },
+  {
+    "TraitLocalizationId": 2255,
+    "TraitId": 261,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno monsonico",
+    "Description": "Aumenta di poco i danni inflitti dagli attacchi di vento."
+  },
+  {
+    "TraitLocalizationId": 2256,
+    "TraitId": 261,
+    "LanguageCode": "DE-DE",
+    "Name": "Säusel-Profi",
+    "Description": "Erhöht den Schaden, den Windangriffe verursachen, geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2257,
+    "TraitId": 261,
+    "LanguageCode": "ES-ES",
+    "Name": "Ventilador hábil",
+    "Description": "Aumenta ligeramente el daño infligido por los ataques elementales de viento."
+  },
+  {
+    "TraitLocalizationId": 2258,
+    "TraitId": 261,
+    "LanguageCode": "ZH-TW",
+    "Name": "風破‧小",
+    "Description": "風屬性攻擊的傷害\n小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2259,
+    "TraitId": 261,
+    "LanguageCode": "ZH-CN",
+    "Name": "风之破防小",
+    "Description": "风属性攻击的伤害\n小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2260,
+    "TraitId": 261,
+    "LanguageCode": "KO-KR",
+    "Name": "바람 브레이크(소)",
+    "Description": "바람 속성 공격의 대미지가\n조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2261,
+    "TraitId": 258,
+    "LanguageCode": "JP-JP",
+    "Name": "地ブレイク小",
+    "Description": "地属性の攻撃のダメージが\n少し　上がる"
+  },
+  {
+    "TraitLocalizationId": 2262,
+    "TraitId": 258,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Cragger",
+    "Description": "Slightly increases the damage inflicted by earth-elemental attacks."
+  },
+  {
+    "TraitLocalizationId": 2263,
+    "TraitId": 258,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Séisme",
+    "Description": "Augmente légèrement les dégâts des attaques de terre."
+  },
+  {
+    "TraitLocalizationId": 2264,
+    "TraitId": 258,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno sismico",
+    "Description": "Aumenta di poco i danni inflitti dagli attacchi di terra."
+  },
+  {
+    "TraitLocalizationId": 2265,
+    "TraitId": 258,
+    "LanguageCode": "DE-DE",
+    "Name": "Bröckel-Profi",
+    "Description": "Erhöht den Schaden, den Erdangriffe verursachen, geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2266,
+    "TraitId": 258,
+    "LanguageCode": "ES-ES",
+    "Name": "Telúrico hábil",
+    "Description": "Aumenta ligeramente el daño infligido por los ataques elementales de tierra."
+  },
+  {
+    "TraitLocalizationId": 2267,
+    "TraitId": 258,
+    "LanguageCode": "ZH-TW",
+    "Name": "地破‧小",
+    "Description": "地屬性攻擊的傷害\n小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2268,
+    "TraitId": 258,
+    "LanguageCode": "ZH-CN",
+    "Name": "地之破防小",
+    "Description": "地属性攻击的伤害\n小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2269,
+    "TraitId": 258,
+    "LanguageCode": "KO-KR",
+    "Name": "땅 브레이크(소)",
+    "Description": "땅 속성 공격의 대미지가\n조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2270,
+    "TraitId": 248,
+    "LanguageCode": "JP-JP",
+    "Name": "爆発ブレイク小",
+    "Description": "爆発属性の攻撃のダメージが\n少し　上がる"
+  },
+  {
+    "TraitLocalizationId": 2271,
+    "TraitId": 248,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Banger",
+    "Description": "Slightly increases the damage inflicted by explosive attacks."
+  },
+  {
+    "TraitLocalizationId": 2272,
+    "TraitId": 248,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Bang",
+    "Description": "Augmente légèrement les dégâts des attaques d'explosion."
+  },
+  {
+    "TraitLocalizationId": 2273,
+    "TraitId": 248,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno esplosivo",
+    "Description": "Aumenta di poco i danni inflitti dagli attacchi esplosivi."
+  },
+  {
+    "TraitLocalizationId": 2274,
+    "TraitId": 248,
+    "LanguageCode": "DE-DE",
+    "Name": "Peng-Profi",
+    "Description": "Erhöht den Schaden, den explosive Angriffe verursachen, geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2275,
+    "TraitId": 248,
+    "LanguageCode": "ES-ES",
+    "Name": "Dinamitero hábil",
+    "Description": "Aumenta ligeramente el daño infligido por los ataques explosivos."
+  },
+  {
+    "TraitLocalizationId": 2276,
+    "TraitId": 248,
+    "LanguageCode": "ZH-TW",
+    "Name": "爆炸破‧小",
+    "Description": "爆炸屬性攻擊的傷害\n小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2277,
+    "TraitId": 248,
+    "LanguageCode": "ZH-CN",
+    "Name": "爆炸破防小",
+    "Description": "爆炸属性攻击的伤害\n小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2278,
+    "TraitId": 248,
+    "LanguageCode": "KO-KR",
+    "Name": "폭발 브레이크(소)",
+    "Description": "폭발 속성 공격의 대미지가\n조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2279,
+    "TraitId": 245,
+    "LanguageCode": "JP-JP",
+    "Name": "氷結ブレイク小",
+    "Description": "氷結属性の攻撃のダメージが\n少し　上がる"
+  },
+  {
+    "TraitLocalizationId": 2280,
+    "TraitId": 245,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Cracker",
+    "Description": "Slightly increases the damage inflicted by ice-elemental attacks."
+  },
+  {
+    "TraitLocalizationId": 2281,
+    "TraitId": 245,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Glace",
+    "Description": "Augmente légèrement les dégâts des attaques de glace."
+  },
+  {
+    "TraitLocalizationId": 2282,
+    "TraitId": 245,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno glaciale",
+    "Description": "Aumenta di poco i danni inflitti dagli attacchi di ghiaccio."
+  },
+  {
+    "TraitLocalizationId": 2283,
+    "TraitId": 245,
+    "LanguageCode": "DE-DE",
+    "Name": "Knirsch-Profi",
+    "Description": "Erhöht den Schaden, den Eisangriffe verursachen, geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2284,
+    "TraitId": 245,
+    "LanguageCode": "ES-ES",
+    "Name": "Refrigerador hábil",
+    "Description": "Aumenta ligeramente el daño infligido por los ataques elementales de hielo."
+  },
+  {
+    "TraitLocalizationId": 2285,
+    "TraitId": 245,
+    "LanguageCode": "ZH-TW",
+    "Name": "冰結破‧小",
+    "Description": "冰結屬性攻擊的傷害\n小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2286,
+    "TraitId": 245,
+    "LanguageCode": "ZH-CN",
+    "Name": "冰结破防小",
+    "Description": "冰结属性攻击的伤害\n小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2287,
+    "TraitId": 245,
+    "LanguageCode": "KO-KR",
+    "Name": "빙결 브레이크(소)",
+    "Description": "빙결 속성 공격의 대미지가\n조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2288,
+    "TraitId": 259,
+    "LanguageCode": "JP-JP",
+    "Name": "電撃ブレイク小",
+    "Description": "電撃属性の攻撃のダメージが\n少し　上がる"
+  },
+  {
+    "TraitLocalizationId": 2289,
+    "TraitId": 259,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Zapper",
+    "Description": "Slightly increases the damage inflicted by electrical attacks."
+  },
+  {
+    "TraitLocalizationId": 2290,
+    "TraitId": 259,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Foudre",
+    "Description": "Augmente légèrement les dégâts des attaques de foudre."
+  },
+  {
+    "TraitLocalizationId": 2291,
+    "TraitId": 259,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno fulminante",
+    "Description": "Aumenta di poco i danni inflitti dagli attacchi elettrici."
+  },
+  {
+    "TraitLocalizationId": 2292,
+    "TraitId": 259,
+    "LanguageCode": "DE-DE",
+    "Name": "Zick-Profi",
+    "Description": "Erhöht den Schaden, den Blitzangriffe verursachen, geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2293,
+    "TraitId": 259,
+    "LanguageCode": "ES-ES",
+    "Name": "Conductor hábil",
+    "Description": "Aumenta ligeramente el daño infligido por los ataques eléctricos."
+  },
+  {
+    "TraitLocalizationId": 2294,
+    "TraitId": 259,
+    "LanguageCode": "ZH-TW",
+    "Name": "電擊破‧小",
+    "Description": "電擊屬性攻擊的傷害\n小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2295,
+    "TraitId": 259,
+    "LanguageCode": "ZH-CN",
+    "Name": "电击破防小",
+    "Description": "电击属性攻击的伤害\n小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2296,
+    "TraitId": 259,
+    "LanguageCode": "KO-KR",
+    "Name": "전격 브레이크(소)",
+    "Description": "전격 속성 공격의 대미지가\n조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2297,
+    "TraitId": 256,
+    "LanguageCode": "JP-JP",
+    "Name": "光ブレイク小",
+    "Description": "光属性の攻撃のダメージが\n少し　上がる"
+  },
+  {
+    "TraitLocalizationId": 2298,
+    "TraitId": 256,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Sizzer",
+    "Description": "Slightly increases the damage inflicted by light-elemental attacks."
+  },
+  {
+    "TraitLocalizationId": 2299,
+    "TraitId": 256,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Crame",
+    "Description": "Augmente légèrement les dégâts des attaques de lumière."
+  },
+  {
+    "TraitLocalizationId": 2300,
+    "TraitId": 256,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno accecante",
+    "Description": "Aumenta di poco i danni inflitti dagli attacchi di luce."
+  },
+  {
+    "TraitLocalizationId": 2301,
+    "TraitId": 256,
+    "LanguageCode": "DE-DE",
+    "Name": "Knister-Profi",
+    "Description": "Erhöht den Schaden, den Lichtangriffe verursachen, geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2302,
+    "TraitId": 256,
+    "LanguageCode": "ES-ES",
+    "Name": "Pirómano hábil",
+    "Description": "Aumenta ligeramente el daño infligido por los ataques elementales de luz."
+  },
+  {
+    "TraitLocalizationId": 2303,
+    "TraitId": 256,
+    "LanguageCode": "ZH-TW",
+    "Name": "光破‧小",
+    "Description": "光屬性攻擊的傷害\n小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2304,
+    "TraitId": 256,
+    "LanguageCode": "ZH-CN",
+    "Name": "光之破防小",
+    "Description": "光属性攻击的伤害\n小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2305,
+    "TraitId": 256,
+    "LanguageCode": "KO-KR",
+    "Name": "빛 브레이크(소)",
+    "Description": "빛 속성 공격의 대미지가\n조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2306,
+    "TraitId": 109,
+    "LanguageCode": "JP-JP",
+    "Name": "光ブレイク大",
+    "Description": "光属性の攻撃のダメージが\nかなり　上がる"
+  },
+  {
+    "TraitLocalizationId": 2307,
+    "TraitId": 109,
+    "LanguageCode": "EN-GB",
+    "Name": "Ultra Crafty Sizzer",
+    "Description": "Greatly increases the damage inflicted by light-elemental attacks."
+  },
+  {
+    "TraitLocalizationId": 2308,
+    "TraitId": 109,
+    "LanguageCode": "FR-FR",
+    "Name": "Ultradécupleur Crame",
+    "Description": "Augmente grandement les dégâts des attaques de lumière."
+  },
+  {
+    "TraitLocalizationId": 2309,
+    "TraitId": 109,
+    "LanguageCode": "IT-IT",
+    "Name": "Ultra Ingegno accecante",
+    "Description": "Aumenta di molto i danni inflitti dagli attacchi di luce."
+  },
+  {
+    "TraitLocalizationId": 2310,
+    "TraitId": 109,
+    "LanguageCode": "DE-DE",
+    "Name": "Ultra-Knister-Profi",
+    "Description": "Erhöht den Schaden, den Lichtangriffe verursachen, erheblich."
+  },
+  {
+    "TraitLocalizationId": 2311,
+    "TraitId": 109,
+    "LanguageCode": "ES-ES",
+    "Name": "Ultrapirómano hábil",
+    "Description": "Aumenta mucho el daño infligido por los ataques elementales de luz."
+  },
+  {
+    "TraitLocalizationId": 2312,
+    "TraitId": 109,
+    "LanguageCode": "ZH-TW",
+    "Name": "光破‧大",
+    "Description": "光屬性攻擊的傷害\n大幅提升"
+  },
+  {
+    "TraitLocalizationId": 2313,
+    "TraitId": 109,
+    "LanguageCode": "ZH-CN",
+    "Name": "光之破防大",
+    "Description": "光属性攻击的伤害\n大幅提升"
+  },
+  {
+    "TraitLocalizationId": 2314,
+    "TraitId": 109,
+    "LanguageCode": "KO-KR",
+    "Name": "빛 브레이크(대)",
+    "Description": "빛 속성 공격의 대미지가\n상당히 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2315,
+    "TraitId": 250,
+    "LanguageCode": "JP-JP",
+    "Name": "闇ブレイク小",
+    "Description": "闇属性の攻撃のダメージが\n少し　上がる"
+  },
+  {
+    "TraitLocalizationId": 2316,
+    "TraitId": 250,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Zammer",
+    "Description": "Slightly increases the damage inflicted by dark-elemental attacks."
+  },
+  {
+    "TraitLocalizationId": 2317,
+    "TraitId": 250,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Élec",
+    "Description": "Augmente légèrement les dégâts des attaques de ténèbres."
+  },
+  {
+    "TraitLocalizationId": 2318,
+    "TraitId": 250,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno oscuro",
+    "Description": "Aumenta di poco i danni inflitti dagli attacchi di oscurità."
+  },
+  {
+    "TraitLocalizationId": 2319,
+    "TraitId": 250,
+    "LanguageCode": "DE-DE",
+    "Name": "Gritz-Profi",
+    "Description": "Erhöht den Schaden, den Dunkelheitsangriffe verursachen, geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2320,
+    "TraitId": 250,
+    "LanguageCode": "ES-ES",
+    "Name": "Lanzarrayos hábil",
+    "Description": "Aumenta ligeramente el daño infligido por los ataques elementales de oscuridad."
+  },
+  {
+    "TraitLocalizationId": 2321,
+    "TraitId": 250,
+    "LanguageCode": "ZH-TW",
+    "Name": "闇破‧小",
+    "Description": "闇屬性攻擊的傷害\n小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2322,
+    "TraitId": 250,
+    "LanguageCode": "ZH-CN",
+    "Name": "暗之破防小",
+    "Description": "暗属性攻击的伤害\n小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2323,
+    "TraitId": 250,
+    "LanguageCode": "KO-KR",
+    "Name": "어둠 브레이크(소)",
+    "Description": "어둠 속성 공격의 대미지가\n조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2324,
+    "TraitId": 301,
+    "LanguageCode": "JP-JP",
+    "Name": "弱体化ブレイク小",
+    "Description": "敵の　攻撃力　守備力　すばやさ\nかしこさを下げる攻撃が\n少し　効きやすくなる"
+  },
+  {
+    "TraitLocalizationId": 2325,
+    "TraitId": 301,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Debilitator",
+    "Description": "Makes it slightly easier to reduce an enemy's attack, defence, agility or wisdom."
+  },
+  {
+    "TraitLocalizationId": 2326,
+    "TraitId": 301,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Affaiblis.",
+    "Description": "Rend légèrement plus efficaces les attaques réduisant l'attaque, la défense, l'agilité ou la sagesse de l'ennemi."
+  },
+  {
+    "TraitLocalizationId": 2327,
+    "TraitId": 301,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno debilitante",
+    "Description": "Rende leggermente più facile ridurre l'Attacco, la Difesa, l'Agilità o la Saggezza di un nemico."
+  },
+  {
+    "TraitLocalizationId": 2328,
+    "TraitId": 301,
+    "LanguageCode": "DE-DE",
+    "Name": "Schwachmacher-Profi",
+    "Description": "Macht es geringfügig einfacher, den Angriff, die Abwehr, die Flinkheit oder die Weisheit eines Gegners zu reduzieren."
+  },
+  {
+    "TraitLocalizationId": 2329,
+    "TraitId": 301,
+    "LanguageCode": "ES-ES",
+    "Name": "Debilitante hábil",
+    "Description": "Facilita un poco reducir el ataque, la defensa, la agilidad o la sabiduría de un enemigo."
+  },
+  {
+    "TraitLocalizationId": 2330,
+    "TraitId": 301,
+    "LanguageCode": "ZH-TW",
+    "Name": "弱化破‧小",
+    "Description": "降低敵人攻擊力、守備力、\n速度、智力的攻擊\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2331,
+    "TraitId": 301,
+    "LanguageCode": "ZH-CN",
+    "Name": "弱化破防小",
+    "Description": "降低敌人攻击力、防御力、\n敏捷、智力的攻击\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2332,
+    "TraitId": 301,
+    "LanguageCode": "KO-KR",
+    "Name": "약체화 브레이크(소)",
+    "Description": "적의 공격력, 수비력, 민첩함,\n총명함을 감소시키는 공격의\n성공 확률이 조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2333,
+    "TraitId": 302,
+    "LanguageCode": "JP-JP",
+    "Name": "幻惑ブレイク小",
+    "Description": "幻惑状態にする攻撃が\n少し　効きやすくなる"
+  },
+  {
+    "TraitLocalizationId": 2334,
+    "TraitId": 302,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Dazzler",
+    "Description": "Makes it slightly easier to bedazzle the enemy."
+  },
+  {
+    "TraitLocalizationId": 2335,
+    "TraitId": 302,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Éblouiss.",
+    "Description": "Rend légèrement plus efficaces les attaques provoquant l'éblouissement."
+  },
+  {
+    "TraitLocalizationId": 2336,
+    "TraitId": 302,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno abbagliante",
+    "Description": "Rende leggermente più facile abbagliare il nemico."
+  },
+  {
+    "TraitLocalizationId": 2337,
+    "TraitId": 302,
+    "LanguageCode": "DE-DE",
+    "Name": "Fata-Morgana-Profi",
+    "Description": "Macht es geringfügig einfacher, den Gegner zu blenden."
+  },
+  {
+    "TraitLocalizationId": 2338,
+    "TraitId": 302,
+    "LanguageCode": "ES-ES",
+    "Name": "Ilusionista hábil",
+    "Description": "Facilita un poco deslumbrar al enemigo."
+  },
+  {
+    "TraitLocalizationId": 2339,
+    "TraitId": 302,
+    "LanguageCode": "ZH-TW",
+    "Name": "迷幻破‧小",
+    "Description": "造成迷幻狀態的攻擊\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2340,
+    "TraitId": 302,
+    "LanguageCode": "ZH-CN",
+    "Name": "迷惑破防小",
+    "Description": "造成迷惑状态的攻击\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2341,
+    "TraitId": 302,
+    "LanguageCode": "KO-KR",
+    "Name": "환혹 브레이크(소)",
+    "Description": "환혹 상태로 만드는 공격의\n성공 확률이 조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2342,
+    "TraitId": 303,
+    "LanguageCode": "JP-JP",
+    "Name": "封じブレイク小",
+    "Description": "封じ状態にする攻撃が\n少し　効きやすくなる"
+  },
+  {
+    "TraitLocalizationId": 2343,
+    "TraitId": 303,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Spellbinder",
+    "Description": "Makes it slightly easier to prevent spellcasting."
+  },
+  {
+    "TraitLocalizationId": 2344,
+    "TraitId": 303,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Empêchement",
+    "Description": "Rend légèrement plus efficaces les attaques provoquant l'empêchement."
+  },
+  {
+    "TraitLocalizationId": 2345,
+    "TraitId": 303,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno antimagico",
+    "Description": "Rende leggermente più facile impedire di lanciare magie."
+  },
+  {
+    "TraitLocalizationId": 2346,
+    "TraitId": 303,
+    "LanguageCode": "DE-DE",
+    "Name": "Zauberbanner-Profi",
+    "Description": "Macht es geringfügig einfacher, Gegner am Zaubern zu hindern."
+  },
+  {
+    "TraitLocalizationId": 2347,
+    "TraitId": 303,
+    "LanguageCode": "ES-ES",
+    "Name": "Hechizador hábil",
+    "Description": "Facilita un poco impedir lanzar conjuros."
+  },
+  {
+    "TraitLocalizationId": 2348,
+    "TraitId": 303,
+    "LanguageCode": "ZH-TW",
+    "Name": "封印破‧小",
+    "Description": "造成封印狀態的攻擊\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2349,
+    "TraitId": 303,
+    "LanguageCode": "ZH-CN",
+    "Name": "封印破防小",
+    "Description": "造成封印状态的攻击\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2350,
+    "TraitId": 303,
+    "LanguageCode": "KO-KR",
+    "Name": "봉인 브레이크(소)",
+    "Description": "봉인 상태로 만드는 공격의\n성공 확률이 조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2351,
+    "TraitId": 304,
+    "LanguageCode": "JP-JP",
+    "Name": "MP吸収ブレイク小",
+    "Description": "ＭＰを吸収する攻撃が\n少し　効きやすくなる"
+  },
+  {
+    "TraitLocalizationId": 2352,
+    "TraitId": 304,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Magic Drainer",
+    "Description": "Makes it slightly easier to absorb MP."
+  },
+  {
+    "TraitLocalizationId": 2353,
+    "TraitId": 304,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Aspirmagie",
+    "Description": "Rend légèrement plus efficaces les attaques absorbant les PM."
+  },
+  {
+    "TraitLocalizationId": 2354,
+    "TraitId": 304,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno drenante",
+    "Description": "Rende leggermente più facile assorbire PM."
+  },
+  {
+    "TraitLocalizationId": 2355,
+    "TraitId": 304,
+    "LanguageCode": "DE-DE",
+    "Name": "Magieentzug-Profi",
+    "Description": "Macht es geringfügig einfacher, MP zu absorbieren."
+  },
+  {
+    "TraitLocalizationId": 2356,
+    "TraitId": 304,
+    "LanguageCode": "ES-ES",
+    "Name": "Robamagia hábil",
+    "Description": "Facilita un poco absorber PM."
+  },
+  {
+    "TraitLocalizationId": 2357,
+    "TraitId": 304,
+    "LanguageCode": "ZH-TW",
+    "Name": "ＭＰ吸收破‧小",
+    "Description": "吸收ＭＰ的攻擊\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2358,
+    "TraitId": 304,
+    "LanguageCode": "ZH-CN",
+    "Name": "ＭＰ吸收破防小",
+    "Description": "吸收ＭＰ的攻击\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2359,
+    "TraitId": 304,
+    "LanguageCode": "KO-KR",
+    "Name": "MP 흡수 브레이크(소)",
+    "Description": "MP를 흡수하는 공격의\n성공 확률이 조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2360,
+    "TraitId": 305,
+    "LanguageCode": "JP-JP",
+    "Name": "混乱ブレイク小",
+    "Description": "混乱状態にする攻撃が\n少し　効きやすくなる"
+  },
+  {
+    "TraitLocalizationId": 2361,
+    "TraitId": 305,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Confuser",
+    "Description": "Makes it slightly easier to confuse the enemy."
+  },
+  {
+    "TraitLocalizationId": 2362,
+    "TraitId": 305,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Confusion",
+    "Description": "Rend légèrement plus efficaces les attaques provoquant la confusion."
+  },
+  {
+    "TraitLocalizationId": 2363,
+    "TraitId": 305,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno confusionario",
+    "Description": "Rende leggermente più facile confondere il nemico."
+  },
+  {
+    "TraitLocalizationId": 2364,
+    "TraitId": 305,
+    "LanguageCode": "DE-DE",
+    "Name": "Verwirrungs-Profi",
+    "Description": "Macht es geringfügig einfacher, Gegner zu verwirren."
+  },
+  {
+    "TraitLocalizationId": 2365,
+    "TraitId": 305,
+    "LanguageCode": "ES-ES",
+    "Name": "Confundidor hábil",
+    "Description": "Facilita un poco confundir al enemigo."
+  },
+  {
+    "TraitLocalizationId": 2366,
+    "TraitId": 305,
+    "LanguageCode": "ZH-TW",
+    "Name": "混亂破‧小",
+    "Description": "造成混亂狀態的攻擊\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2367,
+    "TraitId": 305,
+    "LanguageCode": "ZH-CN",
+    "Name": "混乱破防小",
+    "Description": "造成混乱状态的攻击\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2368,
+    "TraitId": 305,
+    "LanguageCode": "KO-KR",
+    "Name": "혼란 브레이크(소)",
+    "Description": "혼란 상태로 만드는 공격의\n성공 확률이 조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2369,
+    "TraitId": 306,
+    "LanguageCode": "JP-JP",
+    "Name": "眠りブレイク小",
+    "Description": "眠り状態にする攻撃が\n少し　効きやすくなる"
+  },
+  {
+    "TraitLocalizationId": 2370,
+    "TraitId": 306,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Sleeper",
+    "Description": "Makes it slightly easier to put the enemy to sleep."
+  },
+  {
+    "TraitLocalizationId": 2371,
+    "TraitId": 306,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Sommeil",
+    "Description": "Rend légèrement plus efficaces les attaques provoquant le sommeil."
+  },
+  {
+    "TraitLocalizationId": 2372,
+    "TraitId": 306,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno soporifero",
+    "Description": "Rende leggermente più facile addormentare il nemico."
+  },
+  {
+    "TraitLocalizationId": 2373,
+    "TraitId": 306,
+    "LanguageCode": "DE-DE",
+    "Name": "Schlaf-Profi",
+    "Description": "Macht es geringfügig einfacher, Gegner in Schlaf zu versetzen."
+  },
+  {
+    "TraitLocalizationId": 2374,
+    "TraitId": 306,
+    "LanguageCode": "ES-ES",
+    "Name": "Hipnotizador hábil",
+    "Description": "Facilita un poco dormir al enemigo."
+  },
+  {
+    "TraitLocalizationId": 2375,
+    "TraitId": 306,
+    "LanguageCode": "ZH-TW",
+    "Name": "睡眠破‧小",
+    "Description": "造成睡眠狀態的攻擊\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2376,
+    "TraitId": 306,
+    "LanguageCode": "ZH-CN",
+    "Name": "沉睡破防小",
+    "Description": "造成沉睡状态的攻击\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2377,
+    "TraitId": 306,
+    "LanguageCode": "KO-KR",
+    "Name": "수면 브레이크(소)",
+    "Description": "수면 상태로 만드는 공격의\n성공 확률이 조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2378,
+    "TraitId": 307,
+    "LanguageCode": "JP-JP",
+    "Name": "マヒブレイク小",
+    "Description": "マヒ状態にする攻撃が\n少し　効きやすくなる"
+  },
+  {
+    "TraitLocalizationId": 2379,
+    "TraitId": 307,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Paralyser",
+    "Description": "Makes it slightly easier to paralyse the enemy."
+  },
+  {
+    "TraitLocalizationId": 2380,
+    "TraitId": 307,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Paralysie",
+    "Description": "Rend légèrement plus efficaces les attaques provoquant la paralysie."
+  },
+  {
+    "TraitLocalizationId": 2381,
+    "TraitId": 307,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno paralizzante",
+    "Description": "Rende leggermente più facile paralizzare il nemico."
+  },
+  {
+    "TraitLocalizationId": 2382,
+    "TraitId": 307,
+    "LanguageCode": "DE-DE",
+    "Name": "Lähmungs-Profi",
+    "Description": "Macht es geringfügig einfacher, Gegner zu lähmen."
+  },
+  {
+    "TraitLocalizationId": 2383,
+    "TraitId": 307,
+    "LanguageCode": "ES-ES",
+    "Name": "Paralizador hábil",
+    "Description": "Facilita un poco paralizar al enemigo."
+  },
+  {
+    "TraitLocalizationId": 2384,
+    "TraitId": 307,
+    "LanguageCode": "ZH-TW",
+    "Name": "麻痺破‧小",
+    "Description": "造成麻痺狀態的攻擊\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2385,
+    "TraitId": 307,
+    "LanguageCode": "ZH-CN",
+    "Name": "麻痹破防小",
+    "Description": "造成麻痹状态的攻击\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2386,
+    "TraitId": 307,
+    "LanguageCode": "KO-KR",
+    "Name": "마비 브레이크(소)",
+    "Description": "마비 상태로 만드는 공격의\n성공 확률이 조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2387,
+    "TraitId": 308,
+    "LanguageCode": "JP-JP",
+    "Name": "休みブレイク小",
+    "Description": "休み状態にする攻撃が\n少し　効きやすくなる"
+  },
+  {
+    "TraitLocalizationId": 2388,
+    "TraitId": 308,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Stunner",
+    "Description": "Makes it slightly easier to stun the enemy."
+  },
+  {
+    "TraitLocalizationId": 2389,
+    "TraitId": 308,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Étourdis.",
+    "Description": "Rend légèrement plus efficaces les attaques provoquant l'étourdissement."
+  },
+  {
+    "TraitLocalizationId": 2390,
+    "TraitId": 308,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno frastornante",
+    "Description": "Rende leggermente più facile stordire il nemico."
+  },
+  {
+    "TraitLocalizationId": 2391,
+    "TraitId": 308,
+    "LanguageCode": "DE-DE",
+    "Name": "Betäubungs-Profi",
+    "Description": "Macht es geringfügig einfacher, Gegner zu betäuben."
+  },
+  {
+    "TraitLocalizationId": 2392,
+    "TraitId": 308,
+    "LanguageCode": "ES-ES",
+    "Name": "Aturdidor hábil",
+    "Description": "Facilita un poco aturdir al enemigo."
+  },
+  {
+    "TraitLocalizationId": 2393,
+    "TraitId": 308,
+    "LanguageCode": "ZH-TW",
+    "Name": "休息破‧小",
+    "Description": "造成休息狀態的攻擊\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2394,
+    "TraitId": 308,
+    "LanguageCode": "ZH-CN",
+    "Name": "休息破防小",
+    "Description": "造成休息状态的攻击\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2395,
+    "TraitId": 308,
+    "LanguageCode": "KO-KR",
+    "Name": "휴식 브레이크(소)",
+    "Description": "휴식 상태로 만드는 공격의\n성공 확률이 조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2396,
+    "TraitId": 309,
+    "LanguageCode": "JP-JP",
+    "Name": "毒ブレイク小",
+    "Description": "毒　猛毒状態にする攻撃が\n少し　効きやすくなる"
+  },
+  {
+    "TraitLocalizationId": 2397,
+    "TraitId": 309,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Poisoner",
+    "Description": "Makes it slightly easier to poison or severely poison the enemy."
+  },
+  {
+    "TraitLocalizationId": 2398,
+    "TraitId": 309,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Empoisonn.",
+    "Description": "Rend légèrement plus efficaces les attaques provoquant l'empoisonnement ou l'empoisonnement sévère."
+  },
+  {
+    "TraitLocalizationId": 2399,
+    "TraitId": 309,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno velenoso",
+    "Description": "Rende leggermente più facile avvelenare o avvelenare gravemente il nemico."
+  },
+  {
+    "TraitLocalizationId": 2400,
+    "TraitId": 309,
+    "LanguageCode": "DE-DE",
+    "Name": "Gift-Profi",
+    "Description": "Macht es geringfügig einfacher, Gegner zu vergiften oder schwer zu vergiften."
+  },
+  {
+    "TraitLocalizationId": 2401,
+    "TraitId": 309,
+    "LanguageCode": "ES-ES",
+    "Name": "Envenenador hábil",
+    "Description": "Facilita un poco envenenar o envenenar gravemente al enemigo."
+  },
+  {
+    "TraitLocalizationId": 2402,
+    "TraitId": 309,
+    "LanguageCode": "ZH-TW",
+    "Name": "毒破‧小",
+    "Description": "造成中毒、猛毒狀態的攻擊\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2403,
+    "TraitId": 309,
+    "LanguageCode": "ZH-CN",
+    "Name": "剧毒破防小",
+    "Description": "造成中毒、猛毒状态的攻击\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2404,
+    "TraitId": 309,
+    "LanguageCode": "KO-KR",
+    "Name": "독 브레이크(소)",
+    "Description": "독, 맹독 상태로 만드는 공격의\n성공 확률이 조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2405,
+    "TraitId": 310,
+    "LanguageCode": "JP-JP",
+    "Name": "即死ブレイク小",
+    "Description": "即死させる攻撃が\n少し　効きやすくなる"
+  },
+  {
+    "TraitLocalizationId": 2406,
+    "TraitId": 310,
+    "LanguageCode": "EN-GB",
+    "Name": "Crafty Whacker",
+    "Description": "Makes it slightly easier to kill the enemy instantly."
+  },
+  {
+    "TraitLocalizationId": 2407,
+    "TraitId": 310,
+    "LanguageCode": "FR-FR",
+    "Name": "Minidécupleur Mort subite",
+    "Description": "Rend légèrement plus efficaces les attaques provoquant la mort subite."
+  },
+  {
+    "TraitLocalizationId": 2408,
+    "TraitId": 310,
+    "LanguageCode": "IT-IT",
+    "Name": "Ingegno letale",
+    "Description": "Rende leggermente più facile eliminare istantaneamente il nemico."
+  },
+  {
+    "TraitLocalizationId": 2409,
+    "TraitId": 310,
+    "LanguageCode": "DE-DE",
+    "Name": "Wupp-Profi",
+    "Description": "Macht es geringfügig einfacher, Gegner sofort zu töten."
+  },
+  {
+    "TraitLocalizationId": 2410,
+    "TraitId": 310,
+    "LanguageCode": "ES-ES",
+    "Name": "Asesino hábil",
+    "Description": "Facilita un poco matar al instante al enemigo."
+  },
+  {
+    "TraitLocalizationId": 2411,
+    "TraitId": 310,
+    "LanguageCode": "ZH-TW",
+    "Name": "即死破‧小",
+    "Description": "造成即死的攻擊\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2412,
+    "TraitId": 310,
+    "LanguageCode": "ZH-CN",
+    "Name": "即死破防小",
+    "Description": "造成即死的攻击\n其效果小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2413,
+    "TraitId": 310,
+    "LanguageCode": "KO-KR",
+    "Name": "즉사 브레이크(소)",
+    "Description": "즉사시키는 공격의\n성공 확률이 조금 증가한다."
+  },
+  {
+    "TraitLocalizationId": 2414,
+    "TraitId": 246,
+    "LanguageCode": "JP-JP",
+    "Name": "火ガード小",
+    "Description": "火属性の攻撃に\n少し　強くなる"
+  },
+  {
+    "TraitLocalizationId": 2415,
+    "TraitId": 246,
+    "LanguageCode": "EN-GB",
+    "Name": "Frizz Ward",
+    "Description": "Slightly increases resistance to fire-elemental attacks."
+  },
+  {
+    "TraitLocalizationId": 2416,
+    "TraitId": 246,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Flamme",
+    "Description": "Augmente légèrement la résistance aux attaques de feu."
+  },
+  {
+    "TraitLocalizationId": 2417,
+    "TraitId": 246,
+    "LanguageCode": "IT-IT",
+    "Name": "Anti-Fiamma",
+    "Description": "Aumenta di poco la resistenza agli attacchi di fuoco."
+  },
+  {
+    "TraitLocalizationId": 2418,
+    "TraitId": 246,
+    "LanguageCode": "DE-DE",
+    "Name": "Fauchresistenz",
+    "Description": "Erhöht die Resistenz gegen Feuerangriffe geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2419,
+    "TraitId": 246,
+    "LanguageCode": "ES-ES",
+    "Name": "Protección ignífuga",
+    "Description": "Aumenta ligeramente la resistencia a los ataques elementales de fuego."
+  },
+  {
+    "TraitLocalizationId": 2420,
+    "TraitId": 246,
+    "LanguageCode": "ZH-TW",
+    "Name": "火防護‧小",
+    "Description": "對火屬性攻擊的\n抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2421,
+    "TraitId": 246,
+    "LanguageCode": "ZH-CN",
+    "Name": "火之防护小",
+    "Description": "对火属性攻击的\n抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2422,
+    "TraitId": 246,
+    "LanguageCode": "KO-KR",
+    "Name": "불 가드(소)",
+    "Description": "불 속성 공격에\n조금 강해진다."
+  },
+  {
+    "TraitLocalizationId": 2423,
+    "TraitId": 253,
+    "LanguageCode": "JP-JP",
+    "Name": "水ガード小",
+    "Description": "水属性の攻撃に\n少し　強くなる"
+  },
+  {
+    "TraitLocalizationId": 2424,
+    "TraitId": 253,
+    "LanguageCode": "EN-GB",
+    "Name": "Splish Ward",
+    "Description": "Slightly increases resistance to water-elemental attacks."
+  },
+  {
+    "TraitLocalizationId": 2425,
+    "TraitId": 253,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Plouf",
+    "Description": "Augmente légèrement la résistance aux attaques d'eau."
+  },
+  {
+    "TraitLocalizationId": 2426,
+    "TraitId": 253,
+    "LanguageCode": "IT-IT",
+    "Name": "Anti-Fluidi",
+    "Description": "Aumenta di poco la resistenza agli attacchi d'acqua."
+  },
+  {
+    "TraitLocalizationId": 2427,
+    "TraitId": 253,
+    "LanguageCode": "DE-DE",
+    "Name": "Spritzresistenz",
+    "Description": "Erhöht die Resistenz gegen Wasserangriffe geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2428,
+    "TraitId": 253,
+    "LanguageCode": "ES-ES",
+    "Name": "Protección impermeable",
+    "Description": "Aumenta ligeramente la resistencia a los ataques elementales de agua."
+  },
+  {
+    "TraitLocalizationId": 2429,
+    "TraitId": 253,
+    "LanguageCode": "ZH-TW",
+    "Name": "水防護‧小",
+    "Description": "對水屬性攻擊的\n抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2430,
+    "TraitId": 253,
+    "LanguageCode": "ZH-CN",
+    "Name": "水之防护小",
+    "Description": "对水属性攻击的\n抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2431,
+    "TraitId": 253,
+    "LanguageCode": "KO-KR",
+    "Name": "물 가드(소)",
+    "Description": "물 속성 공격에\n조금 강해진다."
+  },
+  {
+    "TraitLocalizationId": 2432,
+    "TraitId": 260,
+    "LanguageCode": "JP-JP",
+    "Name": "風ガード小",
+    "Description": "風属性の攻撃に\n少し　強くなる"
+  },
+  {
+    "TraitLocalizationId": 2433,
+    "TraitId": 260,
+    "LanguageCode": "EN-GB",
+    "Name": "Woosh Ward",
+    "Description": "Slightly increases resistance to wind-elemental attacks."
+  },
+  {
+    "TraitLocalizationId": 2434,
+    "TraitId": 260,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Tornade",
+    "Description": "Augmente légèrement la résistance aux attaques de vent."
+  },
+  {
+    "TraitLocalizationId": 2435,
+    "TraitId": 260,
+    "LanguageCode": "IT-IT",
+    "Name": "Anti-Vento",
+    "Description": "Aumenta di poco la resistenza agli attacchi di vento."
+  },
+  {
+    "TraitLocalizationId": 2436,
+    "TraitId": 260,
+    "LanguageCode": "DE-DE",
+    "Name": "Säuselresistenz",
+    "Description": "Erhöht die Resistenz gegen Windangriffe geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2437,
+    "TraitId": 260,
+    "LanguageCode": "ES-ES",
+    "Name": "Protección antieólica",
+    "Description": "Aumenta ligeramente la resistencia a los ataques elementales de viento."
+  },
+  {
+    "TraitLocalizationId": 2438,
+    "TraitId": 260,
+    "LanguageCode": "ZH-TW",
+    "Name": "風防護‧小",
+    "Description": "對風屬性攻擊的\n抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2439,
+    "TraitId": 260,
+    "LanguageCode": "ZH-CN",
+    "Name": "风之防护小",
+    "Description": "对风属性攻击的\n抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2440,
+    "TraitId": 260,
+    "LanguageCode": "KO-KR",
+    "Name": "바람 가드(소)",
+    "Description": "바람 속성 공격에\n조금 강해진다."
+  },
+  {
+    "TraitLocalizationId": 2441,
+    "TraitId": 257,
+    "LanguageCode": "JP-JP",
+    "Name": "地ガード小",
+    "Description": "地属性の攻撃に\n少し　強くなる"
+  },
+  {
+    "TraitLocalizationId": 2442,
+    "TraitId": 257,
+    "LanguageCode": "EN-GB",
+    "Name": "Crag Ward",
+    "Description": "Slightly increases resistance to earth-elemental attacks."
+  },
+  {
+    "TraitLocalizationId": 2443,
+    "TraitId": 257,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Séisme",
+    "Description": "Augmente légèrement la résistance aux attaques de terre."
+  },
+  {
+    "TraitLocalizationId": 2444,
+    "TraitId": 257,
+    "LanguageCode": "IT-IT",
+    "Name": "Anti-Roccia",
+    "Description": "Aumenta di poco la resistenza agli attacchi di terra."
+  },
+  {
+    "TraitLocalizationId": 2445,
+    "TraitId": 257,
+    "LanguageCode": "DE-DE",
+    "Name": "Bröckelresistenz",
+    "Description": "Erhöht die Resistenz gegen Erdangriffe geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2446,
+    "TraitId": 257,
+    "LanguageCode": "ES-ES",
+    "Name": "Protección telúrica",
+    "Description": "Aumenta ligeramente la resistencia a los ataques elementales de tierra."
+  },
+  {
+    "TraitLocalizationId": 2447,
+    "TraitId": 257,
+    "LanguageCode": "ZH-TW",
+    "Name": "地防護‧小",
+    "Description": "對地屬性攻擊的\n抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2448,
+    "TraitId": 257,
+    "LanguageCode": "ZH-CN",
+    "Name": "地之防护小",
+    "Description": "对地属性攻击的\n抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2449,
+    "TraitId": 257,
+    "LanguageCode": "KO-KR",
+    "Name": "땅 가드(소)",
+    "Description": "땅 속성 공격에\n조금 강해진다."
+  },
+  {
+    "TraitLocalizationId": 2450,
+    "TraitId": 247,
+    "LanguageCode": "JP-JP",
+    "Name": "爆発ガード小",
+    "Description": "爆発属性の攻撃に\n少し　強くなる"
+  },
+  {
+    "TraitLocalizationId": 2451,
+    "TraitId": 247,
+    "LanguageCode": "EN-GB",
+    "Name": "Bang Ward",
+    "Description": "Slightly increases resistance to explosive attacks."
+  },
+  {
+    "TraitLocalizationId": 2452,
+    "TraitId": 247,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Bang",
+    "Description": "Augmente légèrement la résistance aux attaques explosives."
+  },
+  {
+    "TraitLocalizationId": 2453,
+    "TraitId": 247,
+    "LanguageCode": "IT-IT",
+    "Name": "Anti-Bang",
+    "Description": "Aumenta di poco la resistenza agli attacchi esplosivi."
+  },
+  {
+    "TraitLocalizationId": 2454,
+    "TraitId": 247,
+    "LanguageCode": "DE-DE",
+    "Name": "Pengresistenz",
+    "Description": "Erhöht die Resistenz gegen explosive Angriffe geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2455,
+    "TraitId": 247,
+    "LanguageCode": "ES-ES",
+    "Name": "Protección antiexplosiones",
+    "Description": "Aumenta ligeramente la resistencia a los ataques explosivos."
+  },
+  {
+    "TraitLocalizationId": 2456,
+    "TraitId": 247,
+    "LanguageCode": "ZH-TW",
+    "Name": "爆炸防護‧小",
+    "Description": "對爆炸屬性攻擊的\n抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2457,
+    "TraitId": 247,
+    "LanguageCode": "ZH-CN",
+    "Name": "爆炸防护小",
+    "Description": "对爆炸属性攻击的\n抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2458,
+    "TraitId": 247,
+    "LanguageCode": "KO-KR",
+    "Name": "폭발 가드(소)",
+    "Description": "폭발 속성 공격에\n조금 강해진다."
+  },
+  {
+    "TraitLocalizationId": 2459,
+    "TraitId": 244,
+    "LanguageCode": "JP-JP",
+    "Name": "氷結ガード小",
+    "Description": "氷結属性の攻撃に\n少し　強くなる"
+  },
+  {
+    "TraitLocalizationId": 2460,
+    "TraitId": 244,
+    "LanguageCode": "EN-GB",
+    "Name": "Crack Ward",
+    "Description": "Slightly increases resistance to ice-elemental attacks."
+  },
+  {
+    "TraitLocalizationId": 2461,
+    "TraitId": 244,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Glace",
+    "Description": "Augmente légèrement la résistance aux attaques de glace."
+  },
+  {
+    "TraitLocalizationId": 2462,
+    "TraitId": 244,
+    "LanguageCode": "IT-IT",
+    "Name": "Anti-Gelo",
+    "Description": "Aumenta di poco la resistenza agli attacchi di ghiaccio."
+  },
+  {
+    "TraitLocalizationId": 2463,
+    "TraitId": 244,
+    "LanguageCode": "DE-DE",
+    "Name": "Knirschresistenz",
+    "Description": "Erhöht die Resistenz gegen Eisangriffe geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2464,
+    "TraitId": 244,
+    "LanguageCode": "ES-ES",
+    "Name": "Protección térmica",
+    "Description": "Aumenta ligeramente la resistencia a los ataques elementales de hielo."
+  },
+  {
+    "TraitLocalizationId": 2465,
+    "TraitId": 244,
+    "LanguageCode": "ZH-TW",
+    "Name": "冰結防護‧小",
+    "Description": "對冰結屬性攻擊的\n抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2466,
+    "TraitId": 244,
+    "LanguageCode": "ZH-CN",
+    "Name": "冰结防护小",
+    "Description": "对冰结属性攻击的\n抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2467,
+    "TraitId": 244,
+    "LanguageCode": "KO-KR",
+    "Name": "빙결 가드(소)",
+    "Description": "빙결 속성 공격에\n조금 강해진다."
+  },
+  {
+    "TraitLocalizationId": 2468,
+    "TraitId": 252,
+    "LanguageCode": "JP-JP",
+    "Name": "電撃ガード小",
+    "Description": "電撃属性の攻撃に\n少し　強くなる"
+  },
+  {
+    "TraitLocalizationId": 2469,
+    "TraitId": 252,
+    "LanguageCode": "EN-GB",
+    "Name": "Zap Ward",
+    "Description": "Slightly increases resistance to electrical attacks."
+  },
+  {
+    "TraitLocalizationId": 2470,
+    "TraitId": 252,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Foudre",
+    "Description": "Augmente légèrement la résistance aux attaques de foudre."
+  },
+  {
+    "TraitLocalizationId": 2471,
+    "TraitId": 252,
+    "LanguageCode": "IT-IT",
+    "Name": "Anti-Fulmine",
+    "Description": "Aumenta di poco la resistenza agli attacchi elettrici."
+  },
+  {
+    "TraitLocalizationId": 2472,
+    "TraitId": 252,
+    "LanguageCode": "DE-DE",
+    "Name": "Zickresistenz",
+    "Description": "Erhöht die Resistenz gegen Blitzangriffe geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2473,
+    "TraitId": 252,
+    "LanguageCode": "ES-ES",
+    "Name": "Protección aislante",
+    "Description": "Aumenta ligeramente la resistencia a los ataques eléctricos."
+  },
+  {
+    "TraitLocalizationId": 2474,
+    "TraitId": 252,
+    "LanguageCode": "ZH-TW",
+    "Name": "電擊防護‧小",
+    "Description": "對電擊屬性攻擊的\n抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2475,
+    "TraitId": 252,
+    "LanguageCode": "ZH-CN",
+    "Name": "电击防护小",
+    "Description": "对电击属性攻击的\n抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2476,
+    "TraitId": 252,
+    "LanguageCode": "KO-KR",
+    "Name": "전격 가드(소)",
+    "Description": "전격 속성 공격에\n조금 강해진다."
+  },
+  {
+    "TraitLocalizationId": 2477,
+    "TraitId": 251,
+    "LanguageCode": "JP-JP",
+    "Name": "光ガード小",
+    "Description": "光属性の攻撃に\n少し　強くなる"
+  },
+  {
+    "TraitLocalizationId": 2478,
+    "TraitId": 251,
+    "LanguageCode": "EN-GB",
+    "Name": "Sizz Ward",
+    "Description": "Slightly increases resistance to light-elemental attacks."
+  },
+  {
+    "TraitLocalizationId": 2479,
+    "TraitId": 251,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Crame",
+    "Description": "Augmente légèrement la résistance aux attaques de lumière."
+  },
+  {
+    "TraitLocalizationId": 2480,
+    "TraitId": 251,
+    "LanguageCode": "IT-IT",
+    "Name": "Anti-Fuoco",
+    "Description": "Aumenta di poco la resistenza agli attacchi di luce."
+  },
+  {
+    "TraitLocalizationId": 2481,
+    "TraitId": 251,
+    "LanguageCode": "DE-DE",
+    "Name": "Knisterresistenz",
+    "Description": "Erhöht die Resistenz gegen Lichtangriffe geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2482,
+    "TraitId": 251,
+    "LanguageCode": "ES-ES",
+    "Name": "Protección antincendios",
+    "Description": "Aumenta ligeramente la resistencia a los ataques elementales de luz."
+  },
+  {
+    "TraitLocalizationId": 2483,
+    "TraitId": 251,
+    "LanguageCode": "ZH-TW",
+    "Name": "光防護‧小",
+    "Description": "對光屬性攻擊的\n抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2484,
+    "TraitId": 251,
+    "LanguageCode": "ZH-CN",
+    "Name": "光之防护小",
+    "Description": "对光属性攻击的\n抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2485,
+    "TraitId": 251,
+    "LanguageCode": "KO-KR",
+    "Name": "빛 가드(소)",
+    "Description": "빛 속성 공격에\n조금 강해진다."
+  },
+  {
+    "TraitLocalizationId": 2486,
+    "TraitId": 249,
+    "LanguageCode": "JP-JP",
+    "Name": "闇ガード小",
+    "Description": "闇属性の攻撃に\n少し　強くなる"
+  },
+  {
+    "TraitLocalizationId": 2487,
+    "TraitId": 249,
+    "LanguageCode": "EN-GB",
+    "Name": "Zam Ward",
+    "Description": "Slightly increases resistance to dark-elemental attacks."
+  },
+  {
+    "TraitLocalizationId": 2488,
+    "TraitId": 249,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Élec",
+    "Description": "Augmente légèrement la résistance aux attaques de ténèbres."
+  },
+  {
+    "TraitLocalizationId": 2489,
+    "TraitId": 249,
+    "LanguageCode": "IT-IT",
+    "Name": "Anti-Elektron",
+    "Description": "Aumenta di poco la resistenza agli attacchi di oscurità."
+  },
+  {
+    "TraitLocalizationId": 2490,
+    "TraitId": 249,
+    "LanguageCode": "DE-DE",
+    "Name": "Gritzresistenz",
+    "Description": "Erhöht die Resistenz gegen Dunkelheitsangriffe geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2491,
+    "TraitId": 249,
+    "LanguageCode": "ES-ES",
+    "Name": "Protección pararrayos",
+    "Description": "Aumenta ligeramente la resistencia a los ataques elementales de oscuridad."
+  },
+  {
+    "TraitLocalizationId": 2492,
+    "TraitId": 249,
+    "LanguageCode": "ZH-TW",
+    "Name": "闇防護‧小",
+    "Description": "對闇屬性攻擊的\n抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2493,
+    "TraitId": 249,
+    "LanguageCode": "ZH-CN",
+    "Name": "暗之防护小",
+    "Description": "对暗属性攻击的\n抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2494,
+    "TraitId": 249,
+    "LanguageCode": "KO-KR",
+    "Name": "어둠 가드(소)",
+    "Description": "어둠 속성 공격에\n조금 강해진다."
+  },
+  {
+    "TraitLocalizationId": 2495,
+    "TraitId": 197,
+    "LanguageCode": "JP-JP",
+    "Name": "弱体化ガード小",
+    "Description": "弱体化攻撃に　少し　強くなる"
+  },
+  {
+    "TraitLocalizationId": 2496,
+    "TraitId": 197,
+    "LanguageCode": "EN-GB",
+    "Name": "Tough Customer",
+    "Description": "Slightly increases resistance to debilitation."
+  },
+  {
+    "TraitLocalizationId": 2497,
+    "TraitId": 197,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Affaibli.",
+    "Description": "Augmente légèrement la résistance à l'affaiblissement."
+  },
+  {
+    "TraitLocalizationId": 2498,
+    "TraitId": 197,
+    "LanguageCode": "IT-IT",
+    "Name": "Brutto cliente",
+    "Description": "Aumenta di poco la resistenza all'indebolimento."
+  },
+  {
+    "TraitLocalizationId": 2499,
+    "TraitId": 197,
+    "LanguageCode": "DE-DE",
+    "Name": "Zäher Kunde",
+    "Description": "Erhöht die Entkräftungsresistenz geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2500,
+    "TraitId": 197,
+    "LanguageCode": "ES-ES",
+    "Name": "Inalterable",
+    "Description": "Aumenta ligeramente la resistencia a la debilitación."
+  },
+  {
+    "TraitLocalizationId": 2501,
+    "TraitId": 197,
+    "LanguageCode": "ZH-TW",
+    "Name": "弱化防護‧小",
+    "Description": "對弱化攻擊的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2502,
+    "TraitId": 197,
+    "LanguageCode": "ZH-CN",
+    "Name": "弱化防护小",
+    "Description": "对弱化攻击的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2503,
+    "TraitId": 197,
+    "LanguageCode": "KO-KR",
+    "Name": "약체화 가드(소)",
+    "Description": "약체화 공격에 조금 강해진다."
+  },
+  {
+    "TraitLocalizationId": 2504,
+    "TraitId": 199,
+    "LanguageCode": "JP-JP",
+    "Name": "幻惑ガード小",
+    "Description": "幻惑状態に　少し　なりにくくなる"
+  },
+  {
+    "TraitLocalizationId": 2505,
+    "TraitId": 199,
+    "LanguageCode": "EN-GB",
+    "Name": "Visionary",
+    "Description": "Slightly increases resistance to bedazzlement."
+  },
+  {
+    "TraitLocalizationId": 2506,
+    "TraitId": 199,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Ébloui.",
+    "Description": "Augmente légèrement la résistance à l'éblouissement."
+  },
+  {
+    "TraitLocalizationId": 2507,
+    "TraitId": 199,
+    "LanguageCode": "IT-IT",
+    "Name": "Visione",
+    "Description": "Aumenta di poco la resistenza all'abbagliamento."
+  },
+  {
+    "TraitLocalizationId": 2508,
+    "TraitId": 199,
+    "LanguageCode": "DE-DE",
+    "Name": "Scharfseher",
+    "Description": "Erhöht die Blendungsresistenz geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2509,
+    "TraitId": 199,
+    "LanguageCode": "ES-ES",
+    "Name": "Visionario",
+    "Description": "Aumenta ligeramente la resistencia al deslumbramiento."
+  },
+  {
+    "TraitLocalizationId": 2510,
+    "TraitId": 199,
+    "LanguageCode": "ZH-TW",
+    "Name": "迷幻防護‧小",
+    "Description": "對迷幻狀態的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2511,
+    "TraitId": 199,
+    "LanguageCode": "ZH-CN",
+    "Name": "迷惑防护小",
+    "Description": "对迷惑状态的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2512,
+    "TraitId": 199,
+    "LanguageCode": "KO-KR",
+    "Name": "환혹 가드(소)",
+    "Description": "환혹 상태가 될 확률이 조금 감소한다."
+  },
+  {
+    "TraitLocalizationId": 2513,
+    "TraitId": 201,
+    "LanguageCode": "JP-JP",
+    "Name": "封じガード小",
+    "Description": "封じ状態に　少し　なりにくくなる"
+  },
+  {
+    "TraitLocalizationId": 2514,
+    "TraitId": 201,
+    "LanguageCode": "EN-GB",
+    "Name": "Spellbinder",
+    "Description": "Slightly increases resistance to antimagic."
+  },
+  {
+    "TraitLocalizationId": 2515,
+    "TraitId": 201,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Empêch.",
+    "Description": "Augmente légèrement la résistance à l'empêchement."
+  },
+  {
+    "TraitLocalizationId": 2516,
+    "TraitId": 201,
+    "LanguageCode": "IT-IT",
+    "Name": "Magia indomabile",
+    "Description": "Aumenta di poco la resistenza all'antimagia."
+  },
+  {
+    "TraitLocalizationId": 2517,
+    "TraitId": 201,
+    "LanguageCode": "DE-DE",
+    "Name": "Anti-Antimagier",
+    "Description": "Erhöht die Antimagieresistenz geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2518,
+    "TraitId": 201,
+    "LanguageCode": "ES-ES",
+    "Name": "Hechizador",
+    "Description": "Aumenta ligeramente la resistencia a la antimagia."
+  },
+  {
+    "TraitLocalizationId": 2519,
+    "TraitId": 201,
+    "LanguageCode": "ZH-TW",
+    "Name": "封印防護‧小",
+    "Description": "對封印狀態的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2520,
+    "TraitId": 201,
+    "LanguageCode": "ZH-CN",
+    "Name": "封印防护小",
+    "Description": "对封印状态的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2521,
+    "TraitId": 201,
+    "LanguageCode": "KO-KR",
+    "Name": "봉인 가드(소)",
+    "Description": "봉인 상태가 될 확률이 조금 감소한다."
+  },
+  {
+    "TraitLocalizationId": 2522,
+    "TraitId": 203,
+    "LanguageCode": "JP-JP",
+    "Name": "MP吸収ガード小",
+    "Description": "ＭＰを　少し吸収されにくくなる"
+  },
+  {
+    "TraitLocalizationId": 2523,
+    "TraitId": 203,
+    "LanguageCode": "EN-GB",
+    "Name": "Drain Blocker",
+    "Description": "Slightly increases resistance to MP absorption."
+  },
+  {
+    "TraitLocalizationId": 2524,
+    "TraitId": 203,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Aspirmagie",
+    "Description": "Augmente légèrement la résistance à l'aspirmagie."
+  },
+  {
+    "TraitLocalizationId": 2525,
+    "TraitId": 203,
+    "LanguageCode": "IT-IT",
+    "Name": "Anti-Rubamagia",
+    "Description": "Aumenta di poco la resistenza all'assorbimento di PM."
+  },
+  {
+    "TraitLocalizationId": 2526,
+    "TraitId": 203,
+    "LanguageCode": "DE-DE",
+    "Name": "Diebstahlsicherung",
+    "Description": "Erhöht die Resistenz gegen MP-Absorption geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2527,
+    "TraitId": 203,
+    "LanguageCode": "ES-ES",
+    "Name": "Antidrenaje",
+    "Description": "Aumenta ligeramente la resistencia a la absorción de PM."
+  },
+  {
+    "TraitLocalizationId": 2528,
+    "TraitId": 203,
+    "LanguageCode": "ZH-TW",
+    "Name": "ＭＰ吸收防護‧小",
+    "Description": "對ＭＰ吸收的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2529,
+    "TraitId": 203,
+    "LanguageCode": "ZH-CN",
+    "Name": "ＭＰ吸收防护小",
+    "Description": "对ＭＰ吸收的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2530,
+    "TraitId": 203,
+    "LanguageCode": "KO-KR",
+    "Name": "MP 흡수 가드(소)",
+    "Description": "MP가 흡수될 확률이 조금 감소한다."
+  },
+  {
+    "TraitLocalizationId": 2531,
+    "TraitId": 189,
+    "LanguageCode": "JP-JP",
+    "Name": "混乱ガード小",
+    "Description": "混乱状態に　少し　なりにくくなる"
+  },
+  {
+    "TraitLocalizationId": 2532,
+    "TraitId": 189,
+    "LanguageCode": "EN-GB",
+    "Name": "Clear Thinker",
+    "Description": "Slightly increases resistance to confusion."
+  },
+  {
+    "TraitLocalizationId": 2533,
+    "TraitId": 189,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Confusion",
+    "Description": "Augmente légèrement la résistance à la confusion."
+  },
+  {
+    "TraitLocalizationId": 2534,
+    "TraitId": 189,
+    "LanguageCode": "IT-IT",
+    "Name": "Pensiero lucido",
+    "Description": "Aumenta di poco la resistenza alla confusione."
+  },
+  {
+    "TraitLocalizationId": 2535,
+    "TraitId": 189,
+    "LanguageCode": "DE-DE",
+    "Name": "Klarer Kopf",
+    "Description": "Erhöht die Verwirrungsresistenz geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2536,
+    "TraitId": 189,
+    "LanguageCode": "ES-ES",
+    "Name": "Mente despejada",
+    "Description": "Aumenta ligeramente la resistencia a la confusión."
+  },
+  {
+    "TraitLocalizationId": 2537,
+    "TraitId": 189,
+    "LanguageCode": "ZH-TW",
+    "Name": "混亂防護‧小",
+    "Description": "對混亂狀態的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2538,
+    "TraitId": 189,
+    "LanguageCode": "ZH-CN",
+    "Name": "混乱防护小",
+    "Description": "对混乱状态的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2539,
+    "TraitId": 189,
+    "LanguageCode": "KO-KR",
+    "Name": "혼란 가드(소)",
+    "Description": "혼란 상태가 될 확률이 조금 감소한다."
+  },
+  {
+    "TraitLocalizationId": 2540,
+    "TraitId": 191,
+    "LanguageCode": "JP-JP",
+    "Name": "眠りガード小",
+    "Description": "眠り状態に　少し　なりにくくなる"
+  },
+  {
+    "TraitLocalizationId": 2541,
+    "TraitId": 191,
+    "LanguageCode": "EN-GB",
+    "Name": "Insomniac",
+    "Description": "Slightly increases resistance to being put to sleep."
+  },
+  {
+    "TraitLocalizationId": 2542,
+    "TraitId": 191,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Sommeil",
+    "Description": "Augmente légèrement la résistance à l'endormissement."
+  },
+  {
+    "TraitLocalizationId": 2543,
+    "TraitId": 191,
+    "LanguageCode": "IT-IT",
+    "Name": "Insonnia",
+    "Description": "Aumenta di poco la resistenza al sonno."
+  },
+  {
+    "TraitLocalizationId": 2544,
+    "TraitId": 191,
+    "LanguageCode": "DE-DE",
+    "Name": "Hellwach",
+    "Description": "Erhöht die Schlafresistenz geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2545,
+    "TraitId": 191,
+    "LanguageCode": "ES-ES",
+    "Name": "Insomnio",
+    "Description": "Aumenta ligeramente la resistencia a caer presa del sueño."
+  },
+  {
+    "TraitLocalizationId": 2546,
+    "TraitId": 191,
+    "LanguageCode": "ZH-TW",
+    "Name": "睡眠防護‧小",
+    "Description": "對睡眠狀態的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2547,
+    "TraitId": 191,
+    "LanguageCode": "ZH-CN",
+    "Name": "沉睡防护小",
+    "Description": "对沉睡状态的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2548,
+    "TraitId": 191,
+    "LanguageCode": "KO-KR",
+    "Name": "수면 가드(소)",
+    "Description": "수면 상태가 될 확률이 조금 감소한다."
+  },
+  {
+    "TraitLocalizationId": 2549,
+    "TraitId": 193,
+    "LanguageCode": "JP-JP",
+    "Name": "マヒガード小",
+    "Description": "マヒ状態に　少し　なりにくくなる"
+  },
+  {
+    "TraitLocalizationId": 2550,
+    "TraitId": 193,
+    "LanguageCode": "EN-GB",
+    "Name": "Fidget",
+    "Description": "Slightly increases resistance to paralysis."
+  },
+  {
+    "TraitLocalizationId": 2551,
+    "TraitId": 193,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Paralysie",
+    "Description": "Augmente légèrement la résistance à la paralysie."
+  },
+  {
+    "TraitLocalizationId": 2552,
+    "TraitId": 193,
+    "LanguageCode": "IT-IT",
+    "Name": "Irrequietezza",
+    "Description": "Aumenta di poco la resistenza alla paralisi."
+  },
+  {
+    "TraitLocalizationId": 2553,
+    "TraitId": 193,
+    "LanguageCode": "DE-DE",
+    "Name": "Zappelphilipp",
+    "Description": "Erhöht die Lähmungsresistenz geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2554,
+    "TraitId": 193,
+    "LanguageCode": "ES-ES",
+    "Name": "Sanvito",
+    "Description": "Aumenta ligeramente la resistencia a la parálisis."
+  },
+  {
+    "TraitLocalizationId": 2555,
+    "TraitId": 193,
+    "LanguageCode": "ZH-TW",
+    "Name": "麻痺防護‧小",
+    "Description": "對麻痺狀態的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2556,
+    "TraitId": 193,
+    "LanguageCode": "ZH-CN",
+    "Name": "麻痹防护小",
+    "Description": "对麻痹状态的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2557,
+    "TraitId": 193,
+    "LanguageCode": "KO-KR",
+    "Name": "마비 가드(소)",
+    "Description": "마비 상태가 될 확률이 조금 감소한다."
+  },
+  {
+    "TraitLocalizationId": 2558,
+    "TraitId": 188,
+    "LanguageCode": "JP-JP",
+    "Name": "休みガード小",
+    "Description": "休み状態に　少し　なりにくくなる"
+  },
+  {
+    "TraitLocalizationId": 2559,
+    "TraitId": 188,
+    "LanguageCode": "EN-GB",
+    "Name": "Granite Chin",
+    "Description": "Slightly increases resistance to being stunned."
+  },
+  {
+    "TraitLocalizationId": 2560,
+    "TraitId": 188,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Étourdiss.",
+    "Description": "Augmente légèrement la résistance à l'étourdissement."
+  },
+  {
+    "TraitLocalizationId": 2561,
+    "TraitId": 188,
+    "LanguageCode": "IT-IT",
+    "Name": "Testa dura",
+    "Description": "Aumenta di poco la resistenza allo stordimento."
+  },
+  {
+    "TraitLocalizationId": 2562,
+    "TraitId": 188,
+    "LanguageCode": "DE-DE",
+    "Name": "Hart im Nehmen",
+    "Description": "Erhöht die Betäubungsresistenz geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2563,
+    "TraitId": 188,
+    "LanguageCode": "ES-ES",
+    "Name": "Gesto imperturbable",
+    "Description": "Aumenta ligeramente la resistencia al aturdimiento."
+  },
+  {
+    "TraitLocalizationId": 2564,
+    "TraitId": 188,
+    "LanguageCode": "ZH-TW",
+    "Name": "休息防護‧小",
+    "Description": "對休息狀態的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2565,
+    "TraitId": 188,
+    "LanguageCode": "ZH-CN",
+    "Name": "休息防护小",
+    "Description": "对休息状态的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2566,
+    "TraitId": 188,
+    "LanguageCode": "KO-KR",
+    "Name": "휴식 가드(소)",
+    "Description": "휴식 상태가 될 확률이 조금 감소한다."
+  },
+  {
+    "TraitLocalizationId": 2567,
+    "TraitId": 185,
+    "LanguageCode": "JP-JP",
+    "Name": "毒ガード小",
+    "Description": "毒　猛毒状態に　少し　なりにくくなる"
+  },
+  {
+    "TraitLocalizationId": 2568,
+    "TraitId": 185,
+    "LanguageCode": "EN-GB",
+    "Name": "Antitoxidant",
+    "Description": "Slightly increases resistance to poison and severe poison."
+  },
+  {
+    "TraitLocalizationId": 2569,
+    "TraitId": 185,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Empois.",
+    "Description": "Augmente légèrement la résistance à l'empoisonnement et à l'empoisonnement sévère."
+  },
+  {
+    "TraitLocalizationId": 2570,
+    "TraitId": 185,
+    "LanguageCode": "IT-IT",
+    "Name": "Antitossine",
+    "Description": "Aumenta di poco la resistenza all'avvelenamento e all'avvelenamento grave."
+  },
+  {
+    "TraitLocalizationId": 2571,
+    "TraitId": 185,
+    "LanguageCode": "DE-DE",
+    "Name": "Eiserner Magen",
+    "Description": "Erhöht die Resistenz gegen Vergiftung und schwere Vergiftung geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2572,
+    "TraitId": 185,
+    "LanguageCode": "ES-ES",
+    "Name": "Antitóxico",
+    "Description": "Aumenta ligeramente la resistencia al envenenamiento y el envenenamiento grave."
+  },
+  {
+    "TraitLocalizationId": 2573,
+    "TraitId": 185,
+    "LanguageCode": "ZH-TW",
+    "Name": "毒防護‧小",
+    "Description": "對中毒、猛毒狀態的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2574,
+    "TraitId": 185,
+    "LanguageCode": "ZH-CN",
+    "Name": "剧毒防护小",
+    "Description": "对中毒、猛毒状态的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2575,
+    "TraitId": 185,
+    "LanguageCode": "KO-KR",
+    "Name": "독 가드(소)",
+    "Description": "독, 맹독 상태가 될 확률이 조금 감소한다."
+  },
+  {
+    "TraitLocalizationId": 2576,
+    "TraitId": 195,
+    "LanguageCode": "JP-JP",
+    "Name": "即死ガード小",
+    "Description": "少し　即死しにくくなる"
+  },
+  {
+    "TraitLocalizationId": 2577,
+    "TraitId": 195,
+    "LanguageCode": "EN-GB",
+    "Name": "Death Defier",
+    "Description": "Slightly increases resistance to instant death."
+  },
+  {
+    "TraitLocalizationId": 2578,
+    "TraitId": 195,
+    "LanguageCode": "FR-FR",
+    "Name": "Miniprotection Mort sub.",
+    "Description": "Augmente légèrement la résistance à la mort subite."
+  },
+  {
+    "TraitLocalizationId": 2579,
+    "TraitId": 195,
+    "LanguageCode": "IT-IT",
+    "Name": "Contro-morte",
+    "Description": "Aumenta di poco la resistenza alla morte istantanea."
+  },
+  {
+    "TraitLocalizationId": 2580,
+    "TraitId": 195,
+    "LanguageCode": "DE-DE",
+    "Name": "Todesverweigerer",
+    "Description": "Erhöht die Soforttodresistenz geringfügig."
+  },
+  {
+    "TraitLocalizationId": 2581,
+    "TraitId": 195,
+    "LanguageCode": "ES-ES",
+    "Name": "Desafío a la muerte",
+    "Description": "Aumenta ligeramente la resistencia a la muerte instantánea."
+  },
+  {
+    "TraitLocalizationId": 2582,
+    "TraitId": 195,
+    "LanguageCode": "ZH-TW",
+    "Name": "即死防護‧小",
+    "Description": "對即死的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2583,
+    "TraitId": 195,
+    "LanguageCode": "ZH-CN",
+    "Name": "即死防护小",
+    "Description": "对即死的抗性小幅提升"
+  },
+  {
+    "TraitLocalizationId": 2584,
+    "TraitId": 195,
+    "LanguageCode": "KO-KR",
+    "Name": "즉사 가드(소)",
+    "Description": "즉사할 확률이 조금 감소한다."
+  },
+  {
+    "TraitLocalizationId": 2585,
+    "TraitId": 311,
+    "LanguageCode": "JP-JP",
+    "Name": "共闘_行動回数３",
+    "Description": "敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2586,
+    "TraitId": 311,
+    "LanguageCode": "EN-GB",
+    "Name": "Tactical Guru",
+    "Description": "(EN-GB)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2587,
+    "TraitId": 311,
+    "LanguageCode": "FR-FR",
+    "Name": "Suprématie tactique",
+    "Description": "(FR-FR)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2588,
+    "TraitId": 311,
+    "LanguageCode": "IT-IT",
+    "Name": "Monopolio tattico",
+    "Description": "(IT-IT)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2589,
+    "TraitId": 311,
+    "LanguageCode": "DE-DE",
+    "Name": "Triumphaler Taktiker",
+    "Description": "(DE-DE)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2590,
+    "TraitId": 311,
+    "LanguageCode": "ES-ES",
+    "Name": "Maestro táctico",
+    "Description": "(ES-ES)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2591,
+    "TraitId": 311,
+    "LanguageCode": "ZH-TW",
+    "Name": "行動３次",
+    "Description": "(ZH-TW)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2592,
+    "TraitId": 311,
+    "LanguageCode": "ZH-CN",
+    "Name": "行动３次",
+    "Description": "(ZH-CN)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2593,
+    "TraitId": 311,
+    "LanguageCode": "KO-KR",
+    "Name": "3회 행동",
+    "Description": "(KO-KR)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2594,
+    "TraitId": 312,
+    "LanguageCode": "JP-JP",
+    "Name": "共闘_やみのはどう",
+    "Description": "敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2595,
+    "TraitId": 312,
+    "LanguageCode": "EN-GB",
+    "Name": "Wave of Panic",
+    "Description": "(EN-GB)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2596,
+    "TraitId": 312,
+    "LanguageCode": "FR-FR",
+    "Name": "Vague de panique",
+    "Description": "(FR-FR)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2597,
+    "TraitId": 312,
+    "LanguageCode": "IT-IT",
+    "Name": "Vento di terrore",
+    "Description": "(IT-IT)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2598,
+    "TraitId": 312,
+    "LanguageCode": "DE-DE",
+    "Name": "Welle der Panik",
+    "Description": "(DE-DE)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2599,
+    "TraitId": 312,
+    "LanguageCode": "ES-ES",
+    "Name": "Onda perjudicial ocasional",
+    "Description": "(ES-ES)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2600,
+    "TraitId": 312,
+    "LanguageCode": "ZH-TW",
+    "Name": "闇之波動",
+    "Description": "(ZH-TW)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2601,
+    "TraitId": 312,
+    "LanguageCode": "ZH-CN",
+    "Name": "暗之波动",
+    "Description": "(ZH-CN)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2602,
+    "TraitId": 312,
+    "LanguageCode": "KO-KR",
+    "Name": "어둠의 파동",
+    "Description": "(KO-KR)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2603,
+    "TraitId": 313,
+    "LanguageCode": "JP-JP",
+    "Name": "共闘_いてつくはどう",
+    "Description": "敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2604,
+    "TraitId": 313,
+    "LanguageCode": "EN-GB",
+    "Name": "Disruptive Wave",
+    "Description": "(EN-GB)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2605,
+    "TraitId": 313,
+    "LanguageCode": "FR-FR",
+    "Name": "Perturbonde",
+    "Description": "(FR-FR)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2606,
+    "TraitId": 313,
+    "LanguageCode": "IT-IT",
+    "Name": "Onda distruttrice",
+    "Description": "(IT-IT)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2607,
+    "TraitId": 313,
+    "LanguageCode": "DE-DE",
+    "Name": "Welle des Frosts",
+    "Description": "(DE-DE)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2608,
+    "TraitId": 313,
+    "LanguageCode": "ES-ES",
+    "Name": "Onda perjudicial",
+    "Description": "(ES-ES)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2609,
+    "TraitId": 313,
+    "LanguageCode": "ZH-TW",
+    "Name": "凍結波動",
+    "Description": "(ZH-TW)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2610,
+    "TraitId": 313,
+    "LanguageCode": "ZH-CN",
+    "Name": "冻结波动",
+    "Description": "(ZH-CN)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2611,
+    "TraitId": 313,
+    "LanguageCode": "KO-KR",
+    "Name": "얼어붙는 파동",
+    "Description": "(KO-KR)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2612,
+    "TraitId": 314,
+    "LanguageCode": "JP-JP",
+    "Name": "共闘_自動HP回復",
+    "Description": "敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2613,
+    "TraitId": 314,
+    "LanguageCode": "EN-GB",
+    "Name": "Super Auto-Restora",
+    "Description": "(EN-GB)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2614,
+    "TraitId": 314,
+    "LanguageCode": "FR-FR",
+    "Name": "Automédication +",
+    "Description": "(FR-FR)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2615,
+    "TraitId": 314,
+    "LanguageCode": "IT-IT",
+    "Name": "Mega-autocura",
+    "Description": "(IT-IT)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2616,
+    "TraitId": 314,
+    "LanguageCode": "DE-DE",
+    "Name": "Natürliche Gesundung X",
+    "Description": "(DE-DE)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2617,
+    "TraitId": 314,
+    "LanguageCode": "ES-ES",
+    "Name": "Hiperautorrecuperación",
+    "Description": "(ES-ES)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2618,
+    "TraitId": 314,
+    "LanguageCode": "ZH-TW",
+    "Name": "超ＨＰ自動恢復",
+    "Description": "(ZH-TW)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2619,
+    "TraitId": 314,
+    "LanguageCode": "ZH-CN",
+    "Name": "超ＨＰ自动恢复",
+    "Description": "(ZH-CN)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2620,
+    "TraitId": 314,
+    "LanguageCode": "KO-KR",
+    "Name": "슈퍼 자동 HP 회복",
+    "Description": "(KO-KR)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2621,
+    "TraitId": 315,
+    "LanguageCode": "JP-JP",
+    "Name": "共闘_火ブレイク大",
+    "Description": "敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2622,
+    "TraitId": 315,
+    "LanguageCode": "EN-GB",
+    "Name": "Super Ultra Crafty Frizzer",
+    "Description": "(EN-GB)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2623,
+    "TraitId": 315,
+    "LanguageCode": "FR-FR",
+    "Name": "Ultradécupleur Flamme +",
+    "Description": "(FR-FR)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2624,
+    "TraitId": 315,
+    "LanguageCode": "IT-IT",
+    "Name": "Extra Ingegno infiammante",
+    "Description": "(IT-IT)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2625,
+    "TraitId": 315,
+    "LanguageCode": "DE-DE",
+    "Name": "Ultra-Fauch-Profi X",
+    "Description": "(DE-DE)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2626,
+    "TraitId": 315,
+    "LanguageCode": "ES-ES",
+    "Name": "Hiperincendiario hábil",
+    "Description": "(ES-ES)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2627,
+    "TraitId": 315,
+    "LanguageCode": "ZH-TW",
+    "Name": "超火破‧大",
+    "Description": "(ZH-TW)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2628,
+    "TraitId": 315,
+    "LanguageCode": "ZH-CN",
+    "Name": "超火之破防大",
+    "Description": "(ZH-CN)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2629,
+    "TraitId": 315,
+    "LanguageCode": "KO-KR",
+    "Name": "슈퍼 불 브레이크(대)",
+    "Description": "(KO-KR)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2630,
+    "TraitId": 316,
+    "LanguageCode": "JP-JP",
+    "Name": "共闘_全ガードブレイク",
+    "Description": "敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2631,
+    "TraitId": 316,
+    "LanguageCode": "EN-GB",
+    "Name": "Super Crafty Devil",
+    "Description": "(EN-GB)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2632,
+    "TraitId": 316,
+    "LanguageCode": "FR-FR",
+    "Name": "Attaque imparable +",
+    "Description": "(FR-FR)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2633,
+    "TraitId": 316,
+    "LanguageCode": "IT-IT",
+    "Name": "Extra Ingegno Maximo",
+    "Description": "(IT-IT)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2634,
+    "TraitId": 316,
+    "LanguageCode": "DE-DE",
+    "Name": "Allround-Profi X",
+    "Description": "(DE-DE)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2635,
+    "TraitId": 316,
+    "LanguageCode": "ES-ES",
+    "Name": "Hiperdemonio hábil",
+    "Description": "(ES-ES)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2636,
+    "TraitId": 316,
+    "LanguageCode": "ZH-TW",
+    "Name": "超全防護破",
+    "Description": "(ZH-TW)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2637,
+    "TraitId": 316,
+    "LanguageCode": "ZH-CN",
+    "Name": "超全防护破防",
+    "Description": "(ZH-CN)敵専用特性のため翻訳不要"
+  },
+  {
+    "TraitLocalizationId": 2638,
+    "TraitId": 316,
+    "LanguageCode": "KO-KR",
+    "Name": "슈퍼 모든 가드 브레이크",
+    "Description": "(KO-KR)敵専用特性のため翻訳不要"
   }
 ]

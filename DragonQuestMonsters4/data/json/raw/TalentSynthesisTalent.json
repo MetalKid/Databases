@@ -528,5 +528,85 @@
     "TalentSynthesisTalentId": 107,
     "TalentSynthesisId": 70,
     "TalentId": 5
+  },
+  {
+    "TalentSynthesisTalentId": 108,
+    "TalentSynthesisId": 71,
+    "TalentId": 255
+  },
+  {
+    "TalentSynthesisTalentId": 109,
+    "TalentSynthesisId": 71,
+    "TalentId": 256
+  },
+  {
+    "TalentSynthesisTalentId": 110,
+    "TalentSynthesisId": 72,
+    "TalentId": 256
+  },
+  {
+    "TalentSynthesisTalentId": 111,
+    "TalentSynthesisId": 72,
+    "TalentId": 257
+  },
+  {
+    "TalentSynthesisTalentId": 112,
+    "TalentSynthesisId": 73,
+    "TalentId": 257
+  },
+  {
+    "TalentSynthesisTalentId": 113,
+    "TalentSynthesisId": 73,
+    "TalentId": 258
+  },
+  {
+    "TalentSynthesisTalentId": 114,
+    "TalentSynthesisId": 74,
+    "TalentId": 255
+  },
+  {
+    "TalentSynthesisTalentId": 115,
+    "TalentSynthesisId": 74,
+    "TalentId": 258
+  },
+  {
+    "TalentSynthesisTalentId": 116,
+    "TalentSynthesisId": 75,
+    "TalentId": 318
+  },
+  {
+    "TalentSynthesisTalentId": 117,
+    "TalentSynthesisId": 75,
+    "TalentId": 319
+  },
+  {
+    "TalentSynthesisTalentId": 118,
+    "TalentSynthesisId": 76,
+    "TalentId": 319
+  },
+  {
+    "TalentSynthesisTalentId": 119,
+    "TalentSynthesisId": 76,
+    "TalentId": 321
+  },
+  {
+    "TalentSynthesisTalentId": 120,
+    "TalentSynthesisId": 77,
+    "TalentId": 318
+  },
+  {
+    "TalentSynthesisTalentId": 121,
+    "TalentSynthesisId": 77,
+    "TalentId": 320
+  },
+  {
+    "TalentSynthesisTalentId": 122,
+    "TalentSynthesisId": 78,
+    "TalentId": 320
+  },
+  {
+    "TalentSynthesisTalentId": 123,
+    "TalentSynthesisId": 78,
+    "TalentId": 321
   }
 ]

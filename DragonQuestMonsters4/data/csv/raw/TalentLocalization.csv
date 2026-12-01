@@ -1268,3 +1268,1596 @@ TalentLocalizationId,TalentId,LanguageCode,Name
 1267,131,ZH-TW,閃電防護ＳＰ
 1268,131,ZH-CN,闪电防护ＳＰ
 1269,131,KO-KR,번개 가드 SP
+1270,108,JP-JP,武術
+1271,108,EN-GB,Martial Maven
+1272,108,FR-FR,Sommité de la savate
+1273,108,IT-IT,Eccellenza marziale
+1274,108,DE-DE,Kampfsport-Koryphäe
+1275,108,ES-ES,Luchador experto
+1276,108,ZH-TW,武術
+1277,108,ZH-CN,武术
+1278,108,KO-KR,무술
+1279,208,JP-JP,かがくしゃ
+1280,208,EN-GB,Mad Scientist
+1281,208,FR-FR,Savant fou
+1282,208,IT-IT,Folle scienza
+1283,208,DE-DE,Verrückter Wissenschaftler
+1284,208,ES-ES,Científico loco
+1285,208,ZH-TW,科學家
+1286,208,ZH-CN,科学家
+1287,208,KO-KR,과학자
+1288,252,JP-JP,和心
+1289,252,EN-GB,Peacemaker
+1290,252,FR-FR,Cœur paisible
+1291,252,IT-IT,Serenità
+1292,252,DE-DE,Harmonisches Herz
+1293,252,ES-ES,Paz mental
+1294,252,ZH-TW,和心
+1295,252,ZH-CN,和心
+1296,252,KO-KR,평정심
+1297,253,JP-JP,プリンス
+1298,253,EN-GB,Prince
+1299,253,FR-FR,Prince
+1300,253,IT-IT,Principe
+1301,253,DE-DE,Prinz
+1302,253,ES-ES,Príncipe
+1303,253,ZH-TW,王子
+1304,253,ZH-CN,王子
+1305,253,KO-KR,왕자
+1306,254,JP-JP,一番槍
+1307,254,EN-GB,Spearhead
+1308,254,FR-FR,Fer de lance
+1309,254,IT-IT,Prima lancia
+1310,254,DE-DE,Speerspitze
+1311,254,ES-ES,Lanza fugaz
+1312,254,ZH-TW,身先士卒
+1313,254,ZH-CN,身先士卒
+1314,254,KO-KR,선두
+1315,255,JP-JP,かけだし術士
+1316,255,EN-GB,Minor Mage
+1317,255,FR-FR,Apprenti sorcier
+1318,255,IT-IT,Apprendista
+1319,255,DE-DE,Zauberlehrling
+1320,255,ES-ES,Aprendiz de hechicería
+1321,255,ZH-TW,新手術士
+1322,255,ZH-CN,新手术士
+1323,255,KO-KR,신출내기 술사
+1324,256,JP-JP,ダークファイター
+1325,256,EN-GB,Dark Soldier
+1326,256,FR-FR,Sombre guerrier
+1327,256,IT-IT,Fosco combattente
+1328,256,DE-DE,Dunkler Kämpfer
+1329,256,ES-ES,Combatiente de las sombras
+1330,256,ZH-TW,黑暗戰士
+1331,256,ZH-CN,黑暗战士
+1332,256,KO-KR,다크 파이터
+1333,257,JP-JP,竜の心得
+1334,257,EN-GB,Wise Dragon
+1335,257,FR-FR,Élite draconique
+1336,257,IT-IT,Squama di drago
+1337,257,DE-DE,Drachenschuppe
+1338,257,ES-ES,Saber dracónico
+1339,257,ZH-TW,龍之片鱗
+1340,257,ZH-CN,龙之片鳞
+1341,257,KO-KR,용의 편린
+1342,258,JP-JP,風の舞
+1343,258,EN-GB,Wind Dancer
+1344,258,FR-FR,Danseur du vent
+1345,258,IT-IT,Danza del vento
+1346,258,DE-DE,Windtänzer
+1347,258,ES-ES,Danza de los vientos
+1348,258,ZH-TW,風舞
+1349,258,ZH-CN,风舞
+1350,258,KO-KR,바람의 춤
+1351,259,JP-JP,奇襲
+1352,259,EN-GB,Sucker Puncher
+1353,259,FR-FR,Assaillant soudain
+1354,259,IT-IT,Imboscata
+1355,259,DE-DE,Wegelagerer
+1356,259,ES-ES,Ataque sorpresa
+1357,259,ZH-TW,奇襲
+1358,259,ZH-CN,奇袭
+1359,259,KO-KR,기습
+1360,142,JP-JP,スタン
+1361,142,EN-GB,Anaesthetist
+1362,142,FR-FR,Anesthésiste
+1363,142,IT-IT,Anestesia
+1364,142,DE-DE,Anästhesist
+1365,142,ES-ES,Anestesista
+1366,142,ZH-TW,暈眩
+1367,142,ZH-CN,晕眩
+1368,142,KO-KR,스턴
+1369,260,JP-JP,パワぷる
+1370,260,EN-GB,Paladin
+1371,260,FR-FR,Forcené farouche
+1372,260,IT-IT,Spotenza
+1373,260,DE-DE,Paladin
+1374,260,ES-ES,Fuerza arrolladora
+1375,260,ZH-TW,威力滿滿
+1376,260,ZH-CN,威力满满
+1377,260,KO-KR,파워탱글
+1378,261,JP-JP,ドラゴンレイジ
+1379,261,EN-GB,Raging Dragon
+1380,261,FR-FR,Dragon enragé
+1381,261,IT-IT,Ira del drago
+1382,261,DE-DE,Drachenzorn
+1383,261,ES-ES,Furia dracónica
+1384,261,ZH-TW,龍之怒
+1385,261,ZH-CN,龙之怒
+1386,261,KO-KR,드래곤 레이지
+1387,262,JP-JP,自然児
+1388,262,EN-GB,Environmentalist
+1389,262,FR-FR,Enfant de la nature
+1390,262,IT-IT,Selvaggio
+1391,262,DE-DE,Kind der Natur
+1392,262,ES-ES,Criatura de la naturaleza
+1393,262,ZH-TW,自然之子
+1394,262,ZH-CN,自然之子
+1395,262,KO-KR,자연의 아이
+1396,263,JP-JP,魔の手
+1397,263,EN-GB,Manipulator
+1398,263,FR-FR,Suppôt du mal
+1399,263,IT-IT,Mano demoniaca
+1400,263,DE-DE,Zauberhand
+1401,263,ES-ES,Travesura maligna
+1402,263,ZH-TW,魔掌
+1403,263,ZH-CN,魔掌
+1404,263,KO-KR,마의 손길
+1405,264,JP-JP,悪霊
+1406,264,EN-GB,Haunter
+1407,264,FR-FR,"Mauvais esprit "
+1408,264,IT-IT,Spirito maligno
+1409,264,DE-DE,Böser Geist
+1410,264,ES-ES,Espíritu maligno
+1411,264,ZH-TW,惡靈
+1412,264,ZH-CN,恶灵
+1413,264,KO-KR,악령
+1414,265,JP-JP,かたぶつ
+1415,265,EN-GB,Block Aide
+1416,265,FR-FR,Formaliste
+1417,265,IT-IT,Capoccione
+1418,265,DE-DE,Spießer
+1419,265,ES-ES,Terquedad
+1420,265,ZH-TW,頑固
+1421,265,ZH-CN,顽固
+1422,265,KO-KR,완강
+1423,266,JP-JP,まどう
+1424,266,EN-GB,Magician
+1425,266,FR-FR,Ensorceleur
+1426,266,IT-IT,Smarrimento
+1427,266,DE-DE,Trickser
+1428,266,ES-ES,Embeleso
+1429,266,ZH-TW,魔道
+1430,266,ZH-CN,魔道
+1431,266,KO-KR,마도
+1432,267,JP-JP,闇戦士
+1433,267,EN-GB,Dark Knight
+1434,267,FR-FR,Guerrier sombre
+1435,267,IT-IT,Guerriero oscuro
+1436,267,DE-DE,Dunkelritter
+1437,267,ES-ES,Beligerante de la oscuridad
+1438,267,ZH-TW,闇戰士
+1439,267,ZH-CN,暗战士
+1440,267,KO-KR,어둠의 전사
+1441,187,JP-JP,インテリ
+1442,187,EN-GB,Smarty-Pants
+1443,187,FR-FR,Petit malin
+1444,187,IT-IT,Gran sagacia
+1445,187,DE-DE,Intelligenzbolzen
+1446,187,ES-ES,Listillo
+1447,187,ZH-TW,知識分子
+1448,187,ZH-CN,知识分子
+1449,187,KO-KR,인텔리
+1450,268,JP-JP,破天荒
+1451,268,EN-GB,Annihilator
+1452,268,FR-FR,Cataclysme vivant
+1453,268,IT-IT,Inaudito
+1454,268,DE-DE,Phänomen
+1455,268,ES-ES,Centella celestial
+1456,268,ZH-TW,破天荒
+1457,268,ZH-CN,破天荒
+1458,268,KO-KR,파천황
+1459,176,JP-JP,ごうけつ
+1460,176,EN-GB,Paragon
+1461,176,FR-FR,Parangon
+1462,176,IT-IT,Forza disperata
+1463,176,DE-DE,Vorbild
+1464,176,ES-ES,Parangón
+1465,176,ZH-TW,豪傑
+1466,176,ZH-CN,豪杰
+1467,176,KO-KR,호걸
+1468,150,JP-JP,クラッシャー
+1469,150,EN-GB,Wrecker
+1470,150,FR-FR,Concasseur
+1471,150,IT-IT,Demolizione
+1472,150,DE-DE,Vandale
+1473,150,ES-ES,Destructor
+1474,150,ZH-TW,粉碎者
+1475,150,ZH-CN,粉碎者
+1476,150,KO-KR,크러셔
+1477,179,JP-JP,マッスル
+1478,179,EN-GB,Musclehead
+1479,179,FR-FR,Gros bras
+1480,179,IT-IT,Forza mentale
+1481,179,DE-DE,Athlet
+1482,179,ES-ES,Musculitos
+1483,179,ZH-TW,肌肉
+1484,179,ZH-CN,肌肉
+1485,179,KO-KR,머슬
+1486,269,JP-JP,サムライ
+1487,269,EN-GB,Samurai
+1488,269,FR-FR,Samouraï
+1489,269,IT-IT,Samurai
+1490,269,DE-DE,Samurai
+1491,269,ES-ES,Samurái
+1492,269,ZH-TW,武士
+1493,269,ZH-CN,武士
+1494,269,KO-KR,사무라이
+1495,167,JP-JP,剣闘士
+1496,167,EN-GB,Duelist
+1497,167,FR-FR,Duelliste
+1498,167,IT-IT,Duello feroce
+1499,167,DE-DE,Duellant
+1500,167,ES-ES,Duelista
+1501,167,ZH-TW,劍鬥士
+1502,167,ZH-CN,剑斗士
+1503,167,KO-KR,검투사
+1504,164,JP-JP,マッドキラー
+1505,164,EN-GB,Maniac
+1506,164,FR-FR,Forcené
+1507,164,IT-IT,Mania
+1508,164,DE-DE,Psychopath
+1509,164,ES-ES,Maniaco
+1510,164,ZH-TW,瘋狂殺手
+1511,164,ZH-CN,疯狂杀手
+1512,164,KO-KR,매드 킬러
+1513,147,JP-JP,ジェネラル
+1514,147,EN-GB,Leading Light
+1515,147,FR-FR,Meneur de troubles
+1516,147,IT-IT,Luce della battaglia
+1517,147,DE-DE,Lichtgestalt
+1518,147,ES-ES,Luz de vanguardia
+1519,147,ZH-TW,將軍
+1520,147,ZH-CN,将军
+1521,147,KO-KR,제너럴
+1522,141,JP-JP,スレイヤー
+1523,141,EN-GB,Slayer
+1524,141,FR-FR,Saigneur
+1525,141,IT-IT,Multimassacro
+1526,141,DE-DE,Kreativer Killer
+1527,141,ES-ES,Ejecutor
+1528,141,ZH-TW,屠夫
+1529,141,ZH-CN,屠宰者
+1530,141,KO-KR,슬레이어
+1531,270,JP-JP,闇討ち
+1532,270,EN-GB,Waylayer
+1533,270,FR-FR,Assaillant sombre
+1534,270,IT-IT,Attacco furtivo
+1535,270,DE-DE,Assassine
+1536,270,ES-ES,Ataque furtivo
+1537,270,ZH-TW,偷襲
+1538,270,ZH-CN,偷袭
+1539,270,KO-KR,야습
+1540,186,JP-JP,デストロイ
+1541,186,EN-GB,Destroyer
+1542,186,FR-FR,Destructeur
+1543,186,IT-IT,Distruzione
+1544,186,DE-DE,Vernichter
+1545,186,ES-ES,Asolador
+1546,186,ZH-TW,毀滅者
+1547,186,ZH-CN,毁灭
+1548,186,KO-KR,디스트로이
+1549,199,JP-JP,呼吸術
+1550,199,EN-GB,Respirator
+1551,199,FR-FR,Sophrologue
+1552,199,IT-IT,Respirazione
+1553,199,DE-DE,Pusteprofi
+1554,199,ES-ES,Respirador
+1555,199,ZH-TW,呼吸術
+1556,199,ZH-CN,呼吸法
+1557,199,KO-KR,호흡술
+1558,162,JP-JP,フレア
+1559,162,EN-GB,Fire Chief
+1560,162,FR-FR,Combattant du feu
+1561,162,IT-IT,Fuoco fatale
+1562,162,DE-DE,Brandmeister
+1563,162,ES-ES,Cienfuegos
+1564,162,ZH-TW,閃焰
+1565,162,ZH-CN,炽焰
+1566,162,KO-KR,플레어
+1567,152,JP-JP,アイスバーン
+1568,152,EN-GB,Cold Snapper
+1569,152,FR-FR,Frigoriste
+1570,152,IT-IT,Freddo pungente
+1571,152,DE-DE,Kälteeinbrecher
+1572,152,ES-ES,Frescales
+1573,152,ZH-TW,凍地術
+1574,152,ZH-CN,冰路
+1575,152,KO-KR,아이스반
+1576,271,JP-JP,きりきり舞
+1577,271,EN-GB,Rug Shredder
+1578,271,FR-FR,Danseur énergique
+1579,271,IT-IT,Danza sublime
+1580,271,DE-DE,Wirbelwind
+1581,271,ES-ES,Danza dinámica
+1582,271,ZH-TW,手忙腳亂
+1583,271,ZH-CN,手忙脚乱
+1584,271,KO-KR,회전 춤
+1585,163,JP-JP,カーニバル
+1586,163,EN-GB,Party Monster
+1587,163,FR-FR,Danseur dérangeant
+1588,163,IT-IT,Anima della festa
+1589,163,DE-DE,Partymonster
+1590,163,ES-ES,Rey de la fiesta
+1591,163,ZH-TW,嘉年華
+1592,163,ZH-CN,狂欢
+1593,163,KO-KR,카니발
+1594,178,JP-JP,ロックスター
+1595,178,EN-GB,Rockin' Roller
+1596,178,FR-FR,Rockstar
+1597,178,IT-IT,Roccia danzante
+1598,178,DE-DE,Rauer Rocker
+1599,178,ES-ES,Lapidador
+1600,178,ZH-TW,搖滾天王
+1601,178,ZH-CN,摇滚明星
+1602,178,KO-KR,록 스타
+1603,144,JP-JP,ポップスター
+1604,144,EN-GB,Pop Idol
+1605,144,FR-FR,Popstar
+1606,144,IT-IT,Idolo del ballo
+1607,144,DE-DE,Popidol
+1608,144,ES-ES,Ídolo pop
+1609,144,ZH-TW,流行天王
+1610,144,ZH-CN,流行明星
+1611,144,KO-KR,팝 스타
+1612,272,JP-JP,烈火
+1613,272,EN-GB,Firebreather
+1614,272,FR-FR,Furie du feu
+1615,272,IT-IT,Fuoco impetuoso
+1616,272,DE-DE,Vorglüher
+1617,272,ES-ES,Fogosidad
+1618,272,ZH-TW,烈火
+1619,272,ZH-CN,烈火
+1620,272,KO-KR,열화
+1621,273,JP-JP,熱狂
+1622,273,EN-GB,Enthusiast
+1623,273,FR-FR,Fou des flammes
+1624,273,IT-IT,Frenesia
+1625,273,DE-DE,Anfacher
+1626,273,ES-ES,Llamas avivadas
+1627,273,ZH-TW,狂熱
+1628,273,ZH-CN,狂热
+1629,273,KO-KR,열광
+1630,148,JP-JP,バーニング
+1631,148,EN-GB,Firebrand
+1632,148,FR-FR,Crâmeur
+1633,148,IT-IT,Marchio di fuoco
+1634,148,DE-DE,Hitzkopf
+1635,148,ES-ES,Atizador
+1636,148,ZH-TW,燃燒
+1637,148,ZH-CN,燃烧
+1638,148,KO-KR,버닝
+1639,185,JP-JP,業火
+1640,185,EN-GB,Pyrotechnician
+1641,185,FR-FR,Pyrotechnicien
+1642,185,IT-IT,Pirotecnica
+1643,185,DE-DE,Pyrotechniker
+1644,185,ES-ES,Pirotécnico
+1645,185,ZH-TW,業火
+1646,185,ZH-CN,业火
+1647,185,KO-KR,업화
+1648,203,JP-JP,フリーズ
+1649,203,EN-GB,Refrigerator
+1650,203,FR-FR,Congélateur
+1651,203,IT-IT,Refrigerazione
+1652,203,DE-DE,Kaltmacher
+1653,203,ES-ES,Refrigerante
+1654,203,ZH-TW,凍結
+1655,203,ZH-CN,冻结
+1656,203,KO-KR,프리즈
+1657,146,JP-JP,魔氷壁
+1658,146,EN-GB,Demoniac
+1659,146,FR-FR,Démoniste
+1660,146,IT-IT,Inferno gelido
+1661,146,DE-DE,Teufelskerl
+1662,146,ES-ES,Demoniaco
+1663,146,ZH-TW,魔冰壁
+1664,146,ZH-CN,魔冰壁
+1665,146,KO-KR,마빙벽
+1666,143,JP-JP,暗闇
+1667,143,EN-GB,Blighter
+1668,143,FR-FR,Mauvais génie
+1669,143,IT-IT,Sciagura
+1670,143,DE-DE,Finsterer Geselle
+1671,143,ES-ES,Sombrío
+1672,143,ZH-TW,黑暗
+1673,143,ZH-CN,黑暗
+1674,143,KO-KR,암흑
+1675,153,JP-JP,ダークホース
+1676,153,EN-GB,Dark Horse
+1677,153,FR-FR,Bête noire
+1678,153,IT-IT,Impeto inatteso
+1679,153,DE-DE,Finstere Gestalt
+1680,153,ES-ES,Caballito ganador
+1681,153,ZH-TW,黑馬
+1682,153,ZH-CN,黑马
+1683,153,KO-KR,다크호스
+1684,137,JP-JP,邪悪
+1685,137,EN-GB,Evil Genius
+1686,137,FR-FR,Génie du mal
+1687,137,IT-IT,Genio del male
+1688,137,DE-DE,Superschurke
+1689,137,ES-ES,Genio del mal
+1690,137,ZH-TW,邪惡
+1691,137,ZH-CN,邪恶
+1692,137,KO-KR,사악
+1693,209,JP-JP,カオス
+1694,209,EN-GB,Agent Provocateur
+1695,209,FR-FR,Non-conformiste
+1696,209,IT-IT,Azione provocatoria
+1697,209,DE-DE,Enfant terrible
+1698,209,ES-ES,Agente provocador
+1699,209,ZH-TW,混沌
+1700,209,ZH-CN,混沌
+1701,209,KO-KR,카오스
+1702,274,JP-JP,神聖
+1703,274,EN-GB,Supersaint
+1704,274,FR-FR,Saint
+1705,274,IT-IT,Sacralità
+1706,274,DE-DE,Heiliger
+1707,274,ES-ES,Sacralidad
+1708,274,ZH-TW,神聖
+1709,274,ZH-CN,神圣
+1710,274,KO-KR,신성
+1711,275,JP-JP,ゴージャス
+1712,275,EN-GB,Headturner
+1713,275,FR-FR,Splendeur incarnée
+1714,275,IT-IT,Sfarzo
+1715,275,DE-DE,Kopfverdreher
+1716,275,ES-ES,Hermosura
+1717,275,ZH-TW,豪華
+1718,275,ZH-CN,豪华
+1719,275,KO-KR,고저스
+1720,207,JP-JP,カリスマ
+1721,207,EN-GB,Bobby-Dazzler
+1722,207,FR-FR,Charmeur
+1723,207,IT-IT,Luminescenza
+1724,207,DE-DE,Umwerfende Schönheit
+1725,207,ES-ES,Deslumbrante
+1726,207,ZH-TW,領袖
+1727,207,ZH-CN,领袖
+1728,207,KO-KR,카리스마
+1729,172,JP-JP,アイドル
+1730,172,EN-GB,Pop Diva
+1731,172,FR-FR,Diva
+1732,172,IT-IT,Stella del ballo
+1733,172,DE-DE,Popdiva
+1734,172,ES-ES,Diva del pop
+1735,172,ZH-TW,偶像
+1736,172,ZH-CN,偶像
+1737,172,KO-KR,아이돌
+1738,216,JP-JP,神の使い
+1739,216,EN-GB,Heavenly Herald
+1740,216,FR-FR,Héraut céleste
+1741,216,IT-IT,Novella celeste
+1742,216,DE-DE,Himmelsbote
+1743,216,ES-ES,Heraldo celestial
+1744,216,ZH-TW,神之使者
+1745,216,ZH-CN,神明使者
+1746,216,KO-KR,신의 사자
+1747,276,JP-JP,スパークル
+1748,276,EN-GB,Sparkler
+1749,276,FR-FR,Être étincelant
+1750,276,IT-IT,Scintillio
+1751,276,DE-DE,Glanzlicht
+1752,276,ES-ES,Brillibrilli
+1753,276,ZH-TW,閃亮光芒
+1754,276,ZH-CN,闪亮光芒
+1755,276,KO-KR,스파클
+1756,139,JP-JP,王道
+1757,139,EN-GB,Just Ruler
+1758,139,FR-FR,Roi probe
+1759,139,IT-IT,Giustizia reale
+1760,139,DE-DE,Gerechter Herrscher
+1761,139,ES-ES,Regente justo
+1762,139,ZH-TW,王道
+1763,139,ZH-CN,王道
+1764,139,KO-KR,왕도
+1765,184,JP-JP,ヒーロー
+1766,184,EN-GB,Charge Leader
+1767,184,FR-FR,Chef énergique
+1768,184,IT-IT,Prima linea
+1769,184,DE-DE,Stürmer
+1770,184,ES-ES,Líder cargante
+1771,184,ZH-TW,英雄
+1772,184,ZH-CN,英雄
+1773,184,KO-KR,히어로
+1774,159,JP-JP,ライトニング
+1775,159,EN-GB,Lightning Rod
+1776,159,FR-FR,Foudre de guerre
+1777,159,IT-IT,Parafulmine
+1778,159,DE-DE,Wetterkundler
+1779,159,ES-ES,Pararrayos
+1780,159,ZH-TW,雷霆
+1781,159,ZH-CN,雷霆
+1782,159,KO-KR,라이트닝
+1783,277,JP-JP,風の加護
+1784,277,EN-GB,Tempest
+1785,277,FR-FR,Béni des brises
+1786,277,IT-IT,Benedizione della brezza
+1787,277,DE-DE,Windgeist
+1788,277,ES-ES,Guardia de los vientos
+1789,277,ZH-TW,風之庇佑
+1790,277,ZH-CN,风之庇佑
+1791,277,KO-KR,바람의 가호
+1792,198,JP-JP,ふうらいぼう
+1793,198,EN-GB,Vagabond
+1794,198,FR-FR,Vagabond
+1795,198,IT-IT,Vagabondaggio
+1796,198,DE-DE,Herumstreicher
+1797,198,ES-ES,Errancia
+1798,198,ZH-TW,浪人
+1799,198,ZH-CN,浪人
+1800,198,KO-KR,방랑자
+1801,149,JP-JP,暴風
+1802,149,EN-GB,Snow Drifter
+1803,149,FR-FR,Grand éventeur
+1804,149,IT-IT,Neve raminga
+1805,149,DE-DE,Schneetreiber
+1806,149,ES-ES,Filomeno
+1807,149,ZH-TW,暴風
+1808,149,ZH-CN,暴风
+1809,149,KO-KR,폭풍
+1810,170,JP-JP,ボマー
+1811,170,EN-GB,Bombshell
+1812,170,FR-FR,Détonateur
+1813,170,IT-IT,Bomba rocciosa
+1814,170,DE-DE,Knalltüte
+1815,170,ES-ES,Bomba
+1816,170,ZH-TW,炸彈客
+1817,170,ZH-CN,炸弹客
+1818,170,KO-KR,보머
+1819,160,JP-JP,ストーム
+1820,160,EN-GB,Storm Chaser
+1821,160,FR-FR,Chasseur de tempête
+1822,160,IT-IT,Condotta tempestosa
+1823,160,DE-DE,Sturmjäger
+1824,160,ES-ES,Cazatormentas
+1825,160,ZH-TW,風暴
+1826,160,ZH-CN,风暴
+1827,160,KO-KR,스톰
+1828,171,JP-JP,水兵
+1829,171,EN-GB,Mariner
+1830,171,FR-FR,Marinier
+1831,171,IT-IT,Marineria
+1832,171,DE-DE,Seebär
+1833,171,ES-ES,Marino
+1834,171,ZH-TW,水兵
+1835,171,ZH-CN,水手
+1836,171,KO-KR,수병
+1837,166,JP-JP,水の安らぎ
+1838,166,EN-GB,Water Baby
+1839,166,FR-FR,Maître-nageur
+1840,166,IT-IT,Acqua medica
+1841,166,DE-DE,Wasserheiler
+1842,166,ES-ES,Aguador bendito
+1843,166,ZH-TW,水之安寧
+1844,166,ZH-CN,水之安稳
+1845,166,KO-KR,물의 안식
+1846,282,JP-JP,深海
+1847,282,EN-GB,Bottom Feeder
+1848,282,FR-FR,Habitant des abysses
+1849,282,IT-IT,Abisso marino
+1850,282,DE-DE,Tiefseetaucher
+1851,282,ES-ES,Zambullida profunda
+1852,282,ZH-TW,深海
+1853,282,ZH-CN,深海
+1854,282,KO-KR,심해
+1855,151,JP-JP,一文字
+1856,151,EN-GB,Hardliner
+1857,151,FR-FR,Boss du bourre-pif
+1858,151,IT-IT,Duro impatto
+1859,151,DE-DE,Hardliner
+1860,151,ES-ES,Inflexible
+1861,151,ZH-TW,一文字
+1862,151,ZH-CN,一文字
+1863,151,KO-KR,한일자
+1864,156,JP-JP,ミステリアス
+1865,156,EN-GB,Enigma
+1866,156,FR-FR,Cachottier
+1867,156,IT-IT,Enigma
+1868,156,DE-DE,Enigma
+1869,156,ES-ES,Enigma
+1870,156,ZH-TW,玄妙
+1871,156,ZH-CN,诡秘
+1872,156,KO-KR,미스테리어스
+1873,169,JP-JP,アクロバット
+1874,169,EN-GB,Vaudevillian
+1875,169,FR-FR,Saltimbanque
+1876,169,IT-IT,Acrobata
+1877,169,DE-DE,Varietékünstler
+1878,169,ES-ES,Vodevillano
+1879,169,ZH-TW,雜技
+1880,169,ZH-CN,杂技
+1881,169,KO-KR,아크로배트
+1882,201,JP-JP,エスパー
+1883,201,EN-GB,Airhead
+1884,201,FR-FR,Voltigeur
+1885,201,IT-IT,Mente eolica
+1886,201,DE-DE,Luftwirbler
+1887,201,ES-ES,Airado
+1888,201,ZH-TW,超能力
+1889,201,ZH-CN,超能力
+1890,201,KO-KR,에스퍼
+1891,161,JP-JP,ジャスティス
+1892,161,EN-GB,Empath
+1893,161,FR-FR,Bras de la Justice
+1894,161,IT-IT,Empatia
+1895,161,DE-DE,Empath
+1896,161,ES-ES,Empático
+1897,161,ZH-TW,正義
+1898,161,ZH-CN,正义
+1899,161,KO-KR,저스티스
+1900,194,JP-JP,つめたいまなざし
+1901,194,EN-GB,Cool Customer
+1902,194,FR-FR,Scruteur glaçant
+1903,194,IT-IT,Tempra glaciale
+1904,194,DE-DE,Kühler Typ
+1905,194,ES-ES,Fresco
+1906,194,ZH-TW,冰冷目光
+1907,194,ZH-CN,冰冷视线
+1908,194,KO-KR,차가운 눈길
+1909,155,JP-JP,怨念
+1910,155,EN-GB,Hater
+1911,155,FR-FR,Sac de bile
+1912,155,IT-IT,Rancore
+1913,155,DE-DE,Hasser
+1914,155,ES-ES,Rencoroso
+1915,155,ZH-TW,怨念
+1916,155,ZH-CN,怨念
+1917,155,KO-KR,원념
+1918,168,JP-JP,ワイルド
+1919,168,EN-GB,Super Naturalist
+1920,168,FR-FR,Super naturaliste
+1921,168,IT-IT,Super naturalismo
+1922,168,DE-DE,Wilde Natur
+1923,168,ES-ES,Supernaturalista
+1924,168,ZH-TW,狂野
+1925,168,ZH-CN,狂野
+1926,168,KO-KR,와일드
+1927,212,JP-JP,ゆうき
+1928,212,EN-GB,Cleric
+1929,212,FR-FR,Ecclésiastique
+1930,212,IT-IT,Supporto sacro
+1931,212,DE-DE,Kleriker
+1932,212,ES-ES,Clérigo
+1933,212,ZH-TW,勇氣
+1934,212,ZH-CN,勇气
+1935,212,KO-KR,용기
+1936,283,JP-JP,ヘビー級
+1937,283,EN-GB,Heavyweight
+1938,283,FR-FR,Combattant colossal
+1939,283,IT-IT,Peso massimo
+1940,283,DE-DE,Schwergewicht
+1941,283,ES-ES,Peso pesado
+1942,283,ZH-TW,重量級
+1943,283,ZH-CN,重量级
+1944,283,KO-KR,헤비급
+1945,284,JP-JP,ましょう
+1946,284,EN-GB,Bewitcher
+1947,284,FR-FR,Créature du mal
+1948,284,IT-IT,Perfidia
+1949,284,DE-DE,Betörer
+1950,284,ES-ES,Criatura de la noche
+1951,284,ZH-TW,魔瘴
+1952,284,ZH-CN,魔瘴
+1953,284,KO-KR,마성
+1954,285,JP-JP,イリュージョン
+1955,285,EN-GB,Illusionist
+1956,285,FR-FR,Illusionniste
+1957,285,IT-IT,Illusione
+1958,285,DE-DE,Illusionist
+1959,285,ES-ES,Espejismo
+1960,285,ZH-TW,幻影
+1961,285,ZH-CN,幻影
+1962,285,KO-KR,일루전
+1963,286,JP-JP,くせもの
+1964,286,EN-GB,Sneak
+1965,286,FR-FR,Chenapan
+1966,286,IT-IT,Furfante
+1967,286,DE-DE,Schleicher
+1968,286,ES-ES,Agonías
+1969,286,ZH-TW,可疑人物
+1970,286,ZH-CN,可疑人物
+1971,286,KO-KR,방심 불가
+1972,287,JP-JP,プレデター
+1973,287,EN-GB,Hunter
+1974,287,FR-FR,Prédateur
+1975,287,IT-IT,Predatore
+1976,287,DE-DE,Jäger
+1977,287,ES-ES,Depredador
+1978,287,ZH-TW,掠食者
+1979,287,ZH-CN,掠食者
+1980,287,KO-KR,프레데터
+1981,288,JP-JP,慈愛
+1982,288,EN-GB,Therapist
+1983,288,FR-FR,Âme charitable
+1984,288,IT-IT,Carità
+1985,288,DE-DE,Therapeut
+1986,288,ES-ES,Piedad salvaje
+1987,288,ZH-TW,慈愛
+1988,288,ZH-CN,慈爱
+1989,288,KO-KR,자애
+1990,154,JP-JP,全体回復
+1991,154,EN-GB,Cure-All
+1992,154,FR-FR,Super guérisseur
+1993,154,IT-IT,Gran rimedio
+1994,154,DE-DE,Allgemeinmediziner
+1995,154,ES-ES,Curalotodo
+1996,154,ZH-TW,全體恢復
+1997,154,ZH-CN,全体恢复
+1998,154,KO-KR,전체 회복
+1999,289,JP-JP,ヴェノム
+2000,289,EN-GB,Infectious Agent
+2001,289,FR-FR,Envenimeur
+2002,289,IT-IT,Fiele
+2003,289,DE-DE,Giftmischer
+2004,289,ES-ES,Veneno
+2005,289,ZH-TW,劇毒
+2006,289,ZH-CN,剧毒
+2007,289,KO-KR,베놈
+2008,290,JP-JP,呪縛
+2009,290,EN-GB,Tormentor
+2010,290,FR-FR,Ensorceleur
+2011,290,IT-IT,Costrizione
+2012,290,DE-DE,Verbanner
+2013,290,ES-ES,Sellado de maldiciones
+2014,290,ZH-TW,咒縛
+2015,290,ZH-CN,咒缚
+2016,290,KO-KR,주박
+2017,291,JP-JP,かく乱
+2018,291,EN-GB,Troublemaker
+2019,291,FR-FR,Agitateur
+2020,291,IT-IT,Scompiglio
+2021,291,DE-DE,Aufbegehrer
+2022,291,ES-ES,Desorden
+2023,291,ZH-TW,擾亂
+2024,291,ZH-CN,扰乱
+2025,291,KO-KR,교란
+2026,180,JP-JP,デビルスマイル
+2027,180,EN-GB,Devil's Advocate
+2028,180,FR-FR,Avocat du diable
+2029,180,IT-IT,Ghigno demoniaco
+2030,180,DE-DE,Advocatus Diaboli
+2031,180,ES-ES,Abogado del diablo
+2032,180,ZH-TW,惡魔微笑
+2033,180,ZH-CN,恶魔微笑
+2034,180,KO-KR,데블 스마일
+2035,140,JP-JP,おじゃま虫
+2036,140,EN-GB,Nuisance
+2037,140,FR-FR,Boulet
+2038,140,IT-IT,Fastidio
+2039,140,DE-DE,Nervtöter
+2040,140,ES-ES,Tostonazo
+2041,140,ZH-TW,麻煩鬼
+2042,140,ZH-CN,捣蛋鬼
+2043,140,KO-KR,방해꾼
+2044,165,JP-JP,死の誘い
+2045,165,EN-GB,Doomsayer
+2046,165,FR-FR,Tourmenteur
+2047,165,IT-IT,Catastrofismo
+2048,165,DE-DE,Unheilsprophet
+2049,165,ES-ES,Profeta fatal
+2050,165,ZH-TW,死亡誘惑
+2051,165,ZH-CN,死之诱惑
+2052,165,KO-KR,죽음의 유혹
+2053,292,JP-JP,てつじん
+2054,292,EN-GB,Hardman
+2055,292,FR-FR,Monstre de fer
+2056,292,IT-IT,Corpore sano
+2057,292,DE-DE,Eisenreibe
+2058,292,ES-ES,Monstruo de acero
+2059,292,ZH-TW,鐵人
+2060,292,ZH-CN,铁人
+2061,292,KO-KR,철인
+2062,293,JP-JP,護身術
+2063,293,EN-GB,Self-Defender
+2064,293,FR-FR,Martialiste
+2065,293,IT-IT,Autodifesa
+2066,293,DE-DE,Selbstverteidiger
+2067,293,ES-ES,Defensa propia
+2068,293,ZH-TW,防身術
+2069,293,ZH-CN,防身术
+2070,293,KO-KR,호신술
+2071,173,JP-JP,プロテクト
+2072,173,EN-GB,Mouth Guard
+2073,173,FR-FR,Surprotecteur
+2074,173,IT-IT,Guardia invalicabile
+2075,173,DE-DE,Sorgenliese
+2076,173,ES-ES,Férulo
+2077,173,ZH-TW,護甲
+2078,173,ZH-CN,防护
+2079,173,KO-KR,프로텍트
+2080,182,JP-JP,ガーディアン
+2081,182,EN-GB,Protector
+2082,182,FR-FR,Bon génie
+2083,182,IT-IT,Protezione
+2084,182,DE-DE,Beschützer
+2085,182,ES-ES,Bienhechor
+2086,182,ZH-TW,守護者
+2087,182,ZH-CN,守护者
+2088,182,KO-KR,가디언
+2089,226,JP-JP,禁術
+2090,226,EN-GB,Heretic
+2091,226,FR-FR,Hérétique
+2092,226,IT-IT,Eresia
+2093,226,DE-DE,Ketzer
+2094,226,ES-ES,Hereje
+2095,226,ZH-TW,禁術
+2096,226,ZH-CN,禁术
+2097,226,KO-KR,금술
+2098,192,JP-JP,神秘
+2099,192,EN-GB,Mystic
+2100,192,FR-FR,Mystique
+2101,192,IT-IT,Misticismo
+2102,192,DE-DE,Mystiker
+2103,192,ES-ES,Místico
+2104,192,ZH-TW,神祕
+2105,192,ZH-CN,神秘
+2106,192,KO-KR,신비
+2107,175,JP-JP,賢者
+2108,175,EN-GB,Sage
+2109,175,FR-FR,Sage
+2110,175,IT-IT,Saggezza strategica
+2111,175,DE-DE,Weiser
+2112,175,ES-ES,Sabio
+2113,175,ZH-TW,賢者
+2114,175,ZH-CN,贤者
+2115,175,KO-KR,현자
+2116,204,JP-JP,絶望
+2117,204,EN-GB,Grump
+2118,204,FR-FR,Ronchonchon
+2119,204,IT-IT,Pessimismo
+2120,204,DE-DE,Miesepeter
+2121,204,ES-ES,Agorero
+2122,204,ZH-TW,絕望
+2123,204,ZH-CN,绝望
+2124,204,KO-KR,절망
+2125,183,JP-JP,ゴッドブレス
+2126,183,EN-GB,Breath Worker
+2127,183,FR-FR,Souffleteur
+2128,183,IT-IT,Varietà respiratoria
+2129,183,DE-DE,Himmlischer Haucher
+2130,183,ES-ES,Alentador fresco
+2131,183,ZH-TW,神之吐息
+2132,183,ZH-CN,神之吐息
+2133,183,KO-KR,갓 브레스
+2134,294,JP-JP,息じごく
+2135,294,EN-GB,Hellish Breather
+2136,294,FR-FR,Souffleur infernal
+2137,294,IT-IT,Respiro fatale
+2138,294,DE-DE,Infernalischer Haucher
+2139,294,ES-ES,Alentador malo
+2140,294,ZH-TW,地獄吐息
+2141,294,ZH-CN,地狱吐息
+2142,294,KO-KR,헬 브레스
+2143,211,JP-JP,守護神
+2144,211,EN-GB,Altruist
+2145,211,FR-FR,Altruiste
+2146,211,IT-IT,Altruismo
+2147,211,DE-DE,Altruist
+2148,211,ES-ES,Altruista
+2149,211,ZH-TW,守護神
+2150,211,ZH-CN,守护神
+2151,211,KO-KR,수호신
+2152,200,JP-JP,ディザスター
+2153,200,EN-GB,Walking Disaster
+2154,200,FR-FR,Désastre ambulant
+2155,200,IT-IT,Disastro ambulante
+2156,200,DE-DE,Wandelnde Katastrophe
+2157,200,ES-ES,Desastre con patas
+2158,200,ZH-TW,災厄
+2159,200,ZH-CN,灾难
+2160,200,KO-KR,디재스터
+2161,210,JP-JP,闘神
+2162,210,EN-GB,Warmonger
+2163,210,FR-FR,Va-t-en-guerre
+2164,210,IT-IT,Strapotere fisico
+2165,210,DE-DE,Kriegstreiber
+2166,210,ES-ES,Señor de la guerra
+2167,210,ZH-TW,鬥神
+2168,210,ZH-CN,斗神
+2169,210,KO-KR,투신
+2170,213,JP-JP,ターミネーター
+2171,213,EN-GB,Pest Controller
+2172,213,FR-FR,Éradicateur
+2173,213,IT-IT,Controllo mostruoso
+2174,213,DE-DE,Kammerjäger
+2175,213,ES-ES,Exterminador de plagas
+2176,213,ZH-TW,終結者
+2177,213,ZH-CN,终结者
+2178,213,KO-KR,터미네이터
+2179,189,JP-JP,武芸百般
+2180,189,EN-GB,Multidisciplinarian
+2181,189,FR-FR,Maître polyvalent
+2182,189,IT-IT,Multidisciplina
+2183,189,DE-DE,Universalgenie
+2184,189,ES-ES,Multidisciplinar
+2185,189,ZH-TW,精通武藝
+2186,189,ZH-CN,精通武艺
+2187,189,KO-KR,무예 백반
+2188,145,JP-JP,神舞
+2189,145,EN-GB,Rug Cutter
+2190,145,FR-FR,Artiste divin
+2191,145,IT-IT,Arte divina
+2192,145,DE-DE,Artist
+2193,145,ES-ES,Artes divinas
+2194,145,ZH-TW,神藝
+2195,145,ZH-CN,神艺
+2196,145,KO-KR,신예
+2197,190,JP-JP,てんのめぐみ
+2198,190,EN-GB,Rainmaker
+2199,190,FR-FR,Faiseur de pluie
+2200,190,IT-IT,Pioggia buona
+2201,190,DE-DE,Regenmacher
+2202,190,ES-ES,Chaparrón
+2203,190,ZH-TW,天賜恩惠
+2204,190,ZH-CN,天之恩惠
+2205,190,KO-KR,하늘의 은혜
+2206,191,JP-JP,皇帝
+2207,191,EN-GB,Sovereign
+2208,191,FR-FR,Souverain
+2209,191,IT-IT,Sovranità
+2210,191,DE-DE,Souverän
+2211,191,ES-ES,Soberano
+2212,191,ZH-TW,皇帝
+2213,191,ZH-CN,皇帝
+2214,191,KO-KR,황제
+2215,295,JP-JP,暴君
+2216,295,EN-GB,Despot
+2217,295,FR-FR,Despote
+2218,295,IT-IT,Despota
+2219,295,DE-DE,Tyrann
+2220,295,ES-ES,Déspota
+2221,295,ZH-TW,暴君
+2222,295,ZH-CN,暴君
+2223,295,KO-KR,폭군
+2224,296,JP-JP,仙術
+2225,296,EN-GB,Guru
+2226,296,FR-FR,Chamane
+2227,296,IT-IT,Arte eremitica
+2228,296,DE-DE,Zauberkünstler
+2229,296,ES-ES,Artes perpetuas
+2230,296,ZH-TW,仙術
+2231,296,ZH-CN,仙术
+2232,296,KO-KR,선술
+2233,297,JP-JP,戦鬼
+2234,297,EN-GB,Berserker
+2235,297,FR-FR,Démon guerrier
+2236,297,IT-IT,Forsennato
+2237,297,DE-DE,Kriegerseele
+2238,297,ES-ES,Devastación
+2239,297,ZH-TW,戰鬼
+2240,297,ZH-CN,战鬼
+2241,297,KO-KR,전귀
+2242,298,JP-JP,海帝
+2243,298,EN-GB,Monarch Marine
+2244,298,FR-FR,Souverain des mers
+2245,298,IT-IT,Re dei mari
+2246,298,DE-DE,Gebieter der See
+2247,298,ES-ES,Gobernante de los mares
+2248,298,ZH-TW,海王
+2249,298,ZH-CN,海王
+2250,298,KO-KR,해왕
+2251,299,JP-JP,神獣カシャル
+2252,299,EN-GB,The Mono-Pod
+2253,299,FR-FR,Tridelfis
+2254,299,IT-IT,Trelfini
+2255,299,DE-DE,Dealfina
+2256,299,ES-ES,trícetos
+2257,299,ZH-TW,神獸卡夏爾
+2258,299,ZH-CN,神兽卡夏尔
+2259,299,KO-KR,신수 카샬
+2260,300,JP-JP,屍騎軍王ゾルデ
+2261,300,EN-GB,Tyriant
+2262,300,FR-FR,Désincarnatus
+2263,300,IT-IT,Tynnar
+2264,300,DE-DE,Rigor
+2265,300,ES-ES,Tiriano
+2266,300,ZH-TW,屍騎軍王佐爾殆
+2267,300,ZH-CN,尸骑军王佐尔德
+2268,300,KO-KR,시기군왕 졸데
+2269,301,JP-JP,覇海軍王ジャコラ
+2270,301,EN-GB,Alizarin
+2271,301,FR-FR,Salamandrin
+2272,301,IT-IT,Marvagio
+2273,301,DE-DE,Molchior
+2274,301,ES-ES,Alizarino
+2275,301,ZH-TW,霸海軍王迦寇拉
+2276,301,ZH-CN,霸海军王迦寇拉
+2277,301,KO-KR,패해군왕 자코라
+2278,302,JP-JP,妖魔軍王ブギー
+2279,302,EN-GB,Booga
+2280,302,FR-FR,Crassius
+2281,302,IT-IT,Bugah
+2282,302,DE-DE,Bughi
+2283,302,ES-ES,Buga
+2284,302,ZH-TW,妖魔軍王布基
+2285,302,ZH-CN,妖魔军王布基
+2286,302,KO-KR,요마군왕 부기
+2287,303,JP-JP,鉄鬼軍王キラゴルド
+2288,303,EN-GB,Gyldygga
+2289,303,FR-FR,Gyldora
+2290,303,IT-IT,Horus
+2291,303,DE-DE,Gylda
+2292,303,ES-ES,Guíldiga
+2293,303,ZH-TW,鐵鬼軍王齊拉格德
+2294,303,ZH-CN,铁鬼军王齐拉格尔德
+2295,303,KO-KR,철귀군왕 키라골드
+2296,304,JP-JP,邪竜軍王ガリンガ
+2297,304,EN-GB,Indignus
+2298,304,FR-FR,Indignus
+2299,304,IT-IT,Indignus
+2300,304,DE-DE,Indignus
+2301,304,ES-ES,Indignus
+2302,304,ZH-TW,邪龍軍王戈林加
+2303,304,ZH-CN,邪龙军王戈林加
+2304,304,KO-KR,사룡군왕 가린가
+2305,305,JP-JP,はくりゅうおう
+2306,305,EN-GB,Alabast Dragon
+2307,305,FR-FR,Dragon d'albâtre
+2308,305,IT-IT,Dragobastro
+2309,305,DE-DE,Alabasterdrache
+2310,305,ES-ES,dracoalabastro
+2311,305,ZH-TW,白龍王
+2312,305,ZH-CN,白龙王
+2313,305,KO-KR,백룡왕
+2314,306,JP-JP,魔戦士ルギウス
+2315,306,EN-GB,Gize the Red
+2316,306,FR-FR,Lugius
+2317,306,IT-IT,Geuse
+2318,306,DE-DE,Geuse der Gepanzerte
+2319,306,ES-ES,"Geuse, el Armado"
+2320,306,ZH-TW,魔戰士路基烏斯
+2321,306,ZH-CN,魔战士路基乌斯
+2322,306,KO-KR,마전사 루기우스
+2323,307,JP-JP,グルゴーマ
+2324,307,EN-GB,Thespidor
+2325,307,FR-FR,Bouffonas
+2326,307,IT-IT,Tragedicus
+2327,307,DE-DE,Thespidor
+2328,307,ES-ES,Mostrofiero
+2329,307,ZH-TW,古爾格瑪
+2330,307,ZH-CN,古尔格玛
+2331,307,KO-KR,구르고마
+2332,218,JP-JP,竜王
+2333,218,EN-GB,The Dragonlord
+2334,218,FR-FR,Lordragon
+2335,218,IT-IT,Dragonlord
+2336,218,DE-DE,Drachenfürst
+2337,218,ES-ES,Draconarius real
+2338,218,ZH-TW,極龍王
+2339,218,ZH-CN,极龙王
+2340,218,KO-KR,용왕
+2341,237,JP-JP,ハーゴン
+2342,237,EN-GB,Hargon
+2343,237,FR-FR,Kaos
+2344,237,IT-IT,Hargon
+2345,237,DE-DE,Hargon
+2346,237,ES-ES,Hargon
+2347,237,ZH-TW,哈貢
+2348,237,ZH-CN,哈贡
+2349,237,KO-KR,하곤
+2350,229,JP-JP,シドー
+2351,229,EN-GB,Malroth
+2352,229,FR-FR,Malroth
+2353,229,IT-IT,Malroth
+2354,229,DE-DE,Malroth
+2355,229,ES-ES,Malroth
+2356,229,ZH-TW,席德
+2357,229,ZH-CN,席德
+2358,229,KO-KR,시도
+2359,202,JP-JP,エビルプリースト
+2360,202,EN-GB,Aamon
+2361,202,FR-FR,Aamon
+2362,202,IT-IT,Aamon
+2363,202,DE-DE,Aamon
+2364,202,ES-ES,Aamon
+2365,202,ZH-TW,邪惡神官
+2366,202,ZH-CN,邪恶神官
+2367,202,KO-KR,이블 프리스트
+2368,235,JP-JP,デスピサロ
+2369,235,EN-GB,Psaro the Manslayer
+2370,235,FR-FR,Psaro l'Exterminateur
+2371,235,IT-IT,Psaro il Massacratore
+2372,235,DE-DE,Psaro der Metzler
+2373,235,ES-ES,Psaro el Carnicero
+2374,235,ZH-TW,死亡皮薩羅
+2375,235,ZH-CN,死亡皮萨罗
+2376,235,KO-KR,데스 피사로
+2377,228,JP-JP,ゲマ
+2378,228,EN-GB,Bishop Ladja
+2379,228,FR-FR,Erebos le Fou
+2380,228,IT-IT,Pope Skriterioska
+2381,228,DE-DE,Bischof Slon
+2382,228,ES-ES,alfil Ladja
+2383,228,ZH-TW,蓋瑪
+2384,228,ZH-CN,盖玛
+2385,228,KO-KR,게마
+2386,308,JP-JP,イブール
+2387,308,EN-GB,King Korol
+2388,308,FR-FR,Roi Korol
+2389,308,IT-IT,Re Krocorov
+2390,308,DE-DE,König Korol
+2391,308,ES-ES,rey Korol
+2392,308,ZH-TW,伊布爾
+2393,308,ZH-CN,伊布尔
+2394,308,KO-KR,이블
+2395,239,JP-JP,ミルドラース
+2396,239,EN-GB,Nimzo
+2397,239,FR-FR,Nimzo
+2398,239,IT-IT,Nimzo
+2399,239,DE-DE,Nimzo
+2400,239,ES-ES,Nimzo
+2401,239,ZH-TW,米爾德拉斯
+2402,239,ZH-CN,米尔德拉斯
+2403,239,KO-KR,밀드라스
+2404,240,JP-JP,ムドー
+2405,240,EN-GB,Murdaw
+2406,240,FR-FR,Meurtor
+2407,240,IT-IT,Lacertow
+2408,240,DE-DE,Mordar
+2409,240,ES-ES,Murdaw
+2410,240,ZH-TW,姆多
+2411,240,ZH-CN,穆都
+2412,240,KO-KR,무도
+2413,234,JP-JP,デスタムーア
+2414,234,EN-GB,Mortamor
+2415,234,FR-FR,Mortamor
+2416,234,IT-IT,Moltomort
+2417,234,DE-DE,Mortamor
+2418,234,ES-ES,Mortamor
+2419,234,ZH-TW,德斯塔穆亞
+2420,234,ZH-CN,德斯塔穆亚
+2421,234,KO-KR,데스타무아
+2422,214,JP-JP,オルゴデミーラ
+2423,214,EN-GB,Orgodemir
+2424,214,FR-FR,Orgodémir
+2425,214,IT-IT,Granvert
+2426,214,DE-DE,Orgodemir
+2427,214,ES-ES,Orgodemir
+2428,214,ZH-TW,歐爾格‧德米勒
+2429,214,ZH-CN,欧尔格·德米勒
+2430,214,KO-KR,오르고 데미라
+2431,236,JP-JP,ドルマゲス
+2432,236,EN-GB,Dhoulmagus
+2433,236,FR-FR,Dhoulmagus
+2434,236,IT-IT,Dhoulmagus
+2435,236,DE-DE,Dhoulmagus
+2436,236,ES-ES,Dhoulmagus
+2437,236,ZH-TW,德爾瑪凱斯
+2438,236,ZH-CN,德尔玛凯斯
+2439,236,KO-KR,도르마게스
+2440,227,JP-JP,暗黒神ラプソーン
+2441,227,EN-GB,Rhapthorne
+2442,227,FR-FR,Rhapthorne
+2443,227,IT-IT,Rhapthorne
+2444,227,DE-DE,Rhapthorne
+2445,227,ES-ES,Rhapthorne
+2446,227,ZH-TW,暗黑神拉普索恩
+2447,227,ZH-CN,暗黑神拉普索恩
+2448,227,KO-KR,암흑신 랩손
+2449,221,JP-JP,グレイナル
+2450,221,EN-GB,Greygnarl
+2451,221,FR-FR,Grizius
+2452,221,IT-IT,Dragriphon
+2453,221,DE-DE,Graugnarz
+2454,221,ES-ES,Dragris
+2455,221,ZH-TW,格雷納爾
+2456,221,ZH-CN,格雷纳尔
+2457,221,KO-KR,그레이날
+2458,223,JP-JP,闇竜バルボロス
+2459,223,EN-GB,Barbarus
+2460,223,FR-FR,Barbarus
+2461,223,IT-IT,Barbarus
+2462,223,DE-DE,Barbarus
+2463,223,ES-ES,Fafnir
+2464,223,ZH-TW,闇龍巴爾博羅斯
+2465,223,ZH-CN,暗龙巴尔波罗斯
+2466,223,KO-KR,암룡 바르바루스
+2467,233,JP-JP,堕天使エルギオス
+2468,233,EN-GB,Corvus
+2469,233,FR-FR,Corvus
+2470,233,IT-IT,Corvus
+2471,233,DE-DE,Corvus
+2472,233,ES-ES,Luzbel
+2473,233,ZH-TW,墮天使艾爾吉奧斯
+2474,233,ZH-CN,堕天使艾尔吉奥斯
+2475,233,KO-KR,타락천사 엘기오스
+2476,231,JP-JP,守護者ラズバーン
+2477,231,EN-GB,Razerburn
+2478,231,FR-FR,Razban
+2479,231,IT-IT,Razban
+2480,231,DE-DE,Rasoban
+2481,231,ES-ES,Magmanio
+2482,231,ZH-TW,守護者拉茲巴恩
+2483,231,ZH-CN,守护者拉祖巴恩
+2484,231,KO-KR,수호자 라즈번
+2485,241,JP-JP,冥獣王ネルゲル
+2486,241,EN-GB,Nelgel the Netherfiend
+2487,241,FR-FR,Infernal Nelgel
+2488,241,IT-IT,Irgel l'Inferdemone
+2489,241,DE-DE,Nelgel der Niederträchtige
+2490,241,ES-ES,Nergel de las Tinieblas
+2491,241,ZH-TW,冥獸王內爾格爾
+2492,241,ZH-CN,冥兽王内尔格尔
+2493,241,KO-KR,명수왕 네르겔
+2494,238,JP-JP,魔軍司令ホメロス
+2495,238,EN-GB,Jasper Unbound
+2496,238,FR-FR,Jasper déchaîné
+2497,238,IT-IT,Malo Jago
+2498,238,DE-DE,General Euklas
+2499,238,ES-ES,Jaspe Desencadenado
+2500,238,ZH-TW,魔軍司令荷梅洛斯
+2501,238,ZH-CN,魔军司令荷梅洛斯
+2502,238,KO-KR,마군사령관 호메로스
+2503,232,JP-JP,大魔王ウルノーガ
+2504,232,EN-GB,"Mordegon, Lord of Shadows"
+2505,232,FR-FR,Mortégor
+2506,232,IT-IT,Mordegon
+2507,232,DE-DE,Fürst der Schatten Hagrimor
+2508,232,ES-ES,Mórdegon
+2509,232,ZH-TW,大魔王兀爾諾加
+2510,232,ZH-CN,大魔王乌尔诺加
+2511,232,KO-KR,대마왕 우르노가
+2512,230,JP-JP,邪神ニズゼルファ
+2513,230,EN-GB,Calasmos
+2514,230,FR-FR,Kalasmos
+2515,230,IT-IT,Calasmos
+2516,230,DE-DE,Khalasmos
+2517,230,ES-ES,Khalasmos
+2518,230,ZH-TW,邪神尼茲傑爾法
+2519,230,ZH-CN,邪神尼兹杰尔法
+2520,230,KO-KR,사신 니즈젤파
+2521,225,JP-JP,キラーマジンガ
+2522,225,EN-GB,Überkilling Machine
+2523,225,FR-FR,Mékanocinglé
+2524,225,IT-IT,Cybercentauro
+2525,225,DE-DE,Obertodmaschine
+2526,225,ES-ES,máquina supermortal
+2527,225,ZH-TW,殺戮魔神
+2528,225,ZH-CN,杀戮魔神
+2529,225,KO-KR,킬러 마징가
+2530,222,JP-JP,じげんりゅう
+2531,222,EN-GB,Wyrmhole Dragon
+2532,222,FR-FR,Dragon du temps
+2533,222,IT-IT,Drago dimensionale
+2534,222,DE-DE,Wyrmlochdrache
+2535,222,ES-ES,guiverno de agujero negro
+2536,222,ZH-TW,次元龍
+2537,222,ZH-CN,次元龙
+2538,222,KO-KR,차원룡
+2539,206,JP-JP,バラモス
+2540,206,EN-GB,Baramos
+2541,206,FR-FR,Baramos
+2542,206,IT-IT,Padramos
+2543,206,DE-DE,Baramos
+2544,206,ES-ES,Baramos
+2545,206,ZH-TW,巴拉莫斯
+2546,206,ZH-CN,巴拉莫斯
+2547,206,KO-KR,바라모스
+2548,309,JP-JP,サージタウス
+2549,309,EN-GB,Sagittar
+2550,309,FR-FR,Sagitaure
+2551,309,IT-IT,Sagitta
+2552,309,DE-DE,Sagittar
+2553,309,ES-ES,Sagitarius
+2554,309,ZH-TW,半人馬機器
+2555,309,ZH-CN,半人马机器
+2556,309,KO-KR,서지타우스
+2557,310,JP-JP,ブオーン
+2558,310,EN-GB,Bjørn
+2559,310,FR-FR,Nhé
+2560,310,IT-IT,Wasen
+2561,310,DE-DE,Björn
+2562,310,ES-ES,Patxi
+2563,310,ZH-TW,布翁
+2564,310,ZH-CN,布翁
+2565,310,KO-KR,부온
+2566,311,JP-JP,ランディオル大帝
+2567,311,EN-GB,Randolfo the Tyrant
+2568,311,FR-FR,Randolfo le Tyran
+2569,311,IT-IT,Randolfo il Tiranno
+2570,311,DE-DE,Randolfo der Tyrann
+2571,311,ES-ES,Randolf el Tirano
+2572,311,ZH-TW,朗迪歐爾大帝
+2573,311,ZH-CN,兰迪欧尔大帝
+2574,311,KO-KR,란디올 대제
+2575,312,JP-JP,グルゴーマ２
+2576,312,EN-GB,Thespidor Revival
+2577,312,FR-FR,Bouffonas bis
+2578,312,IT-IT,Tragedicus Gran Finale
+2579,312,DE-DE,Bühnenfehlleiter Thespidor
+2580,312,ES-ES,Gran Maese Mostrofiero
+2581,312,ZH-TW,凶團長古爾格瑪
+2582,312,ZH-CN,凶团长古尔格玛
+2583,312,KO-KR,흉의 단장 구르고마
+2584,313,JP-JP,邪黒鳥テペル
+2585,313,EN-GB,"Lucifus, the Fallen Eagle"
+2586,313,FR-FR,"Lucifus, l'Aigle déchu"
+2587,313,IT-IT,"Lucifus, Saggio oscuro"
+2588,313,DE-DE,Luzifus der Gefallene
+2589,313,ES-ES,"Lucifus, el alífero corrompido"
+2590,313,ZH-TW,邪黑鳥提佩爾
+2591,313,ZH-CN,邪黑鸟提佩尔
+2592,313,KO-KR,사흑조 테펠
+2593,314,JP-JP,聖鳥テペル
+2594,314,EN-GB,Archeagle Lucifus
+2595,314,FR-FR,L'Archaigle Lucifus
+2596,314,IT-IT,"Lucifus, Saggio alato"
+2597,314,DE-DE,Erzadler Luzifus
+2598,314,ES-ES,"Lucifus, el Sacralífero"
+2599,314,ZH-TW,聖鳥提佩爾
+2600,314,ZH-CN,圣鸟提佩尔
+2601,314,KO-KR,성조 테펠
+2602,315,JP-JP,聖鳥エルロ
+2603,315,EN-GB,Archeagle Michelos
+2604,315,FR-FR,L'Archaigle Michalo
+2605,315,IT-IT,"Milos, Saggio alato"
+2606,315,DE-DE,Erzadler Michelos
+2607,315,ES-ES,"Miquelión, el Sacralífero"
+2608,315,ZH-TW,聖鳥艾魯羅
+2609,315,ZH-CN,圣鸟艾鲁罗
+2610,315,KO-KR,성조 엘로
+2611,243,JP-JP,ゾーマ
+2612,243,EN-GB,Zoma
+2613,243,FR-FR,Zoma
+2614,243,IT-IT,Zoma
+2615,243,DE-DE,Zoma
+2616,243,ES-ES,Zoma
+2617,243,ZH-TW,索瑪
+2618,243,ZH-CN,索玛
+2619,243,KO-KR,조마
+2620,157,JP-JP,神さま
+2621,157,EN-GB,The Almighty
+2622,157,FR-FR,Tout-puissant
+2623,157,IT-IT,Divino
+2624,157,DE-DE,Der Allmächtige
+2625,157,ES-ES,Todopoderoso
+2626,157,ZH-TW,天神
+2627,157,ZH-CN,天神
+2628,157,KO-KR,신
+2629,242,JP-JP,エスターク
+2630,242,EN-GB,Estark
+2631,242,FR-FR,Estark
+2632,242,IT-IT,Estark
+2633,242,DE-DE,Estark
+2634,242,ES-ES,Estark
+2635,242,ZH-TW,艾斯塔克
+2636,242,ZH-CN,艾斯塔克
+2637,242,KO-KR,에스타크
+2638,245,JP-JP,ラーミア
+2639,245,EN-GB,Ramia
+2640,245,FR-FR,Ramia
+2641,245,IT-IT,Ramia
+2642,245,DE-DE,Ramia
+2643,245,ES-ES,Ramia
+2644,245,ZH-TW,拉米亞
+2645,245,ZH-CN,拉米亚
+2646,245,KO-KR,라미아
+2647,217,JP-JP,竜神王
+2648,217,EN-GB,Lord of the Dragovians
+2649,217,FR-FR,Seigneur des Dragoviens
+2650,217,IT-IT,Signore dei Dragoviani
+2651,217,DE-DE,Fürst der Dragovianer
+2652,217,ES-ES,Amo de los Dragovianos
+2653,217,ZH-TW,龍神王
+2654,217,ZH-CN,龙神王
+2655,217,KO-KR,용신왕
+2656,224,JP-JP,しんりゅう
+2657,224,EN-GB,Xenlon
+2658,224,FR-FR,Xenlon
+2659,224,IT-IT,Xenlon
+2660,224,DE-DE,Xenlon
+2661,224,ES-ES,Xenlon
+2662,224,ZH-TW,神龍
+2663,224,ZH-CN,神龙
+2664,224,KO-KR,신룡
+2665,244,JP-JP,ダークドレアム
+2666,244,EN-GB,Nokturnus
+2667,244,FR-FR,Nokturnus
+2668,244,IT-IT,Nokturnus
+2669,244,DE-DE,Nokturnus
+2670,244,ES-ES,Nokturnus
+2671,244,ZH-TW,黑暗朵雷姆
+2672,244,ZH-CN,黑暗朵雷姆
+2673,244,KO-KR,다크 드레암
+2674,316,JP-JP,サージタウス２
+2675,316,EN-GB,Chiron
+2676,316,FR-FR,Kheiron
+2677,316,IT-IT,Trecentauro
+2678,316,DE-DE,Chiron
+2679,316,ES-ES,Queirón
+2680,316,ZH-TW,喀戎
+2681,316,ZH-CN,喀戎
+2682,316,KO-KR,케이론
+2683,317,JP-JP,邪黒鳥テペル２
+2684,317,EN-GB,"Lucifus, Eagle of Death"
+2685,317,FR-FR,"Lucifus, l'Éveillé"
+2686,317,IT-IT,Lucifus risvegliato
+2687,317,DE-DE,Luzifus der Verlorene
+2688,317,ES-ES,"Lucifus, el encumbrado"
+2689,317,ZH-TW,真邪黑鳥提佩爾
+2690,317,ZH-CN,真邪黑鸟提佩尔
+2691,317,KO-KR,진 사흑조 테펠
+2692,174,JP-JP,超回復SP
+2693,174,EN-GB,Supreme Healer
+2694,174,FR-FR,Guérisseur suprême SP
+2695,174,IT-IT,Guarigione suprema
+2696,174,DE-DE,Supererholung
+2697,174,ES-ES,Sanador supremo
+2698,174,ZH-TW,超恢復ＳＰ
+2699,174,ZH-CN,超恢复ＳＰ
+2700,174,KO-KR,슈퍼 회복 SP
+2701,318,JP-JP,混沌術士
+2702,318,EN-GB,Muddlemage
+2703,318,FR-FR,Artisan du chaos
+2704,318,IT-IT,Stregone del caos
+2705,318,DE-DE,Verwirrungsstifter
+2706,318,ES-ES,Fangomago
+2707,318,ZH-TW,混沌術士
+2708,318,ZH-CN,混沌术士
+2709,318,KO-KR,혼돈 술사
+2710,319,JP-JP,黒騎士
+2711,319,EN-GB,Shadow Knight
+2712,319,FR-FR,Chevalier noir
+2713,319,IT-IT,Cavaliere nero
+2714,319,DE-DE,Schwarzer Ritter
+2715,319,ES-ES,Caballero negro
+2716,319,ZH-TW,黑騎士
+2717,319,ZH-CN,黑骑士
+2718,319,KO-KR,흑기사
+2719,320,JP-JP,のぼり竜
+2720,320,EN-GB,Rising Dragon
+2721,320,FR-FR,Dragon ascendant
+2722,320,IT-IT,Dragoascesa
+2723,320,DE-DE,Steigender Drache
+2724,320,ES-ES,Dragón ascendente
+2725,320,ZH-TW,昇龍
+2726,320,ZH-CN,升龙
+2727,320,KO-KR,승천하는 용
+2728,321,JP-JP,大地の踊り子
+2729,321,EN-GB,Shiny Dancer
+2730,321,FR-FR,Danseur de la lumière
+2731,321,IT-IT,Danza lucente
+2732,321,DE-DE,Lichttänzer
+2733,321,ES-ES,Danzante fulgente
+2734,321,ZH-TW,光之舞者
+2735,321,ZH-CN,光之舞者
+2736,321,KO-KR,빛의 무희
+2737,322,JP-JP,覚醒術士
+2738,322,EN-GB,Mega Mage
+2739,322,FR-FR,Maître de l'éveil
+2740,322,IT-IT,Risvegliatore
+2741,322,DE-DE,Erwecker
+2742,322,ES-ES,Iluminación mágica
+2743,322,ZH-TW,覺醒術士
+2744,322,ZH-CN,觉醒术士
+2745,322,KO-KR,각성 술사
+2746,323,JP-JP,剣聖
+2747,323,EN-GB,Swordmaster
+2748,323,FR-FR,Maître épéiste
+2749,323,IT-IT,Maestro di spada
+2750,323,DE-DE,Schwertheiliger
+2751,323,ES-ES,Espada sacra
+2752,323,ZH-TW,劍聖
+2753,323,ZH-CN,剑圣
+2754,323,KO-KR,검성
+2755,324,JP-JP,覇竜
+2756,324,EN-GB,Dominator
+2757,324,FR-FR,Dragon suprême
+2758,324,IT-IT,Drago egemone
+2759,324,DE-DE,Herr der Drachen
+2760,324,ES-ES,Dragón desatado
+2761,324,ZH-TW,霸龍
+2762,324,ZH-CN,霸龙
+2763,324,KO-KR,패룡
+2764,325,JP-JP,スカイダンサー
+2765,325,EN-GB,Heavenly Hoofer
+2766,325,FR-FR,Danseur céleste
+2767,325,IT-IT,Danza celeste
+2768,325,DE-DE,Himmelstänzer
+2769,325,ES-ES,Danza celestial
+2770,325,ZH-TW,天舞
+2771,325,ZH-CN,天舞
+2772,325,KO-KR,천무
+2773,196,JP-JP,スーパーガードSP
+2774,196,EN-GB,Sparkling Warder
+2775,196,FR-FR,Protection géniale SP
+2776,196,IT-IT,Contrasto minore
+2777,196,DE-DE,Schutzmann
+2778,196,ES-ES,Guardián brillante
+2779,196,ZH-TW,超級防護ＳＰ
+2780,196,ZH-CN,超级防护ＳＰ
+2781,196,KO-KR,슈퍼 가드 SP
+2782,197,JP-JP,ウルトラガードSP
+2783,197,EN-GB,Hard Warder
+2784,197,FR-FR,Protection suprême SP
+2785,197,IT-IT,Contrasto elevato
+2786,197,DE-DE,Schutzpatron
+2787,197,ES-ES,Guardián recio
+2788,197,ZH-TW,終極防護ＳＰ
+2789,197,ZH-CN,究极防护ＳＰ
+2790,197,KO-KR,울트라 가드 SP
+2791,195,JP-JP,ミラクルガードSP
+2792,195,EN-GB,Holy Warder
+2793,195,FR-FR,Protection divine SP
+2794,195,IT-IT,Contrasto assoluto
+2795,195,DE-DE,Schutzgott
+2796,195,ES-ES,Guardián sagrado
+2797,195,ZH-TW,奇蹟防護ＳＰ
+2798,195,ZH-CN,奇迹防护ＳＰ
+2799,195,KO-KR,미라클 가드 SP
+2800,326,JP-JP,誘惑の香り
+2801,326,EN-GB,Sweet Dreamer
+2802,326,FR-FR,Fumet délicieux
+2803,326,IT-IT,Aroma ammaliante
+2804,326,DE-DE,Verlockender Duft
+2805,326,ES-ES,Aroma embriagador
+2806,326,ZH-TW,誘惑香味
+2807,326,ZH-CN,诱惑香味
+2808,326,KO-KR,유혹의 향기
+2809,327,JP-JP,悪魔のとりこ
+2810,327,EN-GB,Captive Taster
+2811,327,FR-FR,Envoûtement démoniaque
+2812,327,IT-IT,Tentazione diabolica
+2813,327,DE-DE,Teufelskind
+2814,327,ES-ES,Cautiverio diabólico
+2815,327,ZH-TW,惡魔的俘虜
+2816,327,ZH-CN,恶魔的俘虏
+2817,327,KO-KR,악마의 포로
+2818,328,JP-JP,フリースタイル
+2819,328,EN-GB,Freestyler
+2820,328,FR-FR,Improviste
+2821,328,IT-IT,Freestyle
+2822,328,DE-DE,Freestyle
+2823,328,ES-ES,Improvisación
+2824,328,ZH-TW,自由發揮
+2825,328,ZH-CN,自由发挥
+2826,328,KO-KR,프리 스타일
+2827,329,JP-JP,おたすけヒーロー
+2828,329,EN-GB,Egg of Steel
+2829,329,FR-FR,Héros à la rescousse
+2830,329,IT-IT,Salvataggio eroico
+2831,329,DE-DE,Aushilfsheld
+2832,329,ES-ES,Socorro heroico
+2833,329,ZH-TW,救援英雄
+2834,329,ZH-CN,救援英雄
+2835,329,KO-KR,구조 전문 히어로
+2836,330,JP-JP,Ｖパワー
+2837,330,EN-GB,V. Big Jumper
+2838,330,FR-FR,Grand pouVoir
+2839,330,IT-IT,Viva V
+2840,330,DE-DE,V-Kraft
+2841,330,ES-ES,Potencia V
+2842,330,ZH-TW,Ｖ之力
+2843,330,ZH-CN,Ｖ之力
+2844,330,KO-KR,V 파워
+2845,331,JP-JP,まごころ戦士
+2846,331,EN-GB,Ally of Convenience
+2847,331,FR-FR,Cœur pur
+2848,331,IT-IT,Onestà bellica
+2849,331,DE-DE,Ritterlichkeit
+2850,331,ES-ES,"Integridad marcial "
+2851,331,ZH-TW,真誠戰士
+2852,331,ZH-CN,真诚战士
+2853,331,KO-KR,참된 마음의 전사
+2854,332,JP-JP,コロコロソウル
+2855,332,EN-GB,Serpentine Soul
+2856,332,FR-FR,Lumiâme
+2857,332,IT-IT,Spirito spiritoso
+2858,332,DE-DE,Kullertrieb
+2859,332,ES-ES,Corocorazón
+2860,332,ZH-TW,快樂魂
+2861,332,ZH-CN,快乐魂
+2862,332,KO-KR,코로코로 소울

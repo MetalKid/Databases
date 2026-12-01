@@ -2807,3 +2807,2223 @@ Utilisable une seule fois par combat."
 1638,139,KO-KR,철벽 방어,"궁극의 방어 자세로
 대부분의 대미지를 1/10로 줄인다.
 1회의 전투에서 한 번만 사용 가능."
+1990,196,JP-JP,グランドクロス,"敵全体に　光属性の
+呪文ダメージ（特大）を与える
+ゾンビ系モンスターに効果大"
+1991,196,EN-GB,Pearly Gates,Inflicts extreme light-elemental spell damage on all enemies. Highly effective against monsters in the undead family.
+1992,196,FR-FR,Porte de nacre,"Inflige de très grands dégâts de sort de lumière à tous les ennemis.
+Particulièrement efficace contre les monstres de la famille des morts-vivants."
+1993,196,IT-IT,Amen,Infligge ingenti danni da incantesimo di luce a tutti i nemici. Molto efficace contro i mostri della famiglia dei non-morti.
+1994,196,DE-DE,Perlentor,Fügt sämtlichen Gegnern extremen magischen Lichtschaden zu. Sehr effektiv gegen untote Monster.
+1995,196,ES-ES,Puertas del Paraíso,Inflige daño extremo de conjuro elemental de luz a todos los enemigos. Es muy eficaz contra monstruos de la familia de los no muertos.
+1996,196,ZH-TW,大十字,"對所有敵人造成光屬性的
+咒文傷害（特大）
+對喪屍系怪物效果尤大"
+1997,196,ZH-CN,大十字,"对所有敌人造成光属性的
+咒文伤害（特大）
+对僵尸系怪物效果显著"
+1998,196,KO-KR,그랜드 크로스,"적 전체에 빛 속성
+주문 대미지(특대)를 가한다.
+좀비계 몬스터에게 효과가 크다."
+1999,259,JP-JP,メイルストロム,"敵全体に　水属性の
+呪文ダメージ（大）を与え
+さらに　ときどき
+１ターン動けなくする"
+2000,259,EN-GB,Maelstrom,Inflicts major water-elemental spell damage on all enemies and occasionally stuns them for 1 turn.
+2001,259,FR-FR,Maelström,"Inflige de grands dégâts de sort d'eau à tous les ennemis, et les empêche parfois de bouger pendant 1 tour."
+2002,259,IT-IT,Maelstrom,"Infligge grandi danni da incantesimo d'acqua a tutti i nemici e, a volte, li stordisce per un turno."
+2003,259,DE-DE,Strudel,Fügt sämtlichen Gegnern erheblichen magischen Wasserschaden zu und betäubt sie gelegentlich für eine Runde.
+2004,259,ES-ES,Remolino,Inflige daño grave de conjuro elemental de agua a todos los enemigos y en ocasiones los aturde 1 turno.
+2005,259,ZH-TW,大漩渦,"對所有敵人造成
+水屬性的咒文傷害（大）
+並不時使目標
+無法行動１回合"
+2006,259,ZH-CN,大漩涡,"对所有敌人造成
+水属性的咒文伤害（大）
+并不时使目标
+无法行动１回合"
+2007,259,KO-KR,메일스트롬,"적 전체에 물 속성
+주문 대미지(대)를 가하고
+때때로 1턴 동안
+움직일 수 없게 한다."
+2008,260,JP-JP,メドローア,"敵１体に　火属性と氷結属性のうち
+相手の耐性が　より低い属性で
+呪文ダメージ（特大）を与える"
+2009,260,EN-GB,Frizz Cracker,Inflicts extreme fire- or ice-elemental spell damage on one enemy. The attack assumes whichever elemental type the target is least resistant to.
+2010,260,FR-FR,Flammoglace,Inflige à un ennemi des dégâts extrêmes de l'élément auquel il est le moins résistant entre le feu et la glace.
+2011,260,IT-IT,Fiamma gelida,"Infligge ingenti danni da incantesimo di fuoco o ghiaccio a un solo nemico, preferendo l'elemento a cui il nemico è più vulnerabile."
+2012,260,DE-DE,Knauch,Fügt einem Gegner je nach seiner elementaren Schwäche extremen magischen Feuer- oder Eisschaden zu.
+2013,260,ES-ES,Fuego y hielo,"Inflige daño extremo de conjuro elemental de fuego o hielo a un solo enemigo, según el elemento al que el objetivo sea más débil."
+2014,260,ZH-TW,美德羅亞,"對一個敵人造成火屬性和冰結屬性中
+該敵人抗性較低之屬性的
+咒文傷害（特大）"
+2015,260,ZH-CN,美德罗亚,"对一个敌人造成火属性和冰结属性中
+该敌人抗性较低之属性的
+咒文伤害（特大）"
+2016,260,KO-KR,메드로아,"적 1체에 불 속성과 빙결 속성 중
+상대의 내성이 낮은 속성으로
+주문 대미지(특대)를 가한다."
+2017,195,JP-JP,マダンテ,"すべてのＭＰを解き放ち　敵全体に
+光属性の　究極の呪文ダメージを与える
+ＭＰが高いほど　ダメージも上がる"
+2018,195,EN-GB,Magic Burst,"Uses all remaining MP to inflict massive light-elemental spell damage on all enemies. The more MP the monster has at the time of casting, the greater the damage will be."
+2019,195,FR-FR,Explosion magique,"Consomme tous les PM restants pour infliger des dégâts extrêmes de sort de lumière à tous les ennemis.
+Les dégâts sont proportionnels aux PM restants du monstre incantateur."
+2020,195,IT-IT,Esplosione magica,"Usa tutti i PM rimanenti per infliggere incredibili danni di luce a tutti i nemici. Quanti più PM ha il mostro al momento del lancio della magia, tanto maggiori saranno i danni provocati."
+2021,195,DE-DE,Magieexplosion,"Verbraucht sämtliche übrigen MP, um sämtlichen Gegnern gewaltigen Lichtschaden zuzufügen. Je mehr MP das Monster zum Zeitpunkt des Wirkens hat, desto größer der Schaden."
+2022,195,ES-ES,Explosión mágica,"Usa todo el PM restante para infligir daño elemental de luz masivo a todos los enemigos. Cuanto más PM tenga el monstruo en el momento de lanzarlo, más daño causará."
+2023,195,ZH-TW,瑪達恩特,"解放所有ＭＰ對所有敵人造成
+光屬性的終極咒文傷害
+ＭＰ越高傷害量越高"
+2024,195,ZH-CN,玛达恩特,"释放所有ＭＰ
+对全体敌人造成光属性究极咒文伤害
+ＭＰ越高伤害越高"
+2025,195,KO-KR,마단테,"MP를 모두 방출해 적 전체에
+빛 속성의 궁극 주문 대미지를 가한다.
+MP가 많을수록 대미지도 증가한다."
+2026,193,JP-JP,ベホマズン,仲間全体のＨＰを　２３７～回復する
+2027,193,EN-GB,Omniheal,Restores 237 or more HP to all allies.
+2028,193,FR-FR,Omnisoin,Restaure au moins 237 PV à tous les alliés.
+2029,193,IT-IT,Omnicura,Fa recuperare 237 o più PV a tutti gli alleati.
+2030,193,DE-DE,Megaheilung,Gibt allen Verbündeten mindestens 237<nbsp>LP zurück.
+2031,193,ES-ES,Omnicuración,Devuelve 237 PV o más a todos los aliados.
+2032,193,ZH-TW,貝霍瑪曾,恢復所有夥伴２３７點以上的ＨＰ
+2033,193,ZH-CN,贝霍玛曾,恢复所有伙伴２３７点以上的ＨＰ
+2034,193,KO-KR,베호마즌,동료 전체의 HP를 237 이상 회복한다.
+2035,261,JP-JP,リザオラル,"仲間１体に　死んでしまったときに
+復活する効果を付与する呪文"
+2036,261,EN-GB,Prezing,Allows a single ally to return to life one time should they later die in battle.
+2037,261,FR-FR,Prérappel,Sort conférant à un allié un effet qui le ressuscitera s'il tombe au combat.
+2038,261,IT-IT,Prevital,Riporta automaticamente in vita un alleato se esso cade in battaglia.
+2039,261,DE-DE,Vorsorge,"Belebt einen Verbündeten wieder, falls er fallen sollte."
+2040,261,ES-ES,Prerresurrección,Un conjuro que revive de inmediato a un solo aliado caído.
+2041,261,ZH-TW,里扎奧拉爾,"賦予一個夥伴在死亡時
+復活效果的咒文"
+2042,261,ZH-CN,里扎奥拉尔,"赋予一个伙伴在死亡时
+复活效果的咒文"
+2043,261,KO-KR,리자오랄,"동료 1체에게 사망했을 때
+부활하는 효과를 부여하는 주문."
+2044,199,JP-JP,ヴェレノーマ,"敵全体を猛毒状態にする呪文
+使う仲間モンスターの
+かしこさが高いほど　成功しやすい"
+2045,199,EN-GB,Katoxle,"Severely poisons all enemies. The higher the caster's wisdom, the more likely the spell is to succeed."
+2046,199,FR-FR,Giga-intoxication,"Sort provoquant l'empoisonnement sévère de tous les ennemis.
+Sa réussite est proportionnelle à la sagesse du monstre incantateur."
+2047,199,IT-IT,Letalveleno,"Avvelena gravemente tutti i nemici. Quanto più è alta la Saggezza di chi lancia l'incantesimo, tanto maggiori saranno le probabilità che la magia abbia successo."
+2048,199,DE-DE,Multi-Megainfektion,"Vergiftet sämtliche Gegner schwer. Je höher der Weisheitswert des Wirkers, desto wahrscheinlicher ist es, dass der Zauber erfolgreich ist."
+2049,199,ES-ES,Megamultitox,"Envenena gravemente a todos los enemigos. Cuanta más sabiduría tenga quien lo lance, más probable es que el conjuro tenga éxito."
+2050,199,ZH-TW,維勒諾瑪,"使所有敵人陷入猛毒狀態的咒文
+發動咒文的怪物夥伴
+智力越高越容易成功"
+2051,199,ZH-CN,维勒诺玛,"使全体敌人陷入猛毒状态的咒文
+施展咒文的怪物伙伴智力越高
+咒文越容易成功"
+2052,199,KO-KR,베레노마,"적 전체를 맹독 상태로 만드는 주문.
+사용하는 동료 몬스터의
+총명함이 높을수록 성공 확률이 증가한다."
+2053,179,JP-JP,ザラキ,"敵全体を即死させる呪文
+使う仲間モンスターの
+かしこさが高いほど　成功しやすい"
+2054,179,EN-GB,Thwack,"Kills all enemies instantly. The higher the caster's wisdom, the more likely the spell is to succeed."
+2055,179,FR-FR,Superkill,"Sort provoquant la mort subite de tous les ennemis.
+Sa réussite est proportionnelle à la sagesse du monstre incantateur."
+2056,179,IT-IT,Più in un colpo,"Elimina tutti i nemici istantaneamente. Quanto più è alta la Saggezza di chi lancia l'incantesimo, tanto maggiori saranno le probabilità che la magia abbia successo."
+2057,179,DE-DE,Schwupp,"Befördert sämtliche Gegner sofort ins Jenseits. Je höher der Weisheitswert des Wirkers, desto wahrscheinlicher ist es, dass der Zauber erfolgreich ist."
+2058,179,ES-ES,Multimuerte,"Acaba con todos los enemigos al instante. Cuanta más sabiduría tenga quien lo lance, más probable es que el conjuro tenga éxito."
+2059,179,ZH-TW,扎拉奇,"對所有敵人造成即死效果的咒文
+發動咒文的怪物夥伴
+智力越高越容易成功"
+2060,179,ZH-CN,扎拉奇,"使全体敌人即死的咒文
+施展咒文的怪物伙伴智力越高
+咒文越容易成功"
+2061,179,KO-KR,자라키,"적 전체를 즉사시키는 주문.
+사용하는 동료 몬스터의
+총명함이 높을수록 성공 확률이 증가한다."
+2062,262,JP-JP,グランドネビュラ,"敵全体に　光属性と闇属性のうち
+相手の耐性が　より低い属性で
+ダメージ（中）を与える斬撃"
+2063,262,EN-GB,Solar Flair,A slashing attack that inflicts either medium light- or dark-elemental damage on all enemies. The attack assumes whichever elemental type each target is least resistant to.
+2064,262,FR-FR,Éruption solaire,Attaque tranchante infligeant à tous les ennemis des dégâts moyens de l'élément auquel ils sont le moins résistants entre la lumière et les ténèbres.
+2065,262,IT-IT,Nube solare,"Un fendente che infligge moderati danni di luce o oscurità a tutti i nemici, preferendo l'elemento a cui il nemico è più vulnerabile."
+2066,262,DE-DE,Sonneneruption,"Ein Hieb, der sämtlichen Gegnern je nach ihrer elementaren Schwäche mittleren Licht- oder Dunkelheitsschaden zufügt."
+2067,262,ES-ES,Don solar,"Un ataque cortante que inflige daño medio elemental de luz u oscuridad a todos los enemigos, según el elemento al que los objetivos sean más débiles."
+2068,262,ZH-TW,大星雲,"對所有敵人造成光屬性和闇屬性中
+該敵人抗性較低之屬性的
+傷害（中）的斬擊"
+2069,262,ZH-CN,绚烂星云,"对所有敌人造成光属性和暗属性中
+该敌人抗性较低之属性的
+伤害（中）的斩击"
+2070,262,KO-KR,그랜드 네뷸러,"적 전체에 빛 속성과 어둠 속성 중
+상대의 내성이 낮은 속성으로
+대미지(중)를 가하는 참격."
+2071,176,JP-JP,ギガスラッシュ,"敵１体に　電撃属性の
+ダメージ（極大）を与える
+使う仲間モンスターの
+レベルが高いほど　ダメージも上がる"
+2072,176,EN-GB,Gigaslash,"Inflicts outrageous electrical damage on a single enemy. The higher the user's level, the greater the damage that will be inflicted."
+2073,176,FR-FR,Gigentaille,"Inflige des dégâts extrêmes de foudre à un ennemi.
+Les dégâts sont proportionnels au niveau du monstre utilisateur."
+2074,176,IT-IT,Mega fendente,"Infligge incredibili danni di elettricità a un nemico. Quanto più è alto il livello di chi usa questa tecnica, tanto maggiori saranno i danni inflitti."
+2075,176,DE-DE,Gigahieb,"Fügt einem Gegner ungeheuerlichen Blitzschaden zu. Je höher die Stufe des Benutzers, desto größer der zugefügte Schaden."
+2076,176,ES-ES,Megaestocada,"Inflige daño brutal eléctrico a un solo enemigo. Cuanto mayor sea el nivel de quien lo use, más daño causará."
+2077,176,ZH-TW,光刃斬,"對一個敵人造成
+電擊屬性的傷害（極大）
+發動技能的怪物夥伴
+等級越高傷害量越高"
+2078,176,ZH-CN,光刃斩,"对一个敌人造成
+电击属性的伤害（极大）
+发动技能的怪物伙伴
+等级越高伤害量越高"
+2079,176,KO-KR,기가 슬래시,"적 1체에 전격 속성
+대미지(극대)를 가한다.
+사용하는 동료 몬스터의
+레벨이 높을수록 대미지도 증가한다."
+2080,263,JP-JP,居合一閃,"敵全体に　ダメージ（中）を与え
+相手の特性による効果を受けない斬撃"
+2081,263,EN-GB,Pinpoint Punch,A slashing attack that inflicts medium damage on all enemies and bypasses the effects of their traits.
+2082,263,FR-FR,Éclair tranchant,"Attaque tranchante infligeant des dégâts moyens à tous les ennemis, et ignorant les effets de leurs attributs."
+2083,263,IT-IT,Colpo fulmineo,"Un fendente che infligge moderati danni a tutti i nemici, ignorando gli effetti delle loro capacità."
+2084,263,DE-DE,Blitzschwert,"Ein Hieb, der sämtlichen Gegnern mittleren Schaden zufügt, ohne Statusleiden durch ihre Eigenschaften zu erleiden."
+2085,263,ES-ES,Repaso grupal,Un ataque cortante que inflige daño medio a todos los enemigos. El oponente podría ser inmune según sus efectos.
+2086,263,ZH-TW,拔刀一閃,"對所有敵人造成傷害（中）
+且不受到對方特性效果影響的斬擊"
+2087,263,ZH-CN,拔刀一闪,"对所有敌人造成伤害（中）
+且不受到对方特性效果影响的斩击"
+2088,263,KO-KR,발도일섬,"적 전체에 대미지(중)를 가하는 참격.
+상대의 특성에 의한 효과를 받지 않는다."
+2089,264,JP-JP,ゴールドフィンガー,"敵１体にダメージを与える拳術
+かかっている良い効果を
+ほとんど打ち消す"
+2090,264,EN-GB,Rake 'n' Break,A punching technique that inflicts damage on a single enemy and removes most beneficial effects it may be enjoying.
+2091,264,FR-FR,Toucher de Midas,"Technique de pugilat infligeant des dégâts à un ennemi.
+Dissipe quasiment tous les effets bénéfiques qui lui sont octroyés."
+2092,264,IT-IT,Graffio del terrore,Una tecnica a base di pugni che infligge danni a un nemico e rimuove gli effetti positivi di cui beneficia.
+2093,264,DE-DE,Störender Stupser,Fügt einem Gegner Schaden zu und neutralisiert die meisten positiven Statuseffekte.
+2094,264,ES-ES,Dedo de oro,Una técnica pugilística que inflige daño a un solo enemigo y elimina la mayoría de sus efectos beneficiosos.
+2095,264,ZH-TW,金手指,"對一個敵人造成傷害的拳術
+消除敵人身上
+大部分的增益效果"
+2096,264,ZH-CN,金手指,"对一个敌人造成伤害的拳术
+消除敌人身上
+大部分的增益效果"
+2097,264,KO-KR,골드 핑거,"적 1체에 대미지를 가하는 권술.
+걸려 있는 좋은 효과를
+대부분 제거한다."
+2098,265,JP-JP,必中拳,"敵１体にダメージを与える拳術
+相手の防御　みがわり　回避を
+無視して攻撃する"
+2099,265,EN-GB,Hawkeye Claw,"A punching technique that inflicts damage on a single enemy, regardless of whether the enemy is defending, protecting allies, or avoiding attacks."
+2100,265,FR-FR,Griffe personnelle,"Technique de pugilat infligeant des dégâts à un ennemi.
+Ignore sa défense, Altruisme et son esquive."
+2101,265,IT-IT,Artiglio infallibile,"Una tecnica a base di pugni che infligge danni a un nemico ignorandone Difesa, Protezione e Schivata."
+2102,265,DE-DE,Treffgenaue Klaue,"Eine Schlagtechnik, die einem Gegner Schaden zufügt. Der Angriff umgeht die Abwehr, Selbstlosigkeit und das Ausweichen des Gegners."
+2103,265,ES-ES,Garra certera,"Una técnica pugilística que inflige daño a un solo enemigo e ignora su defensa, guardia y evasión."
+2104,265,ZH-TW,必中拳,"對一個敵人造成傷害的拳術
+可無視目標的防禦、替身
+和閃避效果進行攻擊"
+2105,265,ZH-CN,必中拳,"对一个敌人造成伤害的拳术
+可无视目标的防御、替身
+和闪避效果进行攻击"
+2106,265,KO-KR,필중권,"적 1체에 대미지를 가하는 권술.
+상대의 방어, 대신 맞기, 회피를
+무시하고 공격한다."
+2107,266,JP-JP,ゴッドスマッシュ,"敵１体に　光属性の
+ダメージ（大）を与える拳術"
+2108,266,EN-GB,Hand of God,A punching technique that inflicts major light-elemental damage on a single enemy.
+2109,266,FR-FR,Main de dieu,Technique de pugilat infligeant de grands dégâts de lumière à un ennemi.
+2110,266,IT-IT,Mano divina,Una tecnica a base di pugni che infligge grandi danni di luce a un nemico.
+2111,266,DE-DE,Hand Gottes,"Ein Schlag, der einem Gegner schweren Lichtschaden zufügt."
+2112,266,ES-ES,Mano de Dios,Una técnica pugilística que inflige daño grave elemental de luz a un solo enemigo.
+2113,266,ZH-TW,天神猛擊,"對一個敵人造成
+光屬性傷害（大）的拳術"
+2114,266,ZH-CN,天神猛击,"对一个敌人造成
+光属性伤害（大）的拳术"
+2115,266,KO-KR,갓 스매시,"적 1체에 빛 속성
+대미지(대)를 가하는 권술."
+2116,267,JP-JP,魔神乱打,"敵を選ばず　４回連続でダメージを与える打撃
+会心のいちげきも出やすいが
+反面　ミスも多くなる"
+2117,267,EN-GB,Critical Gambit,"A smashing attack that targets enemies at random, 4 times in total. Each strike has a high likelihood of missing, but an increased chance of inflicting a critical hit when it succeeds."
+2118,267,FR-FR,Frappe démonique,"Attaque contondante infligeant 4 fois de suite des dégâts à un ennemi au hasard. Les chances de coup critique sont augmentées, mais en contrepartie, le risque de rater est également accru."
+2119,267,IT-IT,Furia demoniaca,"Un impatto che infligge danni per 4 volte a dei nemici a caso.
+Ha una maggiore probabilità di sferrare colpi critici, ma aumenta anche la probabilità di colpi mancati."
+2120,267,DE-DE,Teufelstrommeln,"Ein wuchtiger Angriff, der zufällig ausgewählten Gegnern insgesamt 4-mal Schaden zufügt. Der Angriff geht oft daneben, doch wenn er landet, ist die Chance auf einen kritischen Treffer höher als normal."
+2121,267,ES-ES,Rabia demoniaca,"Un ataque de impacto que inflige daño a enemigos al azar 4 veces en total. Cada ataque tiene muchas probabilidades de no tener éxito, pero también muchas de infligir un golpe crítico si acierta."
+2122,267,ZH-TW,魔神亂打,"對隨機敵人連續造成４次傷害的打擊
+容易觸發會心一擊
+但相對地也容易發生失誤"
+2123,267,ZH-CN,魔神乱打,"对随机敌人连续造成４次伤害的打击
+容易触发会心一击
+但相对地也容易发生失误"
+2124,267,KO-KR,마신 난타,"적을 특정하지 않고 4회 연속으로 대미지를 가하는 타격.
+회심의 일격이 나올 확률이 높지만
+빗나갈 확률도 높아진다."
+2125,181,JP-JP,タナトスムーチョ,"敵全体に　ダメージを与える
+毒　猛毒　マヒ状態の敵には
+より大きなダメージを与えられる"
+2126,181,EN-GB,Multi-Victimiser,"Damages all enemies. Highly effective against enemies that are poisoned, severely poisoned or paralysed."
+2127,181,FR-FR,Multicoupe franche,"Inflige des dégâts à tous les ennemis. Les dégâts sont augmentés si les ennemis subissent l'empoisonnement, l'empoisonnement sévère ou la paralysie."
+2128,181,IT-IT,Multicolpo di Thanatos,"Infligge danni a tutti i nemici. Molto efficace contro i mostri avvelenati, gravemente avvelenati o paralizzati."
+2129,181,DE-DE,Multi-Thanatos-Terror,"Fügt sämtlichen Gegnern Schaden zu. Sehr effektiv gegen vergiftete, schwer vergiftete oder gelähmte Gegner."
+2130,181,ES-ES,Multivictimización,"Inflige daño a todos los enemigos. Es muy eficaz contra los enemigos envenados, envenenados gravemente o paralizados."
+2131,181,ZH-TW,死神姆喬,"對所有敵人造成傷害
+對陷入中毒、猛毒、麻痺狀態的敵人
+造成更高的傷害"
+2132,181,ZH-CN,死神姆乔,"对全体敌人造成伤害
+如果敌人处于中毒、猛毒、麻痹状态
+则能造成更高伤害"
+2133,181,KO-KR,타나토스 무초,"적 전체에 대미지를 가한다.
+독, 맹독, 마비 상태인 적에게는
+더 큰 대미지를 가할 수 있다."
+2134,178,JP-JP,ヒュプノスムーチョ,"敵全体に　ダメージを与える
+眠り　混乱状態の敵には
+より大きなダメージを与えられる"
+2135,178,EN-GB,Multi-Persecutter,Damages all enemies. Highly effective against enemies that are asleep or confused.
+2136,178,FR-FR,Multipersécutter,Inflige des dégâts à tous les ennemis. Les dégâts sont augmentés si les ennemis subissent le sommeil ou la confusion.
+2137,178,IT-IT,Multilama ipnotica,Infligge danni a tutti i nemici. Molto efficace contro i mostri addormentati o confusi.
+2138,178,DE-DE,Multi-Züchtiger,Fügt sämtlichen Gegnern Schaden zu. Sehr effektiv gegen eingeschlafene oder verwirrte Gegner.
+2139,178,ES-ES,Multicortasueños,Inflige daño a todos los enemigos. Es muy eficaz contra los enemigos dormidos o confusos.
+2140,178,ZH-TW,睡神姆喬,"對所有敵人造成傷害
+對陷入睡眠、混亂狀態的敵人
+造成更高的傷害"
+2141,178,ZH-CN,睡神姆乔,"对全体敌人造成伤害
+如果敌人处于沉睡、混乱状态
+则能造成更高伤害"
+2142,178,KO-KR,휘프노스 무초,"적 전체에 대미지를 가한다.
+수면, 혼란 상태인 적에게는
+더 큰 대미지를 가할 수 있다."
+2143,268,JP-JP,火炎竜,"敵全体に　火属性の
+ダメージ（極大）を与える
+使う仲間モンスターの
+レベルが高いほど　ダメージも上がる"
+2144,268,EN-GB,Cremate,"Inflicts outrageous fire-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted."
+2145,268,FR-FR,Crémation,"Inflige des dégâts extrêmes de feu à tous les ennemis.
+Les dégâts sont proportionnels au niveau du monstre utilisateur."
+2146,268,IT-IT,Cremazione,"Infligge incredibili danni di fuoco a tutti i nemici. Quanto più è alto il livello di chi usa questa tecnica, tanto maggiori saranno i danni inflitti."
+2147,268,DE-DE,Einäschern,"Fügt sämtlichen Gegnern ungeheuerlichen Feuerschaden zu. Je höher die Stufe des Benutzers, desto größer der zugefügte Schaden."
+2148,268,ES-ES,Cremación,"Inflige daño brutal elemental de fuego a todos los enemigos. Cuanto mayor sea el nivel de quien lo use, más daño causará."
+2149,268,ZH-TW,火炎龍,"對所有敵人造成
+火屬性的傷害（極大）
+發動技能的怪物夥伴
+等級越高傷害量越高"
+2150,268,ZH-CN,火炎龙,"对所有敌人造成
+火属性的伤害（极大）
+发动技能的怪物伙伴
+等级越高伤害量越高"
+2151,268,KO-KR,화염룡,"적 전체에 불 속성
+대미지(극대)를 가한다.
+사용하는 동료 몬스터의
+레벨이 높을수록 대미지도 증가한다."
+2152,188,JP-JP,つなみ,"敵全体に　水属性の
+ダメージ（極大）を与える
+使う仲間モンスターの
+レベルが高いほど　ダメージも上がる"
+2153,188,EN-GB,Tidal Wave,"Inflicts outrageous water-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted."
+2154,188,FR-FR,Raz-de-marée,"Inflige des dégâts extrêmes d'eau à tous les ennemis.
+Les dégâts sont proportionnels au niveau du monstre utilisateur."
+2155,188,IT-IT,Megaonda,"Infligge incredibili danni d'acqua a tutti i nemici. Quanto più è alto il livello di chi usa questa tecnica, tanto maggiori saranno i danni inflitti."
+2156,188,DE-DE,Flutwelle,"Fügt sämtlichen Gegnern ungeheuerlichen Wasserschaden zu. Je höher die Stufe des Benutzers, desto größer der zugefügte Schaden."
+2157,188,ES-ES,Corriente,"Inflige daño brutal elemental de agua a todos los enemigos. Cuanto mayor sea el nivel de quien lo use, más daño causará."
+2158,188,ZH-TW,海嘯,"對所有敵人造成
+水屬性的傷害（極大）
+發動技能的怪物夥伴
+等級越高傷害量越高"
+2159,188,ZH-CN,海啸,"对所有敌人造成
+水属性的伤害（极大）
+发动技能的怪物伙伴
+等级越高伤害量越高"
+2160,188,KO-KR,해일,"적 전체에 물 속성
+대미지(극대)를 가한다.
+사용하는 동료 몬스터의
+레벨이 높을수록 대미지도 증가한다."
+2161,269,JP-JP,トルネード,"敵全体に　風属性の
+ダメージ（極大）を与える
+使う仲間モンスターの
+レベルが高いほど　ダメージも上がる"
+2162,269,EN-GB,Wind Shear,"Inflicts outrageous wind-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted."
+2163,269,FR-FR,Virecloque,"Inflige des dégâts extrêmes de vent à tous les ennemis.
+Les dégâts sont proportionnels au niveau du monstre utilisateur."
+2164,269,IT-IT,Colpo d'aria,"Infligge incredibili danni di vento a tutti i nemici. Quanto più è alto il livello di chi usa questa tecnica, tanto maggiori saranno i danni inflitti."
+2165,269,DE-DE,Windschere,"Fügt sämtlichen Gegnern ungeheuerlichen Windschaden zu. Je höher die Stufe des Benutzers, desto größer der zugefügte Schaden."
+2166,269,ES-ES,Golpe de viento,"Inflige daño brutal elemental de viento a todos los enemigos. Cuanto mayor sea el nivel de quien lo use, más daño causará."
+2167,269,ZH-TW,龍捲風,"對所有敵人造成
+風屬性的傷害（極大）
+發動技能的怪物夥伴
+等級越高傷害量越高"
+2168,269,ZH-CN,龙卷风,"对所有敌人造成
+风属性的伤害（极大）
+发动技能的怪物伙伴
+等级越高伤害量越高"
+2169,269,KO-KR,토네이도,"적 전체에 바람 속성
+대미지(극대)를 가한다.
+사용하는 동료 몬스터의
+레벨이 높을수록 대미지도 증가한다."
+2170,270,JP-JP,氷結のじゅばく,"敵全体に　氷結属性の
+ダメージ（極大）を与え
+さらに　ときどき
+４～７ターン　素早さを下げる"
+2171,270,EN-GB,Slowstorm,Inflicts outrageous ice-elemental damage on all enemies and occasionally lowers their agility for 4 to 7 turns.
+2172,270,FR-FR,Entrave cristalline,"Inflige de très grands dégâts de glace à tous les ennemis, et réduit parfois leur agilité pendant 4 à 7 tours."
+2173,270,IT-IT,Tomba di ghiaccio,"Infligge incredibili danni di ghiaccio a tutti i nemici e, a volte, riduce la loro Agilità per 4-7 turni."
+2174,270,DE-DE,Kristalline Bindung,Fügt sämtlichen Gegnern ungeheuerlichen Eisschaden zu und senkt gelegentlich für 4 bis 7<nbsp>Runden ihre Flinkheit.
+2175,270,ES-ES,Atadura cristalina,"Inflige daño brutal elemental de hielo a todos los enemigos. Además, en ocasiones reduce la agilidad de 4 a 7 turnos."
+2176,270,ZH-TW,冰結咒縛,"對所有敵人造成
+冰結屬性的傷害（極大）
+並不時降低其速度
+持續４～７回合"
+2177,270,ZH-CN,冰结咒缚,"对所有敌人造成
+冰结属性的伤害（极大）
+并不时降低其敏捷
+持续４～７回合"
+2178,270,KO-KR,빙결의 주박,"적 전체에 빙결 속성
+대미지(극대)를 가한다.
+때때로 4~7턴 동안
+민첩함을 감소시킨다."
+2179,198,JP-JP,がんせきおとし,"敵全体に　地属性の
+ダメージ（特大）を与える
+使う仲間モンスターの
+レベルが高いほど　ダメージも上がる"
+2180,198,EN-GB,Boulder Toss,Inflicts extreme earth-elemental damage on all enemies. A higher level increases damage output.
+2181,198,FR-FR,Rock 'n' Roll,"Inflige de très grands dégâts de terre à tous les ennemis.
+Les dégâts sont proportionnels au niveau du monstre utilisateur."
+2182,198,IT-IT,Lancio del masso,"Infligge ingenti danni di terra a tutti i nemici. Quanto più è alto il livello di chi usa questa tecnica, tanto maggiori saranno i danni inflitti."
+2183,198,DE-DE,Felsenwurf,"Fügt sämtlichen Gegnern extremen Erdschaden zu. Je höher die Stufe des Benutzers, desto größer der zugefügte Schaden."
+2184,198,ES-ES,Lanzamiento de roca,"Inflige daño extremo elemental de tierra a todos los enemigos. Cuanto mayor sea el nivel de quien lo use, más daño causará."
+2185,198,ZH-TW,岩石落,"對所有敵人造成
+地屬性的傷害（特大）
+發動此技能的怪物夥伴
+等級越高傷害量越高"
+2186,198,ZH-CN,岩石落,"对所有敌人造成
+地属性的伤害（特大）
+发动此技能的怪物伙伴
+等级越高造成伤害越大"
+2187,198,KO-KR,암석 떨구기,"적 전체에 땅 속성
+대미지(특대)를 가한다.
+사용하는 동료 몬스터의
+레벨이 높을수록 대미지도 증가한다."
+2188,191,JP-JP,ビッグバン,"敵全体に　爆発属性の
+ダメージ（極大）を与える
+使う仲間モンスターの
+レベルが高いほど　ダメージも上がる"
+2189,191,EN-GB,Big Banga,"Inflicts outrageous explosive damage on all enemies. The higher the user's level, the greater the damage that will be inflicted."
+2190,191,FR-FR,Mégabanga,"Inflige des dégâts extrêmes d'explosion à tous les ennemis.
+Les dégâts sont proportionnels au niveau du monstre utilisateur."
+2191,191,IT-IT,Big Bang,"Infligge incredibili danni esplosivi a tutti i nemici. Quanto più è alto il livello di chi usa questa tecnica, tanto maggiori saranno i danni inflitti."
+2192,191,DE-DE,Urknall,"Fügt sämtlichen Gegnern ungeheuerlichen Explosionsschaden zu. Je höher die Stufe des Benutzers, desto größer der zugefügte Schaden."
+2193,191,ES-ES,Big Bang,"Inflige daño brutal de explosión a todos los enemigos. Cuanto mayor sea el nivel de quien lo use, más daño causará."
+2194,191,ZH-TW,宇宙大爆炸,"對所有敵人造成
+爆炸屬性的傷害（極大）
+發動技能的怪物夥伴
+等級越高傷害量越高"
+2195,191,ZH-CN,宇宙大爆炸,"对所有敌人造成
+爆炸属性的伤害（极大）
+发动技能的怪物伙伴
+等级越高伤害量越高"
+2196,191,KO-KR,빅뱅,"적 전체에 폭발 속성
+대미지(극대)를 가한다.
+사용하는 동료 몬스터의
+레벨이 높을수록 대미지도 증가한다."
+2197,177,JP-JP,ジゴスパーク,"敵全体に　電撃属性の
+ダメージ（極大）を与える
+使う仲間モンスターの
+レベルが高いほど　ダメージも上がる"
+2198,177,EN-GB,Lightning Storm,"Inflicts outrageous electrical damage on all enemies. The higher the user's level, the greater the damage that will be inflicted."
+2199,177,FR-FR,Orage d'éclairs,"Inflige des dégâts extrêmes de foudre à tous les ennemis.
+Les dégâts sont proportionnels au niveau du monstre utilisateur."
+2200,177,IT-IT,Tempesta di fulmini,"Infligge incredibili danni elettrici a tutti i nemici. Quanto più è alto il livello di chi usa questa tecnica, tanto maggiori saranno i danni inflitti."
+2201,177,DE-DE,Blitzgewitter,"Fügt sämtlichen Gegnern ungeheuerlichen Blitzschaden zu. Je höher die Stufe des Benutzers, desto größer der zugefügte Schaden."
+2202,177,ES-ES,Tormenta luminosa,"Inflige daño brutal eléctrico a todos los enemigos. Cuanto mayor sea el nivel de quien lo use, más daño causará."
+2203,177,ZH-TW,地獄雷打,"對所有敵人造成
+電擊屬性的傷害（極大）
+發動技能的怪物夥伴
+等級越高傷害量越高"
+2204,177,ZH-CN,地狱雷打,"对所有敌人造成
+电击属性的伤害（极大）
+发动技能的怪物伙伴
+等级越高伤害量越高"
+2205,177,KO-KR,지오 스파크,"적 전체에 전격 속성
+대미지(극대)를 가한다.
+사용하는 동료 몬스터의
+레벨이 높을수록 대미지도 증가한다."
+2206,197,JP-JP,流星,"敵全体に　光属性の
+ダメージ（中）を与える
+使う仲間モンスターの
+レベルが高いほど　ダメージも上がる"
+2207,197,EN-GB,Starfall,"Inflicts medium light-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted."
+2208,197,FR-FR,Désastre,"Inflige des dégâts moyens de lumière à tous les ennemis.
+Les dégâts sont proportionnels au niveau du monstre utilisateur."
+2209,197,IT-IT,Stella cadente,"Infligge moderati danni di luce a tutti i nemici. Quanto più è alto il livello di chi usa questa tecnica, tanto maggiori saranno i danni inflitti."
+2210,197,DE-DE,Sternensturz,"Fügt sämtlichen Gegnern mittleren Lichtschaden zu. Je höher die Stufe des Benutzers, desto größer der zugefügte Schaden."
+2211,197,ES-ES,Lluvia de meteoritos,"Inflige daño medio elemental de luz a todos los enemigos. Cuanto mayor sea el nivel de quien lo use, más daño causará."
+2212,197,ZH-TW,流星,"對所有敵人造成
+光屬性的傷害（中）
+發動技能的怪物夥伴
+等級越高傷害量越高"
+2213,197,ZH-CN,流星,"对所有敌人造成
+光属性的伤害（中）
+发动技能的怪物伙伴
+等级越高伤害量越高"
+2214,197,KO-KR,유성,"적 전체에 빛 속성
+대미지(중)를 가한다.
+사용하는 동료 몬스터의
+레벨이 높을수록 대미지도 증가한다."
+2215,192,JP-JP,アビスハンド,"敵全体に　闇属性の
+ダメージ（極大）を与える
+使う仲間モンスターの
+レベルが高いほど　ダメージも上がる"
+2216,192,EN-GB,Bad Hand,"Inflicts outrageous dark-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted."
+2217,192,FR-FR,Mauvaise main,"Inflige des dégâts extrêmes de ténèbres à tous les ennemis.
+Les dégâts sont proportionnels au niveau du monstre utilisateur."
+2218,192,IT-IT,Mano pesante,"Infligge incredibili danni di oscurità a tutti i nemici. Quanto più è alto il livello di chi usa questa tecnica, tanto maggiori saranno i danni inflitti."
+2219,192,DE-DE,Hand der Heimsuchung,"Fügt sämtlichen Gegnern ungeheuerlichen Dunkelheitsschaden zu. Je höher die Stufe des Benutzers, desto größer der zugefügte Schaden."
+2220,192,ES-ES,Mala mano,"Inflige daño brutal elemental de oscuridad a todos los enemigos. Cuanto mayor sea el nivel de quien lo use, más daño causará."
+2221,192,ZH-TW,深淵之手,"對所有敵人造成
+闇屬性的傷害（極大）
+發動技能的怪物夥伴
+等級越高傷害量越高"
+2222,192,ZH-CN,深渊之手,"对所有敌人造成
+暗属性的伤害（极大）
+发动技能的怪物伙伴
+等级越高伤害量越高"
+2223,192,KO-KR,어비스 핸드,"적 전체에 어둠 속성
+대미지(극대)를 가한다.
+사용하는 동료 몬스터의
+레벨이 높을수록 대미지도 증가한다."
+2224,190,JP-JP,はかいのひとみ,"ひとみから光線を放ち
+敵全体に　ダメージ（特大）を与える
+使う仲間モンスターの
+レベルが高いほど　ダメージも上がる"
+2225,190,EN-GB,Withering Look,"Shoots a beam from the eyes that inflicts extreme damage on all enemies. The higher the user's level, the greater the damage that will be inflicted."
+2226,190,FR-FR,Regard inquisiteur,"Tire un rayon de lumière avec les yeux, infligeant de très grands dégâts à tous les ennemis.
+Les dégâts sont proportionnels au niveau du monstre utilisateur."
+2227,190,IT-IT,Sguardo spietato,"Spara dagli occhi un raggio che infligge ingenti danni a tutti i nemici. Quanto più è alto il livello di chi usa questa tecnica, tanto maggiori saranno i danni inflitti."
+2228,190,DE-DE,Vernichtender Blick,"Verschießt aus den Augen einen Strahl, der sämtlichen Gegnern extremen Schaden zufügt. Je höher die Stufe des Benutzers, desto größer der zugefügte Schaden."
+2229,190,ES-ES,Mirada marchitadora,"Lanza un rayo por los ojos que inflige daño extremo a todos los enemigos. Cuanto mayor sea el nivel de quien lo use, más daño causará."
+2230,190,ZH-TW,破壞之瞳,"從瞳孔中射出光線
+對所有敵人造成傷害（特大）
+發動技能的怪物夥伴
+等級越高傷害量越高"
+2231,190,ZH-CN,破坏之瞳,"从瞳孔中射出光线
+对所有敌人造成伤害（特大）
+发动技能的怪物伙伴
+等级越高伤害量越高"
+2232,190,KO-KR,파괴의 눈초리,"눈에서 광선을 내뿜어
+적 전체에 대미지(특대)를 가한다.
+사용하는 동료 몬스터의
+레벨이 높을수록 대미지도 증가한다."
+2233,271,JP-JP,絶望のひとみ,"敵全体に　闇属性の
+ダメージ（極大）を与える
+さらに　ときどき
+２～５ターンの間に死亡すると
+蘇生不可となる状態にする"
+2234,271,EN-GB,Doomstare,Inflicts outrageous dark-elemental damage on all enemies and occasionally renders them incapable of being revived for 2-5 turns.
+2235,271,FR-FR,Pupille du désespoir,"Inflige des dégâts extrêmes de ténèbres à tous les ennemis, et provoque parfois un malus rendant leur résurrection impossible s'ils meurent pendant un intervalle de 2 à 5 tours."
+2236,271,IT-IT,Sguardo truce,"Infligge incredibili danni di oscurità a tutti i nemici e, a volte, gli rende impossibile essere rianimati se vengono sconfitti entro 2-5 turni."
+2237,271,DE-DE,Fluchblick,"Fügt sämtlichen Gegnern ungeheuerlichen Dunkelheitsschaden zu und verhindert eine Wiederbelebung, wenn sie in den nächsten 2 bis 5<nbsp>Runden kampfunfähig werden."
+2238,271,ES-ES,Pupila del desespero,"Inflige daño brutal elemental de oscuridad a todos los enemigos. Además, en ocasiones imposibilita su resurrección de 2 a 5 turnos."
+2239,271,ZH-TW,絕望的眼神,"對所有敵人造成
+闇屬性的傷害（極大）
+並不時使其陷入
+若在２～５回合期間死亡
+則無法復活的狀態"
+2240,271,ZH-CN,绝望的眼神,"对所有敌人造成
+暗属性的伤害（极大）
+并不时使其陷入
+若在２～５回合期间死亡
+则无法复活的状态"
+2241,271,KO-KR,절망의 눈초리,"적 전체에 어둠 속성
+대미지(극대)를 가한다.
+때때로 2~5턴 동안
+소생 불가 상태로 만든다."
+2242,180,JP-JP,おぞましいおたけび,"身の毛もよだつ　おたけびで
+敵全体に　ダメージ（中）を与え
+ときどき　１ターン動けなくする"
+2243,180,EN-GB,Hellish Howl,Lets out a bloodcurdling shout that inflicts medium damage on all enemies and occasionally stuns them for 1 turn.
+2244,180,FR-FR,Hurlulement,"Pousse un cri terrifiant, infligeant des dégâts moyens à tous les ennemis, et les empêchant parfois de bouger pendant 1 tour."
+2245,180,IT-IT,Ululato infernale,"Lancia un urlo raggelante che infligge moderati danni a tutti i nemici e, a volte, può stordirli per un turno."
+2246,180,DE-DE,Höllisches Heulen,"Stößt einen entsetzlichen Schrei aus, der sämtlichen Gegnern mittleren Blitzschaden zufügt und sie gelegentlich für 1<nbsp>Runde betäubt."
+2247,180,ES-ES,Aullido infernal,Deja escapar un grito aterrador que inflige daño medio a todos los enemigos y en ocasiones los aturde 1 turno.
+2248,180,ZH-TW,可怖的嘶吼,"以毛骨悚然的吼叫
+對所有敵人造成傷害（中）
+不時使目標無法行動１回合"
+2249,180,ZH-CN,恐惧吼叫,"以毛骨悚然的吼叫
+对所有敌人造成伤害（中）
+不时使目标无法行动１回合"
+2250,180,KO-KR,끔찍한 고함,"소름 끼치는 고함을 질러
+적 전체에 대미지(중)를 가하고
+때때로 1턴 동안 움직일 수 없게 한다."
+2251,203,JP-JP,シルバースパーク,"敵全体に　電撃属性の
+ダメージ（極大）を与える"
+2252,203,EN-GB,Power Surge,Inflicts outrageous electrical damage on all enemies.
+2253,203,FR-FR,Pic de tension,Inflige des dégâts extrêmes de foudre à tous les ennemis.
+2254,203,IT-IT,Alto voltaggio,Infligge incredibili danni elettrici a tutti i nemici.
+2255,203,DE-DE,Stromstoß,Fügt sämtlichen Gegnern ungeheuerlichen Blitzschaden zu.
+2256,203,ES-ES,Pico eléctrico,Inflige daño brutal eléctrico a todos los enemigos.
+2257,203,ZH-TW,銀色電流,"對所有敵人造成
+電擊屬性的傷害（極大）"
+2258,203,ZH-CN,银色雷打,"对所有敌人造成
+电击属性的伤害（极大）"
+2259,203,KO-KR,실버 스파크,"적 전체에 전격 속성
+대미지(극대)를 가한다."
+2260,204,JP-JP,終末の炎,"チカラをためて　次のターンで
+敵全体に　火属性のダメージ（極大）を与え
+ときどき　１ターン動けなくする"
+2261,204,EN-GB,Hold Fire,Focuses strength in order to inflict outrageous fire-elemental damage on all enemies in the next turn. Occasionally stuns them for 1 turn.
+2262,204,FR-FR,Feu sacrificiel,"Concentre ses forces pour infliger des dégâts extrêmes de feu à tous les ennemis au tour suivant, et les empêcher parfois de bouger pendant 1 tour."
+2263,204,IT-IT,Fuoco concentrato,"Concentra tutta la forza per infliggere incredibili danni di fuoco a tutti i nemici nel turno successivo. Inoltre, gli avversari possono essere storditi per un turno."
+2264,204,DE-DE,Flammenfinale,"Sammelt Kraft, um sämtlichen Gegnern in der nächsten Runde ungeheuerlichen Feuerschaden zuzufügen. Betäubt sie gelegentlich für 1<nbsp>Runde."
+2265,204,ES-ES,Fuego en diferido,Se centra en la fuerza para infligir daño brutal elemental de fuego a todos los enemigos en el siguiente turno y en ocasiones los aturde 1 turno.
+2266,204,ZH-TW,末日火焰,"蓄力並在下一回合
+對所有敵人造成火屬性的傷害（極大）
+不時使目標無法行動１回合"
+2267,204,ZH-CN,终结之火,"蓄力并在下一回合
+对所有敌人造成火属性的伤害（极大）
+不时使目标无法行动１回合"
+2268,204,KO-KR,종말의 불꽃,"힘을 모아 다음 턴에
+적 전체에 불 속성 대미지(극대)를 가하고
+때때로 1턴 동안 움직일 수 없게 한다."
+2269,272,JP-JP,トリックボール,"敵を選ばず
+４回連続でダメージ（特大）を与え
+ときどき　悪い状態にする"
+2270,272,EN-GB,Uncharity Ball,"Inflicts extreme damage on enemies at random, 4 times in total, and occasionally status ailments as well."
+2271,272,FR-FR,Balle truquée,"Inflige 4 fois de suite des dégâts extrêmes à un ennemi au hasard, et lui fait parfois subir une altération d'état."
+2272,272,IT-IT,Ruota della sfortuna,"Infligge ingenti danni per 4 volte a dei nemici a caso e, a volte, li affligge con alterazioni di stato."
+2273,272,DE-DE,Grausamkeitsball,"Eine Schlagtechnik, die zufällig ausgewählten Gegnern insgesamt 4-mal extremen Schaden und gelegentlich Statusleiden zufügt."
+2274,272,ES-ES,Pelota trucada,"Inflige daño extremo a todos los enemigos al azar. Además, en ocasiones inflige estados perniciosos."
+2275,272,ZH-TW,詭計球,"對隨機敵人
+連續造成４次傷害（特大）
+並不時使其陷入負面狀態"
+2276,272,ZH-CN,诡计球,"对随机敌人
+连续造成４次伤害（特大）
+并不时使其陷入负面状态"
+2277,272,KO-KR,트릭 볼,"적을 특정하지 않고
+4회 연속으로 대미지(특대)를 가한다.
+때때로 나쁜 상태로 만든다."
+2278,201,JP-JP,いてつくはどう,"敵全体にかかっている良い効果を
+ほとんど打ち消す"
+2279,201,EN-GB,Disruptive Wave,Removes most beneficial effects from all enemies.
+2280,201,FR-FR,Perturbonde,Dissipe la plupart des effets bénéfiques octroyés à tous les ennemis.
+2281,201,IT-IT,Onda distruttrice,Rimuove la maggior parte degli effetti positivi aggiuntivi di cui beneficiano tutti i nemici.
+2282,201,DE-DE,Störwelle,Neutralisiert die meisten positiven Statuseffekte sämtlicher Gegner.
+2283,201,ES-ES,Onda perjudicial,Elimina la mayoría de efectos beneficiosos de todos los enemigos.
+2284,201,ZH-TW,凍結波動,"消除所有敵人身上
+大部分的增益效果"
+2285,201,ZH-CN,冻结波动,"消除全体敌人身上的
+大部分增益效果"
+2286,201,KO-KR,얼어붙는 파동,"적 전체에 걸려 있는 좋은 효과를
+대부분 제거한다."
+2287,273,JP-JP,邪悪なひかり,"邪悪な光を浴びせて
+２～５ターン　敵全体の耐性を下げる"
+2288,273,EN-GB,Black Light,"Bathes all enemies in a baleful light, lowering their resistances for 2 to 5 turns."
+2289,273,FR-FR,Aura de peur,"Émet une lumière maléfique, réduisant les résistances de tous les ennemis pendant 2 à 5 tours."
+2290,273,IT-IT,Aura spaventosa,"Investe tutti i nemici con una luce malefica, riducendone le resistenze per 2-5 turni."
+2291,273,DE-DE,Licht der Bosheit,Badet sämtliche Gegner in unheilvollem Licht und senkt ihre Resistenzen für 2 bis 5<nbsp>Runden.
+2292,273,ES-ES,Resplandor espeluznante,Cubre a todos los enemigos con un manto siniestro y reduce su resistencia de 2 a 5 turnos.
+2293,273,ZH-TW,邪惡之光,"使目標沐浴在邪惡之光中
+降低所有敵人的抗性
+持續２～５回合"
+2294,273,ZH-CN,邪恶之光,"使目标沐浴在邪恶之光中
+降低所有敌人的抗性
+持续２～５回合"
+2295,273,KO-KR,사악한 빛,"적에게 사악한 빛을 내리쬐어
+2~5턴 동안 적 전체의 내성을 낮춘다."
+2296,182,JP-JP,黒くかがやく炎,"敵全体に　闇属性の
+ブレスダメージ（極大）を与える"
+2297,182,EN-GB,Grim Breath,Inflicts outrageous dark-elemental breath damage on all enemies.
+2298,182,FR-FR,Souffle sinistre,Inflige de dégâts extrêmes de souffle de ténèbres à tous les ennemis.
+2299,182,IT-IT,Respiro cupo,Infligge incredibili danni da respiro di oscurità a tutti i nemici.
+2300,182,DE-DE,Horrender Husten,Fügt sämtlichen Gegnern ungeheuerlichen Odem-Dunkelheitsschaden zu.
+2301,182,ES-ES,Aliento ácido,Inflige daño brutal de aliento elemental de oscuridad a todos los enemigos.
+2302,182,ZH-TW,閃耀黑炎,"對所有敵人造成闇屬性的
+吐息傷害（極大）"
+2303,182,ZH-CN,闪耀黑炎,"对所有敌人造成暗属性的
+吐息伤害（极大）"
+2304,182,KO-KR,검게 빛나는 불꽃,"적 전체에 어둠 속성
+브레스 대미지(극대)를 가한다."
+2305,274,JP-JP,異次元の息吹,"敵全体に　ブレスダメージ（極大）を与え
+さらに　ときどき
+２～５ターン　耐性を下げる
+相手の防御　みがわり　回避を
+無視して攻撃する"
+2306,274,EN-GB,Cosmic Breathing,"Inflicts outrageous breath damage on all enemies, regardless of whether an enemy is defending, protecting allies, or avoiding attacks, and occasionally reduces their resistances for 2 to 5 turns."
+2307,274,FR-FR,Tempête transdimensionnelle,"Inflige des dégâts extrêmes de souffle à tous les ennemis. Réduit parfois leurs résistances pendant 2 à 5 tours.
+Ignore leur défense, Altruisme et leur esquive."
+2308,274,IT-IT,Tempesta dimensionale,"Infligge incredibili danni da respiro a tutti i nemici ignorandone Difesa, Protezione e Schivata, e a volte riduce le loro resistenze per 2-5 turni."
+2309,274,DE-DE,Dimensionshauch,"Fügt sämtlichen Gegnern Odem-Dunkelheitsschaden zu und senkt gelegentlich ihre Resistenzen für 2 bis 5<nbsp>Runden. Der Angriff umgeht die Abwehr, Selbstlosigkeit und das Ausweichen des Gegners."
+2310,274,ES-ES,Aliento multidimensional,"Inflige daño brutal de aliento a todos los enemigos y en ocasiones reduce su resistencia de 2 a 5 turnos. Además, ignora su defensa, guardia y evasión."
+2311,274,ZH-TW,次元風暴,"對所有敵人造成吐息傷害（極大）
+並不時降低其抗性
+持續２～５回合
+可無視目標的防禦、替身
+和閃避效果進行攻擊"
+2312,274,ZH-CN,次元风暴,"对所有敌人造成吐息伤害（极大）
+并不时降低其抗性
+持续２～５回合
+可无视目标的防御、替身
+和闪避效果进行攻击"
+2313,274,KO-KR,차원의 폭풍,"적 전체에 브레스 대미지(극대)를 가한다.
+때때로 2~5턴 동안
+내성을 감소시킨다.
+상대의 방어, 대신 맞기, 회피를
+무시하고 공격한다."
+2314,275,JP-JP,メテオブレス,"敵全体に　地属性と爆発属性のうち
+相手の耐性が　より低い属性で
+ブレスダメージ（極大）を与える"
+2315,275,EN-GB,Scathing Comet,Inflicts outrageous earth-elemental or explosive breath damage on all enemies. The attack assumes whichever elemental type each target is least resistant to.
+2316,275,FR-FR,Souffle stellaire,Inflige à tous les ennemis des dégâts extrêmes de souffle de l'élément auquel ils sont le moins résistants entre la terre et l'explosion.
+2317,275,IT-IT,Alito esplosivo,"Infligge incredibili danni da incantesimo di terra o esplosione a un nemico, preferendo l'elemento a cui il nemico è più vulnerabile."
+2318,275,DE-DE,Meteorodem,Fügt einem Gegner je nach seiner elementaren Schwäche ungeheuerlichen Odem-Erdschaden oder Odem-Explosionsschaden zu.
+2319,275,ES-ES,Aliento calcinante,"Inflige daño brutal de aliento elemental de tierra o de explosión a todos los enemigos, según el elemento al que los objetivos sean más débiles."
+2320,275,ZH-TW,隕石吐息,"對所有敵人造成地屬性和爆炸屬性中
+該敵人抗性較低之屬性的
+吐息傷害（極大）"
+2321,275,ZH-CN,陨石吐息,"对所有敌人造成地属性和爆炸属性中
+该敌人抗性较低之属性的
+吐息伤害（极大）"
+2322,275,KO-KR,메테오 브레스,"적 전체에 땅 속성과 폭발 속성 중
+상대의 내성이 낮은 속성으로
+브레스 대미지(극대)를 가한다."
+2323,187,JP-JP,アゲハ乱舞,"無数の美しいアゲハちょうの幻影が
+敵全体を攻撃する踊り
+使う仲間モンスターの
+すばやさが高いほど　ダメージも上がる"
+2324,187,EN-GB,Butterfly Bop,A dance that damages all enemies with a flutter of exquisite phantom butterflies. Higher agility increases damage output.
+2325,187,FR-FR,Danse du papillon,"Danse attaquant tous les ennemis avec une myriade de jolis papillons illusoires.
+Les dégâts sont proportionnels à l'agilité du monstre utilisateur."
+2326,187,IT-IT,Sfarfallio,"Questa danza richiama un gran numero di farfalle che attaccano tutti i nemici. Quanto maggiore è l'Agilità di chi esegue la danza, tanto più gravi saranno i danni inflitti."
+2327,187,DE-DE,Schwalbenschwanz-Tanz,"Ein Tanz, der zahllose Schmetterlinge aus dem Äther herbeiruft, um sämtliche Gegner anzugreifen. Je höher der Flinkheitswert des Benutzers, desto größer der zugefügte Schaden."
+2328,187,ES-ES,Meneo mariposa,"Un baile que invoca innumerables mariposas del éter para que ataquen a todos los enemigos. Cuanta más agilidad tenga quien lo use, más daño causará."
+2329,187,ZH-TW,蝶翼亂舞,"以無數美麗鳳蝶幻影
+攻擊所有敵人的舞蹈
+發動此技能的怪物夥伴
+速度越高傷害量越高"
+2330,187,ZH-CN,蝶翼乱舞,"以无数美丽凤蝶幻影
+攻击所有敌人的舞蹈
+发动此技能的怪物伙伴
+敏捷越高造成伤害越大"
+2331,187,KO-KR,호랑나비 난무,"무수의 아름다운 호랑나비 환영이
+적 전체를 공격하는 춤.
+사용하는 동료 몬스터의
+민첩함이 높을수록 대미지도 증가한다."
+2332,184,JP-JP,炎のダンス,"敵全体に　火属性の
+ダメージ（特大）を与える踊り
+使う仲間モンスターの
+レベルが高いほど　ダメージも上がる"
+2333,184,EN-GB,Hotstepper,"A dance that inflicts extreme fire-elemental damage on all enemies. The higher the user's level, the greater the damage that will be inflicted."
+2334,184,FR-FR,Tango torride,"Danse infligeant de très grands dégâts de feu à tous les ennemis.
+Les dégâts sont proportionnels au niveau du monstre utilisateur."
+2335,184,IT-IT,Danza incendiaria,"Questa danza infligge ingenti danni di fuoco a tutti i nemici. Quanto più è alto il livello di chi esegue la danza, tanto maggiori saranno i danni inflitti."
+2336,184,DE-DE,Flammenco,"Ein Tanz, der sämtlichen Gegnern extremen Feuerschaden zufügt. Je höher die Stufe des Benutzers, desto größer der zugefügte Schaden."
+2337,184,ES-ES,Lambada,"Un baile que inflige daño extremo elemental de fuego a todos los enemigos. Cuanto mayor sea el nivel de quien lo use, más daño causará."
+2338,184,ZH-TW,炎之舞,"對所有敵人造成
+火屬性傷害（特大）的舞蹈
+發動技能的怪物夥伴
+等級越高傷害量越高"
+2339,184,ZH-CN,火焰之舞,"对所有敌人造成
+火属性伤害（特大）的舞蹈
+发动技能的怪物伙伴
+等级越高伤害量越高"
+2340,184,KO-KR,불꽃 댄스,"적 전체에 불 속성
+대미지(특대)를 가하는 춤.
+사용하는 동료 몬스터의
+레벨이 높을수록 대미지도 증가한다."
+2341,183,JP-JP,いなずまダンス,"敵全体に　電撃属性の
+ダメージ（特大）を与える踊り
+使う仲間モンスターの
+レベルが高いほど　ダメージも上がる"
+2342,183,EN-GB,Electric Boogie,"A dance that inflicts extreme electrical damage on all enemies. The higher the user's level, the greater the damage that will be inflicted."
+2343,183,FR-FR,Ballet électrisant,"Danse infligeant de très grands dégâts de foudre à tous les ennemis.
+Les dégâts sont proportionnels au niveau du monstre utilisateur."
+2344,183,IT-IT,Danza elettrica,"Questa danza infligge ingenti danni di elettricità a tutti i nemici. Quanto più è alto il livello di chi esegue la danza, tanto maggiori saranno i danni inflitti."
+2345,183,DE-DE,Elektrisierender Tanz,"Ein Tanz, der sämtlichen Gegnern extremen Blitzschaden zufügt. Je höher die Stufe des Benutzers, desto größer der zugefügte Schaden."
+2346,183,ES-ES,Electrobambo,"Un baile que inflige daño extremo eléctrico a todos los enemigos. Cuanto mayor sea el nivel de quien lo use, más daño causará."
+2347,183,ZH-TW,閃電之舞,"對所有敵人造成
+電擊屬性傷害（特大）的舞蹈
+發動技能的怪物夥伴
+等級越高傷害量越高"
+2348,183,ZH-CN,闪电之舞,"对所有敌人造成
+电击属性伤害（特大）的舞蹈
+发动技能的怪物伙伴
+等级越高伤害量越高"
+2349,183,KO-KR,번개 댄스,"적 전체에 전격 속성
+대미지(특대)를 가하는 춤.
+사용하는 동료 몬스터의
+레벨이 높을수록 대미지도 증가한다."
+2350,276,JP-JP,百花繚乱,"敵全体に　ダメージ（中）を与え
+さらに　ときどき
+敵の攻撃の命中率と　耐性を下げる踊り"
+2351,276,EN-GB,Blossom Blitz,A dance that inflicts medium damage on all enemies and occasionally lowers their resistances and accuracy.
+2352,276,FR-FR,Explosion de fleurs,"Danse infligeant des dégâts moyens à tous les ennemis, et réduisant parfois la précision de leurs attaques et leurs résistances."
+2353,276,IT-IT,Tango floreale,"Questa danza infligge moderati danni a tutti i nemici e, a volte, ne riduce la precisione e le resistenze."
+2354,276,DE-DE,Plötzliche Blüte,"Ein Tanz, der sämtlichen Gegnern mittleren Schaden zufügt und gelegentlich ihre Resistenzen und ihre Genauigkeit senkt."
+2355,276,ES-ES,Bomba floral,"Un baile que inflige daño medio a todos los enemigos. Además, en ocasiones reduce la precisión y la resistencia."
+2356,276,ZH-TW,百花繚亂,"對所有敵人造成傷害（中）
+並不時降低其
+攻擊命中率和抗性的舞蹈"
+2357,276,ZH-CN,百花缭乱,"对所有敌人造成伤害（中）
+并不时降低其
+攻击命中率和抗性的舞蹈"
+2358,276,KO-KR,백화요란,"적 전체에 대미지(중)를 가하고
+때때로 적의 명중률과 내성을 낮추는 춤."
+2359,277,JP-JP,凶喜乱舞,"敵全体に　ダメージを与え
+さらに　ときどき
+２～５ターン　混乱させる"
+2360,277,EN-GB,Confusing Twist,Inflicts damage on all enemies and occasionally confuses them for 2 to 5 turns.
+2361,277,FR-FR,Danse furieuse,"Inflige des dégâts à tous les ennemis, et provoque parfois leur confusion pendant 2 à 5 tours."
+2362,277,IT-IT,Valzer catastrofico,"Infligge danni a tutti i nemici e, a volte, può confonderli per 2-5 turni."
+2363,277,DE-DE,Verwirrungstanz,Fügt sämtlichen Gegnern Schaden zu und verwirrt sie gelegentlich für 2 bis 5<nbsp>Runden.
+2364,277,ES-ES,Baile caótico,"Inflige daño a todos los enemigos. Además, en ocasiones los confunde de 2 a 5 turnos."
+2365,277,ZH-TW,凶喜亂舞,"對所有敵人造成傷害
+並不時使其陷入混亂
+持續２～５回合"
+2366,277,ZH-CN,凶喜乱舞,"对所有敌人造成伤害
+并不时使其陷入混乱
+持续２～５回合"
+2367,277,KO-KR,흉희난무,"적 전체에 대미지를 가하고
+때때로 2~5턴 동안
+혼란 상태로 만든다."
+2368,278,JP-JP,風雷演舞,"敵全体に　風属性と電撃属性のうち
+相手の耐性が　より低い属性で
+ダメージ（極大）を与える
+使う仲間モンスターの
+レベルが高いほど　ダメージも上がる"
+2369,278,EN-GB,Storm Dance,"Inflicts outrageous wind-elemental or electrical damage on all enemies. The attack assumes whichever elemental type each target is least resistant to. The higher the user's level, the greater the damage that will be inflicted."
+2370,278,FR-FR,Ballet tempétueux,"Inflige à tous les ennemis des dégâts extrêmes de l'élément auquel ils sont le moins résistants entre le vent et la foudre.
+Les dégâts sont proportionnels au niveau du monstre utilisateur."
+2371,278,IT-IT,Polca tempestosa,"Infligge incredibili danni di vento o elettricità a tutti i nemici, preferendo l'elemento a cui il nemico è più vulnerabile. Quanto più è alto il livello di chi usa questa tecnica, tanto maggiori saranno i danni inflitti."
+2372,278,DE-DE,Gewittertanz,"Fügt sämtlichen Gegnern je nach ihrer elementaren Schwäche ungeheuerlichen Wind- oder Blitzschaden zu. Je höher die Stufe des Benutzers, desto größer der zugefügte Schaden."
+2373,278,ES-ES,Danza huracanada,"Inflige daño brutal elemental de viento o eléctrico a todos los enemigos, según el elemento al que los objetivos sean más débiles. Cuanto mayor sea el nivel de quien lo use, más daño causará."
+2374,278,ZH-TW,風雷舞蹈,"對所有敵人造成風屬性和電擊屬性中
+該敵人抗性較低之屬性的傷害（極大）
+發動技能的怪物夥伴
+等級越高傷害量越高"
+2375,278,ZH-CN,风雷舞蹈,"对所有敌人造成风属性和电击属性中
+该敌人抗性较低之属性的伤害（极大）
+发动技能的怪物伙伴
+等级越高伤害量越高"
+2376,278,KO-KR,풍뢰연무,"적 전체에 바람 속성과 전격 속성 중
+상대의 내성이 낮은 속성으로
+대미지(극대)를 가한다.
+사용하는 동료 몬스터의
+레벨이 높을수록 대미지도 증가한다."
+2377,186,JP-JP,死の踊り,敵全体を即死させる踊り
+2378,186,EN-GB,Death Dance,A dance that kills all enemies instantly.
+2379,186,FR-FR,Danse de la mort,Danse provoquant la mort subite de tous les ennemis.
+2380,186,IT-IT,Danza della morte,Questa danza elimina istantaneamente tutti i nemici.
+2381,186,DE-DE,Todestanz,"Ein Tanz, der sämtliche Gegner sofort ins Jenseits befördert."
+2382,186,ES-ES,Danza de la muerte,Un baile que mata a todos los enemigos al instante.
+2383,186,ZH-TW,死之舞,對所有敵人造成即死效果的舞蹈
+2384,186,ZH-CN,死之舞,对全体敌人施加即死的舞蹈
+2385,186,KO-KR,죽음의 춤,적 전체를 즉사시키는 춤.
+2386,185,JP-JP,ミラーステップ,"相手のダンスをマネして
+仲間全員が　一度だけ
+敵の踊りをはね返す"
+2387,185,EN-GB,Mirror Moves,A dance that reflects other dances back at the enemy. Protects all allies once only.
+2388,185,FR-FR,Contredanse,Permet à tous les alliés de renvoyer une danse à l'ennemi une seule fois en l'imitant.
+2389,185,IT-IT,Passi riflettenti,Una tecnica segreta che copia i passi di ballo eseguiti dai nemici e permette così di rispedire al mittente le danze eseguite da loro. Protegge tutti gli alleati una sola volta.
+2390,185,DE-DE,Spiegeltanz,"Eine geheime Technik, die die Tanzbewegungen eines Gegners getreu kopiert und dadurch auf diesen zurückwirft. Schützt alle Verbündeten, aber nur 1-mal."
+2391,185,ES-ES,Movimiento en espejo,Un baile que refleja el baile enemigo. Protege a todos los aliados una sola vez.
+2392,185,ZH-TW,明鏡舞步,"模仿對方的舞步
+賦予所有夥伴一次
+反彈敵人舞蹈的效果"
+2393,185,ZH-CN,明镜舞步,"模仿对方的舞步
+赋予所有伙伴一次
+反弹敌人舞蹈的效果"
+2394,185,KO-KR,미러 스텝,"상대의 댄스를 흉내 내서
+동료 전원이 딱 한 번
+적의 춤을 반사한다."
+2395,279,JP-JP,共闘_ちからため,共闘のちからため　※説明文不要
+2396,279,EN-GB,Muster Strength,(EN-GB)共闘のちからため　※説明文不要
+2397,279,FR-FR,Concentration de force,(FR-FR)共闘のちからため　※説明文不要
+2398,279,IT-IT,Raccogliforze casuale,(IT-IT)共闘のちからため　※説明文不要
+2399,279,DE-DE,Kraft sammeln,(DE-DE)共闘のちからため　※説明文不要
+2400,279,ES-ES,Concentración de fuerza,(ES-ES)共闘のちからため　※説明文不要
+2401,279,ZH-TW,蓄力,(ZH-TW)共闘のちからため　※説明文不要
+2402,279,ZH-CN,蓄力,(ZH-CN)共闘のちからため　※説明文不要
+2403,279,KO-KR,힘 모으기,(KO-KR)共闘のちからため　※説明文不要
+2404,280,JP-JP,共闘_魔力ため,共闘の魔力ため　※説明文不要
+2405,280,EN-GB,Muster Magic,(EN-GB)共闘の魔力ため　※説明文不要
+2406,280,FR-FR,Concentration de magie,(FR-FR)共闘の魔力ため　※説明文不要
+2407,280,IT-IT,Raccoglimagia casuale,(IT-IT)共闘の魔力ため　※説明文不要
+2408,280,DE-DE,Magie sammeln,(DE-DE)共闘の魔力ため　※説明文不要
+2409,280,ES-ES,Reunir magia,(ES-ES)共闘の魔力ため　※説明文不要
+2410,280,ZH-TW,蓄積魔力,(ZH-TW)共闘の魔力ため　※説明文不要
+2411,280,ZH-CN,蓄积魔力,(ZH-CN)共闘の魔力ため　※説明文不要
+2412,280,KO-KR,마력 모으기,(KO-KR)共闘の魔力ため　※説明文不要
+2413,281,JP-JP,狙いをつける,狙いをつける　※説明文不要
+2414,281,EN-GB,Fearmark,(EN-GB)狙いをつける　※説明文不要
+2415,281,FR-FR,Marque d'inimitié,(FR-FR)狙いをつける　※説明文不要
+2416,281,IT-IT,Presa di mira,(IT-IT)狙いをつける　※説明文不要
+2417,281,DE-DE,Furchtmal,(DE-DE)狙いをつける　※説明文不要
+2418,281,ES-ES,Marca de depredador,(ES-ES)狙いをつける　※説明文不要
+2419,281,ZH-TW,瞄準目標,(ZH-TW)狙いをつける　※説明文不要
+2420,281,ZH-CN,瞄准目标,(ZH-CN)狙いをつける　※説明文不要
+2421,281,KO-KR,노리기,(KO-KR)狙いをつける　※説明文不要
+2422,282,JP-JP,共闘_メラガイアー,共闘_メラガイアー　※説明文不要
+2423,282,EN-GB,Super Kafrizzle,(EN-GB)共闘_メラガイアー　※説明文不要
+2424,282,FR-FR,Gigaflammes +,(FR-FR)共闘_メラガイアー　※説明文不要
+2425,282,IT-IT,Mega-meteorite di fuoco,(IT-IT)共闘_メラガイアー　※説明文不要
+2426,282,DE-DE,Schmurgel X,(DE-DE)共闘_メラガイアー　※説明文不要
+2427,282,ES-ES,Hiperataque ígneo,(ES-ES)共闘_メラガイアー　※説明文不要
+2428,282,ZH-TW,超美拉蓋亞,(ZH-TW)共闘_メラガイアー　※説明文不要
+2429,282,ZH-CN,超美拉盖亚,(ZH-CN)共闘_メラガイアー　※説明文不要
+2430,282,KO-KR,슈퍼 메라가이아,(KO-KR)共闘_メラガイアー　※説明文不要
+2431,283,JP-JP,共闘_ザバトローム,共闘_ザバトローム　※説明文不要
+2432,283,EN-GB,Super Kasplashle,(EN-GB)共闘_ザバトローム　※説明文不要
+2433,283,FR-FR,Gigaplouf +,(FR-FR)共闘_ザバトローム　※説明文不要
+2434,283,IT-IT,Mega-idrocatastrofe,(IT-IT)共闘_ザバトローム　※説明文不要
+2435,283,DE-DE,Schwall X,(DE-DE)共闘_ザバトローム　※説明文不要
+2436,283,ES-ES,Hiperaspersión,(ES-ES)共闘_ザバトローム　※説明文不要
+2437,283,ZH-TW,超灑帕托洛姆,(ZH-TW)共闘_ザバトローム　※説明文不要
+2438,283,ZH-CN,超洒帕托洛姆,(ZH-CN)共闘_ザバトローム　※説明文不要
+2439,283,KO-KR,슈퍼 자바트롬,(KO-KR)共闘_ザバトローム　※説明文不要
+2440,284,JP-JP,共闘_バギムーチョ,共闘_バギムーチョ　※説明文不要
+2441,284,EN-GB,Super Kaswooshle,(EN-GB)共闘_バギムーチョ　※説明文不要
+2442,284,FR-FR,Gigatornade +,(FR-FR)共闘_バギムーチョ　※説明文不要
+2443,284,IT-IT,Mega-vento supremo,(IT-IT)共闘_バギムーチョ　※説明文不要
+2444,284,DE-DE,Brasaus X,(DE-DE)共闘_バギムーチョ　※説明文不要
+2445,284,ES-ES,Hipertornado,(ES-ES)共闘_バギムーチョ　※説明文不要
+2446,284,ZH-TW,超巴基姆喬,(ZH-TW)共闘_バギムーチョ　※説明文不要
+2447,284,ZH-CN,超巴基姆乔,(ZH-CN)共闘_バギムーチョ　※説明文不要
+2448,284,KO-KR,슈퍼 바기무초,(KO-KR)共闘_バギムーチョ　※説明文不要
+2449,285,JP-JP,共闘_ジバルンバ,共闘_ジバルンバ　※説明文不要
+2450,285,EN-GB,Super Kacraggle,(EN-GB)共闘_ジバルンバ　※説明文不要
+2451,285,FR-FR,Gigaséisme +,(FR-FR)共闘_ジバルンバ　※説明文不要
+2452,285,IT-IT,Mega-megaroccia suprema,(IT-IT)共闘_ジバルンバ　※説明文不要
+2453,285,DE-DE,Quetsch X,(DE-DE)共闘_ジバルンバ　※説明文不要
+2454,285,ES-ES,Hiperrisco,(ES-ES)共闘_ジバルンバ　※説明文不要
+2455,285,ZH-TW,超吉巴倫巴,(ZH-TW)共闘_ジバルンバ　※説明文不要
+2456,285,ZH-CN,超吉巴伦巴,(ZH-CN)共闘_ジバルンバ　※説明文不要
+2457,285,KO-KR,슈퍼 지바룬바,(KO-KR)共闘_ジバルンバ　※説明文不要
+2458,286,JP-JP,共闘_イオグランデ,共闘_イオグランデ　※説明文不要
+2459,286,EN-GB,Super Kaboomle,(EN-GB)共闘_イオグランデ　※説明文不要
+2460,286,FR-FR,Gigabang +,(FR-FR)共闘_イオグランデ　※説明文不要
+2461,286,IT-IT,Mega-bang supremo,(IT-IT)共闘_イオグランデ　※説明文不要
+2462,286,DE-DE,Kawumm X,(DE-DE)共闘_イオグランデ　※説明文不要
+2463,286,ES-ES,Hiperexplosión,(ES-ES)共闘_イオグランデ　※説明文不要
+2464,286,ZH-TW,超伊奧古蘭迪,(ZH-TW)共闘_イオグランデ　※説明文不要
+2465,286,ZH-CN,超伊奥古兰迪,(ZH-CN)共闘_イオグランデ　※説明文不要
+2466,286,KO-KR,슈퍼 이오그란데,(KO-KR)共闘_イオグランデ　※説明文不要
+2467,287,JP-JP,共闘_マヒャデドス,共闘_マヒャデドス　※説明文不要
+2468,287,EN-GB,Super Kacrackle,(EN-GB)共闘_マヒャデドス　※説明文不要
+2469,287,FR-FR,Gigaglace +,(FR-FR)共闘_マヒャデドス　※説明文不要
+2470,287,IT-IT,Mega-antartide,(IT-IT)共闘_マヒャデドス　※説明文不要
+2471,287,DE-DE,Krack X,(DE-DE)共闘_マヒャデドス　※説明文不要
+2472,287,ES-ES,Hiperhelada,(ES-ES)共闘_マヒャデドス　※説明文不要
+2473,287,ZH-TW,超瑪夏迪德斯,(ZH-TW)共闘_マヒャデドス　※説明文不要
+2474,287,ZH-CN,超玛夏迪德斯,(ZH-CN)共闘_マヒャデドス　※説明文不要
+2475,287,KO-KR,슈퍼 마햐데도스,(KO-KR)共闘_マヒャデドス　※説明文不要
+2476,288,JP-JP,共闘_ジゴデイン,共闘_ジゴデイン　※説明文不要
+2477,288,EN-GB,Super Kazapple,(EN-GB)共闘_ジゴデイン　※説明文不要
+2478,288,FR-FR,Gigafoudre +,(FR-FR)共闘_ジゴデイン　※説明文不要
+2479,288,IT-IT,Mega-fulminion,(IT-IT)共闘_ジゴデイン　※説明文不要
+2480,288,DE-DE,Zickzackzuck X,(DE-DE)共闘_ジゴデイン　※説明文不要
+2481,288,ES-ES,Hiperdescarga,(ES-ES)共闘_ジゴデイン　※説明文不要
+2482,288,ZH-TW,超吉格迪恩,(ZH-TW)共闘_ジゴデイン　※説明文不要
+2483,288,ZH-CN,超吉格迪恩,(ZH-CN)共闘_ジゴデイン　※説明文不要
+2484,288,KO-KR,슈퍼 지오 데인,(KO-KR)共闘_ジゴデイン　※説明文不要
+2485,289,JP-JP,共闘_ギラグレイド,共闘_ギラグレイド　※説明文不要
+2486,289,EN-GB,Super Kasizzle,(EN-GB)共闘_ギラグレイド　※説明文不要
+2487,289,FR-FR,Gigacrame +,(FR-FR)共闘_ギラグレイド　※説明文不要
+2488,289,IT-IT,Mega-inferno,(IT-IT)共闘_ギラグレイド　※説明文不要
+2489,289,DE-DE,Schmor X,(DE-DE)共闘_ギラグレイド　※説明文不要
+2490,289,ES-ES,Hiperincendio,(ES-ES)共闘_ギラグレイド　※説明文不要
+2491,289,ZH-TW,超基拉格雷德,(ZH-TW)共闘_ギラグレイド　※説明文不要
+2492,289,ZH-CN,超基拉格雷德,(ZH-CN)共闘_ギラグレイド　※説明文不要
+2493,289,KO-KR,슈퍼 기라그레이드,(KO-KR)共闘_ギラグレイド　※説明文不要
+2494,290,JP-JP,共闘_ドルマドン,共闘_ドルマドン　※説明文不要
+2495,290,EN-GB,Super Kazammle,(EN-GB)共闘_ドルマドン　※説明文不要
+2496,290,FR-FR,Gigaélec +,(FR-FR)共闘_ドルマドン　※説明文不要
+2497,290,IT-IT,Mega-elektron supremo,(IT-IT)共闘_ドルマドン　※説明文不要
+2498,290,DE-DE,Garutz X,(DE-DE)共闘_ドルマドン　※説明文不要
+2499,290,ES-ES,Hiperrayo,(ES-ES)共闘_ドルマドン　※説明文不要
+2500,290,ZH-TW,超德爾瑪頓,(ZH-TW)共闘_ドルマドン　※説明文不要
+2501,290,ZH-CN,超德尔玛顿,(ZH-CN)共闘_ドルマドン　※説明文不要
+2502,290,KO-KR,슈퍼 도르마돈,(KO-KR)共闘_ドルマドン　※説明文不要
+2503,291,JP-JP,共闘_グランドクロス,共闘_グランドクロス　※説明文不要
+2504,291,EN-GB,Super Pearly Gates,(EN-GB)共闘_グランドクロス　※説明文不要
+2505,291,FR-FR,Porte de nacre +,(FR-FR)共闘_グランドクロス　※説明文不要
+2506,291,IT-IT,Mega-amen,(IT-IT)共闘_グランドクロス　※説明文不要
+2507,291,DE-DE,Perlentor X,(DE-DE)共闘_グランドクロス　※説明文不要
+2508,291,ES-ES,Puertas del Hiperparaíso,(ES-ES)共闘_グランドクロス　※説明文不要
+2509,291,ZH-TW,超大十字,(ZH-TW)共闘_グランドクロス　※説明文不要
+2510,291,ZH-CN,超大十字,(ZH-CN)共闘_グランドクロス　※説明文不要
+2511,291,KO-KR,슈퍼 그랜드 크로스,(KO-KR)共闘_グランドクロス　※説明文不要
+2512,292,JP-JP,共闘_メイルストロム,共闘_メイルストロム　※説明文不要
+2513,292,EN-GB,Super Maelstrom,(EN-GB)共闘_メイルストロム　※説明文不要
+2514,292,FR-FR,Maelström +,(FR-FR)共闘_メイルストロム　※説明文不要
+2515,292,IT-IT,Mega-maelstrom,(IT-IT)共闘_メイルストロム　※説明文不要
+2516,292,DE-DE,Strudel X,(DE-DE)共闘_メイルストロム　※説明文不要
+2517,292,ES-ES,Hiperremolino,(ES-ES)共闘_メイルストロム　※説明文不要
+2518,292,ZH-TW,超大漩渦,(ZH-TW)共闘_メイルストロム　※説明文不要
+2519,292,ZH-CN,超大漩涡,(ZH-CN)共闘_メイルストロム　※説明文不要
+2520,292,KO-KR,슈퍼 메일스트롬,(KO-KR)共闘_メイルストロム　※説明文不要
+2521,293,JP-JP,共闘_メドローア,共闘_メドローア　※説明文不要
+2522,293,EN-GB,Super Frizz Cracker,(EN-GB)共闘_メドローア　※説明文不要
+2523,293,FR-FR,Flammoglace +,(FR-FR)共闘_メドローア　※説明文不要
+2524,293,IT-IT,Mega-fiamma gelida,(IT-IT)共闘_メドローア　※説明文不要
+2525,293,DE-DE,Knauch X,(DE-DE)共闘_メドローア　※説明文不要
+2526,293,ES-ES,Hiperfuego y hielo,(ES-ES)共闘_メドローア　※説明文不要
+2527,293,ZH-TW,超美德羅亞,(ZH-TW)共闘_メドローア　※説明文不要
+2528,293,ZH-CN,超美德罗亚,(ZH-CN)共闘_メドローア　※説明文不要
+2529,293,KO-KR,슈퍼 메드로아,(KO-KR)共闘_メドローア　※説明文不要
+2530,294,JP-JP,共闘_ヘナトール,共闘_ヘナトール　※説明文不要
+2531,294,EN-GB,Super Kablunt,(EN-GB)共闘_ヘナトール　※説明文不要
+2532,294,FR-FR,Mégaramollo +,(FR-FR)共闘_ヘナトール　※説明文不要
+2533,294,IT-IT,Mega-ipercalattacco,(IT-IT)共闘_ヘナトール　※説明文不要
+2534,294,DE-DE,Mau X,(DE-DE)共闘_ヘナトール　※説明文不要
+2535,294,ES-ES,Hiperalicaimiento,(ES-ES)共闘_ヘナトール　※説明文不要
+2536,294,ZH-TW,超海納托爾,(ZH-TW)共闘_ヘナトール　※説明文不要
+2537,294,ZH-CN,超海纳托尔,(ZH-CN)共闘_ヘナトール　※説明文不要
+2538,294,KO-KR,슈퍼 헤나톨,(KO-KR)共闘_ヘナトール　※説明文不要
+2539,295,JP-JP,共闘_ルカナン,共闘_ルカナン　※説明文不要
+2540,295,EN-GB,Super Kasap,(EN-GB)共闘_ルカナン　※説明文不要
+2541,295,FR-FR,Mégaltération +,(FR-FR)共闘_ルカナン　※説明文不要
+2542,295,IT-IT,Mega-iperdebilis,(IT-IT)共闘_ルカナン　※説明文不要
+2543,295,DE-DE,Megaschwächung X,(DE-DE)共闘_ルカナン　※説明文不要
+2544,295,ES-ES,Hipermultidebilitación,(ES-ES)共闘_ルカナン　※説明文不要
+2545,295,ZH-TW,超魯卡南,(ZH-TW)共闘_ルカナン　※説明文不要
+2546,295,ZH-CN,超鲁卡南,(ZH-CN)共闘_ルカナン　※説明文不要
+2547,295,KO-KR,슈퍼 루카난,(KO-KR)共闘_ルカナン　※説明文不要
+2548,296,JP-JP,共闘_ボミオス,共闘_ボミオス　※説明文不要
+2549,296,EN-GB,Super Deceleratle,(EN-GB)共闘_ボミオス　※説明文不要
+2550,296,FR-FR,Superdécéléro +,(FR-FR)共闘_ボミオス　※説明文不要
+2551,296,IT-IT,Mega-decelerazione,(IT-IT)共闘_ボミオス　※説明文不要
+2552,296,DE-DE,Multiverlangsamung X,(DE-DE)共闘_ボミオス　※説明文不要
+2553,296,ES-ES,Hiperdeceleración,(ES-ES)共闘_ボミオス　※説明文不要
+2554,296,ZH-TW,超波米奧斯,(ZH-TW)共闘_ボミオス　※説明文不要
+2555,296,ZH-CN,超波米奥斯,(ZH-CN)共闘_ボミオス　※説明文不要
+2556,296,KO-KR,슈퍼 보미오스,(KO-KR)共闘_ボミオス　※説明文不要
+2557,297,JP-JP,共闘_マフール,共闘_マフール　※説明文不要
+2558,297,EN-GB,Super Kadim,(EN-GB)共闘_マフール　※説明文不要
+2559,297,FR-FR,Supersimplet +,(FR-FR)共闘_マフール　※説明文不要
+2560,297,IT-IT,Mega-omnistoopid,(IT-IT)共闘_マフール　※説明文不要
+2561,297,DE-DE,Schussel X,(DE-DE)共闘_マフール　※説明文不要
+2562,297,ES-ES,Hipermultiatontamiento,(ES-ES)共闘_マフール　※説明文不要
+2563,297,ZH-TW,超瑪夫爾,(ZH-TW)共闘_マフール　※説明文不要
+2564,297,ZH-CN,超玛夫尔,(ZH-CN)共闘_マフール　※説明文不要
+2565,297,KO-KR,슈퍼 마푸울,(KO-KR)共闘_マフール　※説明文不要
+2566,298,JP-JP,共闘_メダパーニャ,共闘_メダパーニャ　※説明文不要
+2567,298,EN-GB,Super Kafuddle,(EN-GB)共闘_メダパーニャ　※説明文不要
+2568,298,FR-FR,Mégaconfusion +,(FR-FR)共闘_メダパーニャ　※説明文不要
+2569,298,IT-IT,Mega-multicaos,(IT-IT)共闘_メダパーニャ　※説明文不要
+2570,298,DE-DE,Tohuwabohu X,(DE-DE)共闘_メダパーニャ　※説明文不要
+2571,298,ES-ES,Hiperomniconfusión,(ES-ES)共闘_メダパーニャ　※説明文不要
+2572,298,ZH-TW,超美達帕尼亞,(ZH-TW)共闘_メダパーニャ　※説明文不要
+2573,298,ZH-CN,超美达帕尼亚,(ZH-CN)共闘_メダパーニャ　※説明文不要
+2574,298,KO-KR,슈퍼 메다파냐,(KO-KR)共闘_メダパーニャ　※説明文不要
+2575,299,JP-JP,共闘_ラリホーマ,共闘_ラリホーマ　※説明文不要
+2576,299,EN-GB,Super Kasnooze,(EN-GB)共闘_ラリホーマ　※説明文不要
+2577,299,FR-FR,Torpeur ciblée +,(FR-FR)共闘_ラリホーマ　※説明文不要
+2578,299,IT-IT,Mega-super ninnananna,(IT-IT)共闘_ラリホーマ　※説明文不要
+2579,299,DE-DE,Schnarch X,(DE-DE)共闘_ラリホーマ　※説明文不要
+2580,299,ES-ES,Hipersomnolencia,(ES-ES)共闘_ラリホーマ　※説明文不要
+2581,299,ZH-TW,超拉里霍瑪,(ZH-TW)共闘_ラリホーマ　※説明文不要
+2582,299,ZH-CN,超拉里霍玛,(ZH-CN)共闘_ラリホーマ　※説明文不要
+2583,299,KO-KR,슈퍼 라리호마,(KO-KR)共闘_ラリホーマ　※説明文不要
+2584,300,JP-JP,共闘_シビリーニョ,共闘_シビリーニョ　※説明文不要
+2585,300,EN-GB,Super Kanumb,(EN-GB)共闘_シビリーニョ　※説明文不要
+2586,300,FR-FR,Mégaroideur +,(FR-FR)共闘_シビリーニョ　※説明文不要
+2587,300,IT-IT,Mega-omnintorpidimento,(IT-IT)共闘_シビリーニョ　※説明文不要
+2588,300,DE-DE,Megaanästhesie X,(DE-DE)共闘_シビリーニョ　※説明文不要
+2589,300,ES-ES,Hipermultientumecimiento,(ES-ES)共闘_シビリーニョ　※説明文不要
+2590,300,ZH-TW,超席比利紐,(ZH-TW)共闘_シビリーニョ　※説明文不要
+2591,300,ZH-CN,超席比利纽,(ZH-CN)共闘_シビリーニョ　※説明文不要
+2592,300,KO-KR,슈퍼 시비리뇨,(KO-KR)共闘_シビリーニョ　※説明文不要
+2593,301,JP-JP,共闘_ヴェレノーマ,共闘_ヴェレノーマ　※説明文不要
+2594,301,EN-GB,Super Katoxle,(EN-GB)共闘_ヴェレノーマ　※説明文不要
+2595,301,FR-FR,Giga-intoxication +,(FR-FR)共闘_ヴェレノーマ　※説明文不要
+2596,301,IT-IT,Mega-letalveleno,(IT-IT)共闘_ヴェレノーマ　※説明文不要
+2597,301,DE-DE,Multi-Megainfektion X,(DE-DE)共闘_ヴェレノーマ　※説明文不要
+2598,301,ES-ES,Hipermultitox,(ES-ES)共闘_ヴェレノーマ　※説明文不要
+2599,301,ZH-TW,超維勒諾瑪,(ZH-TW)共闘_ヴェレノーマ　※説明文不要
+2600,301,ZH-CN,超维勒诺玛,(ZH-CN)共闘_ヴェレノーマ　※説明文不要
+2601,301,KO-KR,슈퍼 베레노마,(KO-KR)共闘_ヴェレノーマ　※説明文不要
+2602,302,JP-JP,共闘_ベホイム,共闘_ベホイム　※説明文不要
+2603,302,EN-GB,Super Moreheal,(EN-GB)共闘_ベホイム　※説明文不要
+2604,302,FR-FR,Soins avancés +,(FR-FR)共闘_ベホイム　※説明文不要
+2605,302,IT-IT,Mega-ipercura,(IT-IT)共闘_ベホイム　※説明文不要
+2606,302,DE-DE,Mehrheilung X,(DE-DE)共闘_ベホイム　※説明文不要
+2607,302,ES-ES,Hipercasicuración,(ES-ES)共闘_ベホイム　※説明文不要
+2608,302,ZH-TW,超貝霍伊姆,(ZH-TW)共闘_ベホイム　※説明文不要
+2609,302,ZH-CN,超贝霍伊姆,(ZH-CN)共闘_ベホイム　※説明文不要
+2610,302,KO-KR,슈퍼 베호임,(KO-KR)共闘_ベホイム　※説明文不要
+2611,303,JP-JP,共闘_ギガマホトラ,共闘_ギガマホトラ　※説明文不要
+2612,303,EN-GB,Super Giga Drain Magic,(EN-GB)共闘_ギガマホトラ　※説明文不要
+2613,303,FR-FR,Gigaspirmagie +,(FR-FR)共闘_ギガマホトラ　※説明文不要
+2614,303,IT-IT,Mega-giga rubamagia,(IT-IT)共闘_ギガマホトラ　※説明文不要
+2615,303,DE-DE,Giga-Magieentzug X,(DE-DE)共闘_ギガマホトラ　※説明文不要
+2616,303,ES-ES,Hiperabsorción de magia,(ES-ES)共闘_ギガマホトラ　※説明文不要
+2617,303,ZH-TW,超基加瑪霍托拉,(ZH-TW)共闘_ギガマホトラ　※説明文不要
+2618,303,ZH-CN,超基加玛霍托拉,(ZH-CN)共闘_ギガマホトラ　※説明文不要
+2619,303,KO-KR,슈퍼 기가 마호토라,(KO-KR)共闘_ギガマホトラ　※説明文不要
+2620,304,JP-JP,共闘_煉獄火炎,共闘_煉獄火炎　※説明文不要
+2621,304,EN-GB,Super Hellitosis,(EN-GB)共闘_煉獄火炎　※説明文不要
+2622,304,FR-FR,Soupir pyrique +,(FR-FR)共闘_煉獄火炎　※説明文不要
+2623,304,IT-IT,Mega-alito infernale,(IT-IT)共闘_煉獄火炎　※説明文不要
+2624,304,DE-DE,Höllitosis X,(DE-DE)共闘_煉獄火炎　※説明文不要
+2625,304,ES-ES,Hiperaliento infernal,(ES-ES)共闘_煉獄火炎　※説明文不要
+2626,304,ZH-TW,超煉獄火焰,(ZH-TW)共闘_煉獄火炎　※説明文不要
+2627,304,ZH-CN,超炼狱火焰,(ZH-CN)共闘_煉獄火炎　※説明文不要
+2628,304,KO-KR,슈퍼 연옥 화염,(KO-KR)共闘_煉獄火炎　※説明文不要
+2629,305,JP-JP,共闘_かがやく息,共闘_かがやく息　※説明文不要
+2630,305,EN-GB,Super C-C-Cold Breath,(EN-GB)共闘_かがやく息　※説明文不要
+2631,305,FR-FR,Souffle gla-glacial +,(FR-FR)共闘_かがやく息　※説明文不要
+2632,305,IT-IT,Mega-respiro g-ghiacciato,(IT-IT)共闘_かがやく息　※説明文不要
+2633,305,DE-DE,Eisiger Odem X,(DE-DE)共闘_かがやく息　※説明文不要
+2634,305,ES-ES,Hiperaliento glacial,(ES-ES)共闘_かがやく息　※説明文不要
+2635,305,ZH-TW,超閃耀氣息,(ZH-TW)共闘_かがやく息　※説明文不要
+2636,305,ZH-CN,超闪耀气息,(ZH-CN)共闘_かがやく息　※説明文不要
+2637,305,KO-KR,슈퍼 빛나는 숨결,(KO-KR)共闘_かがやく息　※説明文不要
+2638,306,JP-JP,共闘_絶対零度,共闘_絶対零度　※説明文不要
+2639,306,EN-GB,Super Ice Age,(EN-GB)共闘_絶対零度　※説明文不要
+2640,306,FR-FR,Âge de glace +,(FR-FR)共闘_絶対零度　※説明文不要
+2641,306,IT-IT,Mega-era glacialis,(IT-IT)共闘_絶対零度　※説明文不要
+2642,306,DE-DE,Eiszeit X,(DE-DE)共闘_絶対零度　※説明文不要
+2643,306,ES-ES,Hiperedad de hielo,(ES-ES)共闘_絶対零度　※説明文不要
+2644,306,ZH-TW,超絕對零度,(ZH-TW)共闘_絶対零度　※説明文不要
+2645,306,ZH-CN,超绝对零度,(ZH-CN)共闘_絶対零度　※説明文不要
+2646,306,KO-KR,슈퍼 절대 영도,(KO-KR)共闘_絶対零度　※説明文不要
+2647,307,JP-JP,共闘_サンドブレス,共闘_サンドブレス　※説明文不要
+2648,307,EN-GB,Super Sandy Sigh,(EN-GB)共闘_サンドブレス　※説明文不要
+2649,307,FR-FR,Souffle karstique +,(FR-FR)共闘_サンドブレス　※説明文不要
+2650,307,IT-IT,Mega-sospiro sabbioso,(IT-IT)共闘_サンドブレス　※説明文不要
+2651,307,DE-DE,Sandiger Seufzer X,(DE-DE)共闘_サンドブレス　※説明文不要
+2652,307,ES-ES,Hipercalima,(ES-ES)共闘_サンドブレス　※説明文不要
+2653,307,ZH-TW,超沙之吐息,(ZH-TW)共闘_サンドブレス　※説明文不要
+2654,307,ZH-CN,超沙之吐息,(ZH-CN)共闘_サンドブレス　※説明文不要
+2655,307,KO-KR,슈퍼 샌드 브레스,(KO-KR)共闘_サンドブレス　※説明文不要
+2656,308,JP-JP,共闘_ひかりの息,共闘_ひかりの息　※説明文不要
+2657,308,EN-GB,Super Blessed Breath,(EN-GB)共闘_ひかりの息　※説明文不要
+2658,308,FR-FR,Souffle béni +,(FR-FR)共闘_ひかりの息　※説明文不要
+2659,308,IT-IT,Mega-respiro sacro,(IT-IT)共闘_ひかりの息　※説明文不要
+2660,308,DE-DE,Heller Hauch X,(DE-DE)共闘_ひかりの息　※説明文不要
+2661,308,ES-ES,Hiperaliento bendito,(ES-ES)共闘_ひかりの息　※説明文不要
+2662,308,ZH-TW,超光之氣息,(ZH-TW)共闘_ひかりの息　※説明文不要
+2663,308,ZH-CN,超光之气息,(ZH-CN)共闘_ひかりの息　※説明文不要
+2664,308,KO-KR,슈퍼 빛 숨결,(KO-KR)共闘_ひかりの息　※説明文不要
+2665,309,JP-JP,共闘_やみの息,共闘_やみの息　※説明文不要
+2666,309,EN-GB,Super Black Breath,(EN-GB)共闘_やみの息　※説明文不要
+2667,309,FR-FR,Noir soupir +,(FR-FR)共闘_やみの息　※説明文不要
+2668,309,IT-IT,Mega-respiro nero,(IT-IT)共闘_やみの息　※説明文不要
+2669,309,DE-DE,Abscheulicher Atem X,(DE-DE)共闘_やみの息　※説明文不要
+2670,309,ES-ES,Hiperaliento oscuro,(ES-ES)共闘_やみの息　※説明文不要
+2671,309,ZH-TW,超闇之氣息,(ZH-TW)共闘_やみの息　※説明文不要
+2672,309,ZH-CN,超暗之气息,(ZH-CN)共闘_やみの息　※説明文不要
+2673,309,KO-KR,슈퍼 어둠 숨결,(KO-KR)共闘_やみの息　※説明文不要
+2674,310,JP-JP,共闘_黒くかがやく炎,共闘_黒くかがやく炎　※説明文不要
+2675,310,EN-GB,Super Grim Breath,(EN-GB)共闘_黒くかがやく炎　※説明文不要
+2676,310,FR-FR,Souffle sinistre +,(FR-FR)共闘_黒くかがやく炎　※説明文不要
+2677,310,IT-IT,Mega-respiro cupo,(IT-IT)共闘_黒くかがやく炎　※説明文不要
+2678,310,DE-DE,Horrender Husten X,(DE-DE)共闘_黒くかがやく炎　※説明文不要
+2679,310,ES-ES,Hiperaliento siniestro,(ES-ES)共闘_黒くかがやく炎　※説明文不要
+2680,310,ZH-TW,超閃耀黑炎,(ZH-TW)共闘_黒くかがやく炎　※説明文不要
+2681,310,ZH-CN,超闪耀黑炎,(ZH-CN)共闘_黒くかがやく炎　※説明文不要
+2682,310,KO-KR,슈퍼 검게 빛나는 불꽃,(KO-KR)共闘_黒くかがやく炎　※説明文不要
+2683,311,JP-JP,共闘_異次元の息吹,共闘_異次元の息吹　※説明文不要
+2684,311,EN-GB,Super Cosmic Breathing,(EN-GB)共闘_異次元の息吹　※説明文不要
+2685,311,FR-FR,Tempête transdimensionnelle +,(FR-FR)共闘_異次元の息吹　※説明文不要
+2686,311,IT-IT,Mega-tempesta dimensionale,(IT-IT)共闘_異次元の息吹　※説明文不要
+2687,311,DE-DE,Dimensionshauch X,(DE-DE)共闘_異次元の息吹　※説明文不要
+2688,311,ES-ES,Hiperaliento multidimensional,(ES-ES)共闘_異次元の息吹　※説明文不要
+2689,311,ZH-TW,超次元風暴,(ZH-TW)共闘_異次元の息吹　※説明文不要
+2690,311,ZH-CN,超次元风暴,(ZH-CN)共闘_異次元の息吹　※説明文不要
+2691,311,KO-KR,슈퍼 차원의 폭풍,(KO-KR)共闘_異次元の息吹　※説明文不要
+2692,312,JP-JP,共闘_メテオブレス,共闘_メテオブレス　※説明文不要
+2693,312,EN-GB,Super Scathing Comet,(EN-GB)共闘_メテオブレス　※説明文不要
+2694,312,FR-FR,Souffle stellaire +,(FR-FR)共闘_メテオブレス　※説明文不要
+2695,312,IT-IT,Mega-alito esplosivo,(IT-IT)共闘_メテオブレス　※説明文不要
+2696,312,DE-DE,Meteorodem X,(DE-DE)共闘_メテオブレス　※説明文不要
+2697,312,ES-ES,Hiperaliento calcinante,(ES-ES)共闘_メテオブレス　※説明文不要
+2698,312,ZH-TW,超隕石吐息,(ZH-TW)共闘_メテオブレス　※説明文不要
+2699,312,ZH-CN,超陨石吐息,(ZH-CN)共闘_メテオブレス　※説明文不要
+2700,312,KO-KR,슈퍼 메테오 브레스,(KO-KR)共闘_メテオブレス　※説明文不要
+2701,313,JP-JP,共闘_あまい息,共闘_あまい息　※説明文不要
+2702,313,EN-GB,Super Sweet Breath,(EN-GB)共闘_あまい息　※説明文不要
+2703,313,FR-FR,Haleine fraîche +,(FR-FR)共闘_あまい息　※説明文不要
+2704,313,IT-IT,Mega-dolce respiro,(IT-IT)共闘_あまい息　※説明文不要
+2705,313,DE-DE,Süßer Odem X,(DE-DE)共闘_あまい息　※説明文不要
+2706,313,ES-ES,Hiperaliento dulce,(ES-ES)共闘_あまい息　※説明文不要
+2707,313,ZH-TW,超甜蜜氣息,(ZH-TW)共闘_あまい息　※説明文不要
+2708,313,ZH-CN,超甜蜜气息,(ZH-CN)共闘_あまい息　※説明文不要
+2709,313,KO-KR,슈퍼 달콤한 숨결,(KO-KR)共闘_あまい息　※説明文不要
+2710,314,JP-JP,共闘_やけつく息,共闘_やけつく息　※説明文不要
+2711,314,EN-GB,Super Burning Breath,(EN-GB)共闘_やけつく息　※説明文不要
+2712,314,FR-FR,Souffle brûlant +,(FR-FR)共闘_やけつく息　※説明文不要
+2713,314,IT-IT,Mega-respiro di fuoco,(IT-IT)共闘_やけつく息　※説明文不要
+2714,314,DE-DE,Brennender Odem X,(DE-DE)共闘_やけつく息　※説明文不要
+2715,314,ES-ES,Hiperaliento abrasador,(ES-ES)共闘_やけつく息　※説明文不要
+2716,314,ZH-TW,超灼燒氣息,(ZH-TW)共闘_やけつく息　※説明文不要
+2717,314,ZH-CN,超灼烧气息,(ZH-CN)共闘_やけつく息　※説明文不要
+2718,314,KO-KR,슈퍼 불타는 숨결,(KO-KR)共闘_やけつく息　※説明文不要
+2719,315,JP-JP,共闘_どくの息,共闘_どくの息　※説明文不要
+2720,315,EN-GB,Super Poison Breath,(EN-GB)共闘_どくの息　※説明文不要
+2721,315,FR-FR,Haleine empoisonnée +,(FR-FR)共闘_どくの息　※説明文不要
+2722,315,IT-IT,Mega-alito velenoso,(IT-IT)共闘_どくの息　※説明文不要
+2723,315,DE-DE,Giftiger Odem X,(DE-DE)共闘_どくの息　※説明文不要
+2724,315,ES-ES,Hiperaliento venenoso,(ES-ES)共闘_どくの息　※説明文不要
+2725,315,ZH-TW,超毒之氣息,(ZH-TW)共闘_どくの息　※説明文不要
+2726,315,ZH-CN,超毒之气息,(ZH-CN)共闘_どくの息　※説明文不要
+2727,315,KO-KR,슈퍼 독 숨결,(KO-KR)共闘_どくの息　※説明文不要
+2728,316,JP-JP,共闘_つるぎのまい,共闘_つるぎのまい　※説明文不要
+2729,316,EN-GB,Super Sword Dance,(EN-GB)共闘_つるぎのまい　※説明文不要
+2730,316,FR-FR,Danse de l'épée +,(FR-FR)共闘_つるぎのまい　※説明文不要
+2731,316,IT-IT,Mega-danza delle spade,(IT-IT)共闘_つるぎのまい　※説明文不要
+2732,316,DE-DE,Schwerttanz X,(DE-DE)共闘_つるぎのまい　※説明文不要
+2733,316,ES-ES,Hiperdanza de la espada,(ES-ES)共闘_つるぎのまい　※説明文不要
+2734,316,ZH-TW,超劍舞,(ZH-TW)共闘_つるぎのまい　※説明文不要
+2735,316,ZH-CN,超剑舞,(ZH-CN)共闘_つるぎのまい　※説明文不要
+2736,316,KO-KR,슈퍼 검무,(KO-KR)共闘_つるぎのまい　※説明文不要
+2737,317,JP-JP,共闘_おうぎのまい,共闘_おうぎのまい　※説明文不要
+2738,317,EN-GB,Super Fan Dango,(EN-GB)共闘_おうぎのまい　※説明文不要
+2739,317,FR-FR,Danse de l'éventail +,(FR-FR)共闘_おうぎのまい　※説明文不要
+2740,317,IT-IT,Mega-vendanza,(IT-IT)共闘_おうぎのまい　※説明文不要
+2741,317,DE-DE,Wedelwalzer X,(DE-DE)共闘_おうぎのまい　※説明文不要
+2742,317,ES-ES,Hiperabanico locamía,(ES-ES)共闘_おうぎのまい　※説明文不要
+2743,317,ZH-TW,超扇之舞,(ZH-TW)共闘_おうぎのまい　※説明文不要
+2744,317,ZH-CN,超扇之舞,(ZH-CN)共闘_おうぎのまい　※説明文不要
+2745,317,KO-KR,슈퍼 부채춤,(KO-KR)共闘_おうぎのまい　※説明文不要
+2746,318,JP-JP,共闘_アゲハ乱舞,共闘_アゲハ乱舞　※説明文不要
+2747,318,EN-GB,Super Butterfly Bop,(EN-GB)共闘_アゲハ乱舞　※説明文不要
+2748,318,FR-FR,Danse du papillon +,(FR-FR)共闘_アゲハ乱舞　※説明文不要
+2749,318,IT-IT,Mega-sfarfallio,(IT-IT)共闘_アゲハ乱舞　※説明文不要
+2750,318,DE-DE,Schwalbenschwanz-Tanz X,(DE-DE)共闘_アゲハ乱舞　※説明文不要
+2751,318,ES-ES,Hipermeneo mariposa,(ES-ES)共闘_アゲハ乱舞　※説明文不要
+2752,318,ZH-TW,超蝶翼亂舞,(ZH-TW)共闘_アゲハ乱舞　※説明文不要
+2753,318,ZH-CN,超蝶翼乱舞,(ZH-CN)共闘_アゲハ乱舞　※説明文不要
+2754,318,KO-KR,슈퍼 호랑나비 난무,(KO-KR)共闘_アゲハ乱舞　※説明文不要
+2755,319,JP-JP,共闘_炎のダンス,共闘_炎のダンス　※説明文不要
+2756,319,EN-GB,Super Hotstepper,(EN-GB)共闘_炎のダンス　※説明文不要
+2757,319,FR-FR,Tango torride +,(FR-FR)共闘_炎のダンス　※説明文不要
+2758,319,IT-IT,Mega-danza incendiaria,(IT-IT)共闘_炎のダンス　※説明文不要
+2759,319,DE-DE,Flammenco X,(DE-DE)共闘_炎のダンス　※説明文不要
+2760,319,ES-ES,Hiperlambada,(ES-ES)共闘_炎のダンス　※説明文不要
+2761,319,ZH-TW,超炎之舞,(ZH-TW)共闘_炎のダンス　※説明文不要
+2762,319,ZH-CN,超炎之舞,(ZH-CN)共闘_炎のダンス　※説明文不要
+2763,319,KO-KR,슈퍼 불꽃 댄스,(KO-KR)共闘_炎のダンス　※説明文不要
+2764,320,JP-JP,共闘_いなずまダンス,共闘_いなずまダンス　※説明文不要
+2765,320,EN-GB,Super Electric Boogie,(EN-GB)共闘_いなずまダンス　※説明文不要
+2766,320,FR-FR,Ballet électrisant +,(FR-FR)共闘_いなずまダンス　※説明文不要
+2767,320,IT-IT,Mega-danza elettrica,(IT-IT)共闘_いなずまダンス　※説明文不要
+2768,320,DE-DE,Elektrisierender Tanz X,(DE-DE)共闘_いなずまダンス　※説明文不要
+2769,320,ES-ES,Hiperelectrobambo,(ES-ES)共闘_いなずまダンス　※説明文不要
+2770,320,ZH-TW,超閃電之舞,(ZH-TW)共闘_いなずまダンス　※説明文不要
+2771,320,ZH-CN,超闪电之舞,(ZH-CN)共闘_いなずまダンス　※説明文不要
+2772,320,KO-KR,슈퍼 번개 댄스,(KO-KR)共闘_いなずまダンス　※説明文不要
+2773,321,JP-JP,共闘_百花繚乱,共闘_百花繚乱　※説明文不要
+2774,321,EN-GB,Super Blossom Blitz,(EN-GB)共闘_百花繚乱　※説明文不要
+2775,321,FR-FR,Explosion de fleurs +,(FR-FR)共闘_百花繚乱　※説明文不要
+2776,321,IT-IT,Mega-tango floreale,(IT-IT)共闘_百花繚乱　※説明文不要
+2777,321,DE-DE,Plötzliche Blüte X,(DE-DE)共闘_百花繚乱　※説明文不要
+2778,321,ES-ES,Hiperbomba floral,(ES-ES)共闘_百花繚乱　※説明文不要
+2779,321,ZH-TW,超百花繚亂,(ZH-TW)共闘_百花繚乱　※説明文不要
+2780,321,ZH-CN,超百花缭乱,(ZH-CN)共闘_百花繚乱　※説明文不要
+2781,321,KO-KR,슈퍼 백화요란,(KO-KR)共闘_百花繚乱　※説明文不要
+2782,322,JP-JP,共闘_凶喜乱舞,共闘_凶喜乱舞　※説明文不要
+2783,322,EN-GB,Super Confusing Twist,(EN-GB)共闘_凶喜乱舞　※説明文不要
+2784,322,FR-FR,Danse furieuse +,(FR-FR)共闘_凶喜乱舞　※説明文不要
+2785,322,IT-IT,Mega-valzer catastrofico,(IT-IT)共闘_凶喜乱舞　※説明文不要
+2786,322,DE-DE,Verwirrungstanz X,(DE-DE)共闘_凶喜乱舞　※説明文不要
+2787,322,ES-ES,Hiperbaile caótico,(ES-ES)共闘_凶喜乱舞　※説明文不要
+2788,322,ZH-TW,超凶喜亂舞,(ZH-TW)共闘_凶喜乱舞　※説明文不要
+2789,322,ZH-CN,超凶喜乱舞,(ZH-CN)共闘_凶喜乱舞　※説明文不要
+2790,322,KO-KR,슈퍼 흉희난무,(KO-KR)共闘_凶喜乱舞　※説明文不要
+2791,323,JP-JP,共闘_風雷演舞,共闘_風雷演舞　※説明文不要
+2792,323,EN-GB,Super Storm Dance,(EN-GB)共闘_風雷演舞　※説明文不要
+2793,323,FR-FR,Ballet tempétueux +,(FR-FR)共闘_風雷演舞　※説明文不要
+2794,323,IT-IT,Mega-polca tempestosa,(IT-IT)共闘_風雷演舞　※説明文不要
+2795,323,DE-DE,Gewittertanz X,(DE-DE)共闘_風雷演舞　※説明文不要
+2796,323,ES-ES,Hiperdanza huracanada,(ES-ES)共闘_風雷演舞　※説明文不要
+2797,323,ZH-TW,超風雷舞蹈,(ZH-TW)共闘_風雷演舞　※説明文不要
+2798,323,ZH-CN,超风雷舞蹈,(ZH-CN)共闘_風雷演舞　※説明文不要
+2799,323,KO-KR,슈퍼 풍뢰연무,(KO-KR)共闘_風雷演舞　※説明文不要
+2800,324,JP-JP,共闘_かえん斬り,共闘_かえん斬り　※説明文不要
+2801,324,EN-GB,Super Flame Slash,(EN-GB)共闘_かえん斬り　※説明文不要
+2802,324,FR-FR,Lame de feu +,(FR-FR)共闘_かえん斬り　※説明文不要
+2803,324,IT-IT,Mega-fendente di fuoco,(IT-IT)共闘_かえん斬り　※説明文不要
+2804,324,DE-DE,Flammenhieb X,(DE-DE)共闘_かえん斬り　※説明文不要
+2805,324,ES-ES,Hiperestocada flamígera,(ES-ES)共闘_かえん斬り　※説明文不要
+2806,324,ZH-TW,超火炎斬,(ZH-TW)共闘_かえん斬り　※説明文不要
+2807,324,ZH-CN,超火炎斩,(ZH-CN)共闘_かえん斬り　※説明文不要
+2808,324,KO-KR,슈퍼 화염 베기,(KO-KR)共闘_かえん斬り　※説明文不要
+2809,325,JP-JP,共闘_フリーズブレード,共闘_フリーズブレード　※説明文不要
+2810,325,EN-GB,Super Frost Fangs,(EN-GB)共闘_フリーズブレード　※説明文不要
+2811,325,FR-FR,Crocs de glace +,(FR-FR)共闘_フリーズブレード　※説明文不要
+2812,325,IT-IT,Mega-artigli gelidi,(IT-IT)共闘_フリーズブレード　※説明文不要
+2813,325,DE-DE,Frostfontäne X,(DE-DE)共闘_フリーズブレード　※説明文不要
+2814,325,ES-ES,Hipercolmillos gélidos,(ES-ES)共闘_フリーズブレード　※説明文不要
+2815,325,ZH-TW,超凍結刃,(ZH-TW)共闘_フリーズブレード　※説明文不要
+2816,325,ZH-CN,超冰封之刃,(ZH-CN)共闘_フリーズブレード　※説明文不要
+2817,325,KO-KR,슈퍼 프리즈 블레이드,(KO-KR)共闘_フリーズブレード　※説明文不要
+2818,326,JP-JP,共闘_灼熱斬,共闘_灼熱斬　※説明文不要
+2819,326,EN-GB,Super Flamesplitter,(EN-GB)共闘_灼熱斬　※説明文不要
+2820,326,FR-FR,Brise-flammes +,(FR-FR)共闘_灼熱斬　※説明文不要
+2821,326,IT-IT,Mega-fendifuoco,(IT-IT)共闘_灼熱斬　※説明文不要
+2822,326,DE-DE,Flammenspalter X,(DE-DE)共闘_灼熱斬　※説明文不要
+2823,326,ES-ES,Hiperrompellamas,(ES-ES)共闘_灼熱斬　※説明文不要
+2824,326,ZH-TW,超灼熱斬,(ZH-TW)共闘_灼熱斬　※説明文不要
+2825,326,ZH-CN,超灼热斩,(ZH-CN)共闘_灼熱斬　※説明文不要
+2826,326,KO-KR,슈퍼 작열참,(KO-KR)共闘_灼熱斬　※説明文不要
+2827,327,JP-JP,共闘_海波斬,共闘_海波斬　※説明文不要
+2828,327,EN-GB,Super Seasplitter,(EN-GB)共闘_海波斬　※説明文不要
+2829,327,FR-FR,Lame aquatique +,(FR-FR)共闘_海波斬　※説明文不要
+2830,327,IT-IT,Mega-fendimare,(IT-IT)共闘_海波斬　※説明文不要
+2831,327,DE-DE,Meeresspalter X,(DE-DE)共闘_海波斬　※説明文不要
+2832,327,ES-ES,Hiperrompemares,(ES-ES)共闘_海波斬　※説明文不要
+2833,327,ZH-TW,超海波斬,(ZH-TW)共闘_海波斬　※説明文不要
+2834,327,ZH-CN,超海波斩,(ZH-CN)共闘_海波斬　※説明文不要
+2835,327,KO-KR,슈퍼 해파참,(KO-KR)共闘_海波斬　※説明文不要
+2836,328,JP-JP,共闘_空裂斬,共闘_空裂斬　※説明文不要
+2837,328,EN-GB,Super Skysplitter,(EN-GB)共闘_空裂斬　※説明文不要
+2838,328,FR-FR,Brise-cieux +,(FR-FR)共闘_空裂斬　※説明文不要
+2839,328,IT-IT,Mega-fendicielo,(IT-IT)共闘_空裂斬　※説明文不要
+2840,328,DE-DE,Himmelsspalter X,(DE-DE)共闘_空裂斬　※説明文不要
+2841,328,ES-ES,Hiperpartecielos,(ES-ES)共闘_空裂斬　※説明文不要
+2842,328,ZH-TW,超空裂斬,(ZH-TW)共闘_空裂斬　※説明文不要
+2843,328,ZH-CN,超空裂斩,(ZH-CN)共闘_空裂斬　※説明文不要
+2844,328,KO-KR,슈퍼 공렬참,(KO-KR)共闘_空裂斬　※説明文不要
+2845,329,JP-JP,共闘_大地斬,共闘_大地斬　※説明文不要
+2846,329,EN-GB,Super Earthsplitter,(EN-GB)共闘_大地斬　※説明文不要
+2847,329,FR-FR,Brise-terre +,(FR-FR)共闘_大地斬　※説明文不要
+2848,329,IT-IT,Mega-fendisuolo,(IT-IT)共闘_大地斬　※説明文不要
+2849,329,DE-DE,Erdspalter X,(DE-DE)共闘_大地斬　※説明文不要
+2850,329,ES-ES,Hiperquebrantaterrenos,(ES-ES)共闘_大地斬　※説明文不要
+2851,329,ZH-TW,超大地斬,(ZH-TW)共闘_大地斬　※説明文不要
+2852,329,ZH-CN,超大地斩,(ZH-CN)共闘_大地斬　※説明文不要
+2853,329,KO-KR,슈퍼 대지참,(KO-KR)共闘_大地斬　※説明文不要
+2854,330,JP-JP,共闘_閃光斬,共闘_閃光斬　※説明文不要
+2855,330,EN-GB,Super Brightsplitter,(EN-GB)共闘_閃光斬　※説明文不要
+2856,330,FR-FR,Brise-lumière +,(FR-FR)共闘_閃光斬　※説明文不要
+2857,330,IT-IT,Mega-fendiluce,(IT-IT)共闘_閃光斬　※説明文不要
+2858,330,DE-DE,Sonnenspalter X,(DE-DE)共闘_閃光斬　※説明文不要
+2859,330,ES-ES,Hiperrompeluces,(ES-ES)共闘_閃光斬　※説明文不要
+2860,330,ZH-TW,超閃光斬,(ZH-TW)共闘_閃光斬　※説明文不要
+2861,330,ZH-CN,超闪光斩,(ZH-CN)共闘_閃光斬　※説明文不要
+2862,330,KO-KR,슈퍼 섬광참,(KO-KR)共闘_閃光斬　※説明文不要
+2863,331,JP-JP,共闘_暗黒斬,共闘_暗黒斬　※説明文不要
+2864,331,EN-GB,Super Blightsplitter,(EN-GB)共闘_暗黒斬　※説明文不要
+2865,331,FR-FR,Brise-ombre +,(FR-FR)共闘_暗黒斬　※説明文不要
+2866,331,IT-IT,Mega-fendibuio,(IT-IT)共闘_暗黒斬　※説明文不要
+2867,331,DE-DE,Nachtspalter X,(DE-DE)共闘_暗黒斬　※説明文不要
+2868,331,ES-ES,Hiperrompesombras,(ES-ES)共闘_暗黒斬　※説明文不要
+2869,331,ZH-TW,超暗黑斬,(ZH-TW)共闘_暗黒斬　※説明文不要
+2870,331,ZH-CN,超暗黑斩,(ZH-CN)共闘_暗黒斬　※説明文不要
+2871,331,KO-KR,슈퍼 암흑참,(KO-KR)共闘_暗黒斬　※説明文不要
+2872,332,JP-JP,共闘_グランドネビュラ,共闘_グランドネビュラ　※説明文不要
+2873,332,EN-GB,Super Solar Flair,(EN-GB)共闘_グランドネビュラ　※説明文不要
+2874,332,FR-FR,Éruption solaire +,(FR-FR)共闘_グランドネビュラ　※説明文不要
+2875,332,IT-IT,Mega-nube solare,(IT-IT)共闘_グランドネビュラ　※説明文不要
+2876,332,DE-DE,Sonneneruption X,(DE-DE)共闘_グランドネビュラ　※説明文不要
+2877,332,ES-ES,Hiperdon solar,(ES-ES)共闘_グランドネビュラ　※説明文不要
+2878,332,ZH-TW,超大星雲,(ZH-TW)共闘_グランドネビュラ　※説明文不要
+2879,332,ZH-CN,超绚烂星云,(ZH-CN)共闘_グランドネビュラ　※説明文不要
+2880,332,KO-KR,슈퍼 그랜드 네뷸러,(KO-KR)共闘_グランドネビュラ　※説明文不要
+2881,333,JP-JP,共闘_ギガクロスブレイク,共闘_ギガクロスブレイク　※説明文不要
+2882,333,EN-GB,Super Gigacross,(EN-GB)共闘_ギガクロスブレイク　※説明文不要
+2883,333,FR-FR,Gigacroix +,(FR-FR)共闘_ギガクロスブレイク　※説明文不要
+2884,333,IT-IT,Mega-giga croce,(IT-IT)共闘_ギガクロスブレイク　※説明文不要
+2885,333,DE-DE,Gigakreuzhieb X,(DE-DE)共闘_ギガクロスブレイク　※説明文不要
+2886,333,ES-ES,Hipermegacruz,(ES-ES)共闘_ギガクロスブレイク　※説明文不要
+2887,333,ZH-TW,超光刃十字斬,(ZH-TW)共闘_ギガクロスブレイク　※説明文不要
+2888,333,ZH-CN,超光刃十字斩,(ZH-CN)共闘_ギガクロスブレイク　※説明文不要
+2889,333,KO-KR,슈퍼 기가 크로스 브레이크,(KO-KR)共闘_ギガクロスブレイク　※説明文不要
+2890,334,JP-JP,共闘_ダークブレイク,共闘_ダークブレイク　※説明文不要
+2891,334,EN-GB,Super Shadow Blast,(EN-GB)共闘_ダークブレイク　※説明文不要
+2892,334,FR-FR,Rupture obscure +,(FR-FR)共闘_ダークブレイク　※説明文不要
+2893,334,IT-IT,Mega-boato dell'ombra,(IT-IT)共闘_ダークブレイク　※説明文不要
+2894,334,DE-DE,Schattenschlitzer X,(DE-DE)共闘_ダークブレイク　※説明文不要
+2895,334,ES-ES,Hiperestallido oscuro,(ES-ES)共闘_ダークブレイク　※説明文不要
+2896,334,ZH-TW,超黑暗打擊,(ZH-TW)共闘_ダークブレイク　※説明文不要
+2897,334,ZH-CN,超黑暗打击,(ZH-CN)共闘_ダークブレイク　※説明文不要
+2898,334,KO-KR,슈퍼 다크 브레이크,(KO-KR)共闘_ダークブレイク　※説明文不要
+2899,335,JP-JP,共闘_氷結らんげき,共闘_氷結らんげき　※説明文不要
+2900,335,EN-GB,Super Crushed Ice,(EN-GB)共闘_氷結らんげき　※説明文不要
+2901,335,FR-FR,Glace pilée +,(FR-FR)共闘_氷結らんげき　※説明文不要
+2902,335,IT-IT,Mega-tritaghiaccio,(IT-IT)共闘_氷結らんげき　※説明文不要
+2903,335,DE-DE,Kältekombo X,(DE-DE)共闘_氷結らんげき　※説明文不要
+2904,335,ES-ES,Hiperhielo picado,(ES-ES)共闘_氷結らんげき　※説明文不要
+2905,335,ZH-TW,超冰結亂擊,(ZH-TW)共闘_氷結らんげき　※説明文不要
+2906,335,ZH-CN,超冰结乱击,(ZH-CN)共闘_氷結らんげき　※説明文不要
+2907,335,KO-KR,슈퍼 빙결 난격,(KO-KR)共闘_氷結らんげき　※説明文不要
+2908,336,JP-JP,共闘_シャイニングボウ,共闘_シャイニングボウ　※説明文不要
+2909,336,EN-GB,Super Shining Shot,(EN-GB)共闘_シャイニングボウ　※説明文不要
+2910,336,FR-FR,Tir de lumière +,(FR-FR)共闘_シャイニングボウ　※説明文不要
+2911,336,IT-IT,Mega-dardo di luce,(IT-IT)共闘_シャイニングボウ　※説明文不要
+2912,336,DE-DE,Schimmernder Schuss X,(DE-DE)共闘_シャイニングボウ　※説明文不要
+2913,336,ES-ES,Hiperlluvia brillante,(ES-ES)共闘_シャイニングボウ　※説明文不要
+2914,336,ZH-TW,超光明之弓,(ZH-TW)共闘_シャイニングボウ　※説明文不要
+2915,336,ZH-CN,超闪光弓矢,(ZH-CN)共闘_シャイニングボウ　※説明文不要
+2916,336,KO-KR,슈퍼 샤이닝 보우,(KO-KR)共闘_シャイニングボウ　※説明文不要
+2917,337,JP-JP,共闘_はやぶさ斬り,共闘_はやぶさ斬り　※説明文不要
+2918,337,EN-GB,Super Falcon Slash,(EN-GB)共闘_はやぶさ斬り　※説明文不要
+2919,337,FR-FR,Attaque du faucon +,(FR-FR)共闘_はやぶさ斬り　※説明文不要
+2920,337,IT-IT,Mega-artigli del falco,(IT-IT)共闘_はやぶさ斬り　※説明文不要
+2921,337,DE-DE,Falkenhieb X,(DE-DE)共闘_はやぶさ斬り　※説明文不要
+2922,337,ES-ES,Hiperfalcoestocada,(ES-ES)共闘_はやぶさ斬り　※説明文不要
+2923,337,ZH-TW,超隼斬,(ZH-TW)共闘_はやぶさ斬り　※説明文不要
+2924,337,ZH-CN,超隼斩,(ZH-CN)共闘_はやぶさ斬り　※説明文不要
+2925,337,KO-KR,슈퍼 매 베기,(KO-KR)共闘_はやぶさ斬り　※説明文不要
+2926,338,JP-JP,共闘_さみだれ斬り,共闘_さみだれ斬り　※説明文不要
+2927,338,EN-GB,Super Multislash,(EN-GB)共闘_さみだれ斬り　※説明文不要
+2928,338,FR-FR,Multi-lame +,(FR-FR)共闘_さみだれ斬り　※説明文不要
+2929,338,IT-IT,Mega-multifendente,(IT-IT)共闘_さみだれ斬り　※説明文不要
+2930,338,DE-DE,Multihieb X,(DE-DE)共闘_さみだれ斬り　※説明文不要
+2931,338,ES-ES,Hipermultiestocada,(ES-ES)共闘_さみだれ斬り　※説明文不要
+2932,338,ZH-TW,超亂斬,(ZH-TW)共闘_さみだれ斬り　※説明文不要
+2933,338,ZH-CN,超乱斩,(ZH-CN)共闘_さみだれ斬り　※説明文不要
+2934,338,KO-KR,슈퍼 마구 베기,(KO-KR)共闘_さみだれ斬り　※説明文不要
+2935,339,JP-JP,共闘_居合一閃,共闘_居合一閃　※説明文不要
+2936,339,EN-GB,Super Pinpoint Punch,(EN-GB)共闘_居合一閃　※説明文不要
+2937,339,FR-FR,Éclair tranchant +,(FR-FR)共闘_居合一閃　※説明文不要
+2938,339,IT-IT,Mega-colpo fulmineo,(IT-IT)共闘_居合一閃　※説明文不要
+2939,339,DE-DE,Blitzschwert X,(DE-DE)共闘_居合一閃　※説明文不要
+2940,339,ES-ES,Hiperrepaso grupal,(ES-ES)共闘_居合一閃　※説明文不要
+2941,339,ZH-TW,超拔刀一閃,(ZH-TW)共闘_居合一閃　※説明文不要
+2942,339,ZH-CN,超拔刀一闪,(ZH-CN)共闘_居合一閃　※説明文不要
+2943,339,KO-KR,슈퍼 발도일섬,(KO-KR)共闘_居合一閃　※説明文不要
+2944,340,JP-JP,共闘_ウィングブロウ,共闘_ウィングブロウ　※説明文不要
+2945,340,EN-GB,Super Propeller Blade,(EN-GB)共闘_ウィングブロウ　※説明文不要
+2946,340,FR-FR,Lame-hélice +,(FR-FR)共闘_ウィングブロウ　※説明文不要
+2947,340,IT-IT,Mega-lama rotante,(IT-IT)共闘_ウィングブロウ　※説明文不要
+2948,340,DE-DE,Propeller X,(DE-DE)共闘_ウィングブロウ　※説明文不要
+2949,340,ES-ES,Hiperhoja propulsora,(ES-ES)共闘_ウィングブロウ　※説明文不要
+2950,340,ZH-TW,超羽翼打,(ZH-TW)共闘_ウィングブロウ　※説明文不要
+2951,340,ZH-CN,超羽翼打,(ZH-CN)共闘_ウィングブロウ　※説明文不要
+2952,340,KO-KR,슈퍼 윙 블로,(KO-KR)共闘_ウィングブロウ　※説明文不要
+2953,341,JP-JP,共闘_ゴールドフィンガー,共闘_ゴールドフィンガー　※説明文不要
+2954,341,EN-GB,Super Rake 'n' Break,(EN-GB)共闘_ゴールドフィンガー　※説明文不要
+2955,341,FR-FR,Toucher de Midas +,(FR-FR)共闘_ゴールドフィンガー　※説明文不要
+2956,341,IT-IT,Mega-graffio del terrore,(IT-IT)共闘_ゴールドフィンガー　※説明文不要
+2957,341,DE-DE,Störender Stupser X,(DE-DE)共闘_ゴールドフィンガー　※説明文不要
+2958,341,ES-ES,Hiperdedo de oro,(ES-ES)共闘_ゴールドフィンガー　※説明文不要
+2959,341,ZH-TW,超金手指,(ZH-TW)共闘_ゴールドフィンガー　※説明文不要
+2960,341,ZH-CN,超金手指,(ZH-CN)共闘_ゴールドフィンガー　※説明文不要
+2961,341,KO-KR,슈퍼 골드 핑거,(KO-KR)共闘_ゴールドフィンガー　※説明文不要
+2962,342,JP-JP,共闘_ゴッドスマッシュ,共闘_ゴッドスマッシュ　※説明文不要
+2963,342,EN-GB,Super Hand of God,(EN-GB)共闘_ゴッドスマッシュ　※説明文不要
+2964,342,FR-FR,Main de dieu +,(FR-FR)共闘_ゴッドスマッシュ　※説明文不要
+2965,342,IT-IT,Mega-mano divina,(IT-IT)共闘_ゴッドスマッシュ　※説明文不要
+2966,342,DE-DE,Hand Gottes X,(DE-DE)共闘_ゴッドスマッシュ　※説明文不要
+2967,342,ES-ES,Hipermano de Dios,(ES-ES)共闘_ゴッドスマッシュ　※説明文不要
+2968,342,ZH-TW,超天神猛擊,(ZH-TW)共闘_ゴッドスマッシュ　※説明文不要
+2969,342,ZH-CN,超天神猛击,(ZH-CN)共闘_ゴッドスマッシュ　※説明文不要
+2970,342,KO-KR,슈퍼 갓 스매시,(KO-KR)共闘_ゴッドスマッシュ　※説明文不要
+2971,343,JP-JP,共闘_まわしげり,共闘_まわしげり　※説明文不要
+2972,343,EN-GB,Super Roundhouse Kick,(EN-GB)共闘_まわしげり　※説明文不要
+2973,343,FR-FR,Coup de pied circulaire +,(FR-FR)共闘_まわしげり　※説明文不要
+2974,343,IT-IT,Mega-grancalcione,(IT-IT)共闘_まわしげり　※説明文不要
+2975,343,DE-DE,Rundumtritt X,(DE-DE)共闘_まわしげり　※説明文不要
+2976,343,ES-ES,Hiperpatada giratoria,(ES-ES)共闘_まわしげり　※説明文不要
+2977,343,ZH-TW,超迴旋腳,(ZH-TW)共闘_まわしげり　※説明文不要
+2978,343,ZH-CN,超回旋脚,(ZH-CN)共闘_まわしげり　※説明文不要
+2979,343,KO-KR,슈퍼 돌려 차기,(KO-KR)共闘_まわしげり　※説明文不要
+2980,344,JP-JP,共闘_キングダムソード,共闘_キングダムソード　※説明文不要
+2981,344,EN-GB,Super Armour Harmer,(EN-GB)共闘_キングダムソード　※説明文不要
+2982,344,FR-FR,Brise-armure +,(FR-FR)共闘_キングダムソード　※説明文不要
+2983,344,IT-IT,Mega-antiarmatura,(IT-IT)共闘_キングダムソード　※説明文不要
+2984,344,DE-DE,Entrüstende Klinge X,(DE-DE)共闘_キングダムソード　※説明文不要
+2985,344,ES-ES,Hipermartillo armadura,(ES-ES)共闘_キングダムソード　※説明文不要
+2986,344,ZH-TW,超王國之劍,(ZH-TW)共闘_キングダムソード　※説明文不要
+2987,344,ZH-CN,超王国之剑,(ZH-CN)共闘_キングダムソード　※説明文不要
+2988,344,KO-KR,슈퍼 킹덤 소드,(KO-KR)共闘_キングダムソード　※説明文不要
+2989,345,JP-JP,共闘_やいばくだき,共闘_やいばくだき　※説明文不要
+2990,345,EN-GB,Super Attack Attacker,(EN-GB)共闘_やいばくだき　※説明文不要
+2991,345,FR-FR,Attaque-attaque +,(FR-FR)共闘_やいばくだき　※説明文不要
+2992,345,IT-IT,Mega-intoccabile,(IT-IT)共闘_やいばくだき　※説明文不要
+2993,345,DE-DE,Klingenbrecher X,(DE-DE)共闘_やいばくだき　※説明文不要
+2994,345,ES-ES,Hiperatacaatacante,(ES-ES)共闘_やいばくだき　※説明文不要
+2995,345,ZH-TW,超斷刃,(ZH-TW)共闘_やいばくだき　※説明文不要
+2996,345,ZH-CN,超断刃,(ZH-CN)共闘_やいばくだき　※説明文不要
+2997,345,KO-KR,슈퍼 칼날 부수기,(KO-KR)共闘_やいばくだき　※説明文不要
+2998,346,JP-JP,共闘_かぶとわり,共闘_かぶとわり　※説明文不要
+2999,346,EN-GB,Super Helm Splitter,(EN-GB)共闘_かぶとわり　※説明文不要
+3000,346,FR-FR,Brise-casque +,(FR-FR)共闘_かぶとわり　※説明文不要
+3001,346,IT-IT,Mega-spaccaelmi,(IT-IT)共闘_かぶとわり　※説明文不要
+3002,346,DE-DE,Helmspalter X,(DE-DE)共闘_かぶとわり　※説明文不要
+3003,346,ES-ES,Hipergolpe parteyelmos,(ES-ES)共闘_かぶとわり　※説明文不要
+3004,346,ZH-TW,超裂盔斬,(ZH-TW)共闘_かぶとわり　※説明文不要
+3005,346,ZH-CN,超裂盔斩,(ZH-CN)共闘_かぶとわり　※説明文不要
+3006,346,KO-KR,슈퍼 투구 깨기,(KO-KR)共闘_かぶとわり　※説明文不要
+3007,347,JP-JP,共闘_こんらんこうげき,共闘_こんらんこうげき　※説明文不要
+3008,347,EN-GB,Super Confusion Attack,(EN-GB)共闘_こんらんこうげき　※説明文不要
+3009,347,FR-FR,Attaque confusion +,(FR-FR)共闘_こんらんこうげき　※説明文不要
+3010,347,IT-IT,Mega-attacco confusione,(IT-IT)共闘_こんらんこうげき　※説明文不要
+3011,347,DE-DE,Verwirrangriff X,(DE-DE)共闘_こんらんこうげき　※説明文不要
+3012,347,ES-ES,Hiperataque confuso,(ES-ES)共闘_こんらんこうげき　※説明文不要
+3013,347,ZH-TW,超混亂攻擊,(ZH-TW)共闘_こんらんこうげき　※説明文不要
+3014,347,ZH-CN,超混乱攻击,(ZH-CN)共闘_こんらんこうげき　※説明文不要
+3015,347,KO-KR,슈퍼 혼란 공격,(KO-KR)共闘_こんらんこうげき　※説明文不要
+3016,348,JP-JP,共闘_ねむりこうげき,共闘_ねむりこうげき　※説明文不要
+3017,348,EN-GB,Super Sleep Attack,(EN-GB)共闘_ねむりこうげき　※説明文不要
+3018,348,FR-FR,Attaque sommeil +,(FR-FR)共闘_ねむりこうげき　※説明文不要
+3019,348,IT-IT,Mega-fendente narcotico,(IT-IT)共闘_ねむりこうげき　※説明文不要
+3020,348,DE-DE,Schlafmütze X,(DE-DE)共闘_ねむりこうげき　※説明文不要
+3021,348,ES-ES,Hiperataque adormecedor,(ES-ES)共闘_ねむりこうげき　※説明文不要
+3022,348,ZH-TW,超睡眠攻擊,(ZH-TW)共闘_ねむりこうげき　※説明文不要
+3023,348,ZH-CN,超沉睡攻击,(ZH-CN)共闘_ねむりこうげき　※説明文不要
+3024,348,KO-KR,슈퍼 수면 공격,(KO-KR)共闘_ねむりこうげき　※説明文不要
+3025,349,JP-JP,共闘_マヒこうげき,共闘_マヒこうげき　※説明文不要
+3026,349,EN-GB,Super Paralysing Punch,(EN-GB)共闘_マヒこうげき　※説明文不要
+3027,349,FR-FR,Frappe paralysante +,(FR-FR)共闘_マヒこうげき　※説明文不要
+3028,349,IT-IT,Mega-attacco paralizzante,(IT-IT)共闘_マヒこうげき　※説明文不要
+3029,349,DE-DE,Schierlingsschlag X,(DE-DE)共闘_マヒこうげき　※説明文不要
+3030,349,ES-ES,Hipergolpe paralizador,(ES-ES)共闘_マヒこうげき　※説明文不要
+3031,349,ZH-TW,超麻痺攻擊,(ZH-TW)共闘_マヒこうげき　※説明文不要
+3032,349,ZH-CN,超麻痹攻击,(ZH-CN)共闘_マヒこうげき　※説明文不要
+3033,349,KO-KR,슈퍼 마비 공격,(KO-KR)共闘_マヒこうげき　※説明文不要
+3034,350,JP-JP,共闘_蒼天魔斬,共闘_蒼天魔斬　※説明文不要
+3035,350,EN-GB,Super Parallax,(EN-GB)共闘_蒼天魔斬　※説明文不要
+3036,350,FR-FR,Paralhache +,(FR-FR)共闘_蒼天魔斬　※説明文不要
+3037,350,IT-IT,Mega-parallax,(IT-IT)共闘_蒼天魔斬　※説明文不要
+3038,350,DE-DE,Axt der Angst X,(DE-DE)共闘_蒼天魔斬　※説明文不要
+3039,350,ES-ES,Hiperhacha paralizadora,(ES-ES)共闘_蒼天魔斬　※説明文不要
+3040,350,ZH-TW,超蒼天魔斬,(ZH-TW)共闘_蒼天魔斬　※説明文不要
+3041,350,ZH-CN,超苍天魔斩,(ZH-CN)共闘_蒼天魔斬　※説明文不要
+3042,350,KO-KR,슈퍼 창천마참,(KO-KR)共闘_蒼天魔斬　※説明文不要
+3043,351,JP-JP,共闘_ハートブレイク,共闘_ハートブレイク　※説明文不要
+3044,351,EN-GB,Super Heart Breaker,(EN-GB)共闘_ハートブレイク　※説明文不要
+3045,351,FR-FR,Crève-cœur +,(FR-FR)共闘_ハートブレイク　※説明文不要
+3046,351,IT-IT,Mega-spezzacuori,(IT-IT)共闘_ハートブレイク　※説明文不要
+3047,351,DE-DE,Herzensbrecher X,(DE-DE)共闘_ハートブレイク　※説明文不要
+3048,351,ES-ES,Hipergolpe rompedor,(ES-ES)共闘_ハートブレイク　※説明文不要
+3049,351,ZH-TW,超心靈打擊,(ZH-TW)共闘_ハートブレイク　※説明文不要
+3050,351,ZH-CN,超心灵打击,(ZH-CN)共闘_ハートブレイク　※説明文不要
+3051,351,KO-KR,슈퍼 하트 브레이크,(KO-KR)共闘_ハートブレイク　※説明文不要
+3052,352,JP-JP,共闘_どくこうげき,共闘_どくこうげき　※説明文不要
+3053,352,EN-GB,Super Poison Attack,(EN-GB)共闘_どくこうげき　※説明文不要
+3054,352,FR-FR,Attaque poison +,(FR-FR)共闘_どくこうげき　※説明文不要
+3055,352,IT-IT,Mega-tocco velenoso,(IT-IT)共闘_どくこうげき　※説明文不要
+3056,352,DE-DE,Giftiger Gruß X,(DE-DE)共闘_どくこうげき　※説明文不要
+3057,352,ES-ES,Hiperataque venenoso,(ES-ES)共闘_どくこうげき　※説明文不要
+3058,352,ZH-TW,超毒性攻擊,(ZH-TW)共闘_どくこうげき　※説明文不要
+3059,352,ZH-CN,超施毒攻击,(ZH-CN)共闘_どくこうげき　※説明文不要
+3060,352,KO-KR,슈퍼 독 공격,(KO-KR)共闘_どくこうげき　※説明文不要
+3061,353,JP-JP,共闘_アサシンアタック,共闘_アサシンアタック　※説明文不要
+3062,353,EN-GB,Super Assassin's Stab,(EN-GB)共闘_アサシンアタック　※説明文不要
+3063,353,FR-FR,Coup de l'assassin +,(FR-FR)共闘_アサシンアタック　※説明文不要
+3064,353,IT-IT,Mega-colpo dell'assassino,(IT-IT)共闘_アサシンアタック　※説明文不要
+3065,353,DE-DE,Meuchelmörder X,(DE-DE)共闘_アサシンアタック　※説明文不要
+3066,353,ES-ES,Hiperpuñalada asesina,(ES-ES)共闘_アサシンアタック　※説明文不要
+3067,353,ZH-TW,超刺客突襲,(ZH-TW)共闘_アサシンアタック　※説明文不要
+3068,353,ZH-CN,超刺客突袭,(ZH-CN)共闘_アサシンアタック　※説明文不要
+3069,353,KO-KR,슈퍼 어새신 어택,(KO-KR)共闘_アサシンアタック　※説明文不要
+3070,354,JP-JP,共闘_タナトスムーチョ,共闘_タナトスムーチョ　※説明文不要
+3071,354,EN-GB,Super Multi-Victimiser,(EN-GB)共闘_タナトスムーチョ　※説明文不要
+3072,354,FR-FR,Multicoupe franche +,(FR-FR)共闘_タナトスムーチョ　※説明文不要
+3073,354,IT-IT,Mega-multicolpo di thanatos,(IT-IT)共闘_タナトスムーチョ　※説明文不要
+3074,354,DE-DE,Multi-Thanatos-Terror X,(DE-DE)共闘_タナトスムーチョ　※説明文不要
+3075,354,ES-ES,Hipermultivictimización,(ES-ES)共闘_タナトスムーチョ　※説明文不要
+3076,354,ZH-TW,超死神姆喬,(ZH-TW)共闘_タナトスムーチョ　※説明文不要
+3077,354,ZH-CN,超死神姆乔,(ZH-CN)共闘_タナトスムーチョ　※説明文不要
+3078,354,KO-KR,슈퍼 타나토스 무초,(KO-KR)共闘_タナトスムーチョ　※説明文不要
+3079,355,JP-JP,共闘_ヒュプノスムーチョ,共闘_ヒュプノスムーチョ　※説明文不要
+3080,355,EN-GB,Super Multi-Persecutter,(EN-GB)共闘_ヒュプノスムーチョ　※説明文不要
+3081,355,FR-FR,Multipersécutter +,(FR-FR)共闘_ヒュプノスムーチョ　※説明文不要
+3082,355,IT-IT,Mega-multilama ipnotica,(IT-IT)共闘_ヒュプノスムーチョ　※説明文不要
+3083,355,DE-DE,Multi-Züchtiger X,(DE-DE)共闘_ヒュプノスムーチョ　※説明文不要
+3084,355,ES-ES,Hipermulticortasueños,(ES-ES)共闘_ヒュプノスムーチョ　※説明文不要
+3085,355,ZH-TW,超睡神姆喬,(ZH-TW)共闘_ヒュプノスムーチョ　※説明文不要
+3086,355,ZH-CN,超睡神姆乔,(ZH-CN)共闘_ヒュプノスムーチョ　※説明文不要
+3087,355,KO-KR,슈퍼 휘프노스 무초,(KO-KR)共闘_ヒュプノスムーチョ　※説明文不要
+3088,356,JP-JP,共闘_氷結のじゅばく,共闘_氷結のじゅばく　※説明文不要
+3089,356,EN-GB,Super Slowstorm,(EN-GB)共闘_氷結のじゅばく　※説明文不要
+3090,356,FR-FR,Entrave cristalline +,(FR-FR)共闘_氷結のじゅばく　※説明文不要
+3091,356,IT-IT,Mega-tomba di ghiaccio,(IT-IT)共闘_氷結のじゅばく　※説明文不要
+3092,356,DE-DE,Kristalline Bindung X,(DE-DE)共闘_氷結のじゅばく　※説明文不要
+3093,356,ES-ES,Hiperatadura cristalina,(ES-ES)共闘_氷結のじゅばく　※説明文不要
+3094,356,ZH-TW,超冰結咒縛,(ZH-TW)共闘_氷結のじゅばく　※説明文不要
+3095,356,ZH-CN,超冰结咒缚,(ZH-CN)共闘_氷結のじゅばく　※説明文不要
+3096,356,KO-KR,슈퍼 빙결의 주박,(KO-KR)共闘_氷結のじゅばく　※説明文不要
+3097,357,JP-JP,共闘_ビッグバン,共闘_ビッグバン　※説明文不要
+3098,357,EN-GB,Super Big Banga,(EN-GB)共闘_ビッグバン　※説明文不要
+3099,357,FR-FR,Mégabanga +,(FR-FR)共闘_ビッグバン　※説明文不要
+3100,357,IT-IT,Mega-big bang,(IT-IT)共闘_ビッグバン　※説明文不要
+3101,357,DE-DE,Urknall X,(DE-DE)共闘_ビッグバン　※説明文不要
+3102,357,ES-ES,Hiperbig Bang,(ES-ES)共闘_ビッグバン　※説明文不要
+3103,357,ZH-TW,超宇宙大爆炸,(ZH-TW)共闘_ビッグバン　※説明文不要
+3104,357,ZH-CN,超宇宙大爆炸,(ZH-CN)共闘_ビッグバン　※説明文不要
+3105,357,KO-KR,슈퍼 빅뱅,(KO-KR)共闘_ビッグバン　※説明文不要
+3106,358,JP-JP,共闘_ジゴスパーク,共闘_ジゴスパーク　※説明文不要
+3107,358,EN-GB,Super Lightning Storm,(EN-GB)共闘_ジゴスパーク　※説明文不要
+3108,358,FR-FR,Orage d'éclairs +,(FR-FR)共闘_ジゴスパーク　※説明文不要
+3109,358,IT-IT,Mega-tempesta di fulmini,(IT-IT)共闘_ジゴスパーク　※説明文不要
+3110,358,DE-DE,Blitzgewitter X,(DE-DE)共闘_ジゴスパーク　※説明文不要
+3111,358,ES-ES,Hipertormenta luminosa,(ES-ES)共闘_ジゴスパーク　※説明文不要
+3112,358,ZH-TW,超地獄雷打,(ZH-TW)共闘_ジゴスパーク　※説明文不要
+3113,358,ZH-CN,超地狱雷打,(ZH-CN)共闘_ジゴスパーク　※説明文不要
+3114,358,KO-KR,슈퍼 지오 스파크,(KO-KR)共闘_ジゴスパーク　※説明文不要
+3115,359,JP-JP,共闘_流星,共闘_流星　※説明文不要
+3116,359,EN-GB,Super Starfall,(EN-GB)共闘_流星　※説明文不要
+3117,359,FR-FR,Désastre +,(FR-FR)共闘_流星　※説明文不要
+3118,359,IT-IT,Mega-stella cadente,(IT-IT)共闘_流星　※説明文不要
+3119,359,DE-DE,Sternensturz X,(DE-DE)共闘_流星　※説明文不要
+3120,359,ES-ES,Hiperlluvia de meteoritos,(ES-ES)共闘_流星　※説明文不要
+3121,359,ZH-TW,超流星,(ZH-TW)共闘_流星　※説明文不要
+3122,359,ZH-CN,超流星,(ZH-CN)共闘_流星　※説明文不要
+3123,359,KO-KR,슈퍼 유성,(KO-KR)共闘_流星　※説明文不要
+3124,360,JP-JP,共闘_アビスハンド,共闘_アビスハンド　※説明文不要
+3125,360,EN-GB,Super Bad Hand,(EN-GB)共闘_アビスハンド　※説明文不要
+3126,360,FR-FR,Mauvaise main +,(FR-FR)共闘_アビスハンド　※説明文不要
+3127,360,IT-IT,Mega-mano pesante,(IT-IT)共闘_アビスハンド　※説明文不要
+3128,360,DE-DE,Hand der Heimsuchung X,(DE-DE)共闘_アビスハンド　※説明文不要
+3129,360,ES-ES,Hipermala mano,(ES-ES)共闘_アビスハンド　※説明文不要
+3130,360,ZH-TW,超深淵之手,(ZH-TW)共闘_アビスハンド　※説明文不要
+3131,360,ZH-CN,超深渊之手,(ZH-CN)共闘_アビスハンド　※説明文不要
+3132,360,KO-KR,슈퍼 어비스 핸드,(KO-KR)共闘_アビスハンド　※説明文不要
+3133,361,JP-JP,共闘_絶望のひとみ,共闘_絶望のひとみ　※説明文不要
+3134,361,EN-GB,Super Doomstare,(EN-GB)共闘_絶望のひとみ　※説明文不要
+3135,361,FR-FR,Pupille du désespoir +,(FR-FR)共闘_絶望のひとみ　※説明文不要
+3136,361,IT-IT,Mega-sguardo truce,(IT-IT)共闘_絶望のひとみ　※説明文不要
+3137,361,DE-DE,Fluchblick X,(DE-DE)共闘_絶望のひとみ　※説明文不要
+3138,361,ES-ES,Hiperpupila del desespero,(ES-ES)共闘_絶望のひとみ　※説明文不要
+3139,361,ZH-TW,超絕望的眼神,(ZH-TW)共闘_絶望のひとみ　※説明文不要
+3140,361,ZH-CN,超绝望的眼神,(ZH-CN)共闘_絶望のひとみ　※説明文不要
+3141,361,KO-KR,슈퍼 절망의 눈초리,(KO-KR)共闘_絶望のひとみ　※説明文不要
+3142,362,JP-JP,共闘_おぞましいおたけび,共闘_おぞましいおたけび　※説明文不要
+3143,362,EN-GB,Super Hellish Howl,(EN-GB)共闘_おぞましいおたけび　※説明文不要
+3144,362,FR-FR,Hurlulement +,(FR-FR)共闘_おぞましいおたけび　※説明文不要
+3145,362,IT-IT,Mega-ululato infernale,(IT-IT)共闘_おぞましいおたけび　※説明文不要
+3146,362,DE-DE,Höllisches Heulen X,(DE-DE)共闘_おぞましいおたけび　※説明文不要
+3147,362,ES-ES,Hiperaullido infernal,(ES-ES)共闘_おぞましいおたけび　※説明文不要
+3148,362,ZH-TW,超可怖的嘶吼,(ZH-TW)共闘_おぞましいおたけび　※説明文不要
+3149,362,ZH-CN,超恐惧吼叫,(ZH-CN)共闘_おぞましいおたけび　※説明文不要
+3150,362,KO-KR,슈퍼 끔찍한 고함,(KO-KR)共闘_おぞましいおたけび　※説明文不要
+3151,363,JP-JP,共闘_シルバースパーク,共闘_シルバースパーク　※説明文不要
+3152,363,EN-GB,Super Power Surge,(EN-GB)共闘_シルバースパーク　※説明文不要
+3153,363,FR-FR,Pic de tension +,(FR-FR)共闘_シルバースパーク　※説明文不要
+3154,363,IT-IT,Mega-alto voltaggio,(IT-IT)共闘_シルバースパーク　※説明文不要
+3155,363,DE-DE,Stromstoß X,(DE-DE)共闘_シルバースパーク　※説明文不要
+3156,363,ES-ES,Hiperpico eléctrico,(ES-ES)共闘_シルバースパーク　※説明文不要
+3157,363,ZH-TW,超銀色電流,(ZH-TW)共闘_シルバースパーク　※説明文不要
+3158,363,ZH-CN,超银色雷打,(ZH-CN)共闘_シルバースパーク　※説明文不要
+3159,363,KO-KR,슈퍼 실버 스파크,(KO-KR)共闘_シルバースパーク　※説明文不要
+3160,364,JP-JP,共闘_終末の炎,共闘_終末の炎　※説明文不要
+3161,364,EN-GB,Super Hold Fire,(EN-GB)共闘_終末の炎　※説明文不要
+3162,364,FR-FR,Feu sacrificiel +,(FR-FR)共闘_終末の炎　※説明文不要
+3163,364,IT-IT,Mega-fuoco concentrato,(IT-IT)共闘_終末の炎　※説明文不要
+3164,364,DE-DE,Flammenfinale X,(DE-DE)共闘_終末の炎　※説明文不要
+3165,364,ES-ES,Hiperfuego en diferido,(ES-ES)共闘_終末の炎　※説明文不要
+3166,364,ZH-TW,超末日火焰,(ZH-TW)共闘_終末の炎　※説明文不要
+3167,364,ZH-CN,超终结之火,(ZH-CN)共闘_終末の炎　※説明文不要
+3168,364,KO-KR,슈퍼 종말의 불꽃,(KO-KR)共闘_終末の炎　※説明文不要
+3169,365,JP-JP,共闘_トリックボール,共闘_トリックボール　※説明文不要
+3170,365,EN-GB,Super Uncharity Ball,(EN-GB)共闘_トリックボール　※説明文不要
+3171,365,FR-FR,Balle truquée +,(FR-FR)共闘_トリックボール　※説明文不要
+3172,365,IT-IT,Mega-ruota della sfortuna,(IT-IT)共闘_トリックボール　※説明文不要
+3173,365,DE-DE,Grausamkeitsball X,(DE-DE)共闘_トリックボール　※説明文不要
+3174,365,ES-ES,Hiperpelota trucada,(ES-ES)共闘_トリックボール　※説明文不要
+3175,365,ZH-TW,超詭計球,(ZH-TW)共闘_トリックボール　※説明文不要
+3176,365,ZH-CN,超诡计球,(ZH-CN)共闘_トリックボール　※説明文不要
+3177,365,KO-KR,슈퍼 트릭 볼,(KO-KR)共闘_トリックボール　※説明文不要
+3178,366,JP-JP,共闘_邪悪なひかり,共闘_邪悪なひかり　※説明文不要
+3179,366,EN-GB,Super Black Light,(EN-GB)共闘_邪悪なひかり　※説明文不要
+3180,366,FR-FR,Aura de peur +,(FR-FR)共闘_邪悪なひかり　※説明文不要
+3181,366,IT-IT,Mega-aura spaventosa,(IT-IT)共闘_邪悪なひかり　※説明文不要
+3182,366,DE-DE,Licht der Bosheit X,(DE-DE)共闘_邪悪なひかり　※説明文不要
+3183,366,ES-ES,Hiperresplandor espeluznante,(ES-ES)共闘_邪悪なひかり　※説明文不要
+3184,366,ZH-TW,超邪惡之光,(ZH-TW)共闘_邪悪なひかり　※説明文不要
+3185,366,ZH-CN,超邪恶之光,(ZH-CN)共闘_邪悪なひかり　※説明文不要
+3186,366,KO-KR,슈퍼 사악한 빛,(KO-KR)共闘_邪悪なひかり　※説明文不要
+3187,367,JP-JP,癒しの力,癒しの力　※説明文不要
+3188,367,EN-GB,Low Heal,(EN-GB)癒しの力　※説明文不要
+3189,367,FR-FR,Petits soins,(FR-FR)癒しの力　※説明文不要
+3190,367,IT-IT,Curasaggia minore,(IT-IT)癒しの力　※説明文不要
+3191,367,DE-DE,Linderung,(DE-DE)癒しの力　※説明文不要
+3192,367,ES-ES,Curita,(ES-ES)癒しの力　※説明文不要
+3193,367,ZH-TW,治癒之力,(ZH-TW)癒しの力　※説明文不要
+3194,367,ZH-CN,治愈之力,(ZH-CN)癒しの力　※説明文不要
+3195,367,KO-KR,치유의 힘,(KO-KR)癒しの力　※説明文不要
+3196,368,JP-JP,癒しの大力,癒しの大力　※説明文不要
+3197,368,EN-GB,High Heal,(EN-GB)癒しの大力　※説明文不要
+3198,368,FR-FR,Soins intensifs,(FR-FR)癒しの大力　※説明文不要
+3199,368,IT-IT,Curasaggia maggiore,(IT-IT)癒しの大力　※説明文不要
+3200,368,DE-DE,Mächtige Linderung,(DE-DE)癒しの大力　※説明文不要
+3201,368,ES-ES,Curaza,(ES-ES)癒しの大力　※説明文不要
+3202,368,ZH-TW,治癒偉力,(ZH-TW)癒しの大力　※説明文不要
+3203,368,ZH-CN,治愈之大力,(ZH-CN)癒しの大力　※説明文不要
+3204,368,KO-KR,치유의 위력,(KO-KR)癒しの大力　※説明文不要
+3205,369,JP-JP,魔力の風,魔力の風　※説明文不要
+3206,369,EN-GB,Wizardly Waft,(EN-GB)魔力の風　※説明文不要
+3207,369,FR-FR,Brise magique,(FR-FR)魔力の風　※説明文不要
+3208,369,IT-IT,Soffio magico,(IT-IT)魔力の風　※説明文不要
+3209,369,DE-DE,Magischer Aufwind,(DE-DE)魔力の風　※説明文不要
+3210,369,ES-ES,Soplo mágico,(ES-ES)魔力の風　※説明文不要
+3211,369,ZH-TW,魔力之風,(ZH-TW)魔力の風　※説明文不要
+3212,369,ZH-CN,魔力之风,(ZH-CN)魔力の風　※説明文不要
+3213,369,KO-KR,마력의 바람,(KO-KR)魔力の風　※説明文不要
+3214,370,JP-JP,魔力の強風,魔力の強風　※説明文不要
+3215,370,EN-GB,Wizardly Wind,(EN-GB)魔力の強風　※説明文不要
+3216,370,FR-FR,Bourrasque magique,(FR-FR)魔力の強風　※説明文不要
+3217,370,IT-IT,Vento magico,(IT-IT)魔力の強風　※説明文不要
+3218,370,DE-DE,Mächtiger Aufwind,(DE-DE)魔力の強風　※説明文不要
+3219,370,ES-ES,Ráfaga mágica,(ES-ES)魔力の強風　※説明文不要
+3220,370,ZH-TW,魔力強風,(ZH-TW)魔力の強風　※説明文不要
+3221,370,ZH-CN,魔力之强风,(ZH-CN)魔力の強風　※説明文不要
+3222,370,KO-KR,마력의 강풍,(KO-KR)魔力の強風　※説明文不要
+3223,371,JP-JP,プレッシャー,プレッシャー　※説明文不要
+3224,371,EN-GB,Intimidating,(EN-GB)プレッシャー　※説明文不要
+3225,371,FR-FR,Hors pair,(FR-FR)プレッシャー　※説明文不要
+3226,371,IT-IT,Intimidazione,(IT-IT)プレッシャー　※説明文不要
+3227,371,DE-DE,Einschüchternd,(DE-DE)プレッシャー　※説明文不要
+3228,371,ES-ES,Intimidación,(ES-ES)プレッシャー　※説明文不要
+3229,371,ZH-TW,威懾,(ZH-TW)プレッシャー　※説明文不要
+3230,371,ZH-CN,压力,(ZH-CN)プレッシャー　※説明文不要
+3231,371,KO-KR,프레셔,(KO-KR)プレッシャー　※説明文不要
+3232,372,JP-JP,ラブリー,ラブリー　※説明文不要
+3233,372,EN-GB,Strangely Alluring,(EN-GB)ラブリー　※説明文不要
+3234,372,FR-FR,Impair et manque,(FR-FR)ラブリー　※説明文不要
+3235,372,IT-IT,Fascino abbagliante,(IT-IT)ラブリー　※説明文不要
+3236,372,DE-DE,Verführerisches Zwinkern,(DE-DE)ラブリー　※説明文不要
+3237,372,ES-ES,Encanto extraño,(ES-ES)ラブリー　※説明文不要
+3238,372,ZH-TW,可愛,(ZH-TW)ラブリー　※説明文不要
+3239,372,ZH-CN,可爱,(ZH-CN)ラブリー　※説明文不要
+3240,372,KO-KR,러블리,(KO-KR)ラブリー　※説明文不要
+3241,373,JP-JP,ツッコミ,ツッコミ　※説明文不要
+3242,373,EN-GB,Sobering Slap,(EN-GB)ツッコミ　※説明文不要
+3243,373,FR-FR,Coup de fouet,(FR-FR)ツッコミ　※説明文不要
+3244,373,IT-IT,Freddura fatale,(IT-IT)ツッコミ　※説明文不要
+3245,373,DE-DE,Stimmungstöter,(DE-DE)ツッコミ　※説明文不要
+3246,373,ES-ES,Bofetón a tiempo,(ES-ES)ツッコミ　※説明文不要
+3247,373,ZH-TW,吐槽,(ZH-TW)ツッコミ　※説明文不要
+3248,373,ZH-CN,吐槽,(ZH-CN)ツッコミ　※説明文不要
+3249,373,KO-KR,딴죽 걸기,(KO-KR)ツッコミ　※説明文不要
+3250,374,JP-JP,セラピー,セラピー　※説明文不要
+3251,374,EN-GB,Detox,(EN-GB)セラピー　※説明文不要
+3252,374,FR-FR,Détox,(FR-FR)セラピー　※説明文不要
+3253,374,IT-IT,Disintossicazione,(IT-IT)セラピー　※説明文不要
+3254,374,DE-DE,Entschlackung,(DE-DE)セラピー　※説明文不要
+3255,374,ES-ES,Detox,(ES-ES)セラピー　※説明文不要
+3256,374,ZH-TW,治癒,(ZH-TW)セラピー　※説明文不要
+3257,374,ZH-CN,治疗,(ZH-CN)セラピー　※説明文不要
+3258,374,KO-KR,테라피,(KO-KR)セラピー　※説明文不要
+3259,375,JP-JP,医術士,医術士　※説明文不要
+3260,375,EN-GB,Decontaminate,(EN-GB)医術士　※説明文不要
+3261,375,FR-FR,Cure de jouvence,(FR-FR)医術士　※説明文不要
+3262,375,IT-IT,Decontaminazione,(IT-IT)医術士　※説明文不要
+3263,375,DE-DE,Dekontaminierung,(DE-DE)医術士　※説明文不要
+3264,375,ES-ES,Cúralo-casi-todo,(ES-ES)医術士　※説明文不要
+3265,375,ZH-TW,醫術士,(ZH-TW)医術士　※説明文不要
+3266,375,ZH-CN,医术师,(ZH-CN)医術士　※説明文不要
+3267,375,KO-KR,의술가,(KO-KR)医術士　※説明文不要
+3268,376,JP-JP,星のおくりもの,星のおくりもの　※説明文不要
+3269,376,EN-GB,Heaven-Sent,(EN-GB)星のおくりもの　※説明文不要
+3270,376,FR-FR,Super manne,(FR-FR)星のおくりもの　※説明文不要
+3271,376,IT-IT,Manna dal cielo,(IT-IT)星のおくりもの　※説明文不要
+3272,376,DE-DE,Geschenk des Himmels,(DE-DE)星のおくりもの　※説明文不要
+3273,376,ES-ES,Regalo del cielo,(ES-ES)星のおくりもの　※説明文不要
+3274,376,ZH-TW,星之餽贈,(ZH-TW)星のおくりもの　※説明文不要
+3275,376,ZH-CN,星之馈赠,(ZH-CN)星のおくりもの　※説明文不要
+3276,376,KO-KR,별의 선물,(KO-KR)星のおくりもの　※説明文不要
+3277,377,JP-JP,おもてなし,おもてなし　※説明文不要
+3278,377,EN-GB,Charitable Status,(EN-GB)おもてなし　※説明文不要
+3279,377,FR-FR,Hospitalité,(FR-FR)おもてなし　※説明文不要
+3280,377,IT-IT,Regalino,(IT-IT)おもてなし　※説明文不要
+3281,377,DE-DE,Freundschaftsdienst,(DE-DE)おもてなし　※説明文不要
+3282,377,ES-ES,Compostura,(ES-ES)おもてなし　※説明文不要
+3283,377,ZH-TW,款待,(ZH-TW)おもてなし　※説明文不要
+3284,377,ZH-CN,款待,(ZH-CN)おもてなし　※説明文不要
+3285,377,KO-KR,대접,(KO-KR)おもてなし　※説明文不要
+3286,378,JP-JP,ちからため,ちからため　※説明文不要
+3287,378,EN-GB,Rando-Muster,(EN-GB)ちからため　※説明文不要
+3288,378,FR-FR,Concentration de force,(FR-FR)ちからため　※説明文不要
+3289,378,IT-IT,Raccogliforze casuale,(IT-IT)ちからため　※説明文不要
+3290,378,DE-DE,Kraft sammeln,(DE-DE)ちからため　※説明文不要
+3291,378,ES-ES,Concentración de fuerza,(ES-ES)ちからため　※説明文不要
+3292,378,ZH-TW,蓄力,(ZH-TW)ちからため　※説明文不要
+3293,378,ZH-CN,蓄力,(ZH-CN)ちからため　※説明文不要
+3294,378,KO-KR,힘 모으기,(KO-KR)ちからため　※説明文不要
+3295,379,JP-JP,ねがえり,ねがえり　※説明文不要
+3296,379,EN-GB,Sleep Twitch,(EN-GB)ねがえり　※説明文不要
+3297,379,FR-FR,Somnambulisme,(FR-FR)ねがえり　※説明文不要
+3298,379,IT-IT,Colpo di sonno,(IT-IT)ねがえり　※説明文不要
+3299,379,DE-DE,Unruhiger Schläfer,(DE-DE)ねがえり　※説明文不要
+3300,379,ES-ES,Cabezada mortal,(ES-ES)ねがえり　※説明文不要
+3301,379,ZH-TW,睡覺翻身,(ZH-TW)ねがえり　※説明文不要
+3302,379,ZH-CN,翻身,(ZH-CN)ねがえり　※説明文不要
+3303,379,KO-KR,잠꼬대,(KO-KR)ねがえり　※説明文不要
+3304,380,JP-JP,きょうせんし,きょうせんし　※説明文不要
+3305,380,EN-GB,Agent of Chaos,(EN-GB)きょうせんし　※説明文不要
+3306,380,FR-FR,Agent du chaos,(FR-FR)きょうせんし　※説明文不要
+3307,380,IT-IT,Agente del caos,(IT-IT)きょうせんし　※説明文不要
+3308,380,DE-DE,Wirrer Wüter,(DE-DE)きょうせんし　※説明文不要
+3309,380,ES-ES,Agente del caos,(ES-ES)きょうせんし　※説明文不要
+3310,380,ZH-TW,狂戰士,(ZH-TW)きょうせんし　※説明文不要
+3311,380,ZH-CN,狂战士,(ZH-CN)きょうせんし　※説明文不要
+3312,380,KO-KR,광전사,(KO-KR)きょうせんし　※説明文不要
+3313,381,JP-JP,くじけぬ心,くじけぬ心　※説明文不要
+3314,381,EN-GB,Close Scraper,(EN-GB)くじけぬ心　※説明文不要
+3315,381,FR-FR,Moins une,(FR-FR)くじけぬ心　※説明文不要
+3316,381,IT-IT,Esperienza premiante,(IT-IT)くじけぬ心　※説明文不要
+3317,381,DE-DE,Seidener Faden,(DE-DE)くじけぬ心　※説明文不要
+3318,381,ES-ES,Por los pelos,(ES-ES)くじけぬ心　※説明文不要
+3319,381,ZH-TW,百折不撓之心,(ZH-TW)くじけぬ心　※説明文不要
+3320,381,ZH-CN,百折不挠之心,(ZH-CN)くじけぬ心　※説明文不要
+3321,381,KO-KR,굳건한 마음,(KO-KR)くじけぬ心　※説明文不要
+3322,382,JP-JP,ラストスタンド,ラストスタンド　※説明文不要
+3323,382,EN-GB,Last Legs,(EN-GB)ラストスタンド　※説明文不要
+3324,382,FR-FR,In extremis,(FR-FR)ラストスタンド　※説明文不要
+3325,382,IT-IT,Rotto della cuffia,(IT-IT)ラストスタンド　※説明文不要
+3326,382,DE-DE,Rettungsleine,(DE-DE)ラストスタンド　※説明文不要
+3327,382,ES-ES,En las últimas,(ES-ES)ラストスタンド　※説明文不要
+3328,382,ZH-TW,最後一搏,(ZH-TW)ラストスタンド　※説明文不要
+3329,382,ZH-CN,最后堡垒,(ZH-CN)ラストスタンド　※説明文不要
+3330,382,KO-KR,라스트 스탠드,(KO-KR)ラストスタンド　※説明文不要
+3331,383,JP-JP,わるあがき,わるあがき　※説明文不要
+3332,383,EN-GB,Snappy Comeback,(EN-GB)わるあがき　※説明文不要
+3333,383,FR-FR,Retour de bâton,(FR-FR)わるあがき　※説明文不要
+3334,383,IT-IT,Rivincita istantanea,(IT-IT)わるあがき　※説明文不要
+3335,383,DE-DE,Retourkutsche,(DE-DE)わるあがき　※説明文不要
+3336,383,ES-ES,Efecto rebote,(ES-ES)わるあがき　※説明文不要
+3337,383,ZH-TW,頑抗,(ZH-TW)わるあがき　※説明文不要
+3338,383,ZH-CN,挣扎,(ZH-CN)わるあがき　※説明文不要
+3339,383,KO-KR,발버둥,(KO-KR)わるあがき　※説明文不要
+3340,384,JP-JP,最後のあがき,最後のあがき　※説明文不要
+3341,384,EN-GB,Parting Gift,(EN-GB)最後のあがき　※説明文不要
+3342,384,FR-FR,Riposte mortem,(FR-FR)最後のあがき　※説明文不要
+3343,384,IT-IT,Regalo d'addio,(IT-IT)最後のあがき　※説明文不要
+3344,384,DE-DE,Abschiedsgeschenk,(DE-DE)最後のあがき　※説明文不要
+3345,384,ES-ES,Amarga despedida,(ES-ES)最後のあがき　※説明文不要
+3346,384,ZH-TW,垂死掙扎,(ZH-TW)最後のあがき　※説明文不要
+3347,384,ZH-CN,最后挣扎,(ZH-CN)最後のあがき　※説明文不要
+3348,384,KO-KR,최후의 발버둥,(KO-KR)最後のあがき　※説明文不要
+3349,385,JP-JP,最後の息吹,最後の息吹　※説明文不要
+3350,385,EN-GB,Benefaction,(EN-GB)最後の息吹　※説明文不要
+3351,385,FR-FR,Œuvre de bienfaisance,(FR-FR)最後の息吹　※説明文不要
+3352,385,IT-IT,Benevolenza,(IT-IT)最後の息吹　※説明文不要
+3353,385,DE-DE,Starker Abgang,(DE-DE)最後の息吹　※説明文不要
+3354,385,ES-ES,Herencia generosa,(ES-ES)最後の息吹　※説明文不要
+3355,385,ZH-TW,最後的氣息,(ZH-TW)最後の息吹　※説明文不要
+3356,385,ZH-CN,最后吐息,(ZH-CN)最後の息吹　※説明文不要
+3357,385,KO-KR,최후의 숨결,(KO-KR)最後の息吹　※説明文不要
+3358,386,JP-JP,根に持つタイプ,根に持つタイプ　※説明文不要
+3359,386,EN-GB,Personal Grudge,(EN-GB)根に持つタイプ　※説明文不要
+3360,386,FR-FR,Claque de fin,(FR-FR)根に持つタイプ　※説明文不要
+3361,386,IT-IT,Puro rancore,(IT-IT)根に持つタイプ　※説明文不要
+3362,386,DE-DE,Persönlicher Groll,(DE-DE)根に持つタイプ　※説明文不要
+3363,386,ES-ES,Inquina personal,(ES-ES)根に持つタイプ　※説明文不要
+3364,386,ZH-TW,懷恨在心,(ZH-TW)根に持つタイプ　※説明文不要
+3365,386,ZH-CN,记仇类型,(ZH-CN)根に持つタイプ　※説明文不要
+3366,386,KO-KR,뒤끝 있는 타입,(KO-KR)根に持つタイプ　※説明文不要
+3367,387,JP-JP,ふっかつの祈り,ふっかつの祈り　※説明文不要
+3368,387,EN-GB,Last Gasp,(EN-GB)ふっかつの祈り　※説明文不要
+3369,387,FR-FR,Dernier souffle,(FR-FR)ふっかつの祈り　※説明文不要
+3370,387,IT-IT,Ultimo respiro,(IT-IT)ふっかつの祈り　※説明文不要
+3371,387,DE-DE,Letztes Aufbäumen,(DE-DE)ふっかつの祈り　※説明文不要
+3372,387,ES-ES,Último aliento,(ES-ES)ふっかつの祈り　※説明文不要
+3373,387,ZH-TW,復活的祈禱,(ZH-TW)ふっかつの祈り　※説明文不要
+3374,387,ZH-CN,复活之愿,(ZH-CN)ふっかつの祈り　※説明文不要
+3375,387,KO-KR,부활의 기도,(KO-KR)ふっかつの祈り　※説明文不要
+3376,388,JP-JP,聖なる癒し,聖なる癒し　※説明文不要
+3377,388,EN-GB,Random Act of Kindness,(EN-GB)聖なる癒し　※説明文不要
+3378,388,FR-FR,Guérison sacrée,(FR-FR)聖なる癒し　※説明文不要
+3379,388,IT-IT,Cura sacra,(IT-IT)聖なる癒し　※説明文不要
+3380,388,DE-DE,Barmherzigkeit,(DE-DE)聖なる癒し　※説明文不要
+3381,388,ES-ES,Sanación celestial,(ES-ES)聖なる癒し　※説明文不要
+3382,388,ZH-TW,神聖療癒,(ZH-TW)聖なる癒し　※説明文不要
+3383,388,ZH-CN,神圣疗愈,(ZH-CN)聖なる癒し　※説明文不要
+3384,388,KO-KR,성스러운 치유,(KO-KR)聖なる癒し　※説明文不要
+3385,389,JP-JP,てんしのきまぐれ,てんしのきまぐれ　※説明文不要
+3386,389,EN-GB,Saving Grace,(EN-GB)てんしのきまぐれ　※説明文不要
+3387,389,FR-FR,Grâce salvatrice,(FR-FR)てんしのきまぐれ　※説明文不要
+3388,389,IT-IT,Capriccio del cielo,(IT-IT)てんしのきまぐれ　※説明文不要
+3389,389,DE-DE,Schutzengel,(DE-DE)てんしのきまぐれ　※説明文不要
+3390,389,ES-ES,Capricho divino,(ES-ES)てんしのきまぐれ　※説明文不要
+3391,389,ZH-TW,天使的心血來潮,(ZH-TW)てんしのきまぐれ　※説明文不要
+3392,389,ZH-CN,天使的心血来潮,(ZH-CN)てんしのきまぐれ　※説明文不要
+3393,389,KO-KR,천사의 변덕,(KO-KR)てんしのきまぐれ　※説明文不要
+3394,390,JP-JP,てんしの音色,てんしの音色　※説明文不要
+3395,390,EN-GB,Zinger Zongwriter,(EN-GB)てんしの音色　※説明文不要
+3396,390,FR-FR,Compassion salvatrice,(FR-FR)てんしの音色　※説明文不要
+3397,390,IT-IT,Pietà del cielo,(IT-IT)てんしの音色　※説明文不要
+3398,390,DE-DE,Engelschöre,(DE-DE)てんしの音色　※説明文不要
+3399,390,ES-ES,Melodía angelical,(ES-ES)てんしの音色　※説明文不要
+3400,390,ZH-TW,天使的音色,(ZH-TW)てんしの音色　※説明文不要
+3401,390,ZH-CN,天使的音色,(ZH-CN)てんしの音色　※説明文不要
+3402,390,KO-KR,천사의 음색,(KO-KR)てんしの音色　※説明文不要
+3403,392,JP-JP,怒りの泉,怒りの泉　※説明文不要
+3404,392,EN-GB,Bubbling Rage,(EN-GB)怒りの泉　※説明文不要
+3405,392,FR-FR,Pulsion furieuse,(FR-FR)怒りの泉　※説明文不要
+3406,392,IT-IT,Irascibilità,(IT-IT)怒りの泉　※説明文不要
+3407,392,DE-DE,Kochender Zorn,(DE-DE)怒りの泉　※説明文不要
+3408,392,ES-ES,Vena hinchada,(ES-ES)怒りの泉　※説明文不要
+3409,392,ZH-TW,憤怒之泉,(ZH-TW)怒りの泉　※説明文不要
+3410,392,ZH-CN,愤怒之泉,(ZH-CN)怒りの泉　※説明文不要
+3411,392,KO-KR,분노의 샘,(KO-KR)怒りの泉　※説明文不要
+3412,393,JP-JP,薬草,薬草　※説明文不要
+3413,393,EN-GB,Medicinal Herb,(EN-GB)薬草　※説明文不要
+3414,393,FR-FR,Herbe médicinale,(FR-FR)薬草　※説明文不要
+3415,393,IT-IT,erba medicinale,(IT-IT)薬草　※説明文不要
+3416,393,DE-DE,Heilkraut,(DE-DE)薬草　※説明文不要
+3417,393,ES-ES,planta medicinal,(ES-ES)薬草　※説明文不要
+3418,393,ZH-TW,藥草,(ZH-TW)薬草　※説明文不要
+3419,393,ZH-CN,药草,(ZH-CN)薬草　※説明文不要
+3420,393,KO-KR,약초,(KO-KR)薬草　※説明文不要
+3421,394,JP-JP,上薬草,上薬草　※説明文不要
+3422,394,EN-GB,Strong Medicine,(EN-GB)上薬草　※説明文不要
+3423,394,FR-FR,Remède puissant,(FR-FR)上薬草　※説明文不要
+3424,394,IT-IT,medicina potente,(IT-IT)上薬草　※説明文不要
+3425,394,DE-DE,Starke Arznei,(DE-DE)上薬草　※説明文不要
+3426,394,ES-ES,medicina fuerte,(ES-ES)上薬草　※説明文不要
+3427,394,ZH-TW,上等藥草,(ZH-TW)上薬草　※説明文不要
+3428,394,ZH-CN,上等药草,(ZH-CN)上薬草　※説明文不要
+3429,394,KO-KR,상급 약초,(KO-KR)上薬草　※説明文不要
+3430,395,JP-JP,特薬草,特薬草　※説明文不要
+3431,395,EN-GB,Special Medicine,(EN-GB)特薬草　※説明文不要
+3432,395,FR-FR,Remède spécial,(FR-FR)特薬草　※説明文不要
+3433,395,IT-IT,medicina speciale,(IT-IT)特薬草　※説明文不要
+3434,395,DE-DE,Spezialarznei,(DE-DE)特薬草　※説明文不要
+3435,395,ES-ES,medicina especial,(ES-ES)特薬草　※説明文不要
+3436,395,ZH-TW,特效藥草,(ZH-TW)特薬草　※説明文不要
+3437,395,ZH-CN,特级药草,(ZH-CN)特薬草　※説明文不要
+3438,395,KO-KR,특급 약초,(KO-KR)特薬草　※説明文不要
+3439,396,JP-JP,特上薬草,特上薬草　※説明文不要
+3440,396,EN-GB,Mega Medicine,(EN-GB)特上薬草　※説明文不要
+3441,396,FR-FR,Multiremède,(FR-FR)特上薬草　※説明文不要
+3442,396,IT-IT,megamedicina,(IT-IT)特上薬草　※説明文不要
+3443,396,DE-DE,Einwandfreie Arznei,(DE-DE)特上薬草　※説明文不要
+3444,396,ES-ES,megamedicina,(ES-ES)特上薬草　※説明文不要
+3445,396,ZH-TW,極效藥草,(ZH-TW)特上薬草　※説明文不要
+3446,396,ZH-CN,顶级药草,(ZH-CN)特上薬草　※説明文不要
+3447,396,KO-KR,특상급 약초,(KO-KR)特上薬草　※説明文不要
+3448,397,JP-JP,アモールの水,アモールの水　※説明文不要
+3449,397,EN-GB,Amor Seco Essence,(EN-GB)アモールの水　※説明文不要
+3450,397,FR-FR,Sève de desmodium,(FR-FR)アモールの水　※説明文不要
+3451,397,IT-IT,essenza d'amor seco,(IT-IT)アモールの水　※説明文不要
+3452,397,DE-DE,Desmodium-Essenz,(DE-DE)アモールの水　※説明文不要
+3453,397,ES-ES,esencia de amor seco,(ES-ES)アモールの水　※説明文不要
+3454,397,ZH-TW,愛摩爾之水,(ZH-TW)アモールの水　※説明文不要
+3455,397,ZH-CN,爱摩尔之水,(ZH-CN)アモールの水　※説明文不要
+3456,397,KO-KR,아모르의 물,(KO-KR)アモールの水　※説明文不要
+3457,398,JP-JP,世界樹の雫,世界樹の雫　※説明文不要
+3458,398,EN-GB,Yggdrasil Dew,(EN-GB)世界樹の雫　※説明文不要
+3459,398,FR-FR,Rosée d'Yggdrasil,(FR-FR)世界樹の雫　※説明文不要
+3460,398,IT-IT,rugiada di Ygdrasil,(IT-IT)世界樹の雫　※説明文不要
+3461,398,DE-DE,Yggdrasil-Tau,(DE-DE)世界樹の雫　※説明文不要
+3462,398,ES-ES,rocío de Yggdrasil,(ES-ES)世界樹の雫　※説明文不要
+3463,398,ZH-TW,世界樹之露,(ZH-TW)世界樹の雫　※説明文不要
+3464,398,ZH-CN,世界树之露,(ZH-CN)世界樹の雫　※説明文不要
+3465,398,KO-KR,세계수의 수액,(KO-KR)世界樹の雫　※説明文不要
+3466,399,JP-JP,魔法の小瓶,魔法の小瓶　※説明文不要
+3467,399,EN-GB,Single Phial,(EN-GB)魔法の小瓶　※説明文不要
+3468,399,FR-FR,Fiole unique,(FR-FR)魔法の小瓶　※説明文不要
+3469,399,IT-IT,fiala piccola,(IT-IT)魔法の小瓶　※説明文不要
+3470,399,DE-DE,Olé-Phiole,(DE-DE)魔法の小瓶　※説明文不要
+3471,399,ES-ES,vial,(ES-ES)魔法の小瓶　※説明文不要
+3472,399,ZH-TW,魔法小瓶,(ZH-TW)魔法の小瓶　※説明文不要
+3473,399,ZH-CN,魔法小瓶,(ZH-CN)魔法の小瓶　※説明文不要
+3474,399,KO-KR,마법의 작은 병,(KO-KR)魔法の小瓶　※説明文不要
+3475,400,JP-JP,魔法の聖水,魔法の聖水　※説明文不要
+3476,400,EN-GB,Magic Water,(EN-GB)魔法の聖水　※説明文不要
+3477,400,FR-FR,Eau magique,(FR-FR)魔法の聖水　※説明文不要
+3478,400,IT-IT,acqua magica,(IT-IT)魔法の聖水　※説明文不要
+3479,400,DE-DE,Zauberwasser,(DE-DE)魔法の聖水　※説明文不要
+3480,400,ES-ES,agua mágica,(ES-ES)魔法の聖水　※説明文不要
+3481,400,ZH-TW,魔法聖水,(ZH-TW)魔法の聖水　※説明文不要
+3482,400,ZH-CN,魔法圣水,(ZH-CN)魔法の聖水　※説明文不要
+3483,400,KO-KR,마법의 성수,(KO-KR)魔法の聖水　※説明文不要
+3484,401,JP-JP,賢者の聖水,賢者の聖水　※説明文不要
+3485,401,EN-GB,Sage's Elixir,(EN-GB)賢者の聖水　※説明文不要
+3486,401,FR-FR,Élixir du sage,(FR-FR)賢者の聖水　※説明文不要
+3487,401,IT-IT,elisir di saggezza,(IT-IT)賢者の聖水　※説明文不要
+3488,401,DE-DE,Weisenelixier,(DE-DE)賢者の聖水　※説明文不要
+3489,401,ES-ES,elixir de sabio,(ES-ES)賢者の聖水　※説明文不要
+3490,401,ZH-TW,賢者聖水,(ZH-TW)賢者の聖水　※説明文不要
+3491,401,ZH-CN,贤者圣水,(ZH-CN)賢者の聖水　※説明文不要
+3492,401,KO-KR,현자의 성수,(KO-KR)賢者の聖水　※説明文不要
+3493,402,JP-JP,エルフの飲み薬,エルフの飲み薬　※説明文不要
+3494,402,EN-GB,Elfin Elixir,(EN-GB)エルフの飲み薬　※説明文不要
+3495,402,FR-FR,Élixir elfique,(FR-FR)エルフの飲み薬　※説明文不要
+3496,402,IT-IT,elisir degli elfi,(IT-IT)エルフの飲み薬　※説明文不要
+3497,402,DE-DE,Elfenelixier,(DE-DE)エルフの飲み薬　※説明文不要
+3498,402,ES-ES,elixir élfico,(ES-ES)エルフの飲み薬　※説明文不要
+3499,402,ZH-TW,艾爾芙藥水,(ZH-TW)エルフの飲み薬　※説明文不要
+3500,402,ZH-CN,埃尔夫族的内服药,(ZH-CN)エルフの飲み薬　※説明文不要
+3501,402,KO-KR,엘프의 물약,(KO-KR)エルフの飲み薬　※説明文不要
+3502,403,JP-JP,毒消し草,毒消し草　※説明文不要
+3503,403,EN-GB,Antidotal Herb,(EN-GB)毒消し草　※説明文不要
+3504,403,FR-FR,Herbe curative,(FR-FR)毒消し草　※説明文不要
+3505,403,IT-IT,erba per antidoti,(IT-IT)毒消し草　※説明文不要
+3506,403,DE-DE,Gegengiftkraut,(DE-DE)毒消し草　※説明文不要
+3507,403,ES-ES,planta de Fierabrás,(ES-ES)毒消し草　※説明文不要
+3508,403,ZH-TW,解毒草,(ZH-TW)毒消し草　※説明文不要
+3509,403,ZH-CN,解毒草,(ZH-CN)毒消し草　※説明文不要
+3510,403,KO-KR,해독초,(KO-KR)毒消し草　※説明文不要
+3511,404,JP-JP,満月草,満月草　※説明文不要
+3512,404,EN-GB,Moonwort Bulb,(EN-GB)満月草　※説明文不要
+3513,404,FR-FR,Botryche lunaire,(FR-FR)満月草　※説明文不要
+3514,404,IT-IT,bulbo di erbaluna,(IT-IT)満月草　※説明文不要
+3515,404,DE-DE,Mondrauten-Knolle,(DE-DE)満月草　※説明文不要
+3516,404,ES-ES,bulbo lunar,(ES-ES)満月草　※説明文不要
+3517,404,ZH-TW,滿月草,(ZH-TW)満月草　※説明文不要
+3518,404,ZH-CN,满月草,(ZH-CN)満月草　※説明文不要
+3519,404,KO-KR,만월초,(KO-KR)満月草　※説明文不要
+3520,405,JP-JP,目覚めの針,目覚めの針　※説明文不要
+3521,405,EN-GB,Startle Dart,(EN-GB)目覚めの針　※説明文不要
+3522,405,FR-FR,Sels de choc,(FR-FR)目覚めの針　※説明文不要
+3523,405,IT-IT,sali magici,(IT-IT)目覚めの針　※説明文不要
+3524,405,DE-DE,Riechsalz,(DE-DE)目覚めの針　※説明文不要
+3525,405,ES-ES,sales,(ES-ES)目覚めの針　※説明文不要
+3526,405,ZH-TW,醒神針,(ZH-TW)目覚めの針　※説明文不要
+3527,405,ZH-CN,苏醒之针,(ZH-CN)目覚めの針　※説明文不要
+3528,405,KO-KR,각성의 바늘,(KO-KR)目覚めの針　※説明文不要
+3529,406,JP-JP,怪しい薬,怪しい薬　※説明文不要
+3530,406,EN-GB,Bad Medicine,(EN-GB)怪しい薬　※説明文不要
+3531,406,FR-FR,Médoc en toc,(FR-FR)怪しい薬　※説明文不要
+3532,406,IT-IT,medicina cattiva,(IT-IT)怪しい薬　※説明文不要
+3533,406,DE-DE,Chemische Keule,(DE-DE)怪しい薬　※説明文不要
+3534,406,ES-ES,medicina caducada,(ES-ES)怪しい薬　※説明文不要
+3535,406,ZH-TW,可疑的藥,(ZH-TW)怪しい薬　※説明文不要
+3536,406,ZH-CN,诡异药,(ZH-CN)怪しい薬　※説明文不要
+3537,406,KO-KR,수상한 약,(KO-KR)怪しい薬　※説明文不要
+3538,407,JP-JP,万能薬,万能薬　※説明文不要
+3539,407,EN-GB,Panacea,(EN-GB)万能薬　※説明文不要
+3540,407,FR-FR,Panacée,(FR-FR)万能薬　※説明文不要
+3541,407,IT-IT,panacea,(IT-IT)万能薬　※説明文不要
+3542,407,DE-DE,Wundermittel,(DE-DE)万能薬　※説明文不要
+3543,407,ES-ES,panacea,(ES-ES)万能薬　※説明文不要
+3544,407,ZH-TW,萬能藥,(ZH-TW)万能薬　※説明文不要
+3545,407,ZH-CN,万能药,(ZH-CN)万能薬　※説明文不要
+3546,407,KO-KR,만능약,(KO-KR)万能薬　※説明文不要
+3547,408,JP-JP,まふうじのこな,まふうじのこな　※説明文不要
+3548,408,EN-GB,Antimagic Powder,(EN-GB)まふうじのこな　※説明文不要
+3549,408,FR-FR,Poudre antimagique,(FR-FR)まふうじのこな　※説明文不要
+3550,408,IT-IT,polvere antimagica,(IT-IT)まふうじのこな　※説明文不要
+3551,408,DE-DE,Antimagie-Pulver,(DE-DE)まふうじのこな　※説明文不要
+3552,408,ES-ES,polvo Antimagia,(ES-ES)まふうじのこな　※説明文不要
+3553,408,ZH-TW,封魔粉,(ZH-TW)まふうじのこな　※説明文不要
+3554,408,ZH-CN,封魔粉,(ZH-CN)まふうじのこな　※説明文不要
+3555,408,KO-KR,마법 봉인 가루,(KO-KR)まふうじのこな　※説明文不要
+3556,409,JP-JP,バイキルミン,バイキルミン　※説明文不要
+3557,409,EN-GB,Oomph Powder,(EN-GB)バイキルミン　※説明文不要
+3558,409,FR-FR,Poudre Décuplo,(FR-FR)バイキルミン　※説明文不要
+3559,409,IT-IT,medicina Ooomph,(IT-IT)バイキルミン　※説明文不要
+3560,409,DE-DE,Pep-Pulver,(DE-DE)バイキルミン　※説明文不要
+3561,409,ES-ES,polvo potente,(ES-ES)バイキルミン　※説明文不要
+3562,409,ZH-TW,巴依奇爾米恩,(ZH-TW)バイキルミン　※説明文不要
+3563,409,ZH-CN,巴依奇尔米恩,(ZH-CN)バイキルミン　※説明文不要
+3564,409,KO-KR,바이킬민,(KO-KR)バイキルミン　※説明文不要
+3565,410,JP-JP,バーハドリンク,バーハドリンク　※説明文不要
+3566,410,EN-GB,Insulade,(EN-GB)バーハドリンク　※説明文不要
+3567,410,FR-FR,Isolacto,(FR-FR)バーハドリンク　※説明文不要
+3568,410,IT-IT,Isolade,(IT-IT)バーハドリンク　※説明文不要
+3569,410,DE-DE,Isolade,(DE-DE)バーハドリンク　※説明文不要
+3570,410,ES-ES,Insulade,(ES-ES)バーハドリンク　※説明文不要
+3571,410,ZH-TW,巴哈飲料,(ZH-TW)バーハドリンク　※説明文不要
+3572,410,ZH-CN,巴哈饮料,(ZH-CN)バーハドリンク　※説明文不要
+3573,410,KO-KR,바하 드링크,(KO-KR)バーハドリンク　※説明文不要
+3574,411,JP-JP,ダウニン,ダウニン　※説明文不要
+3575,411,EN-GB,Sag Powder,(EN-GB)ダウニン　※説明文不要
+3576,411,FR-FR,Poudre Affaiblo,(FR-FR)ダウニン　※説明文不要
+3577,411,IT-IT,Depotens,(IT-IT)ダウニン　※説明文不要
+3578,411,DE-DE,Laupulver,(DE-DE)ダウニン　※説明文不要
+3579,411,ES-ES,polvo de Decaimiento,(ES-ES)ダウニン　※説明文不要
+3580,411,ZH-TW,達烏寧,(ZH-TW)ダウニン　※説明文不要
+3581,411,ZH-CN,达乌宁,(ZH-CN)ダウニン　※説明文不要
+3582,411,KO-KR,다우닌,(KO-KR)ダウニン　※説明文不要
+3583,412,JP-JP,ルカニオン,ルカニオン　※説明文不要
+3584,412,EN-GB,Sapperine,(EN-GB)ルカニオン　※説明文不要
+3585,412,FR-FR,Altérine,(FR-FR)ルカニオン　※説明文不要
+3586,412,IT-IT,Debolina,(IT-IT)ルカニオン　※説明文不要
+3587,412,DE-DE,Schwächungssalz,(DE-DE)ルカニオン　※説明文不要
+3588,412,ES-ES,Decamientina,(ES-ES)ルカニオン　※説明文不要
+3589,412,ZH-TW,魯卡尼翁,(ZH-TW)ルカニオン　※説明文不要
+3590,412,ZH-CN,鲁卡尼翁,(ZH-CN)ルカニオン　※説明文不要
+3591,412,KO-KR,루카니온,(KO-KR)ルカニオン　※説明文不要
+3592,413,JP-JP,ボミエルト,ボミエルト　※説明文不要
+3593,413,EN-GB,Deceleratonic,(EN-GB)ボミエルト　※説明文不要
+3594,413,FR-FR,Décélérox,(FR-FR)ボミエルト　※説明文不要
+3595,413,IT-IT,Deceleratonico,(IT-IT)ボミエルト　※説明文不要
+3596,413,DE-DE,Lahmonade,(DE-DE)ボミエルト　※説明文不要
+3597,413,ES-ES,tónico decelerador,(ES-ES)ボミエルト　※説明文不要
+3598,413,ZH-TW,波米埃爾托,(ZH-TW)ボミエルト　※説明文不要
+3599,413,ZH-CN,波米埃尔托,(ZH-CN)ボミエルト　※説明文不要
+3600,413,KO-KR,보미엘트,(KO-KR)ボミエルト　※説明文不要
+3601,414,JP-JP,フールームー,フールームー　※説明文不要
+3602,414,EN-GB,Dimium,(EN-GB)フールームー　※説明文不要
+3603,414,FR-FR,Simpletiol,(FR-FR)フールームー　※説明文不要
+3604,414,IT-IT,Stupidamina,(IT-IT)フールームー　※説明文不要
+3605,414,DE-DE,Dusselfusel,(DE-DE)フールームー　※説明文不要
+3606,414,ES-ES,Atontamintol,(ES-ES)フールームー　※説明文不要
+3607,414,ZH-TW,夫爾姆,(ZH-TW)フールームー　※説明文不要
+3608,414,ZH-CN,夫尔姆,(ZH-CN)フールームー　※説明文不要
+3609,414,KO-KR,푸울무,(KO-KR)フールームー　※説明文不要
+3610,415,JP-JP,スカラング,スカラング　※説明文不要
+3611,415,EN-GB,Buffium,(EN-GB)スカラング　※説明文不要
+3612,415,FR-FR,Protectine,(FR-FR)スカラング　※説明文不要
+3613,415,IT-IT,Baluardum,(IT-IT)スカラング　※説明文不要
+3614,415,DE-DE,Stärkungssaft,(DE-DE)スカラング　※説明文不要
+3615,415,ES-ES,Fuertedol,(ES-ES)スカラング　※説明文不要
+3616,415,ZH-TW,斯卡拉恩格,(ZH-TW)スカラング　※説明文不要
+3617,415,ZH-CN,斯卡拉古,(ZH-CN)スカラング　※説明文不要
+3618,415,KO-KR,스카랑그,(KO-KR)スカラング　※説明文不要
+3619,416,JP-JP,ピオラクタ,ピオラクタ　※説明文不要
+3620,416,EN-GB,Acceleratonic,(EN-GB)ピオラクタ　※説明文不要
+3621,416,FR-FR,Accélérox,(FR-FR)ピオラクタ　※説明文不要
+3622,416,IT-IT,Acceleratonico,(IT-IT)ピオラクタ　※説明文不要
+3623,416,DE-DE,Tempo-Tonikum,(DE-DE)ピオラクタ　※説明文不要
+3624,416,ES-ES,tónico acelerador,(ES-ES)ピオラクタ　※説明文不要
+3625,416,ZH-TW,比奧拉克塔,(ZH-TW)ピオラクタ　※説明文不要
+3626,416,ZH-CN,比奥拉克塔,(ZH-CN)ピオラクタ　※説明文不要
+3627,416,KO-KR,피오락터,(KO-KR)ピオラクタ　※説明文不要
+3628,417,JP-JP,インテライア,インテライア　※説明文不要
+3629,417,EN-GB,Pingium,(EN-GB)インテライア　※説明文不要
+3630,417,FR-FR,Tiltobiol,(FR-FR)インテライア　※説明文不要
+3631,417,IT-IT,Intellex,(IT-IT)インテライア　※説明文不要
+3632,417,DE-DE,Pingium,(DE-DE)インテライア　※説明文不要
+3633,417,ES-ES,Intelectel,(ES-ES)インテライア　※説明文不要
+3634,417,ZH-TW,因忒萊亞,(ZH-TW)インテライア　※説明文不要
+3635,417,ZH-CN,因忒莱亚,(ZH-CN)インテライア　※説明文不要
+3636,417,KO-KR,인테라이어,(KO-KR)インテライア　※説明文不要
+3637,418,JP-JP,石ころ,石ころ　※説明文不要
+3638,418,EN-GB,Pretty Pebble,(EN-GB)石ころ　※説明文不要
+3639,418,FR-FR,Bout de caillou,(FR-FR)石ころ　※説明文不要
+3640,418,IT-IT,ciottolo pregiato,(IT-IT)石ころ　※説明文不要
+3641,418,DE-DE,Schönes Steinchen,(DE-DE)石ころ　※説明文不要
+3642,418,ES-ES,piedra bonita,(ES-ES)石ころ　※説明文不要
+3643,418,ZH-TW,石塊,(ZH-TW)石ころ　※説明文不要
+3644,418,ZH-CN,石子,(ZH-CN)石ころ　※説明文不要
+3645,418,KO-KR,돌멩이,(KO-KR)石ころ　※説明文不要
+3646,419,JP-JP,モンスターの糞,モンスターの糞　※説明文不要
+3647,419,EN-GB,Monster Manure,(EN-GB)モンスターの糞　※説明文不要
+3648,419,FR-FR,Crottin de monstre,(FR-FR)モンスターの糞　※説明文不要
+3649,419,IT-IT,sterco di mostro,(IT-IT)モンスターの糞　※説明文不要
+3650,419,DE-DE,Monstermist,(DE-DE)モンスターの糞　※説明文不要
+3651,419,ES-ES,boñiga de monstruo,(ES-ES)モンスターの糞　※説明文不要
+3652,419,ZH-TW,怪物糞便,(ZH-TW)モンスターの糞　※説明文不要
+3653,419,ZH-CN,怪物粪,(ZH-CN)モンスターの糞　※説明文不要
+3654,419,KO-KR,몬스터의 똥,(KO-KR)モンスターの糞　※説明文不要
+3655,420,JP-JP,メタルストーン,メタルストーン　※説明文不要
+3656,420,EN-GB,Pinball,(EN-GB)メタルストーン　※説明文不要
+3657,420,FR-FR,Pelotox,(FR-FR)メタルストーン　※説明文不要
+3658,420,IT-IT,dannosfera,(IT-IT)メタルストーン　※説明文不要
+3659,420,DE-DE,Nadelkugel,(DE-DE)メタルストーン　※説明文不要
+3660,420,ES-ES,china,(ES-ES)メタルストーン　※説明文不要
+3661,420,ZH-TW,金屬石頭,(ZH-TW)メタルストーン　※説明文不要
+3662,420,ZH-CN,金属石,(ZH-CN)メタルストーン　※説明文不要
+3663,420,KO-KR,메탈 스톤,(KO-KR)メタルストーン　※説明文不要
+3664,421,JP-JP,ばくだんいし,ばくだんいし　※説明文不要
+3665,421,EN-GB,Rockbomb Shard,(EN-GB)ばくだんいし　※説明文不要
+3666,421,FR-FR,Éclat de bombe,(FR-FR)ばくだんいし　※説明文不要
+3667,421,IT-IT,Esplo-sasso,(IT-IT)ばくだんいし　※説明文不要
+3668,421,DE-DE,Felsenbomben-Splitter,(DE-DE)ばくだんいし　※説明文不要
+3669,421,ES-ES,fragmento de rocobomba,(ES-ES)ばくだんいし　※説明文不要
+3670,421,ZH-TW,炸彈石,(ZH-TW)ばくだんいし　※説明文不要
+3671,421,ZH-CN,炸弹石,(ZH-CN)ばくだんいし　※説明文不要
+3672,421,KO-KR,폭탄 돌,(KO-KR)ばくだんいし　※説明文不要
+3673,422,JP-JP,魔物のエサ,魔物のエサ　※説明文不要
+3674,422,EN-GB,Monster Munchies,(EN-GB)魔物のエサ　※説明文不要
+3675,422,FR-FR,Monstrobec,(FR-FR)魔物のエサ　※説明文不要
+3676,422,IT-IT,Mostrosnack,(IT-IT)魔物のエサ　※説明文不要
+3677,422,DE-DE,Monstermampf,(DE-DE)魔物のエサ　※説明文不要
+3678,422,ES-ES,bocaditos de monstruos,(ES-ES)魔物のエサ　※説明文不要
+3679,422,ZH-TW,怪物的飼料,(ZH-TW)魔物のエサ　※説明文不要
+3680,422,ZH-CN,怪物的饲料,(ZH-CN)魔物のエサ　※説明文不要
+3681,422,KO-KR,마물의 먹이,(KO-KR)魔物のエサ　※説明文不要
+3682,423,JP-JP,くんせいにく,くんせいにく　※説明文不要
+3683,423,EN-GB,Smoked Sirloin,(EN-GB)くんせいにく　※説明文不要
+3684,423,FR-FR,Filet fumé,(FR-FR)くんせいにく　※説明文不要
+3685,423,IT-IT,controfiletto affumicato,(IT-IT)くんせいにく　※説明文不要
+3686,423,DE-DE,Rauchfleisch,(DE-DE)くんせいにく　※説明文不要
+3687,423,ES-ES,solomillo ahumado,(ES-ES)くんせいにく　※説明文不要
+3688,423,ZH-TW,燻肉,(ZH-TW)くんせいにく　※説明文不要
+3689,423,ZH-CN,烟熏肉,(ZH-CN)くんせいにく　※説明文不要
+3690,423,KO-KR,훈제 고기,(KO-KR)くんせいにく　※説明文不要
+3691,424,JP-JP,ほねつきにく,ほねつきにく　※説明文不要
+3692,424,EN-GB,Meaty Treat,(EN-GB)ほねつきにく　※説明文不要
+3693,424,FR-FR,Gigot,(FR-FR)ほねつきにく　※説明文不要
+3694,424,IT-IT,pezzo di carne,(IT-IT)ほねつきにく　※説明文不要
+3695,424,DE-DE,Herzhafte Haxe,(DE-DE)ほねつきにく　※説明文不要
+3696,424,ES-ES,piscolabis de carne,(ES-ES)ほねつきにく　※説明文不要
+3697,424,ZH-TW,帶骨肉,(ZH-TW)ほねつきにく　※説明文不要
+3698,424,ZH-CN,带骨肉,(ZH-CN)ほねつきにく　※説明文不要
+3699,424,KO-KR,뼈 달린 고기,(KO-KR)ほねつきにく　※説明文不要
+3700,425,JP-JP,くさったにく,くさったにく　※説明文不要
+3701,425,EN-GB,Manky Meat,(EN-GB)くさったにく　※説明文不要
+3702,425,FR-FR,Viande avariée,(FR-FR)くさったにく　※説明文不要
+3703,425,IT-IT,carne putrida,(IT-IT)くさったにく　※説明文不要
+3704,425,DE-DE,Bestienbissen,(DE-DE)くさったにく　※説明文不要
+3705,425,ES-ES,carne putrefacta,(ES-ES)くさったにく　※説明文不要
+3706,425,ZH-TW,腐肉,(ZH-TW)くさったにく　※説明文不要
+3707,425,ZH-CN,腐烂肉,(ZH-CN)くさったにく　※説明文不要
+3708,425,KO-KR,썩은 고기,(KO-KR)くさったにく　※説明文不要
+3709,426,JP-JP,しもふりにく,しもふりにく　※説明文不要
+3710,426,EN-GB,Beastie Bites,(EN-GB)しもふりにく　※説明文不要
+3711,426,FR-FR,Accroquettes,(FR-FR)しもふりにく　※説明文不要
+3712,426,IT-IT,deliziesca,(IT-IT)しもふりにく　※説明文不要
+3713,426,DE-DE,Gammelfleisch,(DE-DE)しもふりにく　※説明文不要
+3714,426,ES-ES,chuches de monstruos,(ES-ES)しもふりにく　※説明文不要
+3715,426,ZH-TW,霜降肉,(ZH-TW)しもふりにく　※説明文不要
+3716,426,ZH-CN,霜降肉,(ZH-CN)しもふりにく　※説明文不要
+3717,426,KO-KR,꽃등심,(KO-KR)しもふりにく　※説明文不要
+3718,427,JP-JP,特上しもふりにく,特上しもふりにく　※説明文不要
+3719,427,EN-GB,Better Beastie Bites,(EN-GB)特上しもふりにく　※説明文不要
+3720,427,FR-FR,Accroquettes exquises,(FR-FR)特上しもふりにく　※説明文不要
+3721,427,IT-IT,deliziesca gustosa,(IT-IT)特上しもふりにく　※説明文不要
+3722,427,DE-DE,Bessere Bestienbissen,(DE-DE)特上しもふりにく　※説明文不要
+3723,427,ES-ES,chuches mejoradas,(ES-ES)特上しもふりにく　※説明文不要
+3724,427,ZH-TW,特級霜降肉,(ZH-TW)特上しもふりにく　※説明文不要
+3725,427,ZH-CN,特级霜降肉,(ZH-CN)特上しもふりにく　※説明文不要
+3726,427,KO-KR,최고급 꽃등심,(KO-KR)特上しもふりにく　※説明文不要
+3727,428,JP-JP,栄養肉_仮,栄養肉_仮　※説明文不要
+3728,428,EN-GB,scaly steak,(EN-GB)栄養肉_仮　※説明文不要
+3729,428,FR-FR,viande de dragon,(FR-FR)栄養肉_仮　※説明文不要
+3730,428,IT-IT,carne di drago,(IT-IT)栄養肉_仮　※説明文不要
+3731,428,DE-DE,Drachenfleisch,(DE-DE)栄養肉_仮　※説明文不要
+3732,428,ES-ES,carne de dragón,(ES-ES)栄養肉_仮　※説明文不要
+3733,428,ZH-TW,龍肉,(ZH-TW)栄養肉_仮　※説明文不要
+3734,428,ZH-CN,龙肉,(ZH-CN)栄養肉_仮　※説明文不要
+3735,428,KO-KR,드래곤 고기,(KO-KR)栄養肉_仮　※説明文不要
+3736,429,JP-JP,なぞの上にく,なぞの上にく　※説明文不要
+3737,429,EN-GB,Rarefied Steak,(EN-GB)なぞの上にく　※説明文不要
+3738,429,FR-FR,Filet mignon magique,(FR-FR)なぞの上にく　※説明文不要
+3739,429,IT-IT,carne rara,(IT-IT)なぞの上にく　※説明文不要
+3740,429,DE-DE,Steak surprise,(DE-DE)なぞの上にく　※説明文不要
+3741,429,ES-ES,filete fabuloso,(ES-ES)なぞの上にく　※説明文不要
+3742,429,ZH-TW,神祕的上等肉,(ZH-TW)なぞの上にく　※説明文不要
+3743,429,ZH-CN,神秘的上等肉,(ZH-CN)なぞの上にく　※説明文不要
+3744,429,KO-KR,정체 모를 고급 고기,(KO-KR)なぞの上にく　※説明文不要
+3745,430,JP-JP,なぞのにく,なぞのにく　※説明文不要
+3746,430,EN-GB,Mystery Meat,(EN-GB)なぞのにく　※説明文不要
+3747,430,FR-FR,Filet mignon mystérieux,(FR-FR)なぞのにく　※説明文不要
+3748,430,IT-IT,carne misteriosa,(IT-IT)なぞのにく　※説明文不要
+3749,430,DE-DE,Verdächtiges Fleisch,(DE-DE)なぞのにく　※説明文不要
+3750,430,ES-ES,carne curiosa,(ES-ES)なぞのにく　※説明文不要
+3751,430,ZH-TW,神祕的肉,(ZH-TW)なぞのにく　※説明文不要
+3752,430,ZH-CN,神秘的肉,(ZH-CN)なぞのにく　※説明文不要
+3753,430,KO-KR,정체 모를 고기,(KO-KR)なぞのにく　※説明文不要
+3754,431,JP-JP,サファリの餌,サファリの餌　※説明文不要
+3755,431,EN-GB,Scouty Snacks,(EN-GB)サファリの餌　※説明文不要
+3756,431,FR-FR,Viande de vènerie,(FR-FR)サファリの餌　※説明文不要
+3757,431,IT-IT,snack safari,(IT-IT)サファリの餌　※説明文不要
+3758,431,DE-DE,Safari-Snack,(DE-DE)サファリの餌　※説明文不要
+3759,431,ES-ES,picoteo safari,(ES-ES)サファリの餌　※説明文不要
+3760,431,ZH-TW,公園的飼料,(ZH-TW)サファリの餌　※説明文不要
+3761,431,ZH-CN,公园的饲料,(ZH-CN)サファリの餌　※説明文不要
+3762,431,KO-KR,파크 전용 먹이,(KO-KR)サファリの餌　※説明文不要
+3763,432,JP-JP,世界樹の葉,世界樹の葉　※説明文不要
+3764,432,EN-GB,Yggdrasil Leaf,(EN-GB)世界樹の葉　※説明文不要
+3765,432,FR-FR,Feuille d'Yggdrasil,(FR-FR)世界樹の葉　※説明文不要
+3766,432,IT-IT,foglia di Ygdrasil,(IT-IT)世界樹の葉　※説明文不要
+3767,432,DE-DE,Yggdrasil-Blatt,(DE-DE)世界樹の葉　※説明文不要
+3768,432,ES-ES,hoja de Yggdrasil,(ES-ES)世界樹の葉　※説明文不要
+3769,432,ZH-TW,世界樹之葉,(ZH-TW)世界樹の葉　※説明文不要
+3770,432,ZH-CN,世界树之叶,(ZH-CN)世界樹の葉　※説明文不要
+3771,432,KO-KR,세계수의 잎,(KO-KR)世界樹の葉　※説明文不要
+3772,433,JP-JP,天鳥のソーマ,天鳥のソーマ　※説明文不要
+3773,433,EN-GB,Phoenix Philtre,(EN-GB)天鳥のソーマ　※説明文不要
+3774,433,FR-FR,Philtre du phénix,(FR-FR)天鳥のソーマ　※説明文不要
+3775,433,IT-IT,filtro della fenice,(IT-IT)天鳥のソーマ　※説明文不要
+3776,433,DE-DE,Phönix-Phiole,(DE-DE)天鳥のソーマ　※説明文不要
+3777,433,ES-ES,filtro de Fénix,(ES-ES)天鳥のソーマ　※説明文不要
+3778,433,ZH-TW,天鳥的神酒,(ZH-TW)天鳥のソーマ　※説明文不要
+3779,433,ZH-CN,天鸟的神酒,(ZH-CN)天鳥のソーマ　※説明文不要
+3780,433,KO-KR,천조의 소마,(KO-KR)天鳥のソーマ　※説明文不要
+3781,434,JP-JP,デボラ特殊効果_休み,デボラ特殊効果_休み　※説明文不要
+3782,434,EN-GB,Wrangler's Spirit,(EN-GB)デボラ特殊効果_休み　※説明文不要
+3783,434,FR-FR,Aura de meneur,(FR-FR)デボラ特殊効果_休み　※説明文不要
+3784,434,IT-IT,Aura del maestro,(IT-IT)デボラ特殊効果_休み　※説明文不要
+3785,434,DE-DE,Zähmergeist,(DE-DE)デボラ特殊効果_休み　※説明文不要
+3786,434,ES-ES,Aura maestra,(ES-ES)デボラ特殊効果_休み　※説明文不要
+3787,434,ZH-TW,大師氣場,(ZH-TW)デボラ特殊効果_休み　※説明文不要
+3788,434,ZH-CN,大师气场,(ZH-CN)デボラ特殊効果_休み　※説明文不要
+3789,434,KO-KR,마스터의 오라,(KO-KR)デボラ特殊効果_休み　※説明文不要

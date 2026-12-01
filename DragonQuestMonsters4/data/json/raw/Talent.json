@@ -5,7 +5,7 @@
     "Identifier": "aamon",
     "JapaneseName": "エビルプリースト",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 209,
@@ -13,7 +13,7 @@
     "Identifier": "agent-provocateur",
     "JapaneseName": "カオス",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 64,
@@ -61,7 +61,15 @@
     "Identifier": "airhead",
     "JapaneseName": "エスパー",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 305,
+    "Name": "Alabast Dragon",
+    "Identifier": "alabast-dragon",
+    "JapaneseName": "はくりゅうおう",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 251,
@@ -72,12 +80,28 @@
     "IsVerified": true
   },
   {
+    "TalentId": 301,
+    "Name": "Alizarin",
+    "Identifier": "alizarin",
+    "JapaneseName": "覇海軍王ジャコラ",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 331,
+    "Name": "Ally of Convenience",
+    "Identifier": "ally-of-convenience",
+    "JapaneseName": "まごころ戦士",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
     "TalentId": 211,
     "Name": "Altruist",
     "Identifier": "altruist",
     "JapaneseName": "守護神",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 142,
@@ -85,7 +109,15 @@
     "Identifier": "anaesthetist",
     "JapaneseName": "スタン",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 268,
+    "Name": "Annihilator",
+    "Identifier": "annihilator",
+    "JapaneseName": "破天荒",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 79,
@@ -108,6 +140,22 @@
     "Name": "Aquapothecary",
     "Identifier": "aquapothecary",
     "JapaneseName": "みずげい",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 314,
+    "Name": "Archeagle Lucifus",
+    "Identifier": "archeagle-lucifus",
+    "JapaneseName": "聖鳥テペル",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 315,
+    "Name": "Archeagle Michelos",
+    "Identifier": "archeagle-michelos",
+    "JapaneseName": "聖鳥エルロ",
     "IsEggOnly": false,
     "IsVerified": true
   },
@@ -152,14 +200,6 @@
     "IsVerified": true
   },
   {
-    "TalentId": 205,
-    "Name": "Bad Breather",
-    "Identifier": "bad-breather",
-    "JapaneseName": "息じごく",
-    "IsEggOnly": false,
-    "IsVerified": false
-  },
-  {
     "TalentId": 9,
     "Name": "Bang Afficionado",
     "Identifier": "bang-afficionado",
@@ -189,7 +229,7 @@
     "Identifier": "baramos",
     "JapaneseName": "バラモス",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 223,
@@ -197,7 +237,7 @@
     "Identifier": "barbarus",
     "JapaneseName": "闇竜バルボロス",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 89,
@@ -216,12 +256,36 @@
     "IsVerified": true
   },
   {
+    "TalentId": 297,
+    "Name": "Berserker",
+    "Identifier": "berserker",
+    "JapaneseName": "戦鬼",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 284,
+    "Name": "Bewitcher",
+    "Identifier": "bewitcher",
+    "JapaneseName": "ましょう",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
     "TalentId": 228,
     "Name": "Bishop Ladja",
     "Identifier": "bishop-ladja",
     "JapaneseName": "ゲマ",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 310,
+    "Name": "Bjørn",
+    "Identifier": "bjorn",
+    "JapaneseName": "ブオーン",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 41,
@@ -245,7 +309,15 @@
     "Identifier": "blighter",
     "JapaneseName": "暗闇",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 265,
+    "Name": "Block Aide",
+    "Identifier": "block-aide",
+    "JapaneseName": "かたぶつ",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 127,
@@ -277,7 +349,7 @@
     "Identifier": "bobby-dazzler",
     "JapaneseName": "カリスマ",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 170,
@@ -285,7 +357,23 @@
     "Identifier": "bombshell",
     "JapaneseName": "ボマー",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 302,
+    "Name": "Booga",
+    "Identifier": "booga",
+    "JapaneseName": "妖魔軍王ブギー",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 282,
+    "Name": "Bottom Feeder",
+    "Identifier": "bottom-feeder",
+    "JapaneseName": "深海",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 111,
@@ -301,7 +389,7 @@
     "Identifier": "breath-worker",
     "JapaneseName": "ゴッドブレス",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 230,
@@ -309,7 +397,15 @@
     "Identifier": "calasmos",
     "JapaneseName": "邪神ニズゼルファ",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 327,
+    "Name": "Captive Taster",
+    "Identifier": "captive-taster",
+    "JapaneseName": "悪魔のとりこ",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 184,
@@ -317,7 +413,7 @@
     "Identifier": "charge-leader",
     "JapaneseName": "ヒーロー",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 112,
@@ -352,6 +448,14 @@
     "IsVerified": true
   },
   {
+    "TalentId": 316,
+    "Name": "Chiron",
+    "Identifier": "chiron",
+    "JapaneseName": "サージタウス２",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
     "TalentId": 109,
     "Name": "Choreographer",
     "Identifier": "choreographer",
@@ -365,7 +469,7 @@
     "Identifier": "cleric",
     "JapaneseName": "ゆうき",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 152,
@@ -373,7 +477,7 @@
     "Identifier": "cold-snapper",
     "JapaneseName": "アイスバーン",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 84,
@@ -389,7 +493,7 @@
     "Identifier": "cool-customer",
     "JapaneseName": "つめたいまなざし",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 233,
@@ -397,7 +501,7 @@
     "Identifier": "corvus",
     "JapaneseName": "堕天使エルギオス",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 11,
@@ -461,7 +565,7 @@
     "Identifier": "cure-all",
     "JapaneseName": "全体回復",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 42,
@@ -501,7 +605,23 @@
     "Identifier": "dark-horse",
     "JapaneseName": "ダークホース",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 267,
+    "Name": "Dark Knight",
+    "Identifier": "dark-knight",
+    "JapaneseName": "闇戦士",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 256,
+    "Name": "Dark Soldier",
+    "Identifier": "dark-soldier",
+    "JapaneseName": "ダークファイター",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 86,
@@ -573,7 +693,15 @@
     "Identifier": "demoniac",
     "JapaneseName": "魔氷壁",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 295,
+    "Name": "Despot",
+    "Identifier": "despot",
+    "JapaneseName": "暴君",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 186,
@@ -581,7 +709,7 @@
     "Identifier": "destroyer",
     "JapaneseName": "デストロイ",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 180,
@@ -589,7 +717,7 @@
     "Identifier": "devils-advocate",
     "JapaneseName": "デビルスマイル",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 236,
@@ -597,7 +725,15 @@
     "Identifier": "dhoulmagus",
     "JapaneseName": "ドルマゲス",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 324,
+    "Name": "Dominator",
+    "Identifier": "dominator",
+    "JapaneseName": "覇竜",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 165,
@@ -605,7 +741,7 @@
     "Identifier": "doomsayer",
     "JapaneseName": "死の誘い",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 24,
@@ -629,7 +765,15 @@
     "Identifier": "duelist",
     "JapaneseName": "剣闘士",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 329,
+    "Name": "Egg of Steel",
+    "Identifier": "egg-of-steel",
+    "JapaneseName": "おたすけヒーロー",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 161,
@@ -637,7 +781,7 @@
     "Identifier": "empath",
     "JapaneseName": "ジャスティス",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 52,
@@ -653,7 +797,23 @@
     "Identifier": "enigma",
     "JapaneseName": "ミステリアス",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 273,
+    "Name": "Enthusiast",
+    "Identifier": "enthusiast",
+    "JapaneseName": "熱狂",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 262,
+    "Name": "Environmentalist",
+    "Identifier": "environmentalist",
+    "JapaneseName": "自然児",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 242,
@@ -661,7 +821,7 @@
     "Identifier": "estark",
     "JapaneseName": "エスターク",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 137,
@@ -669,7 +829,7 @@
     "Identifier": "evil-genius",
     "JapaneseName": "邪悪",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 40,
@@ -685,7 +845,7 @@
     "Identifier": "fire-chief",
     "JapaneseName": "フレア",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 148,
@@ -693,7 +853,15 @@
     "Identifier": "firebrand",
     "JapaneseName": "バーニング",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 272,
+    "Name": "Firebreather",
+    "Identifier": "firebreather",
+    "JapaneseName": "烈火",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 219,
@@ -708,6 +876,14 @@
     "Name": "Fortifier",
     "Identifier": "fortifier",
     "JapaneseName": "アッパー",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 328,
+    "Name": "Freestyler",
+    "Identifier": "freestyler",
+    "JapaneseName": "フリースタイル",
     "IsEggOnly": false,
     "IsVerified": true
   },
@@ -776,6 +952,14 @@
     "IsVerified": true
   },
   {
+    "TalentId": 306,
+    "Name": "Gize the Red",
+    "Identifier": "gize-the-red",
+    "JapaneseName": "魔戦士ルギウス",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
     "TalentId": 136,
     "Name": "Glacier Shield",
     "Identifier": "glacier-shield",
@@ -813,7 +997,7 @@
     "Identifier": "greygnarl",
     "JapaneseName": "グレイナル",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 204,
@@ -821,7 +1005,23 @@
     "Identifier": "grump",
     "JapaneseName": "絶望",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 296,
+    "Name": "Guru",
+    "Identifier": "guru",
+    "JapaneseName": "仙術",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 303,
+    "Name": "Gyldygga",
+    "Identifier": "gyldygga",
+    "JapaneseName": "鉄鬼軍王キラゴルド",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 104,
@@ -837,7 +1037,7 @@
     "Identifier": "hard-warder",
     "JapaneseName": "ウルトラガードSP",
     "IsEggOnly": true,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 151,
@@ -845,7 +1045,15 @@
     "Identifier": "hardliner",
     "JapaneseName": "一文字",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 292,
+    "Name": "Hardman",
+    "Identifier": "hardman",
+    "JapaneseName": "てつじん",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 237,
@@ -853,7 +1061,7 @@
     "Identifier": "hargon",
     "JapaneseName": "ハーゴン",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 155,
@@ -861,7 +1069,23 @@
     "Identifier": "hater",
     "JapaneseName": "怨念",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 264,
+    "Name": "Haunter",
+    "Identifier": "haunter",
+    "JapaneseName": "悪霊",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 275,
+    "Name": "Headturner",
+    "Identifier": "headturner",
+    "JapaneseName": "ゴージャス",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 47,
@@ -877,7 +1101,31 @@
     "Identifier": "heavenly-hearld",
     "JapaneseName": "神の使い",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 325,
+    "Name": "Heavenly Hoofer",
+    "Identifier": "heavenly-hoofer",
+    "JapaneseName": "スカイダンサー",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 283,
+    "Name": "Heavyweight",
+    "Identifier": "heavyweight",
+    "JapaneseName": "ヘビー級",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 294,
+    "Name": "Hellish Breather",
+    "Identifier": "hellish-breather",
+    "JapaneseName": "息じごく",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 226,
@@ -885,7 +1133,7 @@
     "Identifier": "heretic",
     "JapaneseName": "禁術",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 37,
@@ -909,7 +1157,7 @@
     "Identifier": "holy-warder",
     "JapaneseName": "ミラクルガードSP",
     "IsEggOnly": true,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 181,
@@ -952,10 +1200,42 @@
     "IsVerified": true
   },
   {
+    "TalentId": 287,
+    "Name": "Hunter",
+    "Identifier": "hunter",
+    "JapaneseName": "プレデター",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 285,
+    "Name": "Illusionist",
+    "Identifier": "illusionist",
+    "JapaneseName": "イリュージョン",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
     "TalentId": 93,
     "Name": "Impactor",
     "Identifier": "impactor",
     "JapaneseName": "闇の爆炎SP",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 304,
+    "Name": "Indignus",
+    "Identifier": "indignus",
+    "JapaneseName": "邪竜軍王ガリンガ",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 289,
+    "Name": "Infectious Agent",
+    "Identifier": "infectious-agent",
+    "JapaneseName": "ヴェノム",
     "IsEggOnly": false,
     "IsVerified": true
   },
@@ -973,7 +1253,7 @@
     "Identifier": "jasper-unbound",
     "JapaneseName": "魔軍司令ホメロス",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 139,
@@ -981,7 +1261,15 @@
     "Identifier": "just-ruler",
     "JapaneseName": "王道",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 308,
+    "Name": "King Korol",
+    "Identifier": "king-korol",
+    "JapaneseName": "イブール",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 147,
@@ -989,7 +1277,7 @@
     "Identifier": "leading-light",
     "JapaneseName": "ジェネラル",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 159,
@@ -997,7 +1285,7 @@
     "Identifier": "lightning-rod",
     "JapaneseName": "ライトニング",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 217,
@@ -1005,7 +1293,23 @@
     "Identifier": "lord-of-the-dragovians",
     "JapaneseName": "竜神王",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 317,
+    "Name": "Lucifus, Eagle of Death",
+    "Identifier": "lucifus,-eagle-of-death",
+    "JapaneseName": "邪黒鳥テペル２",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 313,
+    "Name": "Lucifus, the Fallen Eagle",
+    "Identifier": "lucifus,-the-fallen-eagle",
+    "JapaneseName": "邪黒鳥テペル",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 208,
@@ -1013,13 +1317,21 @@
     "Identifier": "mad-scientist",
     "JapaneseName": "かがくしゃ",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 106,
     "Name": "Magic Maven",
     "Identifier": "magic-maven",
     "JapaneseName": "魔術",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 266,
+    "Name": "Magician",
+    "Identifier": "magician",
+    "JapaneseName": "まどう",
     "IsEggOnly": false,
     "IsVerified": true
   },
@@ -1037,7 +1349,7 @@
     "Identifier": "malroth",
     "JapaneseName": "シドー",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 164,
@@ -1045,7 +1357,15 @@
     "Identifier": "maniac",
     "JapaneseName": "マッドキラー",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 263,
+    "Name": "Manipulator",
+    "Identifier": "manipulator",
+    "JapaneseName": "魔の手",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 171,
@@ -1053,7 +1373,7 @@
     "Identifier": "mariner",
     "JapaneseName": "水兵",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 108,
@@ -1061,7 +1381,7 @@
     "Identifier": "martial-maven",
     "JapaneseName": "武術",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 99,
@@ -1080,12 +1400,36 @@
     "IsVerified": true
   },
   {
+    "TalentId": 322,
+    "Name": "Mega Mage",
+    "Identifier": "mega-mage",
+    "JapaneseName": "覚醒術士",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 255,
+    "Name": "Minor Mage",
+    "Identifier": "minor-mage",
+    "JapaneseName": "かけだし術士",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 298,
+    "Name": "Monarch Marine",
+    "Identifier": "monarch-marine",
+    "JapaneseName": "海帝",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
     "TalentId": 232,
     "Name": "Mordegon, Lord of Shadows",
     "Identifier": "mordegon-lord-of-shadows",
     "JapaneseName": "大魔王ウルノーガ",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 234,
@@ -1093,7 +1437,7 @@
     "Identifier": "mortamor",
     "JapaneseName": "デスタムーア",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 173,
@@ -1101,7 +1445,7 @@
     "Identifier": "mouth-guard",
     "JapaneseName": "プロテクト",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 58,
@@ -1136,6 +1480,14 @@
     "IsVerified": true
   },
   {
+    "TalentId": 318,
+    "Name": "Muddlemage",
+    "Identifier": "muddlemage",
+    "JapaneseName": "混沌術士",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
     "TalentId": 248,
     "Name": "Mudmonger",
     "Identifier": "mudmonger",
@@ -1149,7 +1501,7 @@
     "Identifier": "multidisciplinarian",
     "JapaneseName": "武芸百般",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 240,
@@ -1157,7 +1509,7 @@
     "Identifier": "murdaw",
     "JapaneseName": "ムドー",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 179,
@@ -1165,7 +1517,7 @@
     "Identifier": "musclehead",
     "JapaneseName": "マッスル",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 192,
@@ -1173,7 +1525,7 @@
     "Identifier": "mystic",
     "JapaneseName": "神秘",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 28,
@@ -1197,7 +1549,7 @@
     "Identifier": "nelgel-the-netherfiend",
     "JapaneseName": "冥獣王ネルゲル",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 239,
@@ -1205,7 +1557,7 @@
     "Identifier": "nimzo",
     "JapaneseName": "ミルドラース",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 244,
@@ -1213,7 +1565,7 @@
     "Identifier": "nokturnus",
     "JapaneseName": "ダークドレアム",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 140,
@@ -1221,15 +1573,15 @@
     "Identifier": "nuisance",
     "JapaneseName": "おじゃま虫",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 214,
     "Name": "Orgodemir",
     "Identifier": "orgodemir",
-    "JapaneseName": "オルゴ・デミーラ",
+    "JapaneseName": "オルゴデミーラ",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 107,
@@ -1240,12 +1592,20 @@
     "IsVerified": true
   },
   {
+    "TalentId": 260,
+    "Name": "Paladin",
+    "Identifier": "paladin",
+    "JapaneseName": "パワぷる",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
     "TalentId": 176,
     "Name": "Paragon",
     "Identifier": "paragon",
     "JapaneseName": "ごうけつ",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 85,
@@ -1269,7 +1629,15 @@
     "Identifier": "party-monster",
     "JapaneseName": "カーニバル",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 252,
+    "Name": "Peacemaker",
+    "Identifier": "peacemaker",
+    "JapaneseName": "和心",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 94,
@@ -1285,7 +1653,7 @@
     "Identifier": "pest-controller",
     "JapaneseName": "ターミネーター",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 81,
@@ -1309,7 +1677,7 @@
     "Identifier": "pop-diva",
     "JapaneseName": "アイドル",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 144,
@@ -1317,7 +1685,7 @@
     "Identifier": "pop-idol",
     "JapaneseName": "ポップスター",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 38,
@@ -1336,6 +1704,14 @@
     "IsVerified": true
   },
   {
+    "TalentId": 253,
+    "Name": "Prince",
+    "Identifier": "prince",
+    "JapaneseName": "プリンス",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
     "TalentId": 249,
     "Name": "Princess",
     "Identifier": "princess",
@@ -1349,7 +1725,7 @@
     "Identifier": "protector",
     "JapaneseName": "ガーディアン",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 235,
@@ -1357,7 +1733,7 @@
     "Identifier": "psaro-the-manslayer",
     "JapaneseName": "デスピサロ",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 185,
@@ -1365,7 +1741,15 @@
     "Identifier": "pyrotechnician",
     "JapaneseName": "業火",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 261,
+    "Name": "Raging Dragon",
+    "Identifier": "raging-dragon",
+    "JapaneseName": "ドラゴンレイジ",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 190,
@@ -1373,7 +1757,7 @@
     "Identifier": "rainmaker",
     "JapaneseName": "てんのめぐみ",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 245,
@@ -1381,7 +1765,15 @@
     "Identifier": "ramia",
     "JapaneseName": "ラーミア",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 311,
+    "Name": "Randolfo the Tyrant",
+    "Identifier": "randolfo-the-tyrant",
+    "JapaneseName": "ランディオル大帝",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 231,
@@ -1389,7 +1781,7 @@
     "Identifier": "razerburn",
     "JapaneseName": "守護者ラズバーン",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 203,
@@ -1397,7 +1789,7 @@
     "Identifier": "refrigerator",
     "JapaneseName": "フリーズ",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 199,
@@ -1405,7 +1797,7 @@
     "Identifier": "respirator",
     "JapaneseName": "呼吸術",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 227,
@@ -1413,7 +1805,15 @@
     "Identifier": "rhapthorne",
     "JapaneseName": "暗黒神ラプソーン",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 320,
+    "Name": "Rising Dragon",
+    "Identifier": "rising-dragon",
+    "JapaneseName": "のぼり竜",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 250,
@@ -1429,7 +1829,7 @@
     "Identifier": "rockin-roller",
     "JapaneseName": "ロックスター",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 145,
@@ -1437,7 +1837,15 @@
     "Identifier": "rug-cutter",
     "JapaneseName": "神舞",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 271,
+    "Name": "Rug Shredder",
+    "Identifier": "rug-shredder",
+    "JapaneseName": "きりきり舞",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 175,
@@ -1445,7 +1853,23 @@
     "Identifier": "sage",
     "JapaneseName": "賢者",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 309,
+    "Name": "Sagittar",
+    "Identifier": "sagittar",
+    "JapaneseName": "サージタウス",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 269,
+    "Name": "Samurai",
+    "Identifier": "samurai",
+    "JapaneseName": "サムライ",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 220,
@@ -1456,10 +1880,42 @@
     "IsVerified": true
   },
   {
+    "TalentId": 293,
+    "Name": "Self-Defender",
+    "Identifier": "self-defender",
+    "JapaneseName": "護身術",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 332,
+    "Name": "Serpentine Soul",
+    "Identifier": "serpentine-soul",
+    "JapaneseName": "コロコロソウル",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 319,
+    "Name": "Shadow Knight",
+    "Identifier": "shadow-knight",
+    "JapaneseName": "黒騎士",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
     "TalentId": 20,
     "Name": "Shallow Breather",
     "Identifier": "shallow-breather",
     "JapaneseName": "息吹",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 321,
+    "Name": "Shiny Dancer",
+    "Identifier": "shiny-dancer",
+    "JapaneseName": "大地の踊り子",
     "IsEggOnly": false,
     "IsVerified": true
   },
@@ -1493,7 +1949,7 @@
     "Identifier": "slayer",
     "JapaneseName": "スレイヤー",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 100,
@@ -1533,15 +1989,23 @@
     "Identifier": "smarty-pants",
     "JapaneseName": "インテリ",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 286,
+    "Name": "Sneak",
+    "Identifier": "sneak",
+    "JapaneseName": "くせもの",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 149,
-    "Name": "Snow Drifer",
+    "Name": "Snow Drifter",
     "Identifier": "snow-drifter",
     "JapaneseName": "暴風",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 87,
@@ -1565,7 +2029,15 @@
     "Identifier": "sovereign",
     "JapaneseName": "皇帝",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 276,
+    "Name": "Sparkler",
+    "Identifier": "sparkler",
+    "JapaneseName": "スパークル",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 196,
@@ -1573,7 +2045,15 @@
     "Identifier": "sparkling-warder",
     "JapaneseName": "スーパーガードSP",
     "IsEggOnly": true,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 254,
+    "Name": "Spearhead",
+    "Identifier": "spearhead",
+    "JapaneseName": "一番槍",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 95,
@@ -1645,7 +2125,7 @@
     "Identifier": "storm-chaser",
     "JapaneseName": "ストーム",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 158,
@@ -1664,12 +2144,28 @@
     "IsVerified": true
   },
   {
+    "TalentId": 259,
+    "Name": "Sucker Puncher",
+    "Identifier": "sucker-puncher",
+    "JapaneseName": "奇襲",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
     "TalentId": 168,
     "Name": "Super Naturalist",
     "Identifier": "super-naturalist",
     "JapaneseName": "ワイルド",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 274,
+    "Name": "Supersaint",
+    "Identifier": "supersaint",
+    "JapaneseName": "神聖",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 174,
@@ -1677,7 +2173,15 @@
     "Identifier": "supreme-healer",
     "JapaneseName": "超回復SP",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 326,
+    "Name": "Sweet Dreamer",
+    "Identifier": "sweet-dreamer",
+    "JapaneseName": "誘惑の香り",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 98,
@@ -1696,6 +2200,14 @@
     "IsVerified": false
   },
   {
+    "TalentId": 323,
+    "Name": "Swordmaster",
+    "Identifier": "swordmaster",
+    "JapaneseName": "剣聖",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
     "TalentId": 138,
     "Name": "Taste Buddies",
     "Identifier": "taste-buddies",
@@ -1704,12 +2216,20 @@
     "IsVerified": false
   },
   {
+    "TalentId": 277,
+    "Name": "Tempest",
+    "Identifier": "tempest",
+    "JapaneseName": "風の加護",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
     "TalentId": 157,
     "Name": "The Almighty",
     "Identifier": "the-almighty",
     "JapaneseName": "神さま",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 218,
@@ -1717,7 +2237,39 @@
     "Identifier": "the-dragonlord",
     "JapaneseName": "竜王",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 299,
+    "Name": "The Mono-Pod",
+    "Identifier": "the-mono-pod",
+    "JapaneseName": "神獣カシャル",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 288,
+    "Name": "Therapist",
+    "Identifier": "therapist",
+    "JapaneseName": "慈愛",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 307,
+    "Name": "Thespidor",
+    "Identifier": "thespidor",
+    "JapaneseName": "グルゴーマ",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 312,
+    "Name": "Thespidor Revival",
+    "Identifier": "thespidor-revival",
+    "JapaneseName": "グルゴーマ２",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 36,
@@ -1732,6 +2284,14 @@
     "Name": "Tongue Twister",
     "Identifier": "tongue-twister",
     "JapaneseName": "ヌメヌメ",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 290,
+    "Name": "Tormentor",
+    "Identifier": "tormentor",
+    "JapaneseName": "呪縛",
     "IsEggOnly": false,
     "IsVerified": true
   },
@@ -1752,12 +2312,36 @@
     "IsVerified": true
   },
   {
+    "TalentId": 291,
+    "Name": "Troublemaker",
+    "Identifier": "troublemaker",
+    "JapaneseName": "かく乱",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 300,
+    "Name": "Tyriant",
+    "Identifier": "tyriant",
+    "JapaneseName": "屍騎軍王ゾルデ",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
     "TalentId": 225,
     "Name": "Überkilling Machine",
     "Identifier": "uberkilling-machine",
     "JapaneseName": "キラーマジンガ",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 330,
+    "Name": "V. Big Jumper",
+    "Identifier": "v-big-jumper",
+    "JapaneseName": "Ｖパワー",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 198,
@@ -1765,7 +2349,7 @@
     "Identifier": "vagabond",
     "JapaneseName": "ふうらいぼう",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 169,
@@ -1773,7 +2357,7 @@
     "Identifier": "vaudevillian",
     "JapaneseName": "アクロバット",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 90,
@@ -1789,7 +2373,7 @@
     "Identifier": "walking-disaster",
     "JapaneseName": "ディザスター",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 210,
@@ -1797,7 +2381,7 @@
     "Identifier": "warmonger",
     "JapaneseName": "闘神",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 166,
@@ -1805,7 +2389,15 @@
     "Identifier": "water-baby",
     "JapaneseName": "水の安らぎ",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
+  },
+  {
+    "TalentId": 270,
+    "Name": "Waylayer",
+    "Identifier": "waylayer",
+    "JapaneseName": "闇討ち",
+    "IsEggOnly": false,
+    "IsVerified": true
   },
   {
     "TalentId": 39,
@@ -1820,6 +2412,14 @@
     "Name": "Willing Helper",
     "Identifier": "willing-helper",
     "JapaneseName": "サポーター",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
+    "TalentId": 258,
+    "Name": "Wind Dancer",
+    "Identifier": "wind-dancer",
+    "JapaneseName": "風の舞",
     "IsEggOnly": false,
     "IsVerified": true
   },
@@ -1856,6 +2456,14 @@
     "IsVerified": true
   },
   {
+    "TalentId": 257,
+    "Name": "Wise Dragon",
+    "Identifier": "wise-dragon",
+    "JapaneseName": "竜の心得",
+    "IsEggOnly": false,
+    "IsVerified": true
+  },
+  {
     "TalentId": 5,
     "Name": "Woosh Afficionado",
     "Identifier": "woosh-afficionado",
@@ -1885,7 +2493,7 @@
     "Identifier": "wrecker",
     "JapaneseName": "クラッシャー",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 222,
@@ -1893,7 +2501,7 @@
     "Identifier": "wyrmhole-dragon",
     "JapaneseName": "じげんりゅう",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 224,
@@ -1901,7 +2509,7 @@
     "Identifier": "xenlon",
     "JapaneseName": "しんりゅう",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   },
   {
     "TalentId": 17,
@@ -1957,6 +2565,6 @@
     "Identifier": "zoma",
     "JapaneseName": "ゾーマ",
     "IsEggOnly": false,
-    "IsVerified": false
+    "IsVerified": true
   }
 ]

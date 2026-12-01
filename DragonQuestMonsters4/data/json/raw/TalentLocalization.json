@@ -7612,5 +7612,9563 @@
     "TalentId": 131,
     "LanguageCode": "KO-KR",
     "Name": "번개 가드 SP"
+  },
+  {
+    "TalentLocalizationId": 1270,
+    "TalentId": 108,
+    "LanguageCode": "JP-JP",
+    "Name": "武術"
+  },
+  {
+    "TalentLocalizationId": 1271,
+    "TalentId": 108,
+    "LanguageCode": "EN-GB",
+    "Name": "Martial Maven"
+  },
+  {
+    "TalentLocalizationId": 1272,
+    "TalentId": 108,
+    "LanguageCode": "FR-FR",
+    "Name": "Sommité de la savate"
+  },
+  {
+    "TalentLocalizationId": 1273,
+    "TalentId": 108,
+    "LanguageCode": "IT-IT",
+    "Name": "Eccellenza marziale"
+  },
+  {
+    "TalentLocalizationId": 1274,
+    "TalentId": 108,
+    "LanguageCode": "DE-DE",
+    "Name": "Kampfsport-Koryphäe"
+  },
+  {
+    "TalentLocalizationId": 1275,
+    "TalentId": 108,
+    "LanguageCode": "ES-ES",
+    "Name": "Luchador experto"
+  },
+  {
+    "TalentLocalizationId": 1276,
+    "TalentId": 108,
+    "LanguageCode": "ZH-TW",
+    "Name": "武術"
+  },
+  {
+    "TalentLocalizationId": 1277,
+    "TalentId": 108,
+    "LanguageCode": "ZH-CN",
+    "Name": "武术"
+  },
+  {
+    "TalentLocalizationId": 1278,
+    "TalentId": 108,
+    "LanguageCode": "KO-KR",
+    "Name": "무술"
+  },
+  {
+    "TalentLocalizationId": 1279,
+    "TalentId": 208,
+    "LanguageCode": "JP-JP",
+    "Name": "かがくしゃ"
+  },
+  {
+    "TalentLocalizationId": 1280,
+    "TalentId": 208,
+    "LanguageCode": "EN-GB",
+    "Name": "Mad Scientist"
+  },
+  {
+    "TalentLocalizationId": 1281,
+    "TalentId": 208,
+    "LanguageCode": "FR-FR",
+    "Name": "Savant fou"
+  },
+  {
+    "TalentLocalizationId": 1282,
+    "TalentId": 208,
+    "LanguageCode": "IT-IT",
+    "Name": "Folle scienza"
+  },
+  {
+    "TalentLocalizationId": 1283,
+    "TalentId": 208,
+    "LanguageCode": "DE-DE",
+    "Name": "Verrückter Wissenschaftler"
+  },
+  {
+    "TalentLocalizationId": 1284,
+    "TalentId": 208,
+    "LanguageCode": "ES-ES",
+    "Name": "Científico loco"
+  },
+  {
+    "TalentLocalizationId": 1285,
+    "TalentId": 208,
+    "LanguageCode": "ZH-TW",
+    "Name": "科學家"
+  },
+  {
+    "TalentLocalizationId": 1286,
+    "TalentId": 208,
+    "LanguageCode": "ZH-CN",
+    "Name": "科学家"
+  },
+  {
+    "TalentLocalizationId": 1287,
+    "TalentId": 208,
+    "LanguageCode": "KO-KR",
+    "Name": "과학자"
+  },
+  {
+    "TalentLocalizationId": 1288,
+    "TalentId": 252,
+    "LanguageCode": "JP-JP",
+    "Name": "和心"
+  },
+  {
+    "TalentLocalizationId": 1289,
+    "TalentId": 252,
+    "LanguageCode": "EN-GB",
+    "Name": "Peacemaker"
+  },
+  {
+    "TalentLocalizationId": 1290,
+    "TalentId": 252,
+    "LanguageCode": "FR-FR",
+    "Name": "Cœur paisible"
+  },
+  {
+    "TalentLocalizationId": 1291,
+    "TalentId": 252,
+    "LanguageCode": "IT-IT",
+    "Name": "Serenità"
+  },
+  {
+    "TalentLocalizationId": 1292,
+    "TalentId": 252,
+    "LanguageCode": "DE-DE",
+    "Name": "Harmonisches Herz"
+  },
+  {
+    "TalentLocalizationId": 1293,
+    "TalentId": 252,
+    "LanguageCode": "ES-ES",
+    "Name": "Paz mental"
+  },
+  {
+    "TalentLocalizationId": 1294,
+    "TalentId": 252,
+    "LanguageCode": "ZH-TW",
+    "Name": "和心"
+  },
+  {
+    "TalentLocalizationId": 1295,
+    "TalentId": 252,
+    "LanguageCode": "ZH-CN",
+    "Name": "和心"
+  },
+  {
+    "TalentLocalizationId": 1296,
+    "TalentId": 252,
+    "LanguageCode": "KO-KR",
+    "Name": "평정심"
+  },
+  {
+    "TalentLocalizationId": 1297,
+    "TalentId": 253,
+    "LanguageCode": "JP-JP",
+    "Name": "プリンス"
+  },
+  {
+    "TalentLocalizationId": 1298,
+    "TalentId": 253,
+    "LanguageCode": "EN-GB",
+    "Name": "Prince"
+  },
+  {
+    "TalentLocalizationId": 1299,
+    "TalentId": 253,
+    "LanguageCode": "FR-FR",
+    "Name": "Prince"
+  },
+  {
+    "TalentLocalizationId": 1300,
+    "TalentId": 253,
+    "LanguageCode": "IT-IT",
+    "Name": "Principe"
+  },
+  {
+    "TalentLocalizationId": 1301,
+    "TalentId": 253,
+    "LanguageCode": "DE-DE",
+    "Name": "Prinz"
+  },
+  {
+    "TalentLocalizationId": 1302,
+    "TalentId": 253,
+    "LanguageCode": "ES-ES",
+    "Name": "Príncipe"
+  },
+  {
+    "TalentLocalizationId": 1303,
+    "TalentId": 253,
+    "LanguageCode": "ZH-TW",
+    "Name": "王子"
+  },
+  {
+    "TalentLocalizationId": 1304,
+    "TalentId": 253,
+    "LanguageCode": "ZH-CN",
+    "Name": "王子"
+  },
+  {
+    "TalentLocalizationId": 1305,
+    "TalentId": 253,
+    "LanguageCode": "KO-KR",
+    "Name": "왕자"
+  },
+  {
+    "TalentLocalizationId": 1306,
+    "TalentId": 254,
+    "LanguageCode": "JP-JP",
+    "Name": "一番槍"
+  },
+  {
+    "TalentLocalizationId": 1307,
+    "TalentId": 254,
+    "LanguageCode": "EN-GB",
+    "Name": "Spearhead"
+  },
+  {
+    "TalentLocalizationId": 1308,
+    "TalentId": 254,
+    "LanguageCode": "FR-FR",
+    "Name": "Fer de lance"
+  },
+  {
+    "TalentLocalizationId": 1309,
+    "TalentId": 254,
+    "LanguageCode": "IT-IT",
+    "Name": "Prima lancia"
+  },
+  {
+    "TalentLocalizationId": 1310,
+    "TalentId": 254,
+    "LanguageCode": "DE-DE",
+    "Name": "Speerspitze"
+  },
+  {
+    "TalentLocalizationId": 1311,
+    "TalentId": 254,
+    "LanguageCode": "ES-ES",
+    "Name": "Lanza fugaz"
+  },
+  {
+    "TalentLocalizationId": 1312,
+    "TalentId": 254,
+    "LanguageCode": "ZH-TW",
+    "Name": "身先士卒"
+  },
+  {
+    "TalentLocalizationId": 1313,
+    "TalentId": 254,
+    "LanguageCode": "ZH-CN",
+    "Name": "身先士卒"
+  },
+  {
+    "TalentLocalizationId": 1314,
+    "TalentId": 254,
+    "LanguageCode": "KO-KR",
+    "Name": "선두"
+  },
+  {
+    "TalentLocalizationId": 1315,
+    "TalentId": 255,
+    "LanguageCode": "JP-JP",
+    "Name": "かけだし術士"
+  },
+  {
+    "TalentLocalizationId": 1316,
+    "TalentId": 255,
+    "LanguageCode": "EN-GB",
+    "Name": "Minor Mage"
+  },
+  {
+    "TalentLocalizationId": 1317,
+    "TalentId": 255,
+    "LanguageCode": "FR-FR",
+    "Name": "Apprenti sorcier"
+  },
+  {
+    "TalentLocalizationId": 1318,
+    "TalentId": 255,
+    "LanguageCode": "IT-IT",
+    "Name": "Apprendista"
+  },
+  {
+    "TalentLocalizationId": 1319,
+    "TalentId": 255,
+    "LanguageCode": "DE-DE",
+    "Name": "Zauberlehrling"
+  },
+  {
+    "TalentLocalizationId": 1320,
+    "TalentId": 255,
+    "LanguageCode": "ES-ES",
+    "Name": "Aprendiz de hechicería"
+  },
+  {
+    "TalentLocalizationId": 1321,
+    "TalentId": 255,
+    "LanguageCode": "ZH-TW",
+    "Name": "新手術士"
+  },
+  {
+    "TalentLocalizationId": 1322,
+    "TalentId": 255,
+    "LanguageCode": "ZH-CN",
+    "Name": "新手术士"
+  },
+  {
+    "TalentLocalizationId": 1323,
+    "TalentId": 255,
+    "LanguageCode": "KO-KR",
+    "Name": "신출내기 술사"
+  },
+  {
+    "TalentLocalizationId": 1324,
+    "TalentId": 256,
+    "LanguageCode": "JP-JP",
+    "Name": "ダークファイター"
+  },
+  {
+    "TalentLocalizationId": 1325,
+    "TalentId": 256,
+    "LanguageCode": "EN-GB",
+    "Name": "Dark Soldier"
+  },
+  {
+    "TalentLocalizationId": 1326,
+    "TalentId": 256,
+    "LanguageCode": "FR-FR",
+    "Name": "Sombre guerrier"
+  },
+  {
+    "TalentLocalizationId": 1327,
+    "TalentId": 256,
+    "LanguageCode": "IT-IT",
+    "Name": "Fosco combattente"
+  },
+  {
+    "TalentLocalizationId": 1328,
+    "TalentId": 256,
+    "LanguageCode": "DE-DE",
+    "Name": "Dunkler Kämpfer"
+  },
+  {
+    "TalentLocalizationId": 1329,
+    "TalentId": 256,
+    "LanguageCode": "ES-ES",
+    "Name": "Combatiente de las sombras"
+  },
+  {
+    "TalentLocalizationId": 1330,
+    "TalentId": 256,
+    "LanguageCode": "ZH-TW",
+    "Name": "黑暗戰士"
+  },
+  {
+    "TalentLocalizationId": 1331,
+    "TalentId": 256,
+    "LanguageCode": "ZH-CN",
+    "Name": "黑暗战士"
+  },
+  {
+    "TalentLocalizationId": 1332,
+    "TalentId": 256,
+    "LanguageCode": "KO-KR",
+    "Name": "다크 파이터"
+  },
+  {
+    "TalentLocalizationId": 1333,
+    "TalentId": 257,
+    "LanguageCode": "JP-JP",
+    "Name": "竜の心得"
+  },
+  {
+    "TalentLocalizationId": 1334,
+    "TalentId": 257,
+    "LanguageCode": "EN-GB",
+    "Name": "Wise Dragon"
+  },
+  {
+    "TalentLocalizationId": 1335,
+    "TalentId": 257,
+    "LanguageCode": "FR-FR",
+    "Name": "Élite draconique"
+  },
+  {
+    "TalentLocalizationId": 1336,
+    "TalentId": 257,
+    "LanguageCode": "IT-IT",
+    "Name": "Squama di drago"
+  },
+  {
+    "TalentLocalizationId": 1337,
+    "TalentId": 257,
+    "LanguageCode": "DE-DE",
+    "Name": "Drachenschuppe"
+  },
+  {
+    "TalentLocalizationId": 1338,
+    "TalentId": 257,
+    "LanguageCode": "ES-ES",
+    "Name": "Saber dracónico"
+  },
+  {
+    "TalentLocalizationId": 1339,
+    "TalentId": 257,
+    "LanguageCode": "ZH-TW",
+    "Name": "龍之片鱗"
+  },
+  {
+    "TalentLocalizationId": 1340,
+    "TalentId": 257,
+    "LanguageCode": "ZH-CN",
+    "Name": "龙之片鳞"
+  },
+  {
+    "TalentLocalizationId": 1341,
+    "TalentId": 257,
+    "LanguageCode": "KO-KR",
+    "Name": "용의 편린"
+  },
+  {
+    "TalentLocalizationId": 1342,
+    "TalentId": 258,
+    "LanguageCode": "JP-JP",
+    "Name": "風の舞"
+  },
+  {
+    "TalentLocalizationId": 1343,
+    "TalentId": 258,
+    "LanguageCode": "EN-GB",
+    "Name": "Wind Dancer"
+  },
+  {
+    "TalentLocalizationId": 1344,
+    "TalentId": 258,
+    "LanguageCode": "FR-FR",
+    "Name": "Danseur du vent"
+  },
+  {
+    "TalentLocalizationId": 1345,
+    "TalentId": 258,
+    "LanguageCode": "IT-IT",
+    "Name": "Danza del vento"
+  },
+  {
+    "TalentLocalizationId": 1346,
+    "TalentId": 258,
+    "LanguageCode": "DE-DE",
+    "Name": "Windtänzer"
+  },
+  {
+    "TalentLocalizationId": 1347,
+    "TalentId": 258,
+    "LanguageCode": "ES-ES",
+    "Name": "Danza de los vientos"
+  },
+  {
+    "TalentLocalizationId": 1348,
+    "TalentId": 258,
+    "LanguageCode": "ZH-TW",
+    "Name": "風舞"
+  },
+  {
+    "TalentLocalizationId": 1349,
+    "TalentId": 258,
+    "LanguageCode": "ZH-CN",
+    "Name": "风舞"
+  },
+  {
+    "TalentLocalizationId": 1350,
+    "TalentId": 258,
+    "LanguageCode": "KO-KR",
+    "Name": "바람의 춤"
+  },
+  {
+    "TalentLocalizationId": 1351,
+    "TalentId": 259,
+    "LanguageCode": "JP-JP",
+    "Name": "奇襲"
+  },
+  {
+    "TalentLocalizationId": 1352,
+    "TalentId": 259,
+    "LanguageCode": "EN-GB",
+    "Name": "Sucker Puncher"
+  },
+  {
+    "TalentLocalizationId": 1353,
+    "TalentId": 259,
+    "LanguageCode": "FR-FR",
+    "Name": "Assaillant soudain"
+  },
+  {
+    "TalentLocalizationId": 1354,
+    "TalentId": 259,
+    "LanguageCode": "IT-IT",
+    "Name": "Imboscata"
+  },
+  {
+    "TalentLocalizationId": 1355,
+    "TalentId": 259,
+    "LanguageCode": "DE-DE",
+    "Name": "Wegelagerer"
+  },
+  {
+    "TalentLocalizationId": 1356,
+    "TalentId": 259,
+    "LanguageCode": "ES-ES",
+    "Name": "Ataque sorpresa"
+  },
+  {
+    "TalentLocalizationId": 1357,
+    "TalentId": 259,
+    "LanguageCode": "ZH-TW",
+    "Name": "奇襲"
+  },
+  {
+    "TalentLocalizationId": 1358,
+    "TalentId": 259,
+    "LanguageCode": "ZH-CN",
+    "Name": "奇袭"
+  },
+  {
+    "TalentLocalizationId": 1359,
+    "TalentId": 259,
+    "LanguageCode": "KO-KR",
+    "Name": "기습"
+  },
+  {
+    "TalentLocalizationId": 1360,
+    "TalentId": 142,
+    "LanguageCode": "JP-JP",
+    "Name": "スタン"
+  },
+  {
+    "TalentLocalizationId": 1361,
+    "TalentId": 142,
+    "LanguageCode": "EN-GB",
+    "Name": "Anaesthetist"
+  },
+  {
+    "TalentLocalizationId": 1362,
+    "TalentId": 142,
+    "LanguageCode": "FR-FR",
+    "Name": "Anesthésiste"
+  },
+  {
+    "TalentLocalizationId": 1363,
+    "TalentId": 142,
+    "LanguageCode": "IT-IT",
+    "Name": "Anestesia"
+  },
+  {
+    "TalentLocalizationId": 1364,
+    "TalentId": 142,
+    "LanguageCode": "DE-DE",
+    "Name": "Anästhesist"
+  },
+  {
+    "TalentLocalizationId": 1365,
+    "TalentId": 142,
+    "LanguageCode": "ES-ES",
+    "Name": "Anestesista"
+  },
+  {
+    "TalentLocalizationId": 1366,
+    "TalentId": 142,
+    "LanguageCode": "ZH-TW",
+    "Name": "暈眩"
+  },
+  {
+    "TalentLocalizationId": 1367,
+    "TalentId": 142,
+    "LanguageCode": "ZH-CN",
+    "Name": "晕眩"
+  },
+  {
+    "TalentLocalizationId": 1368,
+    "TalentId": 142,
+    "LanguageCode": "KO-KR",
+    "Name": "스턴"
+  },
+  {
+    "TalentLocalizationId": 1369,
+    "TalentId": 260,
+    "LanguageCode": "JP-JP",
+    "Name": "パワぷる"
+  },
+  {
+    "TalentLocalizationId": 1370,
+    "TalentId": 260,
+    "LanguageCode": "EN-GB",
+    "Name": "Paladin"
+  },
+  {
+    "TalentLocalizationId": 1371,
+    "TalentId": 260,
+    "LanguageCode": "FR-FR",
+    "Name": "Forcené farouche"
+  },
+  {
+    "TalentLocalizationId": 1372,
+    "TalentId": 260,
+    "LanguageCode": "IT-IT",
+    "Name": "Spotenza"
+  },
+  {
+    "TalentLocalizationId": 1373,
+    "TalentId": 260,
+    "LanguageCode": "DE-DE",
+    "Name": "Paladin"
+  },
+  {
+    "TalentLocalizationId": 1374,
+    "TalentId": 260,
+    "LanguageCode": "ES-ES",
+    "Name": "Fuerza arrolladora"
+  },
+  {
+    "TalentLocalizationId": 1375,
+    "TalentId": 260,
+    "LanguageCode": "ZH-TW",
+    "Name": "威力滿滿"
+  },
+  {
+    "TalentLocalizationId": 1376,
+    "TalentId": 260,
+    "LanguageCode": "ZH-CN",
+    "Name": "威力满满"
+  },
+  {
+    "TalentLocalizationId": 1377,
+    "TalentId": 260,
+    "LanguageCode": "KO-KR",
+    "Name": "파워탱글"
+  },
+  {
+    "TalentLocalizationId": 1378,
+    "TalentId": 261,
+    "LanguageCode": "JP-JP",
+    "Name": "ドラゴンレイジ"
+  },
+  {
+    "TalentLocalizationId": 1379,
+    "TalentId": 261,
+    "LanguageCode": "EN-GB",
+    "Name": "Raging Dragon"
+  },
+  {
+    "TalentLocalizationId": 1380,
+    "TalentId": 261,
+    "LanguageCode": "FR-FR",
+    "Name": "Dragon enragé"
+  },
+  {
+    "TalentLocalizationId": 1381,
+    "TalentId": 261,
+    "LanguageCode": "IT-IT",
+    "Name": "Ira del drago"
+  },
+  {
+    "TalentLocalizationId": 1382,
+    "TalentId": 261,
+    "LanguageCode": "DE-DE",
+    "Name": "Drachenzorn"
+  },
+  {
+    "TalentLocalizationId": 1383,
+    "TalentId": 261,
+    "LanguageCode": "ES-ES",
+    "Name": "Furia dracónica"
+  },
+  {
+    "TalentLocalizationId": 1384,
+    "TalentId": 261,
+    "LanguageCode": "ZH-TW",
+    "Name": "龍之怒"
+  },
+  {
+    "TalentLocalizationId": 1385,
+    "TalentId": 261,
+    "LanguageCode": "ZH-CN",
+    "Name": "龙之怒"
+  },
+  {
+    "TalentLocalizationId": 1386,
+    "TalentId": 261,
+    "LanguageCode": "KO-KR",
+    "Name": "드래곤 레이지"
+  },
+  {
+    "TalentLocalizationId": 1387,
+    "TalentId": 262,
+    "LanguageCode": "JP-JP",
+    "Name": "自然児"
+  },
+  {
+    "TalentLocalizationId": 1388,
+    "TalentId": 262,
+    "LanguageCode": "EN-GB",
+    "Name": "Environmentalist"
+  },
+  {
+    "TalentLocalizationId": 1389,
+    "TalentId": 262,
+    "LanguageCode": "FR-FR",
+    "Name": "Enfant de la nature"
+  },
+  {
+    "TalentLocalizationId": 1390,
+    "TalentId": 262,
+    "LanguageCode": "IT-IT",
+    "Name": "Selvaggio"
+  },
+  {
+    "TalentLocalizationId": 1391,
+    "TalentId": 262,
+    "LanguageCode": "DE-DE",
+    "Name": "Kind der Natur"
+  },
+  {
+    "TalentLocalizationId": 1392,
+    "TalentId": 262,
+    "LanguageCode": "ES-ES",
+    "Name": "Criatura de la naturaleza"
+  },
+  {
+    "TalentLocalizationId": 1393,
+    "TalentId": 262,
+    "LanguageCode": "ZH-TW",
+    "Name": "自然之子"
+  },
+  {
+    "TalentLocalizationId": 1394,
+    "TalentId": 262,
+    "LanguageCode": "ZH-CN",
+    "Name": "自然之子"
+  },
+  {
+    "TalentLocalizationId": 1395,
+    "TalentId": 262,
+    "LanguageCode": "KO-KR",
+    "Name": "자연의 아이"
+  },
+  {
+    "TalentLocalizationId": 1396,
+    "TalentId": 263,
+    "LanguageCode": "JP-JP",
+    "Name": "魔の手"
+  },
+  {
+    "TalentLocalizationId": 1397,
+    "TalentId": 263,
+    "LanguageCode": "EN-GB",
+    "Name": "Manipulator"
+  },
+  {
+    "TalentLocalizationId": 1398,
+    "TalentId": 263,
+    "LanguageCode": "FR-FR",
+    "Name": "Suppôt du mal"
+  },
+  {
+    "TalentLocalizationId": 1399,
+    "TalentId": 263,
+    "LanguageCode": "IT-IT",
+    "Name": "Mano demoniaca"
+  },
+  {
+    "TalentLocalizationId": 1400,
+    "TalentId": 263,
+    "LanguageCode": "DE-DE",
+    "Name": "Zauberhand"
+  },
+  {
+    "TalentLocalizationId": 1401,
+    "TalentId": 263,
+    "LanguageCode": "ES-ES",
+    "Name": "Travesura maligna"
+  },
+  {
+    "TalentLocalizationId": 1402,
+    "TalentId": 263,
+    "LanguageCode": "ZH-TW",
+    "Name": "魔掌"
+  },
+  {
+    "TalentLocalizationId": 1403,
+    "TalentId": 263,
+    "LanguageCode": "ZH-CN",
+    "Name": "魔掌"
+  },
+  {
+    "TalentLocalizationId": 1404,
+    "TalentId": 263,
+    "LanguageCode": "KO-KR",
+    "Name": "마의 손길"
+  },
+  {
+    "TalentLocalizationId": 1405,
+    "TalentId": 264,
+    "LanguageCode": "JP-JP",
+    "Name": "悪霊"
+  },
+  {
+    "TalentLocalizationId": 1406,
+    "TalentId": 264,
+    "LanguageCode": "EN-GB",
+    "Name": "Haunter"
+  },
+  {
+    "TalentLocalizationId": 1407,
+    "TalentId": 264,
+    "LanguageCode": "FR-FR",
+    "Name": "Mauvais esprit "
+  },
+  {
+    "TalentLocalizationId": 1408,
+    "TalentId": 264,
+    "LanguageCode": "IT-IT",
+    "Name": "Spirito maligno"
+  },
+  {
+    "TalentLocalizationId": 1409,
+    "TalentId": 264,
+    "LanguageCode": "DE-DE",
+    "Name": "Böser Geist"
+  },
+  {
+    "TalentLocalizationId": 1410,
+    "TalentId": 264,
+    "LanguageCode": "ES-ES",
+    "Name": "Espíritu maligno"
+  },
+  {
+    "TalentLocalizationId": 1411,
+    "TalentId": 264,
+    "LanguageCode": "ZH-TW",
+    "Name": "惡靈"
+  },
+  {
+    "TalentLocalizationId": 1412,
+    "TalentId": 264,
+    "LanguageCode": "ZH-CN",
+    "Name": "恶灵"
+  },
+  {
+    "TalentLocalizationId": 1413,
+    "TalentId": 264,
+    "LanguageCode": "KO-KR",
+    "Name": "악령"
+  },
+  {
+    "TalentLocalizationId": 1414,
+    "TalentId": 265,
+    "LanguageCode": "JP-JP",
+    "Name": "かたぶつ"
+  },
+  {
+    "TalentLocalizationId": 1415,
+    "TalentId": 265,
+    "LanguageCode": "EN-GB",
+    "Name": "Block Aide"
+  },
+  {
+    "TalentLocalizationId": 1416,
+    "TalentId": 265,
+    "LanguageCode": "FR-FR",
+    "Name": "Formaliste"
+  },
+  {
+    "TalentLocalizationId": 1417,
+    "TalentId": 265,
+    "LanguageCode": "IT-IT",
+    "Name": "Capoccione"
+  },
+  {
+    "TalentLocalizationId": 1418,
+    "TalentId": 265,
+    "LanguageCode": "DE-DE",
+    "Name": "Spießer"
+  },
+  {
+    "TalentLocalizationId": 1419,
+    "TalentId": 265,
+    "LanguageCode": "ES-ES",
+    "Name": "Terquedad"
+  },
+  {
+    "TalentLocalizationId": 1420,
+    "TalentId": 265,
+    "LanguageCode": "ZH-TW",
+    "Name": "頑固"
+  },
+  {
+    "TalentLocalizationId": 1421,
+    "TalentId": 265,
+    "LanguageCode": "ZH-CN",
+    "Name": "顽固"
+  },
+  {
+    "TalentLocalizationId": 1422,
+    "TalentId": 265,
+    "LanguageCode": "KO-KR",
+    "Name": "완강"
+  },
+  {
+    "TalentLocalizationId": 1423,
+    "TalentId": 266,
+    "LanguageCode": "JP-JP",
+    "Name": "まどう"
+  },
+  {
+    "TalentLocalizationId": 1424,
+    "TalentId": 266,
+    "LanguageCode": "EN-GB",
+    "Name": "Magician"
+  },
+  {
+    "TalentLocalizationId": 1425,
+    "TalentId": 266,
+    "LanguageCode": "FR-FR",
+    "Name": "Ensorceleur"
+  },
+  {
+    "TalentLocalizationId": 1426,
+    "TalentId": 266,
+    "LanguageCode": "IT-IT",
+    "Name": "Smarrimento"
+  },
+  {
+    "TalentLocalizationId": 1427,
+    "TalentId": 266,
+    "LanguageCode": "DE-DE",
+    "Name": "Trickser"
+  },
+  {
+    "TalentLocalizationId": 1428,
+    "TalentId": 266,
+    "LanguageCode": "ES-ES",
+    "Name": "Embeleso"
+  },
+  {
+    "TalentLocalizationId": 1429,
+    "TalentId": 266,
+    "LanguageCode": "ZH-TW",
+    "Name": "魔道"
+  },
+  {
+    "TalentLocalizationId": 1430,
+    "TalentId": 266,
+    "LanguageCode": "ZH-CN",
+    "Name": "魔道"
+  },
+  {
+    "TalentLocalizationId": 1431,
+    "TalentId": 266,
+    "LanguageCode": "KO-KR",
+    "Name": "마도"
+  },
+  {
+    "TalentLocalizationId": 1432,
+    "TalentId": 267,
+    "LanguageCode": "JP-JP",
+    "Name": "闇戦士"
+  },
+  {
+    "TalentLocalizationId": 1433,
+    "TalentId": 267,
+    "LanguageCode": "EN-GB",
+    "Name": "Dark Knight"
+  },
+  {
+    "TalentLocalizationId": 1434,
+    "TalentId": 267,
+    "LanguageCode": "FR-FR",
+    "Name": "Guerrier sombre"
+  },
+  {
+    "TalentLocalizationId": 1435,
+    "TalentId": 267,
+    "LanguageCode": "IT-IT",
+    "Name": "Guerriero oscuro"
+  },
+  {
+    "TalentLocalizationId": 1436,
+    "TalentId": 267,
+    "LanguageCode": "DE-DE",
+    "Name": "Dunkelritter"
+  },
+  {
+    "TalentLocalizationId": 1437,
+    "TalentId": 267,
+    "LanguageCode": "ES-ES",
+    "Name": "Beligerante de la oscuridad"
+  },
+  {
+    "TalentLocalizationId": 1438,
+    "TalentId": 267,
+    "LanguageCode": "ZH-TW",
+    "Name": "闇戰士"
+  },
+  {
+    "TalentLocalizationId": 1439,
+    "TalentId": 267,
+    "LanguageCode": "ZH-CN",
+    "Name": "暗战士"
+  },
+  {
+    "TalentLocalizationId": 1440,
+    "TalentId": 267,
+    "LanguageCode": "KO-KR",
+    "Name": "어둠의 전사"
+  },
+  {
+    "TalentLocalizationId": 1441,
+    "TalentId": 187,
+    "LanguageCode": "JP-JP",
+    "Name": "インテリ"
+  },
+  {
+    "TalentLocalizationId": 1442,
+    "TalentId": 187,
+    "LanguageCode": "EN-GB",
+    "Name": "Smarty-Pants"
+  },
+  {
+    "TalentLocalizationId": 1443,
+    "TalentId": 187,
+    "LanguageCode": "FR-FR",
+    "Name": "Petit malin"
+  },
+  {
+    "TalentLocalizationId": 1444,
+    "TalentId": 187,
+    "LanguageCode": "IT-IT",
+    "Name": "Gran sagacia"
+  },
+  {
+    "TalentLocalizationId": 1445,
+    "TalentId": 187,
+    "LanguageCode": "DE-DE",
+    "Name": "Intelligenzbolzen"
+  },
+  {
+    "TalentLocalizationId": 1446,
+    "TalentId": 187,
+    "LanguageCode": "ES-ES",
+    "Name": "Listillo"
+  },
+  {
+    "TalentLocalizationId": 1447,
+    "TalentId": 187,
+    "LanguageCode": "ZH-TW",
+    "Name": "知識分子"
+  },
+  {
+    "TalentLocalizationId": 1448,
+    "TalentId": 187,
+    "LanguageCode": "ZH-CN",
+    "Name": "知识分子"
+  },
+  {
+    "TalentLocalizationId": 1449,
+    "TalentId": 187,
+    "LanguageCode": "KO-KR",
+    "Name": "인텔리"
+  },
+  {
+    "TalentLocalizationId": 1450,
+    "TalentId": 268,
+    "LanguageCode": "JP-JP",
+    "Name": "破天荒"
+  },
+  {
+    "TalentLocalizationId": 1451,
+    "TalentId": 268,
+    "LanguageCode": "EN-GB",
+    "Name": "Annihilator"
+  },
+  {
+    "TalentLocalizationId": 1452,
+    "TalentId": 268,
+    "LanguageCode": "FR-FR",
+    "Name": "Cataclysme vivant"
+  },
+  {
+    "TalentLocalizationId": 1453,
+    "TalentId": 268,
+    "LanguageCode": "IT-IT",
+    "Name": "Inaudito"
+  },
+  {
+    "TalentLocalizationId": 1454,
+    "TalentId": 268,
+    "LanguageCode": "DE-DE",
+    "Name": "Phänomen"
+  },
+  {
+    "TalentLocalizationId": 1455,
+    "TalentId": 268,
+    "LanguageCode": "ES-ES",
+    "Name": "Centella celestial"
+  },
+  {
+    "TalentLocalizationId": 1456,
+    "TalentId": 268,
+    "LanguageCode": "ZH-TW",
+    "Name": "破天荒"
+  },
+  {
+    "TalentLocalizationId": 1457,
+    "TalentId": 268,
+    "LanguageCode": "ZH-CN",
+    "Name": "破天荒"
+  },
+  {
+    "TalentLocalizationId": 1458,
+    "TalentId": 268,
+    "LanguageCode": "KO-KR",
+    "Name": "파천황"
+  },
+  {
+    "TalentLocalizationId": 1459,
+    "TalentId": 176,
+    "LanguageCode": "JP-JP",
+    "Name": "ごうけつ"
+  },
+  {
+    "TalentLocalizationId": 1460,
+    "TalentId": 176,
+    "LanguageCode": "EN-GB",
+    "Name": "Paragon"
+  },
+  {
+    "TalentLocalizationId": 1461,
+    "TalentId": 176,
+    "LanguageCode": "FR-FR",
+    "Name": "Parangon"
+  },
+  {
+    "TalentLocalizationId": 1462,
+    "TalentId": 176,
+    "LanguageCode": "IT-IT",
+    "Name": "Forza disperata"
+  },
+  {
+    "TalentLocalizationId": 1463,
+    "TalentId": 176,
+    "LanguageCode": "DE-DE",
+    "Name": "Vorbild"
+  },
+  {
+    "TalentLocalizationId": 1464,
+    "TalentId": 176,
+    "LanguageCode": "ES-ES",
+    "Name": "Parangón"
+  },
+  {
+    "TalentLocalizationId": 1465,
+    "TalentId": 176,
+    "LanguageCode": "ZH-TW",
+    "Name": "豪傑"
+  },
+  {
+    "TalentLocalizationId": 1466,
+    "TalentId": 176,
+    "LanguageCode": "ZH-CN",
+    "Name": "豪杰"
+  },
+  {
+    "TalentLocalizationId": 1467,
+    "TalentId": 176,
+    "LanguageCode": "KO-KR",
+    "Name": "호걸"
+  },
+  {
+    "TalentLocalizationId": 1468,
+    "TalentId": 150,
+    "LanguageCode": "JP-JP",
+    "Name": "クラッシャー"
+  },
+  {
+    "TalentLocalizationId": 1469,
+    "TalentId": 150,
+    "LanguageCode": "EN-GB",
+    "Name": "Wrecker"
+  },
+  {
+    "TalentLocalizationId": 1470,
+    "TalentId": 150,
+    "LanguageCode": "FR-FR",
+    "Name": "Concasseur"
+  },
+  {
+    "TalentLocalizationId": 1471,
+    "TalentId": 150,
+    "LanguageCode": "IT-IT",
+    "Name": "Demolizione"
+  },
+  {
+    "TalentLocalizationId": 1472,
+    "TalentId": 150,
+    "LanguageCode": "DE-DE",
+    "Name": "Vandale"
+  },
+  {
+    "TalentLocalizationId": 1473,
+    "TalentId": 150,
+    "LanguageCode": "ES-ES",
+    "Name": "Destructor"
+  },
+  {
+    "TalentLocalizationId": 1474,
+    "TalentId": 150,
+    "LanguageCode": "ZH-TW",
+    "Name": "粉碎者"
+  },
+  {
+    "TalentLocalizationId": 1475,
+    "TalentId": 150,
+    "LanguageCode": "ZH-CN",
+    "Name": "粉碎者"
+  },
+  {
+    "TalentLocalizationId": 1476,
+    "TalentId": 150,
+    "LanguageCode": "KO-KR",
+    "Name": "크러셔"
+  },
+  {
+    "TalentLocalizationId": 1477,
+    "TalentId": 179,
+    "LanguageCode": "JP-JP",
+    "Name": "マッスル"
+  },
+  {
+    "TalentLocalizationId": 1478,
+    "TalentId": 179,
+    "LanguageCode": "EN-GB",
+    "Name": "Musclehead"
+  },
+  {
+    "TalentLocalizationId": 1479,
+    "TalentId": 179,
+    "LanguageCode": "FR-FR",
+    "Name": "Gros bras"
+  },
+  {
+    "TalentLocalizationId": 1480,
+    "TalentId": 179,
+    "LanguageCode": "IT-IT",
+    "Name": "Forza mentale"
+  },
+  {
+    "TalentLocalizationId": 1481,
+    "TalentId": 179,
+    "LanguageCode": "DE-DE",
+    "Name": "Athlet"
+  },
+  {
+    "TalentLocalizationId": 1482,
+    "TalentId": 179,
+    "LanguageCode": "ES-ES",
+    "Name": "Musculitos"
+  },
+  {
+    "TalentLocalizationId": 1483,
+    "TalentId": 179,
+    "LanguageCode": "ZH-TW",
+    "Name": "肌肉"
+  },
+  {
+    "TalentLocalizationId": 1484,
+    "TalentId": 179,
+    "LanguageCode": "ZH-CN",
+    "Name": "肌肉"
+  },
+  {
+    "TalentLocalizationId": 1485,
+    "TalentId": 179,
+    "LanguageCode": "KO-KR",
+    "Name": "머슬"
+  },
+  {
+    "TalentLocalizationId": 1486,
+    "TalentId": 269,
+    "LanguageCode": "JP-JP",
+    "Name": "サムライ"
+  },
+  {
+    "TalentLocalizationId": 1487,
+    "TalentId": 269,
+    "LanguageCode": "EN-GB",
+    "Name": "Samurai"
+  },
+  {
+    "TalentLocalizationId": 1488,
+    "TalentId": 269,
+    "LanguageCode": "FR-FR",
+    "Name": "Samouraï"
+  },
+  {
+    "TalentLocalizationId": 1489,
+    "TalentId": 269,
+    "LanguageCode": "IT-IT",
+    "Name": "Samurai"
+  },
+  {
+    "TalentLocalizationId": 1490,
+    "TalentId": 269,
+    "LanguageCode": "DE-DE",
+    "Name": "Samurai"
+  },
+  {
+    "TalentLocalizationId": 1491,
+    "TalentId": 269,
+    "LanguageCode": "ES-ES",
+    "Name": "Samurái"
+  },
+  {
+    "TalentLocalizationId": 1492,
+    "TalentId": 269,
+    "LanguageCode": "ZH-TW",
+    "Name": "武士"
+  },
+  {
+    "TalentLocalizationId": 1493,
+    "TalentId": 269,
+    "LanguageCode": "ZH-CN",
+    "Name": "武士"
+  },
+  {
+    "TalentLocalizationId": 1494,
+    "TalentId": 269,
+    "LanguageCode": "KO-KR",
+    "Name": "사무라이"
+  },
+  {
+    "TalentLocalizationId": 1495,
+    "TalentId": 167,
+    "LanguageCode": "JP-JP",
+    "Name": "剣闘士"
+  },
+  {
+    "TalentLocalizationId": 1496,
+    "TalentId": 167,
+    "LanguageCode": "EN-GB",
+    "Name": "Duelist"
+  },
+  {
+    "TalentLocalizationId": 1497,
+    "TalentId": 167,
+    "LanguageCode": "FR-FR",
+    "Name": "Duelliste"
+  },
+  {
+    "TalentLocalizationId": 1498,
+    "TalentId": 167,
+    "LanguageCode": "IT-IT",
+    "Name": "Duello feroce"
+  },
+  {
+    "TalentLocalizationId": 1499,
+    "TalentId": 167,
+    "LanguageCode": "DE-DE",
+    "Name": "Duellant"
+  },
+  {
+    "TalentLocalizationId": 1500,
+    "TalentId": 167,
+    "LanguageCode": "ES-ES",
+    "Name": "Duelista"
+  },
+  {
+    "TalentLocalizationId": 1501,
+    "TalentId": 167,
+    "LanguageCode": "ZH-TW",
+    "Name": "劍鬥士"
+  },
+  {
+    "TalentLocalizationId": 1502,
+    "TalentId": 167,
+    "LanguageCode": "ZH-CN",
+    "Name": "剑斗士"
+  },
+  {
+    "TalentLocalizationId": 1503,
+    "TalentId": 167,
+    "LanguageCode": "KO-KR",
+    "Name": "검투사"
+  },
+  {
+    "TalentLocalizationId": 1504,
+    "TalentId": 164,
+    "LanguageCode": "JP-JP",
+    "Name": "マッドキラー"
+  },
+  {
+    "TalentLocalizationId": 1505,
+    "TalentId": 164,
+    "LanguageCode": "EN-GB",
+    "Name": "Maniac"
+  },
+  {
+    "TalentLocalizationId": 1506,
+    "TalentId": 164,
+    "LanguageCode": "FR-FR",
+    "Name": "Forcené"
+  },
+  {
+    "TalentLocalizationId": 1507,
+    "TalentId": 164,
+    "LanguageCode": "IT-IT",
+    "Name": "Mania"
+  },
+  {
+    "TalentLocalizationId": 1508,
+    "TalentId": 164,
+    "LanguageCode": "DE-DE",
+    "Name": "Psychopath"
+  },
+  {
+    "TalentLocalizationId": 1509,
+    "TalentId": 164,
+    "LanguageCode": "ES-ES",
+    "Name": "Maniaco"
+  },
+  {
+    "TalentLocalizationId": 1510,
+    "TalentId": 164,
+    "LanguageCode": "ZH-TW",
+    "Name": "瘋狂殺手"
+  },
+  {
+    "TalentLocalizationId": 1511,
+    "TalentId": 164,
+    "LanguageCode": "ZH-CN",
+    "Name": "疯狂杀手"
+  },
+  {
+    "TalentLocalizationId": 1512,
+    "TalentId": 164,
+    "LanguageCode": "KO-KR",
+    "Name": "매드 킬러"
+  },
+  {
+    "TalentLocalizationId": 1513,
+    "TalentId": 147,
+    "LanguageCode": "JP-JP",
+    "Name": "ジェネラル"
+  },
+  {
+    "TalentLocalizationId": 1514,
+    "TalentId": 147,
+    "LanguageCode": "EN-GB",
+    "Name": "Leading Light"
+  },
+  {
+    "TalentLocalizationId": 1515,
+    "TalentId": 147,
+    "LanguageCode": "FR-FR",
+    "Name": "Meneur de troubles"
+  },
+  {
+    "TalentLocalizationId": 1516,
+    "TalentId": 147,
+    "LanguageCode": "IT-IT",
+    "Name": "Luce della battaglia"
+  },
+  {
+    "TalentLocalizationId": 1517,
+    "TalentId": 147,
+    "LanguageCode": "DE-DE",
+    "Name": "Lichtgestalt"
+  },
+  {
+    "TalentLocalizationId": 1518,
+    "TalentId": 147,
+    "LanguageCode": "ES-ES",
+    "Name": "Luz de vanguardia"
+  },
+  {
+    "TalentLocalizationId": 1519,
+    "TalentId": 147,
+    "LanguageCode": "ZH-TW",
+    "Name": "將軍"
+  },
+  {
+    "TalentLocalizationId": 1520,
+    "TalentId": 147,
+    "LanguageCode": "ZH-CN",
+    "Name": "将军"
+  },
+  {
+    "TalentLocalizationId": 1521,
+    "TalentId": 147,
+    "LanguageCode": "KO-KR",
+    "Name": "제너럴"
+  },
+  {
+    "TalentLocalizationId": 1522,
+    "TalentId": 141,
+    "LanguageCode": "JP-JP",
+    "Name": "スレイヤー"
+  },
+  {
+    "TalentLocalizationId": 1523,
+    "TalentId": 141,
+    "LanguageCode": "EN-GB",
+    "Name": "Slayer"
+  },
+  {
+    "TalentLocalizationId": 1524,
+    "TalentId": 141,
+    "LanguageCode": "FR-FR",
+    "Name": "Saigneur"
+  },
+  {
+    "TalentLocalizationId": 1525,
+    "TalentId": 141,
+    "LanguageCode": "IT-IT",
+    "Name": "Multimassacro"
+  },
+  {
+    "TalentLocalizationId": 1526,
+    "TalentId": 141,
+    "LanguageCode": "DE-DE",
+    "Name": "Kreativer Killer"
+  },
+  {
+    "TalentLocalizationId": 1527,
+    "TalentId": 141,
+    "LanguageCode": "ES-ES",
+    "Name": "Ejecutor"
+  },
+  {
+    "TalentLocalizationId": 1528,
+    "TalentId": 141,
+    "LanguageCode": "ZH-TW",
+    "Name": "屠夫"
+  },
+  {
+    "TalentLocalizationId": 1529,
+    "TalentId": 141,
+    "LanguageCode": "ZH-CN",
+    "Name": "屠宰者"
+  },
+  {
+    "TalentLocalizationId": 1530,
+    "TalentId": 141,
+    "LanguageCode": "KO-KR",
+    "Name": "슬레이어"
+  },
+  {
+    "TalentLocalizationId": 1531,
+    "TalentId": 270,
+    "LanguageCode": "JP-JP",
+    "Name": "闇討ち"
+  },
+  {
+    "TalentLocalizationId": 1532,
+    "TalentId": 270,
+    "LanguageCode": "EN-GB",
+    "Name": "Waylayer"
+  },
+  {
+    "TalentLocalizationId": 1533,
+    "TalentId": 270,
+    "LanguageCode": "FR-FR",
+    "Name": "Assaillant sombre"
+  },
+  {
+    "TalentLocalizationId": 1534,
+    "TalentId": 270,
+    "LanguageCode": "IT-IT",
+    "Name": "Attacco furtivo"
+  },
+  {
+    "TalentLocalizationId": 1535,
+    "TalentId": 270,
+    "LanguageCode": "DE-DE",
+    "Name": "Assassine"
+  },
+  {
+    "TalentLocalizationId": 1536,
+    "TalentId": 270,
+    "LanguageCode": "ES-ES",
+    "Name": "Ataque furtivo"
+  },
+  {
+    "TalentLocalizationId": 1537,
+    "TalentId": 270,
+    "LanguageCode": "ZH-TW",
+    "Name": "偷襲"
+  },
+  {
+    "TalentLocalizationId": 1538,
+    "TalentId": 270,
+    "LanguageCode": "ZH-CN",
+    "Name": "偷袭"
+  },
+  {
+    "TalentLocalizationId": 1539,
+    "TalentId": 270,
+    "LanguageCode": "KO-KR",
+    "Name": "야습"
+  },
+  {
+    "TalentLocalizationId": 1540,
+    "TalentId": 186,
+    "LanguageCode": "JP-JP",
+    "Name": "デストロイ"
+  },
+  {
+    "TalentLocalizationId": 1541,
+    "TalentId": 186,
+    "LanguageCode": "EN-GB",
+    "Name": "Destroyer"
+  },
+  {
+    "TalentLocalizationId": 1542,
+    "TalentId": 186,
+    "LanguageCode": "FR-FR",
+    "Name": "Destructeur"
+  },
+  {
+    "TalentLocalizationId": 1543,
+    "TalentId": 186,
+    "LanguageCode": "IT-IT",
+    "Name": "Distruzione"
+  },
+  {
+    "TalentLocalizationId": 1544,
+    "TalentId": 186,
+    "LanguageCode": "DE-DE",
+    "Name": "Vernichter"
+  },
+  {
+    "TalentLocalizationId": 1545,
+    "TalentId": 186,
+    "LanguageCode": "ES-ES",
+    "Name": "Asolador"
+  },
+  {
+    "TalentLocalizationId": 1546,
+    "TalentId": 186,
+    "LanguageCode": "ZH-TW",
+    "Name": "毀滅者"
+  },
+  {
+    "TalentLocalizationId": 1547,
+    "TalentId": 186,
+    "LanguageCode": "ZH-CN",
+    "Name": "毁灭"
+  },
+  {
+    "TalentLocalizationId": 1548,
+    "TalentId": 186,
+    "LanguageCode": "KO-KR",
+    "Name": "디스트로이"
+  },
+  {
+    "TalentLocalizationId": 1549,
+    "TalentId": 199,
+    "LanguageCode": "JP-JP",
+    "Name": "呼吸術"
+  },
+  {
+    "TalentLocalizationId": 1550,
+    "TalentId": 199,
+    "LanguageCode": "EN-GB",
+    "Name": "Respirator"
+  },
+  {
+    "TalentLocalizationId": 1551,
+    "TalentId": 199,
+    "LanguageCode": "FR-FR",
+    "Name": "Sophrologue"
+  },
+  {
+    "TalentLocalizationId": 1552,
+    "TalentId": 199,
+    "LanguageCode": "IT-IT",
+    "Name": "Respirazione"
+  },
+  {
+    "TalentLocalizationId": 1553,
+    "TalentId": 199,
+    "LanguageCode": "DE-DE",
+    "Name": "Pusteprofi"
+  },
+  {
+    "TalentLocalizationId": 1554,
+    "TalentId": 199,
+    "LanguageCode": "ES-ES",
+    "Name": "Respirador"
+  },
+  {
+    "TalentLocalizationId": 1555,
+    "TalentId": 199,
+    "LanguageCode": "ZH-TW",
+    "Name": "呼吸術"
+  },
+  {
+    "TalentLocalizationId": 1556,
+    "TalentId": 199,
+    "LanguageCode": "ZH-CN",
+    "Name": "呼吸法"
+  },
+  {
+    "TalentLocalizationId": 1557,
+    "TalentId": 199,
+    "LanguageCode": "KO-KR",
+    "Name": "호흡술"
+  },
+  {
+    "TalentLocalizationId": 1558,
+    "TalentId": 162,
+    "LanguageCode": "JP-JP",
+    "Name": "フレア"
+  },
+  {
+    "TalentLocalizationId": 1559,
+    "TalentId": 162,
+    "LanguageCode": "EN-GB",
+    "Name": "Fire Chief"
+  },
+  {
+    "TalentLocalizationId": 1560,
+    "TalentId": 162,
+    "LanguageCode": "FR-FR",
+    "Name": "Combattant du feu"
+  },
+  {
+    "TalentLocalizationId": 1561,
+    "TalentId": 162,
+    "LanguageCode": "IT-IT",
+    "Name": "Fuoco fatale"
+  },
+  {
+    "TalentLocalizationId": 1562,
+    "TalentId": 162,
+    "LanguageCode": "DE-DE",
+    "Name": "Brandmeister"
+  },
+  {
+    "TalentLocalizationId": 1563,
+    "TalentId": 162,
+    "LanguageCode": "ES-ES",
+    "Name": "Cienfuegos"
+  },
+  {
+    "TalentLocalizationId": 1564,
+    "TalentId": 162,
+    "LanguageCode": "ZH-TW",
+    "Name": "閃焰"
+  },
+  {
+    "TalentLocalizationId": 1565,
+    "TalentId": 162,
+    "LanguageCode": "ZH-CN",
+    "Name": "炽焰"
+  },
+  {
+    "TalentLocalizationId": 1566,
+    "TalentId": 162,
+    "LanguageCode": "KO-KR",
+    "Name": "플레어"
+  },
+  {
+    "TalentLocalizationId": 1567,
+    "TalentId": 152,
+    "LanguageCode": "JP-JP",
+    "Name": "アイスバーン"
+  },
+  {
+    "TalentLocalizationId": 1568,
+    "TalentId": 152,
+    "LanguageCode": "EN-GB",
+    "Name": "Cold Snapper"
+  },
+  {
+    "TalentLocalizationId": 1569,
+    "TalentId": 152,
+    "LanguageCode": "FR-FR",
+    "Name": "Frigoriste"
+  },
+  {
+    "TalentLocalizationId": 1570,
+    "TalentId": 152,
+    "LanguageCode": "IT-IT",
+    "Name": "Freddo pungente"
+  },
+  {
+    "TalentLocalizationId": 1571,
+    "TalentId": 152,
+    "LanguageCode": "DE-DE",
+    "Name": "Kälteeinbrecher"
+  },
+  {
+    "TalentLocalizationId": 1572,
+    "TalentId": 152,
+    "LanguageCode": "ES-ES",
+    "Name": "Frescales"
+  },
+  {
+    "TalentLocalizationId": 1573,
+    "TalentId": 152,
+    "LanguageCode": "ZH-TW",
+    "Name": "凍地術"
+  },
+  {
+    "TalentLocalizationId": 1574,
+    "TalentId": 152,
+    "LanguageCode": "ZH-CN",
+    "Name": "冰路"
+  },
+  {
+    "TalentLocalizationId": 1575,
+    "TalentId": 152,
+    "LanguageCode": "KO-KR",
+    "Name": "아이스반"
+  },
+  {
+    "TalentLocalizationId": 1576,
+    "TalentId": 271,
+    "LanguageCode": "JP-JP",
+    "Name": "きりきり舞"
+  },
+  {
+    "TalentLocalizationId": 1577,
+    "TalentId": 271,
+    "LanguageCode": "EN-GB",
+    "Name": "Rug Shredder"
+  },
+  {
+    "TalentLocalizationId": 1578,
+    "TalentId": 271,
+    "LanguageCode": "FR-FR",
+    "Name": "Danseur énergique"
+  },
+  {
+    "TalentLocalizationId": 1579,
+    "TalentId": 271,
+    "LanguageCode": "IT-IT",
+    "Name": "Danza sublime"
+  },
+  {
+    "TalentLocalizationId": 1580,
+    "TalentId": 271,
+    "LanguageCode": "DE-DE",
+    "Name": "Wirbelwind"
+  },
+  {
+    "TalentLocalizationId": 1581,
+    "TalentId": 271,
+    "LanguageCode": "ES-ES",
+    "Name": "Danza dinámica"
+  },
+  {
+    "TalentLocalizationId": 1582,
+    "TalentId": 271,
+    "LanguageCode": "ZH-TW",
+    "Name": "手忙腳亂"
+  },
+  {
+    "TalentLocalizationId": 1583,
+    "TalentId": 271,
+    "LanguageCode": "ZH-CN",
+    "Name": "手忙脚乱"
+  },
+  {
+    "TalentLocalizationId": 1584,
+    "TalentId": 271,
+    "LanguageCode": "KO-KR",
+    "Name": "회전 춤"
+  },
+  {
+    "TalentLocalizationId": 1585,
+    "TalentId": 163,
+    "LanguageCode": "JP-JP",
+    "Name": "カーニバル"
+  },
+  {
+    "TalentLocalizationId": 1586,
+    "TalentId": 163,
+    "LanguageCode": "EN-GB",
+    "Name": "Party Monster"
+  },
+  {
+    "TalentLocalizationId": 1587,
+    "TalentId": 163,
+    "LanguageCode": "FR-FR",
+    "Name": "Danseur dérangeant"
+  },
+  {
+    "TalentLocalizationId": 1588,
+    "TalentId": 163,
+    "LanguageCode": "IT-IT",
+    "Name": "Anima della festa"
+  },
+  {
+    "TalentLocalizationId": 1589,
+    "TalentId": 163,
+    "LanguageCode": "DE-DE",
+    "Name": "Partymonster"
+  },
+  {
+    "TalentLocalizationId": 1590,
+    "TalentId": 163,
+    "LanguageCode": "ES-ES",
+    "Name": "Rey de la fiesta"
+  },
+  {
+    "TalentLocalizationId": 1591,
+    "TalentId": 163,
+    "LanguageCode": "ZH-TW",
+    "Name": "嘉年華"
+  },
+  {
+    "TalentLocalizationId": 1592,
+    "TalentId": 163,
+    "LanguageCode": "ZH-CN",
+    "Name": "狂欢"
+  },
+  {
+    "TalentLocalizationId": 1593,
+    "TalentId": 163,
+    "LanguageCode": "KO-KR",
+    "Name": "카니발"
+  },
+  {
+    "TalentLocalizationId": 1594,
+    "TalentId": 178,
+    "LanguageCode": "JP-JP",
+    "Name": "ロックスター"
+  },
+  {
+    "TalentLocalizationId": 1595,
+    "TalentId": 178,
+    "LanguageCode": "EN-GB",
+    "Name": "Rockin' Roller"
+  },
+  {
+    "TalentLocalizationId": 1596,
+    "TalentId": 178,
+    "LanguageCode": "FR-FR",
+    "Name": "Rockstar"
+  },
+  {
+    "TalentLocalizationId": 1597,
+    "TalentId": 178,
+    "LanguageCode": "IT-IT",
+    "Name": "Roccia danzante"
+  },
+  {
+    "TalentLocalizationId": 1598,
+    "TalentId": 178,
+    "LanguageCode": "DE-DE",
+    "Name": "Rauer Rocker"
+  },
+  {
+    "TalentLocalizationId": 1599,
+    "TalentId": 178,
+    "LanguageCode": "ES-ES",
+    "Name": "Lapidador"
+  },
+  {
+    "TalentLocalizationId": 1600,
+    "TalentId": 178,
+    "LanguageCode": "ZH-TW",
+    "Name": "搖滾天王"
+  },
+  {
+    "TalentLocalizationId": 1601,
+    "TalentId": 178,
+    "LanguageCode": "ZH-CN",
+    "Name": "摇滚明星"
+  },
+  {
+    "TalentLocalizationId": 1602,
+    "TalentId": 178,
+    "LanguageCode": "KO-KR",
+    "Name": "록 스타"
+  },
+  {
+    "TalentLocalizationId": 1603,
+    "TalentId": 144,
+    "LanguageCode": "JP-JP",
+    "Name": "ポップスター"
+  },
+  {
+    "TalentLocalizationId": 1604,
+    "TalentId": 144,
+    "LanguageCode": "EN-GB",
+    "Name": "Pop Idol"
+  },
+  {
+    "TalentLocalizationId": 1605,
+    "TalentId": 144,
+    "LanguageCode": "FR-FR",
+    "Name": "Popstar"
+  },
+  {
+    "TalentLocalizationId": 1606,
+    "TalentId": 144,
+    "LanguageCode": "IT-IT",
+    "Name": "Idolo del ballo"
+  },
+  {
+    "TalentLocalizationId": 1607,
+    "TalentId": 144,
+    "LanguageCode": "DE-DE",
+    "Name": "Popidol"
+  },
+  {
+    "TalentLocalizationId": 1608,
+    "TalentId": 144,
+    "LanguageCode": "ES-ES",
+    "Name": "Ídolo pop"
+  },
+  {
+    "TalentLocalizationId": 1609,
+    "TalentId": 144,
+    "LanguageCode": "ZH-TW",
+    "Name": "流行天王"
+  },
+  {
+    "TalentLocalizationId": 1610,
+    "TalentId": 144,
+    "LanguageCode": "ZH-CN",
+    "Name": "流行明星"
+  },
+  {
+    "TalentLocalizationId": 1611,
+    "TalentId": 144,
+    "LanguageCode": "KO-KR",
+    "Name": "팝 스타"
+  },
+  {
+    "TalentLocalizationId": 1612,
+    "TalentId": 272,
+    "LanguageCode": "JP-JP",
+    "Name": "烈火"
+  },
+  {
+    "TalentLocalizationId": 1613,
+    "TalentId": 272,
+    "LanguageCode": "EN-GB",
+    "Name": "Firebreather"
+  },
+  {
+    "TalentLocalizationId": 1614,
+    "TalentId": 272,
+    "LanguageCode": "FR-FR",
+    "Name": "Furie du feu"
+  },
+  {
+    "TalentLocalizationId": 1615,
+    "TalentId": 272,
+    "LanguageCode": "IT-IT",
+    "Name": "Fuoco impetuoso"
+  },
+  {
+    "TalentLocalizationId": 1616,
+    "TalentId": 272,
+    "LanguageCode": "DE-DE",
+    "Name": "Vorglüher"
+  },
+  {
+    "TalentLocalizationId": 1617,
+    "TalentId": 272,
+    "LanguageCode": "ES-ES",
+    "Name": "Fogosidad"
+  },
+  {
+    "TalentLocalizationId": 1618,
+    "TalentId": 272,
+    "LanguageCode": "ZH-TW",
+    "Name": "烈火"
+  },
+  {
+    "TalentLocalizationId": 1619,
+    "TalentId": 272,
+    "LanguageCode": "ZH-CN",
+    "Name": "烈火"
+  },
+  {
+    "TalentLocalizationId": 1620,
+    "TalentId": 272,
+    "LanguageCode": "KO-KR",
+    "Name": "열화"
+  },
+  {
+    "TalentLocalizationId": 1621,
+    "TalentId": 273,
+    "LanguageCode": "JP-JP",
+    "Name": "熱狂"
+  },
+  {
+    "TalentLocalizationId": 1622,
+    "TalentId": 273,
+    "LanguageCode": "EN-GB",
+    "Name": "Enthusiast"
+  },
+  {
+    "TalentLocalizationId": 1623,
+    "TalentId": 273,
+    "LanguageCode": "FR-FR",
+    "Name": "Fou des flammes"
+  },
+  {
+    "TalentLocalizationId": 1624,
+    "TalentId": 273,
+    "LanguageCode": "IT-IT",
+    "Name": "Frenesia"
+  },
+  {
+    "TalentLocalizationId": 1625,
+    "TalentId": 273,
+    "LanguageCode": "DE-DE",
+    "Name": "Anfacher"
+  },
+  {
+    "TalentLocalizationId": 1626,
+    "TalentId": 273,
+    "LanguageCode": "ES-ES",
+    "Name": "Llamas avivadas"
+  },
+  {
+    "TalentLocalizationId": 1627,
+    "TalentId": 273,
+    "LanguageCode": "ZH-TW",
+    "Name": "狂熱"
+  },
+  {
+    "TalentLocalizationId": 1628,
+    "TalentId": 273,
+    "LanguageCode": "ZH-CN",
+    "Name": "狂热"
+  },
+  {
+    "TalentLocalizationId": 1629,
+    "TalentId": 273,
+    "LanguageCode": "KO-KR",
+    "Name": "열광"
+  },
+  {
+    "TalentLocalizationId": 1630,
+    "TalentId": 148,
+    "LanguageCode": "JP-JP",
+    "Name": "バーニング"
+  },
+  {
+    "TalentLocalizationId": 1631,
+    "TalentId": 148,
+    "LanguageCode": "EN-GB",
+    "Name": "Firebrand"
+  },
+  {
+    "TalentLocalizationId": 1632,
+    "TalentId": 148,
+    "LanguageCode": "FR-FR",
+    "Name": "Crâmeur"
+  },
+  {
+    "TalentLocalizationId": 1633,
+    "TalentId": 148,
+    "LanguageCode": "IT-IT",
+    "Name": "Marchio di fuoco"
+  },
+  {
+    "TalentLocalizationId": 1634,
+    "TalentId": 148,
+    "LanguageCode": "DE-DE",
+    "Name": "Hitzkopf"
+  },
+  {
+    "TalentLocalizationId": 1635,
+    "TalentId": 148,
+    "LanguageCode": "ES-ES",
+    "Name": "Atizador"
+  },
+  {
+    "TalentLocalizationId": 1636,
+    "TalentId": 148,
+    "LanguageCode": "ZH-TW",
+    "Name": "燃燒"
+  },
+  {
+    "TalentLocalizationId": 1637,
+    "TalentId": 148,
+    "LanguageCode": "ZH-CN",
+    "Name": "燃烧"
+  },
+  {
+    "TalentLocalizationId": 1638,
+    "TalentId": 148,
+    "LanguageCode": "KO-KR",
+    "Name": "버닝"
+  },
+  {
+    "TalentLocalizationId": 1639,
+    "TalentId": 185,
+    "LanguageCode": "JP-JP",
+    "Name": "業火"
+  },
+  {
+    "TalentLocalizationId": 1640,
+    "TalentId": 185,
+    "LanguageCode": "EN-GB",
+    "Name": "Pyrotechnician"
+  },
+  {
+    "TalentLocalizationId": 1641,
+    "TalentId": 185,
+    "LanguageCode": "FR-FR",
+    "Name": "Pyrotechnicien"
+  },
+  {
+    "TalentLocalizationId": 1642,
+    "TalentId": 185,
+    "LanguageCode": "IT-IT",
+    "Name": "Pirotecnica"
+  },
+  {
+    "TalentLocalizationId": 1643,
+    "TalentId": 185,
+    "LanguageCode": "DE-DE",
+    "Name": "Pyrotechniker"
+  },
+  {
+    "TalentLocalizationId": 1644,
+    "TalentId": 185,
+    "LanguageCode": "ES-ES",
+    "Name": "Pirotécnico"
+  },
+  {
+    "TalentLocalizationId": 1645,
+    "TalentId": 185,
+    "LanguageCode": "ZH-TW",
+    "Name": "業火"
+  },
+  {
+    "TalentLocalizationId": 1646,
+    "TalentId": 185,
+    "LanguageCode": "ZH-CN",
+    "Name": "业火"
+  },
+  {
+    "TalentLocalizationId": 1647,
+    "TalentId": 185,
+    "LanguageCode": "KO-KR",
+    "Name": "업화"
+  },
+  {
+    "TalentLocalizationId": 1648,
+    "TalentId": 203,
+    "LanguageCode": "JP-JP",
+    "Name": "フリーズ"
+  },
+  {
+    "TalentLocalizationId": 1649,
+    "TalentId": 203,
+    "LanguageCode": "EN-GB",
+    "Name": "Refrigerator"
+  },
+  {
+    "TalentLocalizationId": 1650,
+    "TalentId": 203,
+    "LanguageCode": "FR-FR",
+    "Name": "Congélateur"
+  },
+  {
+    "TalentLocalizationId": 1651,
+    "TalentId": 203,
+    "LanguageCode": "IT-IT",
+    "Name": "Refrigerazione"
+  },
+  {
+    "TalentLocalizationId": 1652,
+    "TalentId": 203,
+    "LanguageCode": "DE-DE",
+    "Name": "Kaltmacher"
+  },
+  {
+    "TalentLocalizationId": 1653,
+    "TalentId": 203,
+    "LanguageCode": "ES-ES",
+    "Name": "Refrigerante"
+  },
+  {
+    "TalentLocalizationId": 1654,
+    "TalentId": 203,
+    "LanguageCode": "ZH-TW",
+    "Name": "凍結"
+  },
+  {
+    "TalentLocalizationId": 1655,
+    "TalentId": 203,
+    "LanguageCode": "ZH-CN",
+    "Name": "冻结"
+  },
+  {
+    "TalentLocalizationId": 1656,
+    "TalentId": 203,
+    "LanguageCode": "KO-KR",
+    "Name": "프리즈"
+  },
+  {
+    "TalentLocalizationId": 1657,
+    "TalentId": 146,
+    "LanguageCode": "JP-JP",
+    "Name": "魔氷壁"
+  },
+  {
+    "TalentLocalizationId": 1658,
+    "TalentId": 146,
+    "LanguageCode": "EN-GB",
+    "Name": "Demoniac"
+  },
+  {
+    "TalentLocalizationId": 1659,
+    "TalentId": 146,
+    "LanguageCode": "FR-FR",
+    "Name": "Démoniste"
+  },
+  {
+    "TalentLocalizationId": 1660,
+    "TalentId": 146,
+    "LanguageCode": "IT-IT",
+    "Name": "Inferno gelido"
+  },
+  {
+    "TalentLocalizationId": 1661,
+    "TalentId": 146,
+    "LanguageCode": "DE-DE",
+    "Name": "Teufelskerl"
+  },
+  {
+    "TalentLocalizationId": 1662,
+    "TalentId": 146,
+    "LanguageCode": "ES-ES",
+    "Name": "Demoniaco"
+  },
+  {
+    "TalentLocalizationId": 1663,
+    "TalentId": 146,
+    "LanguageCode": "ZH-TW",
+    "Name": "魔冰壁"
+  },
+  {
+    "TalentLocalizationId": 1664,
+    "TalentId": 146,
+    "LanguageCode": "ZH-CN",
+    "Name": "魔冰壁"
+  },
+  {
+    "TalentLocalizationId": 1665,
+    "TalentId": 146,
+    "LanguageCode": "KO-KR",
+    "Name": "마빙벽"
+  },
+  {
+    "TalentLocalizationId": 1666,
+    "TalentId": 143,
+    "LanguageCode": "JP-JP",
+    "Name": "暗闇"
+  },
+  {
+    "TalentLocalizationId": 1667,
+    "TalentId": 143,
+    "LanguageCode": "EN-GB",
+    "Name": "Blighter"
+  },
+  {
+    "TalentLocalizationId": 1668,
+    "TalentId": 143,
+    "LanguageCode": "FR-FR",
+    "Name": "Mauvais génie"
+  },
+  {
+    "TalentLocalizationId": 1669,
+    "TalentId": 143,
+    "LanguageCode": "IT-IT",
+    "Name": "Sciagura"
+  },
+  {
+    "TalentLocalizationId": 1670,
+    "TalentId": 143,
+    "LanguageCode": "DE-DE",
+    "Name": "Finsterer Geselle"
+  },
+  {
+    "TalentLocalizationId": 1671,
+    "TalentId": 143,
+    "LanguageCode": "ES-ES",
+    "Name": "Sombrío"
+  },
+  {
+    "TalentLocalizationId": 1672,
+    "TalentId": 143,
+    "LanguageCode": "ZH-TW",
+    "Name": "黑暗"
+  },
+  {
+    "TalentLocalizationId": 1673,
+    "TalentId": 143,
+    "LanguageCode": "ZH-CN",
+    "Name": "黑暗"
+  },
+  {
+    "TalentLocalizationId": 1674,
+    "TalentId": 143,
+    "LanguageCode": "KO-KR",
+    "Name": "암흑"
+  },
+  {
+    "TalentLocalizationId": 1675,
+    "TalentId": 153,
+    "LanguageCode": "JP-JP",
+    "Name": "ダークホース"
+  },
+  {
+    "TalentLocalizationId": 1676,
+    "TalentId": 153,
+    "LanguageCode": "EN-GB",
+    "Name": "Dark Horse"
+  },
+  {
+    "TalentLocalizationId": 1677,
+    "TalentId": 153,
+    "LanguageCode": "FR-FR",
+    "Name": "Bête noire"
+  },
+  {
+    "TalentLocalizationId": 1678,
+    "TalentId": 153,
+    "LanguageCode": "IT-IT",
+    "Name": "Impeto inatteso"
+  },
+  {
+    "TalentLocalizationId": 1679,
+    "TalentId": 153,
+    "LanguageCode": "DE-DE",
+    "Name": "Finstere Gestalt"
+  },
+  {
+    "TalentLocalizationId": 1680,
+    "TalentId": 153,
+    "LanguageCode": "ES-ES",
+    "Name": "Caballito ganador"
+  },
+  {
+    "TalentLocalizationId": 1681,
+    "TalentId": 153,
+    "LanguageCode": "ZH-TW",
+    "Name": "黑馬"
+  },
+  {
+    "TalentLocalizationId": 1682,
+    "TalentId": 153,
+    "LanguageCode": "ZH-CN",
+    "Name": "黑马"
+  },
+  {
+    "TalentLocalizationId": 1683,
+    "TalentId": 153,
+    "LanguageCode": "KO-KR",
+    "Name": "다크호스"
+  },
+  {
+    "TalentLocalizationId": 1684,
+    "TalentId": 137,
+    "LanguageCode": "JP-JP",
+    "Name": "邪悪"
+  },
+  {
+    "TalentLocalizationId": 1685,
+    "TalentId": 137,
+    "LanguageCode": "EN-GB",
+    "Name": "Evil Genius"
+  },
+  {
+    "TalentLocalizationId": 1686,
+    "TalentId": 137,
+    "LanguageCode": "FR-FR",
+    "Name": "Génie du mal"
+  },
+  {
+    "TalentLocalizationId": 1687,
+    "TalentId": 137,
+    "LanguageCode": "IT-IT",
+    "Name": "Genio del male"
+  },
+  {
+    "TalentLocalizationId": 1688,
+    "TalentId": 137,
+    "LanguageCode": "DE-DE",
+    "Name": "Superschurke"
+  },
+  {
+    "TalentLocalizationId": 1689,
+    "TalentId": 137,
+    "LanguageCode": "ES-ES",
+    "Name": "Genio del mal"
+  },
+  {
+    "TalentLocalizationId": 1690,
+    "TalentId": 137,
+    "LanguageCode": "ZH-TW",
+    "Name": "邪惡"
+  },
+  {
+    "TalentLocalizationId": 1691,
+    "TalentId": 137,
+    "LanguageCode": "ZH-CN",
+    "Name": "邪恶"
+  },
+  {
+    "TalentLocalizationId": 1692,
+    "TalentId": 137,
+    "LanguageCode": "KO-KR",
+    "Name": "사악"
+  },
+  {
+    "TalentLocalizationId": 1693,
+    "TalentId": 209,
+    "LanguageCode": "JP-JP",
+    "Name": "カオス"
+  },
+  {
+    "TalentLocalizationId": 1694,
+    "TalentId": 209,
+    "LanguageCode": "EN-GB",
+    "Name": "Agent Provocateur"
+  },
+  {
+    "TalentLocalizationId": 1695,
+    "TalentId": 209,
+    "LanguageCode": "FR-FR",
+    "Name": "Non-conformiste"
+  },
+  {
+    "TalentLocalizationId": 1696,
+    "TalentId": 209,
+    "LanguageCode": "IT-IT",
+    "Name": "Azione provocatoria"
+  },
+  {
+    "TalentLocalizationId": 1697,
+    "TalentId": 209,
+    "LanguageCode": "DE-DE",
+    "Name": "Enfant terrible"
+  },
+  {
+    "TalentLocalizationId": 1698,
+    "TalentId": 209,
+    "LanguageCode": "ES-ES",
+    "Name": "Agente provocador"
+  },
+  {
+    "TalentLocalizationId": 1699,
+    "TalentId": 209,
+    "LanguageCode": "ZH-TW",
+    "Name": "混沌"
+  },
+  {
+    "TalentLocalizationId": 1700,
+    "TalentId": 209,
+    "LanguageCode": "ZH-CN",
+    "Name": "混沌"
+  },
+  {
+    "TalentLocalizationId": 1701,
+    "TalentId": 209,
+    "LanguageCode": "KO-KR",
+    "Name": "카오스"
+  },
+  {
+    "TalentLocalizationId": 1702,
+    "TalentId": 274,
+    "LanguageCode": "JP-JP",
+    "Name": "神聖"
+  },
+  {
+    "TalentLocalizationId": 1703,
+    "TalentId": 274,
+    "LanguageCode": "EN-GB",
+    "Name": "Supersaint"
+  },
+  {
+    "TalentLocalizationId": 1704,
+    "TalentId": 274,
+    "LanguageCode": "FR-FR",
+    "Name": "Saint"
+  },
+  {
+    "TalentLocalizationId": 1705,
+    "TalentId": 274,
+    "LanguageCode": "IT-IT",
+    "Name": "Sacralità"
+  },
+  {
+    "TalentLocalizationId": 1706,
+    "TalentId": 274,
+    "LanguageCode": "DE-DE",
+    "Name": "Heiliger"
+  },
+  {
+    "TalentLocalizationId": 1707,
+    "TalentId": 274,
+    "LanguageCode": "ES-ES",
+    "Name": "Sacralidad"
+  },
+  {
+    "TalentLocalizationId": 1708,
+    "TalentId": 274,
+    "LanguageCode": "ZH-TW",
+    "Name": "神聖"
+  },
+  {
+    "TalentLocalizationId": 1709,
+    "TalentId": 274,
+    "LanguageCode": "ZH-CN",
+    "Name": "神圣"
+  },
+  {
+    "TalentLocalizationId": 1710,
+    "TalentId": 274,
+    "LanguageCode": "KO-KR",
+    "Name": "신성"
+  },
+  {
+    "TalentLocalizationId": 1711,
+    "TalentId": 275,
+    "LanguageCode": "JP-JP",
+    "Name": "ゴージャス"
+  },
+  {
+    "TalentLocalizationId": 1712,
+    "TalentId": 275,
+    "LanguageCode": "EN-GB",
+    "Name": "Headturner"
+  },
+  {
+    "TalentLocalizationId": 1713,
+    "TalentId": 275,
+    "LanguageCode": "FR-FR",
+    "Name": "Splendeur incarnée"
+  },
+  {
+    "TalentLocalizationId": 1714,
+    "TalentId": 275,
+    "LanguageCode": "IT-IT",
+    "Name": "Sfarzo"
+  },
+  {
+    "TalentLocalizationId": 1715,
+    "TalentId": 275,
+    "LanguageCode": "DE-DE",
+    "Name": "Kopfverdreher"
+  },
+  {
+    "TalentLocalizationId": 1716,
+    "TalentId": 275,
+    "LanguageCode": "ES-ES",
+    "Name": "Hermosura"
+  },
+  {
+    "TalentLocalizationId": 1717,
+    "TalentId": 275,
+    "LanguageCode": "ZH-TW",
+    "Name": "豪華"
+  },
+  {
+    "TalentLocalizationId": 1718,
+    "TalentId": 275,
+    "LanguageCode": "ZH-CN",
+    "Name": "豪华"
+  },
+  {
+    "TalentLocalizationId": 1719,
+    "TalentId": 275,
+    "LanguageCode": "KO-KR",
+    "Name": "고저스"
+  },
+  {
+    "TalentLocalizationId": 1720,
+    "TalentId": 207,
+    "LanguageCode": "JP-JP",
+    "Name": "カリスマ"
+  },
+  {
+    "TalentLocalizationId": 1721,
+    "TalentId": 207,
+    "LanguageCode": "EN-GB",
+    "Name": "Bobby-Dazzler"
+  },
+  {
+    "TalentLocalizationId": 1722,
+    "TalentId": 207,
+    "LanguageCode": "FR-FR",
+    "Name": "Charmeur"
+  },
+  {
+    "TalentLocalizationId": 1723,
+    "TalentId": 207,
+    "LanguageCode": "IT-IT",
+    "Name": "Luminescenza"
+  },
+  {
+    "TalentLocalizationId": 1724,
+    "TalentId": 207,
+    "LanguageCode": "DE-DE",
+    "Name": "Umwerfende Schönheit"
+  },
+  {
+    "TalentLocalizationId": 1725,
+    "TalentId": 207,
+    "LanguageCode": "ES-ES",
+    "Name": "Deslumbrante"
+  },
+  {
+    "TalentLocalizationId": 1726,
+    "TalentId": 207,
+    "LanguageCode": "ZH-TW",
+    "Name": "領袖"
+  },
+  {
+    "TalentLocalizationId": 1727,
+    "TalentId": 207,
+    "LanguageCode": "ZH-CN",
+    "Name": "领袖"
+  },
+  {
+    "TalentLocalizationId": 1728,
+    "TalentId": 207,
+    "LanguageCode": "KO-KR",
+    "Name": "카리스마"
+  },
+  {
+    "TalentLocalizationId": 1729,
+    "TalentId": 172,
+    "LanguageCode": "JP-JP",
+    "Name": "アイドル"
+  },
+  {
+    "TalentLocalizationId": 1730,
+    "TalentId": 172,
+    "LanguageCode": "EN-GB",
+    "Name": "Pop Diva"
+  },
+  {
+    "TalentLocalizationId": 1731,
+    "TalentId": 172,
+    "LanguageCode": "FR-FR",
+    "Name": "Diva"
+  },
+  {
+    "TalentLocalizationId": 1732,
+    "TalentId": 172,
+    "LanguageCode": "IT-IT",
+    "Name": "Stella del ballo"
+  },
+  {
+    "TalentLocalizationId": 1733,
+    "TalentId": 172,
+    "LanguageCode": "DE-DE",
+    "Name": "Popdiva"
+  },
+  {
+    "TalentLocalizationId": 1734,
+    "TalentId": 172,
+    "LanguageCode": "ES-ES",
+    "Name": "Diva del pop"
+  },
+  {
+    "TalentLocalizationId": 1735,
+    "TalentId": 172,
+    "LanguageCode": "ZH-TW",
+    "Name": "偶像"
+  },
+  {
+    "TalentLocalizationId": 1736,
+    "TalentId": 172,
+    "LanguageCode": "ZH-CN",
+    "Name": "偶像"
+  },
+  {
+    "TalentLocalizationId": 1737,
+    "TalentId": 172,
+    "LanguageCode": "KO-KR",
+    "Name": "아이돌"
+  },
+  {
+    "TalentLocalizationId": 1738,
+    "TalentId": 216,
+    "LanguageCode": "JP-JP",
+    "Name": "神の使い"
+  },
+  {
+    "TalentLocalizationId": 1739,
+    "TalentId": 216,
+    "LanguageCode": "EN-GB",
+    "Name": "Heavenly Herald"
+  },
+  {
+    "TalentLocalizationId": 1740,
+    "TalentId": 216,
+    "LanguageCode": "FR-FR",
+    "Name": "Héraut céleste"
+  },
+  {
+    "TalentLocalizationId": 1741,
+    "TalentId": 216,
+    "LanguageCode": "IT-IT",
+    "Name": "Novella celeste"
+  },
+  {
+    "TalentLocalizationId": 1742,
+    "TalentId": 216,
+    "LanguageCode": "DE-DE",
+    "Name": "Himmelsbote"
+  },
+  {
+    "TalentLocalizationId": 1743,
+    "TalentId": 216,
+    "LanguageCode": "ES-ES",
+    "Name": "Heraldo celestial"
+  },
+  {
+    "TalentLocalizationId": 1744,
+    "TalentId": 216,
+    "LanguageCode": "ZH-TW",
+    "Name": "神之使者"
+  },
+  {
+    "TalentLocalizationId": 1745,
+    "TalentId": 216,
+    "LanguageCode": "ZH-CN",
+    "Name": "神明使者"
+  },
+  {
+    "TalentLocalizationId": 1746,
+    "TalentId": 216,
+    "LanguageCode": "KO-KR",
+    "Name": "신의 사자"
+  },
+  {
+    "TalentLocalizationId": 1747,
+    "TalentId": 276,
+    "LanguageCode": "JP-JP",
+    "Name": "スパークル"
+  },
+  {
+    "TalentLocalizationId": 1748,
+    "TalentId": 276,
+    "LanguageCode": "EN-GB",
+    "Name": "Sparkler"
+  },
+  {
+    "TalentLocalizationId": 1749,
+    "TalentId": 276,
+    "LanguageCode": "FR-FR",
+    "Name": "Être étincelant"
+  },
+  {
+    "TalentLocalizationId": 1750,
+    "TalentId": 276,
+    "LanguageCode": "IT-IT",
+    "Name": "Scintillio"
+  },
+  {
+    "TalentLocalizationId": 1751,
+    "TalentId": 276,
+    "LanguageCode": "DE-DE",
+    "Name": "Glanzlicht"
+  },
+  {
+    "TalentLocalizationId": 1752,
+    "TalentId": 276,
+    "LanguageCode": "ES-ES",
+    "Name": "Brillibrilli"
+  },
+  {
+    "TalentLocalizationId": 1753,
+    "TalentId": 276,
+    "LanguageCode": "ZH-TW",
+    "Name": "閃亮光芒"
+  },
+  {
+    "TalentLocalizationId": 1754,
+    "TalentId": 276,
+    "LanguageCode": "ZH-CN",
+    "Name": "闪亮光芒"
+  },
+  {
+    "TalentLocalizationId": 1755,
+    "TalentId": 276,
+    "LanguageCode": "KO-KR",
+    "Name": "스파클"
+  },
+  {
+    "TalentLocalizationId": 1756,
+    "TalentId": 139,
+    "LanguageCode": "JP-JP",
+    "Name": "王道"
+  },
+  {
+    "TalentLocalizationId": 1757,
+    "TalentId": 139,
+    "LanguageCode": "EN-GB",
+    "Name": "Just Ruler"
+  },
+  {
+    "TalentLocalizationId": 1758,
+    "TalentId": 139,
+    "LanguageCode": "FR-FR",
+    "Name": "Roi probe"
+  },
+  {
+    "TalentLocalizationId": 1759,
+    "TalentId": 139,
+    "LanguageCode": "IT-IT",
+    "Name": "Giustizia reale"
+  },
+  {
+    "TalentLocalizationId": 1760,
+    "TalentId": 139,
+    "LanguageCode": "DE-DE",
+    "Name": "Gerechter Herrscher"
+  },
+  {
+    "TalentLocalizationId": 1761,
+    "TalentId": 139,
+    "LanguageCode": "ES-ES",
+    "Name": "Regente justo"
+  },
+  {
+    "TalentLocalizationId": 1762,
+    "TalentId": 139,
+    "LanguageCode": "ZH-TW",
+    "Name": "王道"
+  },
+  {
+    "TalentLocalizationId": 1763,
+    "TalentId": 139,
+    "LanguageCode": "ZH-CN",
+    "Name": "王道"
+  },
+  {
+    "TalentLocalizationId": 1764,
+    "TalentId": 139,
+    "LanguageCode": "KO-KR",
+    "Name": "왕도"
+  },
+  {
+    "TalentLocalizationId": 1765,
+    "TalentId": 184,
+    "LanguageCode": "JP-JP",
+    "Name": "ヒーロー"
+  },
+  {
+    "TalentLocalizationId": 1766,
+    "TalentId": 184,
+    "LanguageCode": "EN-GB",
+    "Name": "Charge Leader"
+  },
+  {
+    "TalentLocalizationId": 1767,
+    "TalentId": 184,
+    "LanguageCode": "FR-FR",
+    "Name": "Chef énergique"
+  },
+  {
+    "TalentLocalizationId": 1768,
+    "TalentId": 184,
+    "LanguageCode": "IT-IT",
+    "Name": "Prima linea"
+  },
+  {
+    "TalentLocalizationId": 1769,
+    "TalentId": 184,
+    "LanguageCode": "DE-DE",
+    "Name": "Stürmer"
+  },
+  {
+    "TalentLocalizationId": 1770,
+    "TalentId": 184,
+    "LanguageCode": "ES-ES",
+    "Name": "Líder cargante"
+  },
+  {
+    "TalentLocalizationId": 1771,
+    "TalentId": 184,
+    "LanguageCode": "ZH-TW",
+    "Name": "英雄"
+  },
+  {
+    "TalentLocalizationId": 1772,
+    "TalentId": 184,
+    "LanguageCode": "ZH-CN",
+    "Name": "英雄"
+  },
+  {
+    "TalentLocalizationId": 1773,
+    "TalentId": 184,
+    "LanguageCode": "KO-KR",
+    "Name": "히어로"
+  },
+  {
+    "TalentLocalizationId": 1774,
+    "TalentId": 159,
+    "LanguageCode": "JP-JP",
+    "Name": "ライトニング"
+  },
+  {
+    "TalentLocalizationId": 1775,
+    "TalentId": 159,
+    "LanguageCode": "EN-GB",
+    "Name": "Lightning Rod"
+  },
+  {
+    "TalentLocalizationId": 1776,
+    "TalentId": 159,
+    "LanguageCode": "FR-FR",
+    "Name": "Foudre de guerre"
+  },
+  {
+    "TalentLocalizationId": 1777,
+    "TalentId": 159,
+    "LanguageCode": "IT-IT",
+    "Name": "Parafulmine"
+  },
+  {
+    "TalentLocalizationId": 1778,
+    "TalentId": 159,
+    "LanguageCode": "DE-DE",
+    "Name": "Wetterkundler"
+  },
+  {
+    "TalentLocalizationId": 1779,
+    "TalentId": 159,
+    "LanguageCode": "ES-ES",
+    "Name": "Pararrayos"
+  },
+  {
+    "TalentLocalizationId": 1780,
+    "TalentId": 159,
+    "LanguageCode": "ZH-TW",
+    "Name": "雷霆"
+  },
+  {
+    "TalentLocalizationId": 1781,
+    "TalentId": 159,
+    "LanguageCode": "ZH-CN",
+    "Name": "雷霆"
+  },
+  {
+    "TalentLocalizationId": 1782,
+    "TalentId": 159,
+    "LanguageCode": "KO-KR",
+    "Name": "라이트닝"
+  },
+  {
+    "TalentLocalizationId": 1783,
+    "TalentId": 277,
+    "LanguageCode": "JP-JP",
+    "Name": "風の加護"
+  },
+  {
+    "TalentLocalizationId": 1784,
+    "TalentId": 277,
+    "LanguageCode": "EN-GB",
+    "Name": "Tempest"
+  },
+  {
+    "TalentLocalizationId": 1785,
+    "TalentId": 277,
+    "LanguageCode": "FR-FR",
+    "Name": "Béni des brises"
+  },
+  {
+    "TalentLocalizationId": 1786,
+    "TalentId": 277,
+    "LanguageCode": "IT-IT",
+    "Name": "Benedizione della brezza"
+  },
+  {
+    "TalentLocalizationId": 1787,
+    "TalentId": 277,
+    "LanguageCode": "DE-DE",
+    "Name": "Windgeist"
+  },
+  {
+    "TalentLocalizationId": 1788,
+    "TalentId": 277,
+    "LanguageCode": "ES-ES",
+    "Name": "Guardia de los vientos"
+  },
+  {
+    "TalentLocalizationId": 1789,
+    "TalentId": 277,
+    "LanguageCode": "ZH-TW",
+    "Name": "風之庇佑"
+  },
+  {
+    "TalentLocalizationId": 1790,
+    "TalentId": 277,
+    "LanguageCode": "ZH-CN",
+    "Name": "风之庇佑"
+  },
+  {
+    "TalentLocalizationId": 1791,
+    "TalentId": 277,
+    "LanguageCode": "KO-KR",
+    "Name": "바람의 가호"
+  },
+  {
+    "TalentLocalizationId": 1792,
+    "TalentId": 198,
+    "LanguageCode": "JP-JP",
+    "Name": "ふうらいぼう"
+  },
+  {
+    "TalentLocalizationId": 1793,
+    "TalentId": 198,
+    "LanguageCode": "EN-GB",
+    "Name": "Vagabond"
+  },
+  {
+    "TalentLocalizationId": 1794,
+    "TalentId": 198,
+    "LanguageCode": "FR-FR",
+    "Name": "Vagabond"
+  },
+  {
+    "TalentLocalizationId": 1795,
+    "TalentId": 198,
+    "LanguageCode": "IT-IT",
+    "Name": "Vagabondaggio"
+  },
+  {
+    "TalentLocalizationId": 1796,
+    "TalentId": 198,
+    "LanguageCode": "DE-DE",
+    "Name": "Herumstreicher"
+  },
+  {
+    "TalentLocalizationId": 1797,
+    "TalentId": 198,
+    "LanguageCode": "ES-ES",
+    "Name": "Errancia"
+  },
+  {
+    "TalentLocalizationId": 1798,
+    "TalentId": 198,
+    "LanguageCode": "ZH-TW",
+    "Name": "浪人"
+  },
+  {
+    "TalentLocalizationId": 1799,
+    "TalentId": 198,
+    "LanguageCode": "ZH-CN",
+    "Name": "浪人"
+  },
+  {
+    "TalentLocalizationId": 1800,
+    "TalentId": 198,
+    "LanguageCode": "KO-KR",
+    "Name": "방랑자"
+  },
+  {
+    "TalentLocalizationId": 1801,
+    "TalentId": 149,
+    "LanguageCode": "JP-JP",
+    "Name": "暴風"
+  },
+  {
+    "TalentLocalizationId": 1802,
+    "TalentId": 149,
+    "LanguageCode": "EN-GB",
+    "Name": "Snow Drifter"
+  },
+  {
+    "TalentLocalizationId": 1803,
+    "TalentId": 149,
+    "LanguageCode": "FR-FR",
+    "Name": "Grand éventeur"
+  },
+  {
+    "TalentLocalizationId": 1804,
+    "TalentId": 149,
+    "LanguageCode": "IT-IT",
+    "Name": "Neve raminga"
+  },
+  {
+    "TalentLocalizationId": 1805,
+    "TalentId": 149,
+    "LanguageCode": "DE-DE",
+    "Name": "Schneetreiber"
+  },
+  {
+    "TalentLocalizationId": 1806,
+    "TalentId": 149,
+    "LanguageCode": "ES-ES",
+    "Name": "Filomeno"
+  },
+  {
+    "TalentLocalizationId": 1807,
+    "TalentId": 149,
+    "LanguageCode": "ZH-TW",
+    "Name": "暴風"
+  },
+  {
+    "TalentLocalizationId": 1808,
+    "TalentId": 149,
+    "LanguageCode": "ZH-CN",
+    "Name": "暴风"
+  },
+  {
+    "TalentLocalizationId": 1809,
+    "TalentId": 149,
+    "LanguageCode": "KO-KR",
+    "Name": "폭풍"
+  },
+  {
+    "TalentLocalizationId": 1810,
+    "TalentId": 170,
+    "LanguageCode": "JP-JP",
+    "Name": "ボマー"
+  },
+  {
+    "TalentLocalizationId": 1811,
+    "TalentId": 170,
+    "LanguageCode": "EN-GB",
+    "Name": "Bombshell"
+  },
+  {
+    "TalentLocalizationId": 1812,
+    "TalentId": 170,
+    "LanguageCode": "FR-FR",
+    "Name": "Détonateur"
+  },
+  {
+    "TalentLocalizationId": 1813,
+    "TalentId": 170,
+    "LanguageCode": "IT-IT",
+    "Name": "Bomba rocciosa"
+  },
+  {
+    "TalentLocalizationId": 1814,
+    "TalentId": 170,
+    "LanguageCode": "DE-DE",
+    "Name": "Knalltüte"
+  },
+  {
+    "TalentLocalizationId": 1815,
+    "TalentId": 170,
+    "LanguageCode": "ES-ES",
+    "Name": "Bomba"
+  },
+  {
+    "TalentLocalizationId": 1816,
+    "TalentId": 170,
+    "LanguageCode": "ZH-TW",
+    "Name": "炸彈客"
+  },
+  {
+    "TalentLocalizationId": 1817,
+    "TalentId": 170,
+    "LanguageCode": "ZH-CN",
+    "Name": "炸弹客"
+  },
+  {
+    "TalentLocalizationId": 1818,
+    "TalentId": 170,
+    "LanguageCode": "KO-KR",
+    "Name": "보머"
+  },
+  {
+    "TalentLocalizationId": 1819,
+    "TalentId": 160,
+    "LanguageCode": "JP-JP",
+    "Name": "ストーム"
+  },
+  {
+    "TalentLocalizationId": 1820,
+    "TalentId": 160,
+    "LanguageCode": "EN-GB",
+    "Name": "Storm Chaser"
+  },
+  {
+    "TalentLocalizationId": 1821,
+    "TalentId": 160,
+    "LanguageCode": "FR-FR",
+    "Name": "Chasseur de tempête"
+  },
+  {
+    "TalentLocalizationId": 1822,
+    "TalentId": 160,
+    "LanguageCode": "IT-IT",
+    "Name": "Condotta tempestosa"
+  },
+  {
+    "TalentLocalizationId": 1823,
+    "TalentId": 160,
+    "LanguageCode": "DE-DE",
+    "Name": "Sturmjäger"
+  },
+  {
+    "TalentLocalizationId": 1824,
+    "TalentId": 160,
+    "LanguageCode": "ES-ES",
+    "Name": "Cazatormentas"
+  },
+  {
+    "TalentLocalizationId": 1825,
+    "TalentId": 160,
+    "LanguageCode": "ZH-TW",
+    "Name": "風暴"
+  },
+  {
+    "TalentLocalizationId": 1826,
+    "TalentId": 160,
+    "LanguageCode": "ZH-CN",
+    "Name": "风暴"
+  },
+  {
+    "TalentLocalizationId": 1827,
+    "TalentId": 160,
+    "LanguageCode": "KO-KR",
+    "Name": "스톰"
+  },
+  {
+    "TalentLocalizationId": 1828,
+    "TalentId": 171,
+    "LanguageCode": "JP-JP",
+    "Name": "水兵"
+  },
+  {
+    "TalentLocalizationId": 1829,
+    "TalentId": 171,
+    "LanguageCode": "EN-GB",
+    "Name": "Mariner"
+  },
+  {
+    "TalentLocalizationId": 1830,
+    "TalentId": 171,
+    "LanguageCode": "FR-FR",
+    "Name": "Marinier"
+  },
+  {
+    "TalentLocalizationId": 1831,
+    "TalentId": 171,
+    "LanguageCode": "IT-IT",
+    "Name": "Marineria"
+  },
+  {
+    "TalentLocalizationId": 1832,
+    "TalentId": 171,
+    "LanguageCode": "DE-DE",
+    "Name": "Seebär"
+  },
+  {
+    "TalentLocalizationId": 1833,
+    "TalentId": 171,
+    "LanguageCode": "ES-ES",
+    "Name": "Marino"
+  },
+  {
+    "TalentLocalizationId": 1834,
+    "TalentId": 171,
+    "LanguageCode": "ZH-TW",
+    "Name": "水兵"
+  },
+  {
+    "TalentLocalizationId": 1835,
+    "TalentId": 171,
+    "LanguageCode": "ZH-CN",
+    "Name": "水手"
+  },
+  {
+    "TalentLocalizationId": 1836,
+    "TalentId": 171,
+    "LanguageCode": "KO-KR",
+    "Name": "수병"
+  },
+  {
+    "TalentLocalizationId": 1837,
+    "TalentId": 166,
+    "LanguageCode": "JP-JP",
+    "Name": "水の安らぎ"
+  },
+  {
+    "TalentLocalizationId": 1838,
+    "TalentId": 166,
+    "LanguageCode": "EN-GB",
+    "Name": "Water Baby"
+  },
+  {
+    "TalentLocalizationId": 1839,
+    "TalentId": 166,
+    "LanguageCode": "FR-FR",
+    "Name": "Maître-nageur"
+  },
+  {
+    "TalentLocalizationId": 1840,
+    "TalentId": 166,
+    "LanguageCode": "IT-IT",
+    "Name": "Acqua medica"
+  },
+  {
+    "TalentLocalizationId": 1841,
+    "TalentId": 166,
+    "LanguageCode": "DE-DE",
+    "Name": "Wasserheiler"
+  },
+  {
+    "TalentLocalizationId": 1842,
+    "TalentId": 166,
+    "LanguageCode": "ES-ES",
+    "Name": "Aguador bendito"
+  },
+  {
+    "TalentLocalizationId": 1843,
+    "TalentId": 166,
+    "LanguageCode": "ZH-TW",
+    "Name": "水之安寧"
+  },
+  {
+    "TalentLocalizationId": 1844,
+    "TalentId": 166,
+    "LanguageCode": "ZH-CN",
+    "Name": "水之安稳"
+  },
+  {
+    "TalentLocalizationId": 1845,
+    "TalentId": 166,
+    "LanguageCode": "KO-KR",
+    "Name": "물의 안식"
+  },
+  {
+    "TalentLocalizationId": 1846,
+    "TalentId": 282,
+    "LanguageCode": "JP-JP",
+    "Name": "深海"
+  },
+  {
+    "TalentLocalizationId": 1847,
+    "TalentId": 282,
+    "LanguageCode": "EN-GB",
+    "Name": "Bottom Feeder"
+  },
+  {
+    "TalentLocalizationId": 1848,
+    "TalentId": 282,
+    "LanguageCode": "FR-FR",
+    "Name": "Habitant des abysses"
+  },
+  {
+    "TalentLocalizationId": 1849,
+    "TalentId": 282,
+    "LanguageCode": "IT-IT",
+    "Name": "Abisso marino"
+  },
+  {
+    "TalentLocalizationId": 1850,
+    "TalentId": 282,
+    "LanguageCode": "DE-DE",
+    "Name": "Tiefseetaucher"
+  },
+  {
+    "TalentLocalizationId": 1851,
+    "TalentId": 282,
+    "LanguageCode": "ES-ES",
+    "Name": "Zambullida profunda"
+  },
+  {
+    "TalentLocalizationId": 1852,
+    "TalentId": 282,
+    "LanguageCode": "ZH-TW",
+    "Name": "深海"
+  },
+  {
+    "TalentLocalizationId": 1853,
+    "TalentId": 282,
+    "LanguageCode": "ZH-CN",
+    "Name": "深海"
+  },
+  {
+    "TalentLocalizationId": 1854,
+    "TalentId": 282,
+    "LanguageCode": "KO-KR",
+    "Name": "심해"
+  },
+  {
+    "TalentLocalizationId": 1855,
+    "TalentId": 151,
+    "LanguageCode": "JP-JP",
+    "Name": "一文字"
+  },
+  {
+    "TalentLocalizationId": 1856,
+    "TalentId": 151,
+    "LanguageCode": "EN-GB",
+    "Name": "Hardliner"
+  },
+  {
+    "TalentLocalizationId": 1857,
+    "TalentId": 151,
+    "LanguageCode": "FR-FR",
+    "Name": "Boss du bourre-pif"
+  },
+  {
+    "TalentLocalizationId": 1858,
+    "TalentId": 151,
+    "LanguageCode": "IT-IT",
+    "Name": "Duro impatto"
+  },
+  {
+    "TalentLocalizationId": 1859,
+    "TalentId": 151,
+    "LanguageCode": "DE-DE",
+    "Name": "Hardliner"
+  },
+  {
+    "TalentLocalizationId": 1860,
+    "TalentId": 151,
+    "LanguageCode": "ES-ES",
+    "Name": "Inflexible"
+  },
+  {
+    "TalentLocalizationId": 1861,
+    "TalentId": 151,
+    "LanguageCode": "ZH-TW",
+    "Name": "一文字"
+  },
+  {
+    "TalentLocalizationId": 1862,
+    "TalentId": 151,
+    "LanguageCode": "ZH-CN",
+    "Name": "一文字"
+  },
+  {
+    "TalentLocalizationId": 1863,
+    "TalentId": 151,
+    "LanguageCode": "KO-KR",
+    "Name": "한일자"
+  },
+  {
+    "TalentLocalizationId": 1864,
+    "TalentId": 156,
+    "LanguageCode": "JP-JP",
+    "Name": "ミステリアス"
+  },
+  {
+    "TalentLocalizationId": 1865,
+    "TalentId": 156,
+    "LanguageCode": "EN-GB",
+    "Name": "Enigma"
+  },
+  {
+    "TalentLocalizationId": 1866,
+    "TalentId": 156,
+    "LanguageCode": "FR-FR",
+    "Name": "Cachottier"
+  },
+  {
+    "TalentLocalizationId": 1867,
+    "TalentId": 156,
+    "LanguageCode": "IT-IT",
+    "Name": "Enigma"
+  },
+  {
+    "TalentLocalizationId": 1868,
+    "TalentId": 156,
+    "LanguageCode": "DE-DE",
+    "Name": "Enigma"
+  },
+  {
+    "TalentLocalizationId": 1869,
+    "TalentId": 156,
+    "LanguageCode": "ES-ES",
+    "Name": "Enigma"
+  },
+  {
+    "TalentLocalizationId": 1870,
+    "TalentId": 156,
+    "LanguageCode": "ZH-TW",
+    "Name": "玄妙"
+  },
+  {
+    "TalentLocalizationId": 1871,
+    "TalentId": 156,
+    "LanguageCode": "ZH-CN",
+    "Name": "诡秘"
+  },
+  {
+    "TalentLocalizationId": 1872,
+    "TalentId": 156,
+    "LanguageCode": "KO-KR",
+    "Name": "미스테리어스"
+  },
+  {
+    "TalentLocalizationId": 1873,
+    "TalentId": 169,
+    "LanguageCode": "JP-JP",
+    "Name": "アクロバット"
+  },
+  {
+    "TalentLocalizationId": 1874,
+    "TalentId": 169,
+    "LanguageCode": "EN-GB",
+    "Name": "Vaudevillian"
+  },
+  {
+    "TalentLocalizationId": 1875,
+    "TalentId": 169,
+    "LanguageCode": "FR-FR",
+    "Name": "Saltimbanque"
+  },
+  {
+    "TalentLocalizationId": 1876,
+    "TalentId": 169,
+    "LanguageCode": "IT-IT",
+    "Name": "Acrobata"
+  },
+  {
+    "TalentLocalizationId": 1877,
+    "TalentId": 169,
+    "LanguageCode": "DE-DE",
+    "Name": "Varietékünstler"
+  },
+  {
+    "TalentLocalizationId": 1878,
+    "TalentId": 169,
+    "LanguageCode": "ES-ES",
+    "Name": "Vodevillano"
+  },
+  {
+    "TalentLocalizationId": 1879,
+    "TalentId": 169,
+    "LanguageCode": "ZH-TW",
+    "Name": "雜技"
+  },
+  {
+    "TalentLocalizationId": 1880,
+    "TalentId": 169,
+    "LanguageCode": "ZH-CN",
+    "Name": "杂技"
+  },
+  {
+    "TalentLocalizationId": 1881,
+    "TalentId": 169,
+    "LanguageCode": "KO-KR",
+    "Name": "아크로배트"
+  },
+  {
+    "TalentLocalizationId": 1882,
+    "TalentId": 201,
+    "LanguageCode": "JP-JP",
+    "Name": "エスパー"
+  },
+  {
+    "TalentLocalizationId": 1883,
+    "TalentId": 201,
+    "LanguageCode": "EN-GB",
+    "Name": "Airhead"
+  },
+  {
+    "TalentLocalizationId": 1884,
+    "TalentId": 201,
+    "LanguageCode": "FR-FR",
+    "Name": "Voltigeur"
+  },
+  {
+    "TalentLocalizationId": 1885,
+    "TalentId": 201,
+    "LanguageCode": "IT-IT",
+    "Name": "Mente eolica"
+  },
+  {
+    "TalentLocalizationId": 1886,
+    "TalentId": 201,
+    "LanguageCode": "DE-DE",
+    "Name": "Luftwirbler"
+  },
+  {
+    "TalentLocalizationId": 1887,
+    "TalentId": 201,
+    "LanguageCode": "ES-ES",
+    "Name": "Airado"
+  },
+  {
+    "TalentLocalizationId": 1888,
+    "TalentId": 201,
+    "LanguageCode": "ZH-TW",
+    "Name": "超能力"
+  },
+  {
+    "TalentLocalizationId": 1889,
+    "TalentId": 201,
+    "LanguageCode": "ZH-CN",
+    "Name": "超能力"
+  },
+  {
+    "TalentLocalizationId": 1890,
+    "TalentId": 201,
+    "LanguageCode": "KO-KR",
+    "Name": "에스퍼"
+  },
+  {
+    "TalentLocalizationId": 1891,
+    "TalentId": 161,
+    "LanguageCode": "JP-JP",
+    "Name": "ジャスティス"
+  },
+  {
+    "TalentLocalizationId": 1892,
+    "TalentId": 161,
+    "LanguageCode": "EN-GB",
+    "Name": "Empath"
+  },
+  {
+    "TalentLocalizationId": 1893,
+    "TalentId": 161,
+    "LanguageCode": "FR-FR",
+    "Name": "Bras de la Justice"
+  },
+  {
+    "TalentLocalizationId": 1894,
+    "TalentId": 161,
+    "LanguageCode": "IT-IT",
+    "Name": "Empatia"
+  },
+  {
+    "TalentLocalizationId": 1895,
+    "TalentId": 161,
+    "LanguageCode": "DE-DE",
+    "Name": "Empath"
+  },
+  {
+    "TalentLocalizationId": 1896,
+    "TalentId": 161,
+    "LanguageCode": "ES-ES",
+    "Name": "Empático"
+  },
+  {
+    "TalentLocalizationId": 1897,
+    "TalentId": 161,
+    "LanguageCode": "ZH-TW",
+    "Name": "正義"
+  },
+  {
+    "TalentLocalizationId": 1898,
+    "TalentId": 161,
+    "LanguageCode": "ZH-CN",
+    "Name": "正义"
+  },
+  {
+    "TalentLocalizationId": 1899,
+    "TalentId": 161,
+    "LanguageCode": "KO-KR",
+    "Name": "저스티스"
+  },
+  {
+    "TalentLocalizationId": 1900,
+    "TalentId": 194,
+    "LanguageCode": "JP-JP",
+    "Name": "つめたいまなざし"
+  },
+  {
+    "TalentLocalizationId": 1901,
+    "TalentId": 194,
+    "LanguageCode": "EN-GB",
+    "Name": "Cool Customer"
+  },
+  {
+    "TalentLocalizationId": 1902,
+    "TalentId": 194,
+    "LanguageCode": "FR-FR",
+    "Name": "Scruteur glaçant"
+  },
+  {
+    "TalentLocalizationId": 1903,
+    "TalentId": 194,
+    "LanguageCode": "IT-IT",
+    "Name": "Tempra glaciale"
+  },
+  {
+    "TalentLocalizationId": 1904,
+    "TalentId": 194,
+    "LanguageCode": "DE-DE",
+    "Name": "Kühler Typ"
+  },
+  {
+    "TalentLocalizationId": 1905,
+    "TalentId": 194,
+    "LanguageCode": "ES-ES",
+    "Name": "Fresco"
+  },
+  {
+    "TalentLocalizationId": 1906,
+    "TalentId": 194,
+    "LanguageCode": "ZH-TW",
+    "Name": "冰冷目光"
+  },
+  {
+    "TalentLocalizationId": 1907,
+    "TalentId": 194,
+    "LanguageCode": "ZH-CN",
+    "Name": "冰冷视线"
+  },
+  {
+    "TalentLocalizationId": 1908,
+    "TalentId": 194,
+    "LanguageCode": "KO-KR",
+    "Name": "차가운 눈길"
+  },
+  {
+    "TalentLocalizationId": 1909,
+    "TalentId": 155,
+    "LanguageCode": "JP-JP",
+    "Name": "怨念"
+  },
+  {
+    "TalentLocalizationId": 1910,
+    "TalentId": 155,
+    "LanguageCode": "EN-GB",
+    "Name": "Hater"
+  },
+  {
+    "TalentLocalizationId": 1911,
+    "TalentId": 155,
+    "LanguageCode": "FR-FR",
+    "Name": "Sac de bile"
+  },
+  {
+    "TalentLocalizationId": 1912,
+    "TalentId": 155,
+    "LanguageCode": "IT-IT",
+    "Name": "Rancore"
+  },
+  {
+    "TalentLocalizationId": 1913,
+    "TalentId": 155,
+    "LanguageCode": "DE-DE",
+    "Name": "Hasser"
+  },
+  {
+    "TalentLocalizationId": 1914,
+    "TalentId": 155,
+    "LanguageCode": "ES-ES",
+    "Name": "Rencoroso"
+  },
+  {
+    "TalentLocalizationId": 1915,
+    "TalentId": 155,
+    "LanguageCode": "ZH-TW",
+    "Name": "怨念"
+  },
+  {
+    "TalentLocalizationId": 1916,
+    "TalentId": 155,
+    "LanguageCode": "ZH-CN",
+    "Name": "怨念"
+  },
+  {
+    "TalentLocalizationId": 1917,
+    "TalentId": 155,
+    "LanguageCode": "KO-KR",
+    "Name": "원념"
+  },
+  {
+    "TalentLocalizationId": 1918,
+    "TalentId": 168,
+    "LanguageCode": "JP-JP",
+    "Name": "ワイルド"
+  },
+  {
+    "TalentLocalizationId": 1919,
+    "TalentId": 168,
+    "LanguageCode": "EN-GB",
+    "Name": "Super Naturalist"
+  },
+  {
+    "TalentLocalizationId": 1920,
+    "TalentId": 168,
+    "LanguageCode": "FR-FR",
+    "Name": "Super naturaliste"
+  },
+  {
+    "TalentLocalizationId": 1921,
+    "TalentId": 168,
+    "LanguageCode": "IT-IT",
+    "Name": "Super naturalismo"
+  },
+  {
+    "TalentLocalizationId": 1922,
+    "TalentId": 168,
+    "LanguageCode": "DE-DE",
+    "Name": "Wilde Natur"
+  },
+  {
+    "TalentLocalizationId": 1923,
+    "TalentId": 168,
+    "LanguageCode": "ES-ES",
+    "Name": "Supernaturalista"
+  },
+  {
+    "TalentLocalizationId": 1924,
+    "TalentId": 168,
+    "LanguageCode": "ZH-TW",
+    "Name": "狂野"
+  },
+  {
+    "TalentLocalizationId": 1925,
+    "TalentId": 168,
+    "LanguageCode": "ZH-CN",
+    "Name": "狂野"
+  },
+  {
+    "TalentLocalizationId": 1926,
+    "TalentId": 168,
+    "LanguageCode": "KO-KR",
+    "Name": "와일드"
+  },
+  {
+    "TalentLocalizationId": 1927,
+    "TalentId": 212,
+    "LanguageCode": "JP-JP",
+    "Name": "ゆうき"
+  },
+  {
+    "TalentLocalizationId": 1928,
+    "TalentId": 212,
+    "LanguageCode": "EN-GB",
+    "Name": "Cleric"
+  },
+  {
+    "TalentLocalizationId": 1929,
+    "TalentId": 212,
+    "LanguageCode": "FR-FR",
+    "Name": "Ecclésiastique"
+  },
+  {
+    "TalentLocalizationId": 1930,
+    "TalentId": 212,
+    "LanguageCode": "IT-IT",
+    "Name": "Supporto sacro"
+  },
+  {
+    "TalentLocalizationId": 1931,
+    "TalentId": 212,
+    "LanguageCode": "DE-DE",
+    "Name": "Kleriker"
+  },
+  {
+    "TalentLocalizationId": 1932,
+    "TalentId": 212,
+    "LanguageCode": "ES-ES",
+    "Name": "Clérigo"
+  },
+  {
+    "TalentLocalizationId": 1933,
+    "TalentId": 212,
+    "LanguageCode": "ZH-TW",
+    "Name": "勇氣"
+  },
+  {
+    "TalentLocalizationId": 1934,
+    "TalentId": 212,
+    "LanguageCode": "ZH-CN",
+    "Name": "勇气"
+  },
+  {
+    "TalentLocalizationId": 1935,
+    "TalentId": 212,
+    "LanguageCode": "KO-KR",
+    "Name": "용기"
+  },
+  {
+    "TalentLocalizationId": 1936,
+    "TalentId": 283,
+    "LanguageCode": "JP-JP",
+    "Name": "ヘビー級"
+  },
+  {
+    "TalentLocalizationId": 1937,
+    "TalentId": 283,
+    "LanguageCode": "EN-GB",
+    "Name": "Heavyweight"
+  },
+  {
+    "TalentLocalizationId": 1938,
+    "TalentId": 283,
+    "LanguageCode": "FR-FR",
+    "Name": "Combattant colossal"
+  },
+  {
+    "TalentLocalizationId": 1939,
+    "TalentId": 283,
+    "LanguageCode": "IT-IT",
+    "Name": "Peso massimo"
+  },
+  {
+    "TalentLocalizationId": 1940,
+    "TalentId": 283,
+    "LanguageCode": "DE-DE",
+    "Name": "Schwergewicht"
+  },
+  {
+    "TalentLocalizationId": 1941,
+    "TalentId": 283,
+    "LanguageCode": "ES-ES",
+    "Name": "Peso pesado"
+  },
+  {
+    "TalentLocalizationId": 1942,
+    "TalentId": 283,
+    "LanguageCode": "ZH-TW",
+    "Name": "重量級"
+  },
+  {
+    "TalentLocalizationId": 1943,
+    "TalentId": 283,
+    "LanguageCode": "ZH-CN",
+    "Name": "重量级"
+  },
+  {
+    "TalentLocalizationId": 1944,
+    "TalentId": 283,
+    "LanguageCode": "KO-KR",
+    "Name": "헤비급"
+  },
+  {
+    "TalentLocalizationId": 1945,
+    "TalentId": 284,
+    "LanguageCode": "JP-JP",
+    "Name": "ましょう"
+  },
+  {
+    "TalentLocalizationId": 1946,
+    "TalentId": 284,
+    "LanguageCode": "EN-GB",
+    "Name": "Bewitcher"
+  },
+  {
+    "TalentLocalizationId": 1947,
+    "TalentId": 284,
+    "LanguageCode": "FR-FR",
+    "Name": "Créature du mal"
+  },
+  {
+    "TalentLocalizationId": 1948,
+    "TalentId": 284,
+    "LanguageCode": "IT-IT",
+    "Name": "Perfidia"
+  },
+  {
+    "TalentLocalizationId": 1949,
+    "TalentId": 284,
+    "LanguageCode": "DE-DE",
+    "Name": "Betörer"
+  },
+  {
+    "TalentLocalizationId": 1950,
+    "TalentId": 284,
+    "LanguageCode": "ES-ES",
+    "Name": "Criatura de la noche"
+  },
+  {
+    "TalentLocalizationId": 1951,
+    "TalentId": 284,
+    "LanguageCode": "ZH-TW",
+    "Name": "魔瘴"
+  },
+  {
+    "TalentLocalizationId": 1952,
+    "TalentId": 284,
+    "LanguageCode": "ZH-CN",
+    "Name": "魔瘴"
+  },
+  {
+    "TalentLocalizationId": 1953,
+    "TalentId": 284,
+    "LanguageCode": "KO-KR",
+    "Name": "마성"
+  },
+  {
+    "TalentLocalizationId": 1954,
+    "TalentId": 285,
+    "LanguageCode": "JP-JP",
+    "Name": "イリュージョン"
+  },
+  {
+    "TalentLocalizationId": 1955,
+    "TalentId": 285,
+    "LanguageCode": "EN-GB",
+    "Name": "Illusionist"
+  },
+  {
+    "TalentLocalizationId": 1956,
+    "TalentId": 285,
+    "LanguageCode": "FR-FR",
+    "Name": "Illusionniste"
+  },
+  {
+    "TalentLocalizationId": 1957,
+    "TalentId": 285,
+    "LanguageCode": "IT-IT",
+    "Name": "Illusione"
+  },
+  {
+    "TalentLocalizationId": 1958,
+    "TalentId": 285,
+    "LanguageCode": "DE-DE",
+    "Name": "Illusionist"
+  },
+  {
+    "TalentLocalizationId": 1959,
+    "TalentId": 285,
+    "LanguageCode": "ES-ES",
+    "Name": "Espejismo"
+  },
+  {
+    "TalentLocalizationId": 1960,
+    "TalentId": 285,
+    "LanguageCode": "ZH-TW",
+    "Name": "幻影"
+  },
+  {
+    "TalentLocalizationId": 1961,
+    "TalentId": 285,
+    "LanguageCode": "ZH-CN",
+    "Name": "幻影"
+  },
+  {
+    "TalentLocalizationId": 1962,
+    "TalentId": 285,
+    "LanguageCode": "KO-KR",
+    "Name": "일루전"
+  },
+  {
+    "TalentLocalizationId": 1963,
+    "TalentId": 286,
+    "LanguageCode": "JP-JP",
+    "Name": "くせもの"
+  },
+  {
+    "TalentLocalizationId": 1964,
+    "TalentId": 286,
+    "LanguageCode": "EN-GB",
+    "Name": "Sneak"
+  },
+  {
+    "TalentLocalizationId": 1965,
+    "TalentId": 286,
+    "LanguageCode": "FR-FR",
+    "Name": "Chenapan"
+  },
+  {
+    "TalentLocalizationId": 1966,
+    "TalentId": 286,
+    "LanguageCode": "IT-IT",
+    "Name": "Furfante"
+  },
+  {
+    "TalentLocalizationId": 1967,
+    "TalentId": 286,
+    "LanguageCode": "DE-DE",
+    "Name": "Schleicher"
+  },
+  {
+    "TalentLocalizationId": 1968,
+    "TalentId": 286,
+    "LanguageCode": "ES-ES",
+    "Name": "Agonías"
+  },
+  {
+    "TalentLocalizationId": 1969,
+    "TalentId": 286,
+    "LanguageCode": "ZH-TW",
+    "Name": "可疑人物"
+  },
+  {
+    "TalentLocalizationId": 1970,
+    "TalentId": 286,
+    "LanguageCode": "ZH-CN",
+    "Name": "可疑人物"
+  },
+  {
+    "TalentLocalizationId": 1971,
+    "TalentId": 286,
+    "LanguageCode": "KO-KR",
+    "Name": "방심 불가"
+  },
+  {
+    "TalentLocalizationId": 1972,
+    "TalentId": 287,
+    "LanguageCode": "JP-JP",
+    "Name": "プレデター"
+  },
+  {
+    "TalentLocalizationId": 1973,
+    "TalentId": 287,
+    "LanguageCode": "EN-GB",
+    "Name": "Hunter"
+  },
+  {
+    "TalentLocalizationId": 1974,
+    "TalentId": 287,
+    "LanguageCode": "FR-FR",
+    "Name": "Prédateur"
+  },
+  {
+    "TalentLocalizationId": 1975,
+    "TalentId": 287,
+    "LanguageCode": "IT-IT",
+    "Name": "Predatore"
+  },
+  {
+    "TalentLocalizationId": 1976,
+    "TalentId": 287,
+    "LanguageCode": "DE-DE",
+    "Name": "Jäger"
+  },
+  {
+    "TalentLocalizationId": 1977,
+    "TalentId": 287,
+    "LanguageCode": "ES-ES",
+    "Name": "Depredador"
+  },
+  {
+    "TalentLocalizationId": 1978,
+    "TalentId": 287,
+    "LanguageCode": "ZH-TW",
+    "Name": "掠食者"
+  },
+  {
+    "TalentLocalizationId": 1979,
+    "TalentId": 287,
+    "LanguageCode": "ZH-CN",
+    "Name": "掠食者"
+  },
+  {
+    "TalentLocalizationId": 1980,
+    "TalentId": 287,
+    "LanguageCode": "KO-KR",
+    "Name": "프레데터"
+  },
+  {
+    "TalentLocalizationId": 1981,
+    "TalentId": 288,
+    "LanguageCode": "JP-JP",
+    "Name": "慈愛"
+  },
+  {
+    "TalentLocalizationId": 1982,
+    "TalentId": 288,
+    "LanguageCode": "EN-GB",
+    "Name": "Therapist"
+  },
+  {
+    "TalentLocalizationId": 1983,
+    "TalentId": 288,
+    "LanguageCode": "FR-FR",
+    "Name": "Âme charitable"
+  },
+  {
+    "TalentLocalizationId": 1984,
+    "TalentId": 288,
+    "LanguageCode": "IT-IT",
+    "Name": "Carità"
+  },
+  {
+    "TalentLocalizationId": 1985,
+    "TalentId": 288,
+    "LanguageCode": "DE-DE",
+    "Name": "Therapeut"
+  },
+  {
+    "TalentLocalizationId": 1986,
+    "TalentId": 288,
+    "LanguageCode": "ES-ES",
+    "Name": "Piedad salvaje"
+  },
+  {
+    "TalentLocalizationId": 1987,
+    "TalentId": 288,
+    "LanguageCode": "ZH-TW",
+    "Name": "慈愛"
+  },
+  {
+    "TalentLocalizationId": 1988,
+    "TalentId": 288,
+    "LanguageCode": "ZH-CN",
+    "Name": "慈爱"
+  },
+  {
+    "TalentLocalizationId": 1989,
+    "TalentId": 288,
+    "LanguageCode": "KO-KR",
+    "Name": "자애"
+  },
+  {
+    "TalentLocalizationId": 1990,
+    "TalentId": 154,
+    "LanguageCode": "JP-JP",
+    "Name": "全体回復"
+  },
+  {
+    "TalentLocalizationId": 1991,
+    "TalentId": 154,
+    "LanguageCode": "EN-GB",
+    "Name": "Cure-All"
+  },
+  {
+    "TalentLocalizationId": 1992,
+    "TalentId": 154,
+    "LanguageCode": "FR-FR",
+    "Name": "Super guérisseur"
+  },
+  {
+    "TalentLocalizationId": 1993,
+    "TalentId": 154,
+    "LanguageCode": "IT-IT",
+    "Name": "Gran rimedio"
+  },
+  {
+    "TalentLocalizationId": 1994,
+    "TalentId": 154,
+    "LanguageCode": "DE-DE",
+    "Name": "Allgemeinmediziner"
+  },
+  {
+    "TalentLocalizationId": 1995,
+    "TalentId": 154,
+    "LanguageCode": "ES-ES",
+    "Name": "Curalotodo"
+  },
+  {
+    "TalentLocalizationId": 1996,
+    "TalentId": 154,
+    "LanguageCode": "ZH-TW",
+    "Name": "全體恢復"
+  },
+  {
+    "TalentLocalizationId": 1997,
+    "TalentId": 154,
+    "LanguageCode": "ZH-CN",
+    "Name": "全体恢复"
+  },
+  {
+    "TalentLocalizationId": 1998,
+    "TalentId": 154,
+    "LanguageCode": "KO-KR",
+    "Name": "전체 회복"
+  },
+  {
+    "TalentLocalizationId": 1999,
+    "TalentId": 289,
+    "LanguageCode": "JP-JP",
+    "Name": "ヴェノム"
+  },
+  {
+    "TalentLocalizationId": 2000,
+    "TalentId": 289,
+    "LanguageCode": "EN-GB",
+    "Name": "Infectious Agent"
+  },
+  {
+    "TalentLocalizationId": 2001,
+    "TalentId": 289,
+    "LanguageCode": "FR-FR",
+    "Name": "Envenimeur"
+  },
+  {
+    "TalentLocalizationId": 2002,
+    "TalentId": 289,
+    "LanguageCode": "IT-IT",
+    "Name": "Fiele"
+  },
+  {
+    "TalentLocalizationId": 2003,
+    "TalentId": 289,
+    "LanguageCode": "DE-DE",
+    "Name": "Giftmischer"
+  },
+  {
+    "TalentLocalizationId": 2004,
+    "TalentId": 289,
+    "LanguageCode": "ES-ES",
+    "Name": "Veneno"
+  },
+  {
+    "TalentLocalizationId": 2005,
+    "TalentId": 289,
+    "LanguageCode": "ZH-TW",
+    "Name": "劇毒"
+  },
+  {
+    "TalentLocalizationId": 2006,
+    "TalentId": 289,
+    "LanguageCode": "ZH-CN",
+    "Name": "剧毒"
+  },
+  {
+    "TalentLocalizationId": 2007,
+    "TalentId": 289,
+    "LanguageCode": "KO-KR",
+    "Name": "베놈"
+  },
+  {
+    "TalentLocalizationId": 2008,
+    "TalentId": 290,
+    "LanguageCode": "JP-JP",
+    "Name": "呪縛"
+  },
+  {
+    "TalentLocalizationId": 2009,
+    "TalentId": 290,
+    "LanguageCode": "EN-GB",
+    "Name": "Tormentor"
+  },
+  {
+    "TalentLocalizationId": 2010,
+    "TalentId": 290,
+    "LanguageCode": "FR-FR",
+    "Name": "Ensorceleur"
+  },
+  {
+    "TalentLocalizationId": 2011,
+    "TalentId": 290,
+    "LanguageCode": "IT-IT",
+    "Name": "Costrizione"
+  },
+  {
+    "TalentLocalizationId": 2012,
+    "TalentId": 290,
+    "LanguageCode": "DE-DE",
+    "Name": "Verbanner"
+  },
+  {
+    "TalentLocalizationId": 2013,
+    "TalentId": 290,
+    "LanguageCode": "ES-ES",
+    "Name": "Sellado de maldiciones"
+  },
+  {
+    "TalentLocalizationId": 2014,
+    "TalentId": 290,
+    "LanguageCode": "ZH-TW",
+    "Name": "咒縛"
+  },
+  {
+    "TalentLocalizationId": 2015,
+    "TalentId": 290,
+    "LanguageCode": "ZH-CN",
+    "Name": "咒缚"
+  },
+  {
+    "TalentLocalizationId": 2016,
+    "TalentId": 290,
+    "LanguageCode": "KO-KR",
+    "Name": "주박"
+  },
+  {
+    "TalentLocalizationId": 2017,
+    "TalentId": 291,
+    "LanguageCode": "JP-JP",
+    "Name": "かく乱"
+  },
+  {
+    "TalentLocalizationId": 2018,
+    "TalentId": 291,
+    "LanguageCode": "EN-GB",
+    "Name": "Troublemaker"
+  },
+  {
+    "TalentLocalizationId": 2019,
+    "TalentId": 291,
+    "LanguageCode": "FR-FR",
+    "Name": "Agitateur"
+  },
+  {
+    "TalentLocalizationId": 2020,
+    "TalentId": 291,
+    "LanguageCode": "IT-IT",
+    "Name": "Scompiglio"
+  },
+  {
+    "TalentLocalizationId": 2021,
+    "TalentId": 291,
+    "LanguageCode": "DE-DE",
+    "Name": "Aufbegehrer"
+  },
+  {
+    "TalentLocalizationId": 2022,
+    "TalentId": 291,
+    "LanguageCode": "ES-ES",
+    "Name": "Desorden"
+  },
+  {
+    "TalentLocalizationId": 2023,
+    "TalentId": 291,
+    "LanguageCode": "ZH-TW",
+    "Name": "擾亂"
+  },
+  {
+    "TalentLocalizationId": 2024,
+    "TalentId": 291,
+    "LanguageCode": "ZH-CN",
+    "Name": "扰乱"
+  },
+  {
+    "TalentLocalizationId": 2025,
+    "TalentId": 291,
+    "LanguageCode": "KO-KR",
+    "Name": "교란"
+  },
+  {
+    "TalentLocalizationId": 2026,
+    "TalentId": 180,
+    "LanguageCode": "JP-JP",
+    "Name": "デビルスマイル"
+  },
+  {
+    "TalentLocalizationId": 2027,
+    "TalentId": 180,
+    "LanguageCode": "EN-GB",
+    "Name": "Devil's Advocate"
+  },
+  {
+    "TalentLocalizationId": 2028,
+    "TalentId": 180,
+    "LanguageCode": "FR-FR",
+    "Name": "Avocat du diable"
+  },
+  {
+    "TalentLocalizationId": 2029,
+    "TalentId": 180,
+    "LanguageCode": "IT-IT",
+    "Name": "Ghigno demoniaco"
+  },
+  {
+    "TalentLocalizationId": 2030,
+    "TalentId": 180,
+    "LanguageCode": "DE-DE",
+    "Name": "Advocatus Diaboli"
+  },
+  {
+    "TalentLocalizationId": 2031,
+    "TalentId": 180,
+    "LanguageCode": "ES-ES",
+    "Name": "Abogado del diablo"
+  },
+  {
+    "TalentLocalizationId": 2032,
+    "TalentId": 180,
+    "LanguageCode": "ZH-TW",
+    "Name": "惡魔微笑"
+  },
+  {
+    "TalentLocalizationId": 2033,
+    "TalentId": 180,
+    "LanguageCode": "ZH-CN",
+    "Name": "恶魔微笑"
+  },
+  {
+    "TalentLocalizationId": 2034,
+    "TalentId": 180,
+    "LanguageCode": "KO-KR",
+    "Name": "데블 스마일"
+  },
+  {
+    "TalentLocalizationId": 2035,
+    "TalentId": 140,
+    "LanguageCode": "JP-JP",
+    "Name": "おじゃま虫"
+  },
+  {
+    "TalentLocalizationId": 2036,
+    "TalentId": 140,
+    "LanguageCode": "EN-GB",
+    "Name": "Nuisance"
+  },
+  {
+    "TalentLocalizationId": 2037,
+    "TalentId": 140,
+    "LanguageCode": "FR-FR",
+    "Name": "Boulet"
+  },
+  {
+    "TalentLocalizationId": 2038,
+    "TalentId": 140,
+    "LanguageCode": "IT-IT",
+    "Name": "Fastidio"
+  },
+  {
+    "TalentLocalizationId": 2039,
+    "TalentId": 140,
+    "LanguageCode": "DE-DE",
+    "Name": "Nervtöter"
+  },
+  {
+    "TalentLocalizationId": 2040,
+    "TalentId": 140,
+    "LanguageCode": "ES-ES",
+    "Name": "Tostonazo"
+  },
+  {
+    "TalentLocalizationId": 2041,
+    "TalentId": 140,
+    "LanguageCode": "ZH-TW",
+    "Name": "麻煩鬼"
+  },
+  {
+    "TalentLocalizationId": 2042,
+    "TalentId": 140,
+    "LanguageCode": "ZH-CN",
+    "Name": "捣蛋鬼"
+  },
+  {
+    "TalentLocalizationId": 2043,
+    "TalentId": 140,
+    "LanguageCode": "KO-KR",
+    "Name": "방해꾼"
+  },
+  {
+    "TalentLocalizationId": 2044,
+    "TalentId": 165,
+    "LanguageCode": "JP-JP",
+    "Name": "死の誘い"
+  },
+  {
+    "TalentLocalizationId": 2045,
+    "TalentId": 165,
+    "LanguageCode": "EN-GB",
+    "Name": "Doomsayer"
+  },
+  {
+    "TalentLocalizationId": 2046,
+    "TalentId": 165,
+    "LanguageCode": "FR-FR",
+    "Name": "Tourmenteur"
+  },
+  {
+    "TalentLocalizationId": 2047,
+    "TalentId": 165,
+    "LanguageCode": "IT-IT",
+    "Name": "Catastrofismo"
+  },
+  {
+    "TalentLocalizationId": 2048,
+    "TalentId": 165,
+    "LanguageCode": "DE-DE",
+    "Name": "Unheilsprophet"
+  },
+  {
+    "TalentLocalizationId": 2049,
+    "TalentId": 165,
+    "LanguageCode": "ES-ES",
+    "Name": "Profeta fatal"
+  },
+  {
+    "TalentLocalizationId": 2050,
+    "TalentId": 165,
+    "LanguageCode": "ZH-TW",
+    "Name": "死亡誘惑"
+  },
+  {
+    "TalentLocalizationId": 2051,
+    "TalentId": 165,
+    "LanguageCode": "ZH-CN",
+    "Name": "死之诱惑"
+  },
+  {
+    "TalentLocalizationId": 2052,
+    "TalentId": 165,
+    "LanguageCode": "KO-KR",
+    "Name": "죽음의 유혹"
+  },
+  {
+    "TalentLocalizationId": 2053,
+    "TalentId": 292,
+    "LanguageCode": "JP-JP",
+    "Name": "てつじん"
+  },
+  {
+    "TalentLocalizationId": 2054,
+    "TalentId": 292,
+    "LanguageCode": "EN-GB",
+    "Name": "Hardman"
+  },
+  {
+    "TalentLocalizationId": 2055,
+    "TalentId": 292,
+    "LanguageCode": "FR-FR",
+    "Name": "Monstre de fer"
+  },
+  {
+    "TalentLocalizationId": 2056,
+    "TalentId": 292,
+    "LanguageCode": "IT-IT",
+    "Name": "Corpore sano"
+  },
+  {
+    "TalentLocalizationId": 2057,
+    "TalentId": 292,
+    "LanguageCode": "DE-DE",
+    "Name": "Eisenreibe"
+  },
+  {
+    "TalentLocalizationId": 2058,
+    "TalentId": 292,
+    "LanguageCode": "ES-ES",
+    "Name": "Monstruo de acero"
+  },
+  {
+    "TalentLocalizationId": 2059,
+    "TalentId": 292,
+    "LanguageCode": "ZH-TW",
+    "Name": "鐵人"
+  },
+  {
+    "TalentLocalizationId": 2060,
+    "TalentId": 292,
+    "LanguageCode": "ZH-CN",
+    "Name": "铁人"
+  },
+  {
+    "TalentLocalizationId": 2061,
+    "TalentId": 292,
+    "LanguageCode": "KO-KR",
+    "Name": "철인"
+  },
+  {
+    "TalentLocalizationId": 2062,
+    "TalentId": 293,
+    "LanguageCode": "JP-JP",
+    "Name": "護身術"
+  },
+  {
+    "TalentLocalizationId": 2063,
+    "TalentId": 293,
+    "LanguageCode": "EN-GB",
+    "Name": "Self-Defender"
+  },
+  {
+    "TalentLocalizationId": 2064,
+    "TalentId": 293,
+    "LanguageCode": "FR-FR",
+    "Name": "Martialiste"
+  },
+  {
+    "TalentLocalizationId": 2065,
+    "TalentId": 293,
+    "LanguageCode": "IT-IT",
+    "Name": "Autodifesa"
+  },
+  {
+    "TalentLocalizationId": 2066,
+    "TalentId": 293,
+    "LanguageCode": "DE-DE",
+    "Name": "Selbstverteidiger"
+  },
+  {
+    "TalentLocalizationId": 2067,
+    "TalentId": 293,
+    "LanguageCode": "ES-ES",
+    "Name": "Defensa propia"
+  },
+  {
+    "TalentLocalizationId": 2068,
+    "TalentId": 293,
+    "LanguageCode": "ZH-TW",
+    "Name": "防身術"
+  },
+  {
+    "TalentLocalizationId": 2069,
+    "TalentId": 293,
+    "LanguageCode": "ZH-CN",
+    "Name": "防身术"
+  },
+  {
+    "TalentLocalizationId": 2070,
+    "TalentId": 293,
+    "LanguageCode": "KO-KR",
+    "Name": "호신술"
+  },
+  {
+    "TalentLocalizationId": 2071,
+    "TalentId": 173,
+    "LanguageCode": "JP-JP",
+    "Name": "プロテクト"
+  },
+  {
+    "TalentLocalizationId": 2072,
+    "TalentId": 173,
+    "LanguageCode": "EN-GB",
+    "Name": "Mouth Guard"
+  },
+  {
+    "TalentLocalizationId": 2073,
+    "TalentId": 173,
+    "LanguageCode": "FR-FR",
+    "Name": "Surprotecteur"
+  },
+  {
+    "TalentLocalizationId": 2074,
+    "TalentId": 173,
+    "LanguageCode": "IT-IT",
+    "Name": "Guardia invalicabile"
+  },
+  {
+    "TalentLocalizationId": 2075,
+    "TalentId": 173,
+    "LanguageCode": "DE-DE",
+    "Name": "Sorgenliese"
+  },
+  {
+    "TalentLocalizationId": 2076,
+    "TalentId": 173,
+    "LanguageCode": "ES-ES",
+    "Name": "Férulo"
+  },
+  {
+    "TalentLocalizationId": 2077,
+    "TalentId": 173,
+    "LanguageCode": "ZH-TW",
+    "Name": "護甲"
+  },
+  {
+    "TalentLocalizationId": 2078,
+    "TalentId": 173,
+    "LanguageCode": "ZH-CN",
+    "Name": "防护"
+  },
+  {
+    "TalentLocalizationId": 2079,
+    "TalentId": 173,
+    "LanguageCode": "KO-KR",
+    "Name": "프로텍트"
+  },
+  {
+    "TalentLocalizationId": 2080,
+    "TalentId": 182,
+    "LanguageCode": "JP-JP",
+    "Name": "ガーディアン"
+  },
+  {
+    "TalentLocalizationId": 2081,
+    "TalentId": 182,
+    "LanguageCode": "EN-GB",
+    "Name": "Protector"
+  },
+  {
+    "TalentLocalizationId": 2082,
+    "TalentId": 182,
+    "LanguageCode": "FR-FR",
+    "Name": "Bon génie"
+  },
+  {
+    "TalentLocalizationId": 2083,
+    "TalentId": 182,
+    "LanguageCode": "IT-IT",
+    "Name": "Protezione"
+  },
+  {
+    "TalentLocalizationId": 2084,
+    "TalentId": 182,
+    "LanguageCode": "DE-DE",
+    "Name": "Beschützer"
+  },
+  {
+    "TalentLocalizationId": 2085,
+    "TalentId": 182,
+    "LanguageCode": "ES-ES",
+    "Name": "Bienhechor"
+  },
+  {
+    "TalentLocalizationId": 2086,
+    "TalentId": 182,
+    "LanguageCode": "ZH-TW",
+    "Name": "守護者"
+  },
+  {
+    "TalentLocalizationId": 2087,
+    "TalentId": 182,
+    "LanguageCode": "ZH-CN",
+    "Name": "守护者"
+  },
+  {
+    "TalentLocalizationId": 2088,
+    "TalentId": 182,
+    "LanguageCode": "KO-KR",
+    "Name": "가디언"
+  },
+  {
+    "TalentLocalizationId": 2089,
+    "TalentId": 226,
+    "LanguageCode": "JP-JP",
+    "Name": "禁術"
+  },
+  {
+    "TalentLocalizationId": 2090,
+    "TalentId": 226,
+    "LanguageCode": "EN-GB",
+    "Name": "Heretic"
+  },
+  {
+    "TalentLocalizationId": 2091,
+    "TalentId": 226,
+    "LanguageCode": "FR-FR",
+    "Name": "Hérétique"
+  },
+  {
+    "TalentLocalizationId": 2092,
+    "TalentId": 226,
+    "LanguageCode": "IT-IT",
+    "Name": "Eresia"
+  },
+  {
+    "TalentLocalizationId": 2093,
+    "TalentId": 226,
+    "LanguageCode": "DE-DE",
+    "Name": "Ketzer"
+  },
+  {
+    "TalentLocalizationId": 2094,
+    "TalentId": 226,
+    "LanguageCode": "ES-ES",
+    "Name": "Hereje"
+  },
+  {
+    "TalentLocalizationId": 2095,
+    "TalentId": 226,
+    "LanguageCode": "ZH-TW",
+    "Name": "禁術"
+  },
+  {
+    "TalentLocalizationId": 2096,
+    "TalentId": 226,
+    "LanguageCode": "ZH-CN",
+    "Name": "禁术"
+  },
+  {
+    "TalentLocalizationId": 2097,
+    "TalentId": 226,
+    "LanguageCode": "KO-KR",
+    "Name": "금술"
+  },
+  {
+    "TalentLocalizationId": 2098,
+    "TalentId": 192,
+    "LanguageCode": "JP-JP",
+    "Name": "神秘"
+  },
+  {
+    "TalentLocalizationId": 2099,
+    "TalentId": 192,
+    "LanguageCode": "EN-GB",
+    "Name": "Mystic"
+  },
+  {
+    "TalentLocalizationId": 2100,
+    "TalentId": 192,
+    "LanguageCode": "FR-FR",
+    "Name": "Mystique"
+  },
+  {
+    "TalentLocalizationId": 2101,
+    "TalentId": 192,
+    "LanguageCode": "IT-IT",
+    "Name": "Misticismo"
+  },
+  {
+    "TalentLocalizationId": 2102,
+    "TalentId": 192,
+    "LanguageCode": "DE-DE",
+    "Name": "Mystiker"
+  },
+  {
+    "TalentLocalizationId": 2103,
+    "TalentId": 192,
+    "LanguageCode": "ES-ES",
+    "Name": "Místico"
+  },
+  {
+    "TalentLocalizationId": 2104,
+    "TalentId": 192,
+    "LanguageCode": "ZH-TW",
+    "Name": "神祕"
+  },
+  {
+    "TalentLocalizationId": 2105,
+    "TalentId": 192,
+    "LanguageCode": "ZH-CN",
+    "Name": "神秘"
+  },
+  {
+    "TalentLocalizationId": 2106,
+    "TalentId": 192,
+    "LanguageCode": "KO-KR",
+    "Name": "신비"
+  },
+  {
+    "TalentLocalizationId": 2107,
+    "TalentId": 175,
+    "LanguageCode": "JP-JP",
+    "Name": "賢者"
+  },
+  {
+    "TalentLocalizationId": 2108,
+    "TalentId": 175,
+    "LanguageCode": "EN-GB",
+    "Name": "Sage"
+  },
+  {
+    "TalentLocalizationId": 2109,
+    "TalentId": 175,
+    "LanguageCode": "FR-FR",
+    "Name": "Sage"
+  },
+  {
+    "TalentLocalizationId": 2110,
+    "TalentId": 175,
+    "LanguageCode": "IT-IT",
+    "Name": "Saggezza strategica"
+  },
+  {
+    "TalentLocalizationId": 2111,
+    "TalentId": 175,
+    "LanguageCode": "DE-DE",
+    "Name": "Weiser"
+  },
+  {
+    "TalentLocalizationId": 2112,
+    "TalentId": 175,
+    "LanguageCode": "ES-ES",
+    "Name": "Sabio"
+  },
+  {
+    "TalentLocalizationId": 2113,
+    "TalentId": 175,
+    "LanguageCode": "ZH-TW",
+    "Name": "賢者"
+  },
+  {
+    "TalentLocalizationId": 2114,
+    "TalentId": 175,
+    "LanguageCode": "ZH-CN",
+    "Name": "贤者"
+  },
+  {
+    "TalentLocalizationId": 2115,
+    "TalentId": 175,
+    "LanguageCode": "KO-KR",
+    "Name": "현자"
+  },
+  {
+    "TalentLocalizationId": 2116,
+    "TalentId": 204,
+    "LanguageCode": "JP-JP",
+    "Name": "絶望"
+  },
+  {
+    "TalentLocalizationId": 2117,
+    "TalentId": 204,
+    "LanguageCode": "EN-GB",
+    "Name": "Grump"
+  },
+  {
+    "TalentLocalizationId": 2118,
+    "TalentId": 204,
+    "LanguageCode": "FR-FR",
+    "Name": "Ronchonchon"
+  },
+  {
+    "TalentLocalizationId": 2119,
+    "TalentId": 204,
+    "LanguageCode": "IT-IT",
+    "Name": "Pessimismo"
+  },
+  {
+    "TalentLocalizationId": 2120,
+    "TalentId": 204,
+    "LanguageCode": "DE-DE",
+    "Name": "Miesepeter"
+  },
+  {
+    "TalentLocalizationId": 2121,
+    "TalentId": 204,
+    "LanguageCode": "ES-ES",
+    "Name": "Agorero"
+  },
+  {
+    "TalentLocalizationId": 2122,
+    "TalentId": 204,
+    "LanguageCode": "ZH-TW",
+    "Name": "絕望"
+  },
+  {
+    "TalentLocalizationId": 2123,
+    "TalentId": 204,
+    "LanguageCode": "ZH-CN",
+    "Name": "绝望"
+  },
+  {
+    "TalentLocalizationId": 2124,
+    "TalentId": 204,
+    "LanguageCode": "KO-KR",
+    "Name": "절망"
+  },
+  {
+    "TalentLocalizationId": 2125,
+    "TalentId": 183,
+    "LanguageCode": "JP-JP",
+    "Name": "ゴッドブレス"
+  },
+  {
+    "TalentLocalizationId": 2126,
+    "TalentId": 183,
+    "LanguageCode": "EN-GB",
+    "Name": "Breath Worker"
+  },
+  {
+    "TalentLocalizationId": 2127,
+    "TalentId": 183,
+    "LanguageCode": "FR-FR",
+    "Name": "Souffleteur"
+  },
+  {
+    "TalentLocalizationId": 2128,
+    "TalentId": 183,
+    "LanguageCode": "IT-IT",
+    "Name": "Varietà respiratoria"
+  },
+  {
+    "TalentLocalizationId": 2129,
+    "TalentId": 183,
+    "LanguageCode": "DE-DE",
+    "Name": "Himmlischer Haucher"
+  },
+  {
+    "TalentLocalizationId": 2130,
+    "TalentId": 183,
+    "LanguageCode": "ES-ES",
+    "Name": "Alentador fresco"
+  },
+  {
+    "TalentLocalizationId": 2131,
+    "TalentId": 183,
+    "LanguageCode": "ZH-TW",
+    "Name": "神之吐息"
+  },
+  {
+    "TalentLocalizationId": 2132,
+    "TalentId": 183,
+    "LanguageCode": "ZH-CN",
+    "Name": "神之吐息"
+  },
+  {
+    "TalentLocalizationId": 2133,
+    "TalentId": 183,
+    "LanguageCode": "KO-KR",
+    "Name": "갓 브레스"
+  },
+  {
+    "TalentLocalizationId": 2134,
+    "TalentId": 294,
+    "LanguageCode": "JP-JP",
+    "Name": "息じごく"
+  },
+  {
+    "TalentLocalizationId": 2135,
+    "TalentId": 294,
+    "LanguageCode": "EN-GB",
+    "Name": "Hellish Breather"
+  },
+  {
+    "TalentLocalizationId": 2136,
+    "TalentId": 294,
+    "LanguageCode": "FR-FR",
+    "Name": "Souffleur infernal"
+  },
+  {
+    "TalentLocalizationId": 2137,
+    "TalentId": 294,
+    "LanguageCode": "IT-IT",
+    "Name": "Respiro fatale"
+  },
+  {
+    "TalentLocalizationId": 2138,
+    "TalentId": 294,
+    "LanguageCode": "DE-DE",
+    "Name": "Infernalischer Haucher"
+  },
+  {
+    "TalentLocalizationId": 2139,
+    "TalentId": 294,
+    "LanguageCode": "ES-ES",
+    "Name": "Alentador malo"
+  },
+  {
+    "TalentLocalizationId": 2140,
+    "TalentId": 294,
+    "LanguageCode": "ZH-TW",
+    "Name": "地獄吐息"
+  },
+  {
+    "TalentLocalizationId": 2141,
+    "TalentId": 294,
+    "LanguageCode": "ZH-CN",
+    "Name": "地狱吐息"
+  },
+  {
+    "TalentLocalizationId": 2142,
+    "TalentId": 294,
+    "LanguageCode": "KO-KR",
+    "Name": "헬 브레스"
+  },
+  {
+    "TalentLocalizationId": 2143,
+    "TalentId": 211,
+    "LanguageCode": "JP-JP",
+    "Name": "守護神"
+  },
+  {
+    "TalentLocalizationId": 2144,
+    "TalentId": 211,
+    "LanguageCode": "EN-GB",
+    "Name": "Altruist"
+  },
+  {
+    "TalentLocalizationId": 2145,
+    "TalentId": 211,
+    "LanguageCode": "FR-FR",
+    "Name": "Altruiste"
+  },
+  {
+    "TalentLocalizationId": 2146,
+    "TalentId": 211,
+    "LanguageCode": "IT-IT",
+    "Name": "Altruismo"
+  },
+  {
+    "TalentLocalizationId": 2147,
+    "TalentId": 211,
+    "LanguageCode": "DE-DE",
+    "Name": "Altruist"
+  },
+  {
+    "TalentLocalizationId": 2148,
+    "TalentId": 211,
+    "LanguageCode": "ES-ES",
+    "Name": "Altruista"
+  },
+  {
+    "TalentLocalizationId": 2149,
+    "TalentId": 211,
+    "LanguageCode": "ZH-TW",
+    "Name": "守護神"
+  },
+  {
+    "TalentLocalizationId": 2150,
+    "TalentId": 211,
+    "LanguageCode": "ZH-CN",
+    "Name": "守护神"
+  },
+  {
+    "TalentLocalizationId": 2151,
+    "TalentId": 211,
+    "LanguageCode": "KO-KR",
+    "Name": "수호신"
+  },
+  {
+    "TalentLocalizationId": 2152,
+    "TalentId": 200,
+    "LanguageCode": "JP-JP",
+    "Name": "ディザスター"
+  },
+  {
+    "TalentLocalizationId": 2153,
+    "TalentId": 200,
+    "LanguageCode": "EN-GB",
+    "Name": "Walking Disaster"
+  },
+  {
+    "TalentLocalizationId": 2154,
+    "TalentId": 200,
+    "LanguageCode": "FR-FR",
+    "Name": "Désastre ambulant"
+  },
+  {
+    "TalentLocalizationId": 2155,
+    "TalentId": 200,
+    "LanguageCode": "IT-IT",
+    "Name": "Disastro ambulante"
+  },
+  {
+    "TalentLocalizationId": 2156,
+    "TalentId": 200,
+    "LanguageCode": "DE-DE",
+    "Name": "Wandelnde Katastrophe"
+  },
+  {
+    "TalentLocalizationId": 2157,
+    "TalentId": 200,
+    "LanguageCode": "ES-ES",
+    "Name": "Desastre con patas"
+  },
+  {
+    "TalentLocalizationId": 2158,
+    "TalentId": 200,
+    "LanguageCode": "ZH-TW",
+    "Name": "災厄"
+  },
+  {
+    "TalentLocalizationId": 2159,
+    "TalentId": 200,
+    "LanguageCode": "ZH-CN",
+    "Name": "灾难"
+  },
+  {
+    "TalentLocalizationId": 2160,
+    "TalentId": 200,
+    "LanguageCode": "KO-KR",
+    "Name": "디재스터"
+  },
+  {
+    "TalentLocalizationId": 2161,
+    "TalentId": 210,
+    "LanguageCode": "JP-JP",
+    "Name": "闘神"
+  },
+  {
+    "TalentLocalizationId": 2162,
+    "TalentId": 210,
+    "LanguageCode": "EN-GB",
+    "Name": "Warmonger"
+  },
+  {
+    "TalentLocalizationId": 2163,
+    "TalentId": 210,
+    "LanguageCode": "FR-FR",
+    "Name": "Va-t-en-guerre"
+  },
+  {
+    "TalentLocalizationId": 2164,
+    "TalentId": 210,
+    "LanguageCode": "IT-IT",
+    "Name": "Strapotere fisico"
+  },
+  {
+    "TalentLocalizationId": 2165,
+    "TalentId": 210,
+    "LanguageCode": "DE-DE",
+    "Name": "Kriegstreiber"
+  },
+  {
+    "TalentLocalizationId": 2166,
+    "TalentId": 210,
+    "LanguageCode": "ES-ES",
+    "Name": "Señor de la guerra"
+  },
+  {
+    "TalentLocalizationId": 2167,
+    "TalentId": 210,
+    "LanguageCode": "ZH-TW",
+    "Name": "鬥神"
+  },
+  {
+    "TalentLocalizationId": 2168,
+    "TalentId": 210,
+    "LanguageCode": "ZH-CN",
+    "Name": "斗神"
+  },
+  {
+    "TalentLocalizationId": 2169,
+    "TalentId": 210,
+    "LanguageCode": "KO-KR",
+    "Name": "투신"
+  },
+  {
+    "TalentLocalizationId": 2170,
+    "TalentId": 213,
+    "LanguageCode": "JP-JP",
+    "Name": "ターミネーター"
+  },
+  {
+    "TalentLocalizationId": 2171,
+    "TalentId": 213,
+    "LanguageCode": "EN-GB",
+    "Name": "Pest Controller"
+  },
+  {
+    "TalentLocalizationId": 2172,
+    "TalentId": 213,
+    "LanguageCode": "FR-FR",
+    "Name": "Éradicateur"
+  },
+  {
+    "TalentLocalizationId": 2173,
+    "TalentId": 213,
+    "LanguageCode": "IT-IT",
+    "Name": "Controllo mostruoso"
+  },
+  {
+    "TalentLocalizationId": 2174,
+    "TalentId": 213,
+    "LanguageCode": "DE-DE",
+    "Name": "Kammerjäger"
+  },
+  {
+    "TalentLocalizationId": 2175,
+    "TalentId": 213,
+    "LanguageCode": "ES-ES",
+    "Name": "Exterminador de plagas"
+  },
+  {
+    "TalentLocalizationId": 2176,
+    "TalentId": 213,
+    "LanguageCode": "ZH-TW",
+    "Name": "終結者"
+  },
+  {
+    "TalentLocalizationId": 2177,
+    "TalentId": 213,
+    "LanguageCode": "ZH-CN",
+    "Name": "终结者"
+  },
+  {
+    "TalentLocalizationId": 2178,
+    "TalentId": 213,
+    "LanguageCode": "KO-KR",
+    "Name": "터미네이터"
+  },
+  {
+    "TalentLocalizationId": 2179,
+    "TalentId": 189,
+    "LanguageCode": "JP-JP",
+    "Name": "武芸百般"
+  },
+  {
+    "TalentLocalizationId": 2180,
+    "TalentId": 189,
+    "LanguageCode": "EN-GB",
+    "Name": "Multidisciplinarian"
+  },
+  {
+    "TalentLocalizationId": 2181,
+    "TalentId": 189,
+    "LanguageCode": "FR-FR",
+    "Name": "Maître polyvalent"
+  },
+  {
+    "TalentLocalizationId": 2182,
+    "TalentId": 189,
+    "LanguageCode": "IT-IT",
+    "Name": "Multidisciplina"
+  },
+  {
+    "TalentLocalizationId": 2183,
+    "TalentId": 189,
+    "LanguageCode": "DE-DE",
+    "Name": "Universalgenie"
+  },
+  {
+    "TalentLocalizationId": 2184,
+    "TalentId": 189,
+    "LanguageCode": "ES-ES",
+    "Name": "Multidisciplinar"
+  },
+  {
+    "TalentLocalizationId": 2185,
+    "TalentId": 189,
+    "LanguageCode": "ZH-TW",
+    "Name": "精通武藝"
+  },
+  {
+    "TalentLocalizationId": 2186,
+    "TalentId": 189,
+    "LanguageCode": "ZH-CN",
+    "Name": "精通武艺"
+  },
+  {
+    "TalentLocalizationId": 2187,
+    "TalentId": 189,
+    "LanguageCode": "KO-KR",
+    "Name": "무예 백반"
+  },
+  {
+    "TalentLocalizationId": 2188,
+    "TalentId": 145,
+    "LanguageCode": "JP-JP",
+    "Name": "神舞"
+  },
+  {
+    "TalentLocalizationId": 2189,
+    "TalentId": 145,
+    "LanguageCode": "EN-GB",
+    "Name": "Rug Cutter"
+  },
+  {
+    "TalentLocalizationId": 2190,
+    "TalentId": 145,
+    "LanguageCode": "FR-FR",
+    "Name": "Artiste divin"
+  },
+  {
+    "TalentLocalizationId": 2191,
+    "TalentId": 145,
+    "LanguageCode": "IT-IT",
+    "Name": "Arte divina"
+  },
+  {
+    "TalentLocalizationId": 2192,
+    "TalentId": 145,
+    "LanguageCode": "DE-DE",
+    "Name": "Artist"
+  },
+  {
+    "TalentLocalizationId": 2193,
+    "TalentId": 145,
+    "LanguageCode": "ES-ES",
+    "Name": "Artes divinas"
+  },
+  {
+    "TalentLocalizationId": 2194,
+    "TalentId": 145,
+    "LanguageCode": "ZH-TW",
+    "Name": "神藝"
+  },
+  {
+    "TalentLocalizationId": 2195,
+    "TalentId": 145,
+    "LanguageCode": "ZH-CN",
+    "Name": "神艺"
+  },
+  {
+    "TalentLocalizationId": 2196,
+    "TalentId": 145,
+    "LanguageCode": "KO-KR",
+    "Name": "신예"
+  },
+  {
+    "TalentLocalizationId": 2197,
+    "TalentId": 190,
+    "LanguageCode": "JP-JP",
+    "Name": "てんのめぐみ"
+  },
+  {
+    "TalentLocalizationId": 2198,
+    "TalentId": 190,
+    "LanguageCode": "EN-GB",
+    "Name": "Rainmaker"
+  },
+  {
+    "TalentLocalizationId": 2199,
+    "TalentId": 190,
+    "LanguageCode": "FR-FR",
+    "Name": "Faiseur de pluie"
+  },
+  {
+    "TalentLocalizationId": 2200,
+    "TalentId": 190,
+    "LanguageCode": "IT-IT",
+    "Name": "Pioggia buona"
+  },
+  {
+    "TalentLocalizationId": 2201,
+    "TalentId": 190,
+    "LanguageCode": "DE-DE",
+    "Name": "Regenmacher"
+  },
+  {
+    "TalentLocalizationId": 2202,
+    "TalentId": 190,
+    "LanguageCode": "ES-ES",
+    "Name": "Chaparrón"
+  },
+  {
+    "TalentLocalizationId": 2203,
+    "TalentId": 190,
+    "LanguageCode": "ZH-TW",
+    "Name": "天賜恩惠"
+  },
+  {
+    "TalentLocalizationId": 2204,
+    "TalentId": 190,
+    "LanguageCode": "ZH-CN",
+    "Name": "天之恩惠"
+  },
+  {
+    "TalentLocalizationId": 2205,
+    "TalentId": 190,
+    "LanguageCode": "KO-KR",
+    "Name": "하늘의 은혜"
+  },
+  {
+    "TalentLocalizationId": 2206,
+    "TalentId": 191,
+    "LanguageCode": "JP-JP",
+    "Name": "皇帝"
+  },
+  {
+    "TalentLocalizationId": 2207,
+    "TalentId": 191,
+    "LanguageCode": "EN-GB",
+    "Name": "Sovereign"
+  },
+  {
+    "TalentLocalizationId": 2208,
+    "TalentId": 191,
+    "LanguageCode": "FR-FR",
+    "Name": "Souverain"
+  },
+  {
+    "TalentLocalizationId": 2209,
+    "TalentId": 191,
+    "LanguageCode": "IT-IT",
+    "Name": "Sovranità"
+  },
+  {
+    "TalentLocalizationId": 2210,
+    "TalentId": 191,
+    "LanguageCode": "DE-DE",
+    "Name": "Souverän"
+  },
+  {
+    "TalentLocalizationId": 2211,
+    "TalentId": 191,
+    "LanguageCode": "ES-ES",
+    "Name": "Soberano"
+  },
+  {
+    "TalentLocalizationId": 2212,
+    "TalentId": 191,
+    "LanguageCode": "ZH-TW",
+    "Name": "皇帝"
+  },
+  {
+    "TalentLocalizationId": 2213,
+    "TalentId": 191,
+    "LanguageCode": "ZH-CN",
+    "Name": "皇帝"
+  },
+  {
+    "TalentLocalizationId": 2214,
+    "TalentId": 191,
+    "LanguageCode": "KO-KR",
+    "Name": "황제"
+  },
+  {
+    "TalentLocalizationId": 2215,
+    "TalentId": 295,
+    "LanguageCode": "JP-JP",
+    "Name": "暴君"
+  },
+  {
+    "TalentLocalizationId": 2216,
+    "TalentId": 295,
+    "LanguageCode": "EN-GB",
+    "Name": "Despot"
+  },
+  {
+    "TalentLocalizationId": 2217,
+    "TalentId": 295,
+    "LanguageCode": "FR-FR",
+    "Name": "Despote"
+  },
+  {
+    "TalentLocalizationId": 2218,
+    "TalentId": 295,
+    "LanguageCode": "IT-IT",
+    "Name": "Despota"
+  },
+  {
+    "TalentLocalizationId": 2219,
+    "TalentId": 295,
+    "LanguageCode": "DE-DE",
+    "Name": "Tyrann"
+  },
+  {
+    "TalentLocalizationId": 2220,
+    "TalentId": 295,
+    "LanguageCode": "ES-ES",
+    "Name": "Déspota"
+  },
+  {
+    "TalentLocalizationId": 2221,
+    "TalentId": 295,
+    "LanguageCode": "ZH-TW",
+    "Name": "暴君"
+  },
+  {
+    "TalentLocalizationId": 2222,
+    "TalentId": 295,
+    "LanguageCode": "ZH-CN",
+    "Name": "暴君"
+  },
+  {
+    "TalentLocalizationId": 2223,
+    "TalentId": 295,
+    "LanguageCode": "KO-KR",
+    "Name": "폭군"
+  },
+  {
+    "TalentLocalizationId": 2224,
+    "TalentId": 296,
+    "LanguageCode": "JP-JP",
+    "Name": "仙術"
+  },
+  {
+    "TalentLocalizationId": 2225,
+    "TalentId": 296,
+    "LanguageCode": "EN-GB",
+    "Name": "Guru"
+  },
+  {
+    "TalentLocalizationId": 2226,
+    "TalentId": 296,
+    "LanguageCode": "FR-FR",
+    "Name": "Chamane"
+  },
+  {
+    "TalentLocalizationId": 2227,
+    "TalentId": 296,
+    "LanguageCode": "IT-IT",
+    "Name": "Arte eremitica"
+  },
+  {
+    "TalentLocalizationId": 2228,
+    "TalentId": 296,
+    "LanguageCode": "DE-DE",
+    "Name": "Zauberkünstler"
+  },
+  {
+    "TalentLocalizationId": 2229,
+    "TalentId": 296,
+    "LanguageCode": "ES-ES",
+    "Name": "Artes perpetuas"
+  },
+  {
+    "TalentLocalizationId": 2230,
+    "TalentId": 296,
+    "LanguageCode": "ZH-TW",
+    "Name": "仙術"
+  },
+  {
+    "TalentLocalizationId": 2231,
+    "TalentId": 296,
+    "LanguageCode": "ZH-CN",
+    "Name": "仙术"
+  },
+  {
+    "TalentLocalizationId": 2232,
+    "TalentId": 296,
+    "LanguageCode": "KO-KR",
+    "Name": "선술"
+  },
+  {
+    "TalentLocalizationId": 2233,
+    "TalentId": 297,
+    "LanguageCode": "JP-JP",
+    "Name": "戦鬼"
+  },
+  {
+    "TalentLocalizationId": 2234,
+    "TalentId": 297,
+    "LanguageCode": "EN-GB",
+    "Name": "Berserker"
+  },
+  {
+    "TalentLocalizationId": 2235,
+    "TalentId": 297,
+    "LanguageCode": "FR-FR",
+    "Name": "Démon guerrier"
+  },
+  {
+    "TalentLocalizationId": 2236,
+    "TalentId": 297,
+    "LanguageCode": "IT-IT",
+    "Name": "Forsennato"
+  },
+  {
+    "TalentLocalizationId": 2237,
+    "TalentId": 297,
+    "LanguageCode": "DE-DE",
+    "Name": "Kriegerseele"
+  },
+  {
+    "TalentLocalizationId": 2238,
+    "TalentId": 297,
+    "LanguageCode": "ES-ES",
+    "Name": "Devastación"
+  },
+  {
+    "TalentLocalizationId": 2239,
+    "TalentId": 297,
+    "LanguageCode": "ZH-TW",
+    "Name": "戰鬼"
+  },
+  {
+    "TalentLocalizationId": 2240,
+    "TalentId": 297,
+    "LanguageCode": "ZH-CN",
+    "Name": "战鬼"
+  },
+  {
+    "TalentLocalizationId": 2241,
+    "TalentId": 297,
+    "LanguageCode": "KO-KR",
+    "Name": "전귀"
+  },
+  {
+    "TalentLocalizationId": 2242,
+    "TalentId": 298,
+    "LanguageCode": "JP-JP",
+    "Name": "海帝"
+  },
+  {
+    "TalentLocalizationId": 2243,
+    "TalentId": 298,
+    "LanguageCode": "EN-GB",
+    "Name": "Monarch Marine"
+  },
+  {
+    "TalentLocalizationId": 2244,
+    "TalentId": 298,
+    "LanguageCode": "FR-FR",
+    "Name": "Souverain des mers"
+  },
+  {
+    "TalentLocalizationId": 2245,
+    "TalentId": 298,
+    "LanguageCode": "IT-IT",
+    "Name": "Re dei mari"
+  },
+  {
+    "TalentLocalizationId": 2246,
+    "TalentId": 298,
+    "LanguageCode": "DE-DE",
+    "Name": "Gebieter der See"
+  },
+  {
+    "TalentLocalizationId": 2247,
+    "TalentId": 298,
+    "LanguageCode": "ES-ES",
+    "Name": "Gobernante de los mares"
+  },
+  {
+    "TalentLocalizationId": 2248,
+    "TalentId": 298,
+    "LanguageCode": "ZH-TW",
+    "Name": "海王"
+  },
+  {
+    "TalentLocalizationId": 2249,
+    "TalentId": 298,
+    "LanguageCode": "ZH-CN",
+    "Name": "海王"
+  },
+  {
+    "TalentLocalizationId": 2250,
+    "TalentId": 298,
+    "LanguageCode": "KO-KR",
+    "Name": "해왕"
+  },
+  {
+    "TalentLocalizationId": 2251,
+    "TalentId": 299,
+    "LanguageCode": "JP-JP",
+    "Name": "神獣カシャル"
+  },
+  {
+    "TalentLocalizationId": 2252,
+    "TalentId": 299,
+    "LanguageCode": "EN-GB",
+    "Name": "The Mono-Pod"
+  },
+  {
+    "TalentLocalizationId": 2253,
+    "TalentId": 299,
+    "LanguageCode": "FR-FR",
+    "Name": "Tridelfis"
+  },
+  {
+    "TalentLocalizationId": 2254,
+    "TalentId": 299,
+    "LanguageCode": "IT-IT",
+    "Name": "Trelfini"
+  },
+  {
+    "TalentLocalizationId": 2255,
+    "TalentId": 299,
+    "LanguageCode": "DE-DE",
+    "Name": "Dealfina"
+  },
+  {
+    "TalentLocalizationId": 2256,
+    "TalentId": 299,
+    "LanguageCode": "ES-ES",
+    "Name": "trícetos"
+  },
+  {
+    "TalentLocalizationId": 2257,
+    "TalentId": 299,
+    "LanguageCode": "ZH-TW",
+    "Name": "神獸卡夏爾"
+  },
+  {
+    "TalentLocalizationId": 2258,
+    "TalentId": 299,
+    "LanguageCode": "ZH-CN",
+    "Name": "神兽卡夏尔"
+  },
+  {
+    "TalentLocalizationId": 2259,
+    "TalentId": 299,
+    "LanguageCode": "KO-KR",
+    "Name": "신수 카샬"
+  },
+  {
+    "TalentLocalizationId": 2260,
+    "TalentId": 300,
+    "LanguageCode": "JP-JP",
+    "Name": "屍騎軍王ゾルデ"
+  },
+  {
+    "TalentLocalizationId": 2261,
+    "TalentId": 300,
+    "LanguageCode": "EN-GB",
+    "Name": "Tyriant"
+  },
+  {
+    "TalentLocalizationId": 2262,
+    "TalentId": 300,
+    "LanguageCode": "FR-FR",
+    "Name": "Désincarnatus"
+  },
+  {
+    "TalentLocalizationId": 2263,
+    "TalentId": 300,
+    "LanguageCode": "IT-IT",
+    "Name": "Tynnar"
+  },
+  {
+    "TalentLocalizationId": 2264,
+    "TalentId": 300,
+    "LanguageCode": "DE-DE",
+    "Name": "Rigor"
+  },
+  {
+    "TalentLocalizationId": 2265,
+    "TalentId": 300,
+    "LanguageCode": "ES-ES",
+    "Name": "Tiriano"
+  },
+  {
+    "TalentLocalizationId": 2266,
+    "TalentId": 300,
+    "LanguageCode": "ZH-TW",
+    "Name": "屍騎軍王佐爾殆"
+  },
+  {
+    "TalentLocalizationId": 2267,
+    "TalentId": 300,
+    "LanguageCode": "ZH-CN",
+    "Name": "尸骑军王佐尔德"
+  },
+  {
+    "TalentLocalizationId": 2268,
+    "TalentId": 300,
+    "LanguageCode": "KO-KR",
+    "Name": "시기군왕 졸데"
+  },
+  {
+    "TalentLocalizationId": 2269,
+    "TalentId": 301,
+    "LanguageCode": "JP-JP",
+    "Name": "覇海軍王ジャコラ"
+  },
+  {
+    "TalentLocalizationId": 2270,
+    "TalentId": 301,
+    "LanguageCode": "EN-GB",
+    "Name": "Alizarin"
+  },
+  {
+    "TalentLocalizationId": 2271,
+    "TalentId": 301,
+    "LanguageCode": "FR-FR",
+    "Name": "Salamandrin"
+  },
+  {
+    "TalentLocalizationId": 2272,
+    "TalentId": 301,
+    "LanguageCode": "IT-IT",
+    "Name": "Marvagio"
+  },
+  {
+    "TalentLocalizationId": 2273,
+    "TalentId": 301,
+    "LanguageCode": "DE-DE",
+    "Name": "Molchior"
+  },
+  {
+    "TalentLocalizationId": 2274,
+    "TalentId": 301,
+    "LanguageCode": "ES-ES",
+    "Name": "Alizarino"
+  },
+  {
+    "TalentLocalizationId": 2275,
+    "TalentId": 301,
+    "LanguageCode": "ZH-TW",
+    "Name": "霸海軍王迦寇拉"
+  },
+  {
+    "TalentLocalizationId": 2276,
+    "TalentId": 301,
+    "LanguageCode": "ZH-CN",
+    "Name": "霸海军王迦寇拉"
+  },
+  {
+    "TalentLocalizationId": 2277,
+    "TalentId": 301,
+    "LanguageCode": "KO-KR",
+    "Name": "패해군왕 자코라"
+  },
+  {
+    "TalentLocalizationId": 2278,
+    "TalentId": 302,
+    "LanguageCode": "JP-JP",
+    "Name": "妖魔軍王ブギー"
+  },
+  {
+    "TalentLocalizationId": 2279,
+    "TalentId": 302,
+    "LanguageCode": "EN-GB",
+    "Name": "Booga"
+  },
+  {
+    "TalentLocalizationId": 2280,
+    "TalentId": 302,
+    "LanguageCode": "FR-FR",
+    "Name": "Crassius"
+  },
+  {
+    "TalentLocalizationId": 2281,
+    "TalentId": 302,
+    "LanguageCode": "IT-IT",
+    "Name": "Bugah"
+  },
+  {
+    "TalentLocalizationId": 2282,
+    "TalentId": 302,
+    "LanguageCode": "DE-DE",
+    "Name": "Bughi"
+  },
+  {
+    "TalentLocalizationId": 2283,
+    "TalentId": 302,
+    "LanguageCode": "ES-ES",
+    "Name": "Buga"
+  },
+  {
+    "TalentLocalizationId": 2284,
+    "TalentId": 302,
+    "LanguageCode": "ZH-TW",
+    "Name": "妖魔軍王布基"
+  },
+  {
+    "TalentLocalizationId": 2285,
+    "TalentId": 302,
+    "LanguageCode": "ZH-CN",
+    "Name": "妖魔军王布基"
+  },
+  {
+    "TalentLocalizationId": 2286,
+    "TalentId": 302,
+    "LanguageCode": "KO-KR",
+    "Name": "요마군왕 부기"
+  },
+  {
+    "TalentLocalizationId": 2287,
+    "TalentId": 303,
+    "LanguageCode": "JP-JP",
+    "Name": "鉄鬼軍王キラゴルド"
+  },
+  {
+    "TalentLocalizationId": 2288,
+    "TalentId": 303,
+    "LanguageCode": "EN-GB",
+    "Name": "Gyldygga"
+  },
+  {
+    "TalentLocalizationId": 2289,
+    "TalentId": 303,
+    "LanguageCode": "FR-FR",
+    "Name": "Gyldora"
+  },
+  {
+    "TalentLocalizationId": 2290,
+    "TalentId": 303,
+    "LanguageCode": "IT-IT",
+    "Name": "Horus"
+  },
+  {
+    "TalentLocalizationId": 2291,
+    "TalentId": 303,
+    "LanguageCode": "DE-DE",
+    "Name": "Gylda"
+  },
+  {
+    "TalentLocalizationId": 2292,
+    "TalentId": 303,
+    "LanguageCode": "ES-ES",
+    "Name": "Guíldiga"
+  },
+  {
+    "TalentLocalizationId": 2293,
+    "TalentId": 303,
+    "LanguageCode": "ZH-TW",
+    "Name": "鐵鬼軍王齊拉格德"
+  },
+  {
+    "TalentLocalizationId": 2294,
+    "TalentId": 303,
+    "LanguageCode": "ZH-CN",
+    "Name": "铁鬼军王齐拉格尔德"
+  },
+  {
+    "TalentLocalizationId": 2295,
+    "TalentId": 303,
+    "LanguageCode": "KO-KR",
+    "Name": "철귀군왕 키라골드"
+  },
+  {
+    "TalentLocalizationId": 2296,
+    "TalentId": 304,
+    "LanguageCode": "JP-JP",
+    "Name": "邪竜軍王ガリンガ"
+  },
+  {
+    "TalentLocalizationId": 2297,
+    "TalentId": 304,
+    "LanguageCode": "EN-GB",
+    "Name": "Indignus"
+  },
+  {
+    "TalentLocalizationId": 2298,
+    "TalentId": 304,
+    "LanguageCode": "FR-FR",
+    "Name": "Indignus"
+  },
+  {
+    "TalentLocalizationId": 2299,
+    "TalentId": 304,
+    "LanguageCode": "IT-IT",
+    "Name": "Indignus"
+  },
+  {
+    "TalentLocalizationId": 2300,
+    "TalentId": 304,
+    "LanguageCode": "DE-DE",
+    "Name": "Indignus"
+  },
+  {
+    "TalentLocalizationId": 2301,
+    "TalentId": 304,
+    "LanguageCode": "ES-ES",
+    "Name": "Indignus"
+  },
+  {
+    "TalentLocalizationId": 2302,
+    "TalentId": 304,
+    "LanguageCode": "ZH-TW",
+    "Name": "邪龍軍王戈林加"
+  },
+  {
+    "TalentLocalizationId": 2303,
+    "TalentId": 304,
+    "LanguageCode": "ZH-CN",
+    "Name": "邪龙军王戈林加"
+  },
+  {
+    "TalentLocalizationId": 2304,
+    "TalentId": 304,
+    "LanguageCode": "KO-KR",
+    "Name": "사룡군왕 가린가"
+  },
+  {
+    "TalentLocalizationId": 2305,
+    "TalentId": 305,
+    "LanguageCode": "JP-JP",
+    "Name": "はくりゅうおう"
+  },
+  {
+    "TalentLocalizationId": 2306,
+    "TalentId": 305,
+    "LanguageCode": "EN-GB",
+    "Name": "Alabast Dragon"
+  },
+  {
+    "TalentLocalizationId": 2307,
+    "TalentId": 305,
+    "LanguageCode": "FR-FR",
+    "Name": "Dragon d'albâtre"
+  },
+  {
+    "TalentLocalizationId": 2308,
+    "TalentId": 305,
+    "LanguageCode": "IT-IT",
+    "Name": "Dragobastro"
+  },
+  {
+    "TalentLocalizationId": 2309,
+    "TalentId": 305,
+    "LanguageCode": "DE-DE",
+    "Name": "Alabasterdrache"
+  },
+  {
+    "TalentLocalizationId": 2310,
+    "TalentId": 305,
+    "LanguageCode": "ES-ES",
+    "Name": "dracoalabastro"
+  },
+  {
+    "TalentLocalizationId": 2311,
+    "TalentId": 305,
+    "LanguageCode": "ZH-TW",
+    "Name": "白龍王"
+  },
+  {
+    "TalentLocalizationId": 2312,
+    "TalentId": 305,
+    "LanguageCode": "ZH-CN",
+    "Name": "白龙王"
+  },
+  {
+    "TalentLocalizationId": 2313,
+    "TalentId": 305,
+    "LanguageCode": "KO-KR",
+    "Name": "백룡왕"
+  },
+  {
+    "TalentLocalizationId": 2314,
+    "TalentId": 306,
+    "LanguageCode": "JP-JP",
+    "Name": "魔戦士ルギウス"
+  },
+  {
+    "TalentLocalizationId": 2315,
+    "TalentId": 306,
+    "LanguageCode": "EN-GB",
+    "Name": "Gize the Red"
+  },
+  {
+    "TalentLocalizationId": 2316,
+    "TalentId": 306,
+    "LanguageCode": "FR-FR",
+    "Name": "Lugius"
+  },
+  {
+    "TalentLocalizationId": 2317,
+    "TalentId": 306,
+    "LanguageCode": "IT-IT",
+    "Name": "Geuse"
+  },
+  {
+    "TalentLocalizationId": 2318,
+    "TalentId": 306,
+    "LanguageCode": "DE-DE",
+    "Name": "Geuse der Gepanzerte"
+  },
+  {
+    "TalentLocalizationId": 2319,
+    "TalentId": 306,
+    "LanguageCode": "ES-ES",
+    "Name": "Geuse, el Armado"
+  },
+  {
+    "TalentLocalizationId": 2320,
+    "TalentId": 306,
+    "LanguageCode": "ZH-TW",
+    "Name": "魔戰士路基烏斯"
+  },
+  {
+    "TalentLocalizationId": 2321,
+    "TalentId": 306,
+    "LanguageCode": "ZH-CN",
+    "Name": "魔战士路基乌斯"
+  },
+  {
+    "TalentLocalizationId": 2322,
+    "TalentId": 306,
+    "LanguageCode": "KO-KR",
+    "Name": "마전사 루기우스"
+  },
+  {
+    "TalentLocalizationId": 2323,
+    "TalentId": 307,
+    "LanguageCode": "JP-JP",
+    "Name": "グルゴーマ"
+  },
+  {
+    "TalentLocalizationId": 2324,
+    "TalentId": 307,
+    "LanguageCode": "EN-GB",
+    "Name": "Thespidor"
+  },
+  {
+    "TalentLocalizationId": 2325,
+    "TalentId": 307,
+    "LanguageCode": "FR-FR",
+    "Name": "Bouffonas"
+  },
+  {
+    "TalentLocalizationId": 2326,
+    "TalentId": 307,
+    "LanguageCode": "IT-IT",
+    "Name": "Tragedicus"
+  },
+  {
+    "TalentLocalizationId": 2327,
+    "TalentId": 307,
+    "LanguageCode": "DE-DE",
+    "Name": "Thespidor"
+  },
+  {
+    "TalentLocalizationId": 2328,
+    "TalentId": 307,
+    "LanguageCode": "ES-ES",
+    "Name": "Mostrofiero"
+  },
+  {
+    "TalentLocalizationId": 2329,
+    "TalentId": 307,
+    "LanguageCode": "ZH-TW",
+    "Name": "古爾格瑪"
+  },
+  {
+    "TalentLocalizationId": 2330,
+    "TalentId": 307,
+    "LanguageCode": "ZH-CN",
+    "Name": "古尔格玛"
+  },
+  {
+    "TalentLocalizationId": 2331,
+    "TalentId": 307,
+    "LanguageCode": "KO-KR",
+    "Name": "구르고마"
+  },
+  {
+    "TalentLocalizationId": 2332,
+    "TalentId": 218,
+    "LanguageCode": "JP-JP",
+    "Name": "竜王"
+  },
+  {
+    "TalentLocalizationId": 2333,
+    "TalentId": 218,
+    "LanguageCode": "EN-GB",
+    "Name": "The Dragonlord"
+  },
+  {
+    "TalentLocalizationId": 2334,
+    "TalentId": 218,
+    "LanguageCode": "FR-FR",
+    "Name": "Lordragon"
+  },
+  {
+    "TalentLocalizationId": 2335,
+    "TalentId": 218,
+    "LanguageCode": "IT-IT",
+    "Name": "Dragonlord"
+  },
+  {
+    "TalentLocalizationId": 2336,
+    "TalentId": 218,
+    "LanguageCode": "DE-DE",
+    "Name": "Drachenfürst"
+  },
+  {
+    "TalentLocalizationId": 2337,
+    "TalentId": 218,
+    "LanguageCode": "ES-ES",
+    "Name": "Draconarius real"
+  },
+  {
+    "TalentLocalizationId": 2338,
+    "TalentId": 218,
+    "LanguageCode": "ZH-TW",
+    "Name": "極龍王"
+  },
+  {
+    "TalentLocalizationId": 2339,
+    "TalentId": 218,
+    "LanguageCode": "ZH-CN",
+    "Name": "极龙王"
+  },
+  {
+    "TalentLocalizationId": 2340,
+    "TalentId": 218,
+    "LanguageCode": "KO-KR",
+    "Name": "용왕"
+  },
+  {
+    "TalentLocalizationId": 2341,
+    "TalentId": 237,
+    "LanguageCode": "JP-JP",
+    "Name": "ハーゴン"
+  },
+  {
+    "TalentLocalizationId": 2342,
+    "TalentId": 237,
+    "LanguageCode": "EN-GB",
+    "Name": "Hargon"
+  },
+  {
+    "TalentLocalizationId": 2343,
+    "TalentId": 237,
+    "LanguageCode": "FR-FR",
+    "Name": "Kaos"
+  },
+  {
+    "TalentLocalizationId": 2344,
+    "TalentId": 237,
+    "LanguageCode": "IT-IT",
+    "Name": "Hargon"
+  },
+  {
+    "TalentLocalizationId": 2345,
+    "TalentId": 237,
+    "LanguageCode": "DE-DE",
+    "Name": "Hargon"
+  },
+  {
+    "TalentLocalizationId": 2346,
+    "TalentId": 237,
+    "LanguageCode": "ES-ES",
+    "Name": "Hargon"
+  },
+  {
+    "TalentLocalizationId": 2347,
+    "TalentId": 237,
+    "LanguageCode": "ZH-TW",
+    "Name": "哈貢"
+  },
+  {
+    "TalentLocalizationId": 2348,
+    "TalentId": 237,
+    "LanguageCode": "ZH-CN",
+    "Name": "哈贡"
+  },
+  {
+    "TalentLocalizationId": 2349,
+    "TalentId": 237,
+    "LanguageCode": "KO-KR",
+    "Name": "하곤"
+  },
+  {
+    "TalentLocalizationId": 2350,
+    "TalentId": 229,
+    "LanguageCode": "JP-JP",
+    "Name": "シドー"
+  },
+  {
+    "TalentLocalizationId": 2351,
+    "TalentId": 229,
+    "LanguageCode": "EN-GB",
+    "Name": "Malroth"
+  },
+  {
+    "TalentLocalizationId": 2352,
+    "TalentId": 229,
+    "LanguageCode": "FR-FR",
+    "Name": "Malroth"
+  },
+  {
+    "TalentLocalizationId": 2353,
+    "TalentId": 229,
+    "LanguageCode": "IT-IT",
+    "Name": "Malroth"
+  },
+  {
+    "TalentLocalizationId": 2354,
+    "TalentId": 229,
+    "LanguageCode": "DE-DE",
+    "Name": "Malroth"
+  },
+  {
+    "TalentLocalizationId": 2355,
+    "TalentId": 229,
+    "LanguageCode": "ES-ES",
+    "Name": "Malroth"
+  },
+  {
+    "TalentLocalizationId": 2356,
+    "TalentId": 229,
+    "LanguageCode": "ZH-TW",
+    "Name": "席德"
+  },
+  {
+    "TalentLocalizationId": 2357,
+    "TalentId": 229,
+    "LanguageCode": "ZH-CN",
+    "Name": "席德"
+  },
+  {
+    "TalentLocalizationId": 2358,
+    "TalentId": 229,
+    "LanguageCode": "KO-KR",
+    "Name": "시도"
+  },
+  {
+    "TalentLocalizationId": 2359,
+    "TalentId": 202,
+    "LanguageCode": "JP-JP",
+    "Name": "エビルプリースト"
+  },
+  {
+    "TalentLocalizationId": 2360,
+    "TalentId": 202,
+    "LanguageCode": "EN-GB",
+    "Name": "Aamon"
+  },
+  {
+    "TalentLocalizationId": 2361,
+    "TalentId": 202,
+    "LanguageCode": "FR-FR",
+    "Name": "Aamon"
+  },
+  {
+    "TalentLocalizationId": 2362,
+    "TalentId": 202,
+    "LanguageCode": "IT-IT",
+    "Name": "Aamon"
+  },
+  {
+    "TalentLocalizationId": 2363,
+    "TalentId": 202,
+    "LanguageCode": "DE-DE",
+    "Name": "Aamon"
+  },
+  {
+    "TalentLocalizationId": 2364,
+    "TalentId": 202,
+    "LanguageCode": "ES-ES",
+    "Name": "Aamon"
+  },
+  {
+    "TalentLocalizationId": 2365,
+    "TalentId": 202,
+    "LanguageCode": "ZH-TW",
+    "Name": "邪惡神官"
+  },
+  {
+    "TalentLocalizationId": 2366,
+    "TalentId": 202,
+    "LanguageCode": "ZH-CN",
+    "Name": "邪恶神官"
+  },
+  {
+    "TalentLocalizationId": 2367,
+    "TalentId": 202,
+    "LanguageCode": "KO-KR",
+    "Name": "이블 프리스트"
+  },
+  {
+    "TalentLocalizationId": 2368,
+    "TalentId": 235,
+    "LanguageCode": "JP-JP",
+    "Name": "デスピサロ"
+  },
+  {
+    "TalentLocalizationId": 2369,
+    "TalentId": 235,
+    "LanguageCode": "EN-GB",
+    "Name": "Psaro the Manslayer"
+  },
+  {
+    "TalentLocalizationId": 2370,
+    "TalentId": 235,
+    "LanguageCode": "FR-FR",
+    "Name": "Psaro l'Exterminateur"
+  },
+  {
+    "TalentLocalizationId": 2371,
+    "TalentId": 235,
+    "LanguageCode": "IT-IT",
+    "Name": "Psaro il Massacratore"
+  },
+  {
+    "TalentLocalizationId": 2372,
+    "TalentId": 235,
+    "LanguageCode": "DE-DE",
+    "Name": "Psaro der Metzler"
+  },
+  {
+    "TalentLocalizationId": 2373,
+    "TalentId": 235,
+    "LanguageCode": "ES-ES",
+    "Name": "Psaro el Carnicero"
+  },
+  {
+    "TalentLocalizationId": 2374,
+    "TalentId": 235,
+    "LanguageCode": "ZH-TW",
+    "Name": "死亡皮薩羅"
+  },
+  {
+    "TalentLocalizationId": 2375,
+    "TalentId": 235,
+    "LanguageCode": "ZH-CN",
+    "Name": "死亡皮萨罗"
+  },
+  {
+    "TalentLocalizationId": 2376,
+    "TalentId": 235,
+    "LanguageCode": "KO-KR",
+    "Name": "데스 피사로"
+  },
+  {
+    "TalentLocalizationId": 2377,
+    "TalentId": 228,
+    "LanguageCode": "JP-JP",
+    "Name": "ゲマ"
+  },
+  {
+    "TalentLocalizationId": 2378,
+    "TalentId": 228,
+    "LanguageCode": "EN-GB",
+    "Name": "Bishop Ladja"
+  },
+  {
+    "TalentLocalizationId": 2379,
+    "TalentId": 228,
+    "LanguageCode": "FR-FR",
+    "Name": "Erebos le Fou"
+  },
+  {
+    "TalentLocalizationId": 2380,
+    "TalentId": 228,
+    "LanguageCode": "IT-IT",
+    "Name": "Pope Skriterioska"
+  },
+  {
+    "TalentLocalizationId": 2381,
+    "TalentId": 228,
+    "LanguageCode": "DE-DE",
+    "Name": "Bischof Slon"
+  },
+  {
+    "TalentLocalizationId": 2382,
+    "TalentId": 228,
+    "LanguageCode": "ES-ES",
+    "Name": "alfil Ladja"
+  },
+  {
+    "TalentLocalizationId": 2383,
+    "TalentId": 228,
+    "LanguageCode": "ZH-TW",
+    "Name": "蓋瑪"
+  },
+  {
+    "TalentLocalizationId": 2384,
+    "TalentId": 228,
+    "LanguageCode": "ZH-CN",
+    "Name": "盖玛"
+  },
+  {
+    "TalentLocalizationId": 2385,
+    "TalentId": 228,
+    "LanguageCode": "KO-KR",
+    "Name": "게마"
+  },
+  {
+    "TalentLocalizationId": 2386,
+    "TalentId": 308,
+    "LanguageCode": "JP-JP",
+    "Name": "イブール"
+  },
+  {
+    "TalentLocalizationId": 2387,
+    "TalentId": 308,
+    "LanguageCode": "EN-GB",
+    "Name": "King Korol"
+  },
+  {
+    "TalentLocalizationId": 2388,
+    "TalentId": 308,
+    "LanguageCode": "FR-FR",
+    "Name": "Roi Korol"
+  },
+  {
+    "TalentLocalizationId": 2389,
+    "TalentId": 308,
+    "LanguageCode": "IT-IT",
+    "Name": "Re Krocorov"
+  },
+  {
+    "TalentLocalizationId": 2390,
+    "TalentId": 308,
+    "LanguageCode": "DE-DE",
+    "Name": "König Korol"
+  },
+  {
+    "TalentLocalizationId": 2391,
+    "TalentId": 308,
+    "LanguageCode": "ES-ES",
+    "Name": "rey Korol"
+  },
+  {
+    "TalentLocalizationId": 2392,
+    "TalentId": 308,
+    "LanguageCode": "ZH-TW",
+    "Name": "伊布爾"
+  },
+  {
+    "TalentLocalizationId": 2393,
+    "TalentId": 308,
+    "LanguageCode": "ZH-CN",
+    "Name": "伊布尔"
+  },
+  {
+    "TalentLocalizationId": 2394,
+    "TalentId": 308,
+    "LanguageCode": "KO-KR",
+    "Name": "이블"
+  },
+  {
+    "TalentLocalizationId": 2395,
+    "TalentId": 239,
+    "LanguageCode": "JP-JP",
+    "Name": "ミルドラース"
+  },
+  {
+    "TalentLocalizationId": 2396,
+    "TalentId": 239,
+    "LanguageCode": "EN-GB",
+    "Name": "Nimzo"
+  },
+  {
+    "TalentLocalizationId": 2397,
+    "TalentId": 239,
+    "LanguageCode": "FR-FR",
+    "Name": "Nimzo"
+  },
+  {
+    "TalentLocalizationId": 2398,
+    "TalentId": 239,
+    "LanguageCode": "IT-IT",
+    "Name": "Nimzo"
+  },
+  {
+    "TalentLocalizationId": 2399,
+    "TalentId": 239,
+    "LanguageCode": "DE-DE",
+    "Name": "Nimzo"
+  },
+  {
+    "TalentLocalizationId": 2400,
+    "TalentId": 239,
+    "LanguageCode": "ES-ES",
+    "Name": "Nimzo"
+  },
+  {
+    "TalentLocalizationId": 2401,
+    "TalentId": 239,
+    "LanguageCode": "ZH-TW",
+    "Name": "米爾德拉斯"
+  },
+  {
+    "TalentLocalizationId": 2402,
+    "TalentId": 239,
+    "LanguageCode": "ZH-CN",
+    "Name": "米尔德拉斯"
+  },
+  {
+    "TalentLocalizationId": 2403,
+    "TalentId": 239,
+    "LanguageCode": "KO-KR",
+    "Name": "밀드라스"
+  },
+  {
+    "TalentLocalizationId": 2404,
+    "TalentId": 240,
+    "LanguageCode": "JP-JP",
+    "Name": "ムドー"
+  },
+  {
+    "TalentLocalizationId": 2405,
+    "TalentId": 240,
+    "LanguageCode": "EN-GB",
+    "Name": "Murdaw"
+  },
+  {
+    "TalentLocalizationId": 2406,
+    "TalentId": 240,
+    "LanguageCode": "FR-FR",
+    "Name": "Meurtor"
+  },
+  {
+    "TalentLocalizationId": 2407,
+    "TalentId": 240,
+    "LanguageCode": "IT-IT",
+    "Name": "Lacertow"
+  },
+  {
+    "TalentLocalizationId": 2408,
+    "TalentId": 240,
+    "LanguageCode": "DE-DE",
+    "Name": "Mordar"
+  },
+  {
+    "TalentLocalizationId": 2409,
+    "TalentId": 240,
+    "LanguageCode": "ES-ES",
+    "Name": "Murdaw"
+  },
+  {
+    "TalentLocalizationId": 2410,
+    "TalentId": 240,
+    "LanguageCode": "ZH-TW",
+    "Name": "姆多"
+  },
+  {
+    "TalentLocalizationId": 2411,
+    "TalentId": 240,
+    "LanguageCode": "ZH-CN",
+    "Name": "穆都"
+  },
+  {
+    "TalentLocalizationId": 2412,
+    "TalentId": 240,
+    "LanguageCode": "KO-KR",
+    "Name": "무도"
+  },
+  {
+    "TalentLocalizationId": 2413,
+    "TalentId": 234,
+    "LanguageCode": "JP-JP",
+    "Name": "デスタムーア"
+  },
+  {
+    "TalentLocalizationId": 2414,
+    "TalentId": 234,
+    "LanguageCode": "EN-GB",
+    "Name": "Mortamor"
+  },
+  {
+    "TalentLocalizationId": 2415,
+    "TalentId": 234,
+    "LanguageCode": "FR-FR",
+    "Name": "Mortamor"
+  },
+  {
+    "TalentLocalizationId": 2416,
+    "TalentId": 234,
+    "LanguageCode": "IT-IT",
+    "Name": "Moltomort"
+  },
+  {
+    "TalentLocalizationId": 2417,
+    "TalentId": 234,
+    "LanguageCode": "DE-DE",
+    "Name": "Mortamor"
+  },
+  {
+    "TalentLocalizationId": 2418,
+    "TalentId": 234,
+    "LanguageCode": "ES-ES",
+    "Name": "Mortamor"
+  },
+  {
+    "TalentLocalizationId": 2419,
+    "TalentId": 234,
+    "LanguageCode": "ZH-TW",
+    "Name": "德斯塔穆亞"
+  },
+  {
+    "TalentLocalizationId": 2420,
+    "TalentId": 234,
+    "LanguageCode": "ZH-CN",
+    "Name": "德斯塔穆亚"
+  },
+  {
+    "TalentLocalizationId": 2421,
+    "TalentId": 234,
+    "LanguageCode": "KO-KR",
+    "Name": "데스타무아"
+  },
+  {
+    "TalentLocalizationId": 2422,
+    "TalentId": 214,
+    "LanguageCode": "JP-JP",
+    "Name": "オルゴデミーラ"
+  },
+  {
+    "TalentLocalizationId": 2423,
+    "TalentId": 214,
+    "LanguageCode": "EN-GB",
+    "Name": "Orgodemir"
+  },
+  {
+    "TalentLocalizationId": 2424,
+    "TalentId": 214,
+    "LanguageCode": "FR-FR",
+    "Name": "Orgodémir"
+  },
+  {
+    "TalentLocalizationId": 2425,
+    "TalentId": 214,
+    "LanguageCode": "IT-IT",
+    "Name": "Granvert"
+  },
+  {
+    "TalentLocalizationId": 2426,
+    "TalentId": 214,
+    "LanguageCode": "DE-DE",
+    "Name": "Orgodemir"
+  },
+  {
+    "TalentLocalizationId": 2427,
+    "TalentId": 214,
+    "LanguageCode": "ES-ES",
+    "Name": "Orgodemir"
+  },
+  {
+    "TalentLocalizationId": 2428,
+    "TalentId": 214,
+    "LanguageCode": "ZH-TW",
+    "Name": "歐爾格‧德米勒"
+  },
+  {
+    "TalentLocalizationId": 2429,
+    "TalentId": 214,
+    "LanguageCode": "ZH-CN",
+    "Name": "欧尔格·德米勒"
+  },
+  {
+    "TalentLocalizationId": 2430,
+    "TalentId": 214,
+    "LanguageCode": "KO-KR",
+    "Name": "오르고 데미라"
+  },
+  {
+    "TalentLocalizationId": 2431,
+    "TalentId": 236,
+    "LanguageCode": "JP-JP",
+    "Name": "ドルマゲス"
+  },
+  {
+    "TalentLocalizationId": 2432,
+    "TalentId": 236,
+    "LanguageCode": "EN-GB",
+    "Name": "Dhoulmagus"
+  },
+  {
+    "TalentLocalizationId": 2433,
+    "TalentId": 236,
+    "LanguageCode": "FR-FR",
+    "Name": "Dhoulmagus"
+  },
+  {
+    "TalentLocalizationId": 2434,
+    "TalentId": 236,
+    "LanguageCode": "IT-IT",
+    "Name": "Dhoulmagus"
+  },
+  {
+    "TalentLocalizationId": 2435,
+    "TalentId": 236,
+    "LanguageCode": "DE-DE",
+    "Name": "Dhoulmagus"
+  },
+  {
+    "TalentLocalizationId": 2436,
+    "TalentId": 236,
+    "LanguageCode": "ES-ES",
+    "Name": "Dhoulmagus"
+  },
+  {
+    "TalentLocalizationId": 2437,
+    "TalentId": 236,
+    "LanguageCode": "ZH-TW",
+    "Name": "德爾瑪凱斯"
+  },
+  {
+    "TalentLocalizationId": 2438,
+    "TalentId": 236,
+    "LanguageCode": "ZH-CN",
+    "Name": "德尔玛凯斯"
+  },
+  {
+    "TalentLocalizationId": 2439,
+    "TalentId": 236,
+    "LanguageCode": "KO-KR",
+    "Name": "도르마게스"
+  },
+  {
+    "TalentLocalizationId": 2440,
+    "TalentId": 227,
+    "LanguageCode": "JP-JP",
+    "Name": "暗黒神ラプソーン"
+  },
+  {
+    "TalentLocalizationId": 2441,
+    "TalentId": 227,
+    "LanguageCode": "EN-GB",
+    "Name": "Rhapthorne"
+  },
+  {
+    "TalentLocalizationId": 2442,
+    "TalentId": 227,
+    "LanguageCode": "FR-FR",
+    "Name": "Rhapthorne"
+  },
+  {
+    "TalentLocalizationId": 2443,
+    "TalentId": 227,
+    "LanguageCode": "IT-IT",
+    "Name": "Rhapthorne"
+  },
+  {
+    "TalentLocalizationId": 2444,
+    "TalentId": 227,
+    "LanguageCode": "DE-DE",
+    "Name": "Rhapthorne"
+  },
+  {
+    "TalentLocalizationId": 2445,
+    "TalentId": 227,
+    "LanguageCode": "ES-ES",
+    "Name": "Rhapthorne"
+  },
+  {
+    "TalentLocalizationId": 2446,
+    "TalentId": 227,
+    "LanguageCode": "ZH-TW",
+    "Name": "暗黑神拉普索恩"
+  },
+  {
+    "TalentLocalizationId": 2447,
+    "TalentId": 227,
+    "LanguageCode": "ZH-CN",
+    "Name": "暗黑神拉普索恩"
+  },
+  {
+    "TalentLocalizationId": 2448,
+    "TalentId": 227,
+    "LanguageCode": "KO-KR",
+    "Name": "암흑신 랩손"
+  },
+  {
+    "TalentLocalizationId": 2449,
+    "TalentId": 221,
+    "LanguageCode": "JP-JP",
+    "Name": "グレイナル"
+  },
+  {
+    "TalentLocalizationId": 2450,
+    "TalentId": 221,
+    "LanguageCode": "EN-GB",
+    "Name": "Greygnarl"
+  },
+  {
+    "TalentLocalizationId": 2451,
+    "TalentId": 221,
+    "LanguageCode": "FR-FR",
+    "Name": "Grizius"
+  },
+  {
+    "TalentLocalizationId": 2452,
+    "TalentId": 221,
+    "LanguageCode": "IT-IT",
+    "Name": "Dragriphon"
+  },
+  {
+    "TalentLocalizationId": 2453,
+    "TalentId": 221,
+    "LanguageCode": "DE-DE",
+    "Name": "Graugnarz"
+  },
+  {
+    "TalentLocalizationId": 2454,
+    "TalentId": 221,
+    "LanguageCode": "ES-ES",
+    "Name": "Dragris"
+  },
+  {
+    "TalentLocalizationId": 2455,
+    "TalentId": 221,
+    "LanguageCode": "ZH-TW",
+    "Name": "格雷納爾"
+  },
+  {
+    "TalentLocalizationId": 2456,
+    "TalentId": 221,
+    "LanguageCode": "ZH-CN",
+    "Name": "格雷纳尔"
+  },
+  {
+    "TalentLocalizationId": 2457,
+    "TalentId": 221,
+    "LanguageCode": "KO-KR",
+    "Name": "그레이날"
+  },
+  {
+    "TalentLocalizationId": 2458,
+    "TalentId": 223,
+    "LanguageCode": "JP-JP",
+    "Name": "闇竜バルボロス"
+  },
+  {
+    "TalentLocalizationId": 2459,
+    "TalentId": 223,
+    "LanguageCode": "EN-GB",
+    "Name": "Barbarus"
+  },
+  {
+    "TalentLocalizationId": 2460,
+    "TalentId": 223,
+    "LanguageCode": "FR-FR",
+    "Name": "Barbarus"
+  },
+  {
+    "TalentLocalizationId": 2461,
+    "TalentId": 223,
+    "LanguageCode": "IT-IT",
+    "Name": "Barbarus"
+  },
+  {
+    "TalentLocalizationId": 2462,
+    "TalentId": 223,
+    "LanguageCode": "DE-DE",
+    "Name": "Barbarus"
+  },
+  {
+    "TalentLocalizationId": 2463,
+    "TalentId": 223,
+    "LanguageCode": "ES-ES",
+    "Name": "Fafnir"
+  },
+  {
+    "TalentLocalizationId": 2464,
+    "TalentId": 223,
+    "LanguageCode": "ZH-TW",
+    "Name": "闇龍巴爾博羅斯"
+  },
+  {
+    "TalentLocalizationId": 2465,
+    "TalentId": 223,
+    "LanguageCode": "ZH-CN",
+    "Name": "暗龙巴尔波罗斯"
+  },
+  {
+    "TalentLocalizationId": 2466,
+    "TalentId": 223,
+    "LanguageCode": "KO-KR",
+    "Name": "암룡 바르바루스"
+  },
+  {
+    "TalentLocalizationId": 2467,
+    "TalentId": 233,
+    "LanguageCode": "JP-JP",
+    "Name": "堕天使エルギオス"
+  },
+  {
+    "TalentLocalizationId": 2468,
+    "TalentId": 233,
+    "LanguageCode": "EN-GB",
+    "Name": "Corvus"
+  },
+  {
+    "TalentLocalizationId": 2469,
+    "TalentId": 233,
+    "LanguageCode": "FR-FR",
+    "Name": "Corvus"
+  },
+  {
+    "TalentLocalizationId": 2470,
+    "TalentId": 233,
+    "LanguageCode": "IT-IT",
+    "Name": "Corvus"
+  },
+  {
+    "TalentLocalizationId": 2471,
+    "TalentId": 233,
+    "LanguageCode": "DE-DE",
+    "Name": "Corvus"
+  },
+  {
+    "TalentLocalizationId": 2472,
+    "TalentId": 233,
+    "LanguageCode": "ES-ES",
+    "Name": "Luzbel"
+  },
+  {
+    "TalentLocalizationId": 2473,
+    "TalentId": 233,
+    "LanguageCode": "ZH-TW",
+    "Name": "墮天使艾爾吉奧斯"
+  },
+  {
+    "TalentLocalizationId": 2474,
+    "TalentId": 233,
+    "LanguageCode": "ZH-CN",
+    "Name": "堕天使艾尔吉奥斯"
+  },
+  {
+    "TalentLocalizationId": 2475,
+    "TalentId": 233,
+    "LanguageCode": "KO-KR",
+    "Name": "타락천사 엘기오스"
+  },
+  {
+    "TalentLocalizationId": 2476,
+    "TalentId": 231,
+    "LanguageCode": "JP-JP",
+    "Name": "守護者ラズバーン"
+  },
+  {
+    "TalentLocalizationId": 2477,
+    "TalentId": 231,
+    "LanguageCode": "EN-GB",
+    "Name": "Razerburn"
+  },
+  {
+    "TalentLocalizationId": 2478,
+    "TalentId": 231,
+    "LanguageCode": "FR-FR",
+    "Name": "Razban"
+  },
+  {
+    "TalentLocalizationId": 2479,
+    "TalentId": 231,
+    "LanguageCode": "IT-IT",
+    "Name": "Razban"
+  },
+  {
+    "TalentLocalizationId": 2480,
+    "TalentId": 231,
+    "LanguageCode": "DE-DE",
+    "Name": "Rasoban"
+  },
+  {
+    "TalentLocalizationId": 2481,
+    "TalentId": 231,
+    "LanguageCode": "ES-ES",
+    "Name": "Magmanio"
+  },
+  {
+    "TalentLocalizationId": 2482,
+    "TalentId": 231,
+    "LanguageCode": "ZH-TW",
+    "Name": "守護者拉茲巴恩"
+  },
+  {
+    "TalentLocalizationId": 2483,
+    "TalentId": 231,
+    "LanguageCode": "ZH-CN",
+    "Name": "守护者拉祖巴恩"
+  },
+  {
+    "TalentLocalizationId": 2484,
+    "TalentId": 231,
+    "LanguageCode": "KO-KR",
+    "Name": "수호자 라즈번"
+  },
+  {
+    "TalentLocalizationId": 2485,
+    "TalentId": 241,
+    "LanguageCode": "JP-JP",
+    "Name": "冥獣王ネルゲル"
+  },
+  {
+    "TalentLocalizationId": 2486,
+    "TalentId": 241,
+    "LanguageCode": "EN-GB",
+    "Name": "Nelgel the Netherfiend"
+  },
+  {
+    "TalentLocalizationId": 2487,
+    "TalentId": 241,
+    "LanguageCode": "FR-FR",
+    "Name": "Infernal Nelgel"
+  },
+  {
+    "TalentLocalizationId": 2488,
+    "TalentId": 241,
+    "LanguageCode": "IT-IT",
+    "Name": "Irgel l'Inferdemone"
+  },
+  {
+    "TalentLocalizationId": 2489,
+    "TalentId": 241,
+    "LanguageCode": "DE-DE",
+    "Name": "Nelgel der Niederträchtige"
+  },
+  {
+    "TalentLocalizationId": 2490,
+    "TalentId": 241,
+    "LanguageCode": "ES-ES",
+    "Name": "Nergel de las Tinieblas"
+  },
+  {
+    "TalentLocalizationId": 2491,
+    "TalentId": 241,
+    "LanguageCode": "ZH-TW",
+    "Name": "冥獸王內爾格爾"
+  },
+  {
+    "TalentLocalizationId": 2492,
+    "TalentId": 241,
+    "LanguageCode": "ZH-CN",
+    "Name": "冥兽王内尔格尔"
+  },
+  {
+    "TalentLocalizationId": 2493,
+    "TalentId": 241,
+    "LanguageCode": "KO-KR",
+    "Name": "명수왕 네르겔"
+  },
+  {
+    "TalentLocalizationId": 2494,
+    "TalentId": 238,
+    "LanguageCode": "JP-JP",
+    "Name": "魔軍司令ホメロス"
+  },
+  {
+    "TalentLocalizationId": 2495,
+    "TalentId": 238,
+    "LanguageCode": "EN-GB",
+    "Name": "Jasper Unbound"
+  },
+  {
+    "TalentLocalizationId": 2496,
+    "TalentId": 238,
+    "LanguageCode": "FR-FR",
+    "Name": "Jasper déchaîné"
+  },
+  {
+    "TalentLocalizationId": 2497,
+    "TalentId": 238,
+    "LanguageCode": "IT-IT",
+    "Name": "Malo Jago"
+  },
+  {
+    "TalentLocalizationId": 2498,
+    "TalentId": 238,
+    "LanguageCode": "DE-DE",
+    "Name": "General Euklas"
+  },
+  {
+    "TalentLocalizationId": 2499,
+    "TalentId": 238,
+    "LanguageCode": "ES-ES",
+    "Name": "Jaspe Desencadenado"
+  },
+  {
+    "TalentLocalizationId": 2500,
+    "TalentId": 238,
+    "LanguageCode": "ZH-TW",
+    "Name": "魔軍司令荷梅洛斯"
+  },
+  {
+    "TalentLocalizationId": 2501,
+    "TalentId": 238,
+    "LanguageCode": "ZH-CN",
+    "Name": "魔军司令荷梅洛斯"
+  },
+  {
+    "TalentLocalizationId": 2502,
+    "TalentId": 238,
+    "LanguageCode": "KO-KR",
+    "Name": "마군사령관 호메로스"
+  },
+  {
+    "TalentLocalizationId": 2503,
+    "TalentId": 232,
+    "LanguageCode": "JP-JP",
+    "Name": "大魔王ウルノーガ"
+  },
+  {
+    "TalentLocalizationId": 2504,
+    "TalentId": 232,
+    "LanguageCode": "EN-GB",
+    "Name": "Mordegon, Lord of Shadows"
+  },
+  {
+    "TalentLocalizationId": 2505,
+    "TalentId": 232,
+    "LanguageCode": "FR-FR",
+    "Name": "Mortégor"
+  },
+  {
+    "TalentLocalizationId": 2506,
+    "TalentId": 232,
+    "LanguageCode": "IT-IT",
+    "Name": "Mordegon"
+  },
+  {
+    "TalentLocalizationId": 2507,
+    "TalentId": 232,
+    "LanguageCode": "DE-DE",
+    "Name": "Fürst der Schatten Hagrimor"
+  },
+  {
+    "TalentLocalizationId": 2508,
+    "TalentId": 232,
+    "LanguageCode": "ES-ES",
+    "Name": "Mórdegon"
+  },
+  {
+    "TalentLocalizationId": 2509,
+    "TalentId": 232,
+    "LanguageCode": "ZH-TW",
+    "Name": "大魔王兀爾諾加"
+  },
+  {
+    "TalentLocalizationId": 2510,
+    "TalentId": 232,
+    "LanguageCode": "ZH-CN",
+    "Name": "大魔王乌尔诺加"
+  },
+  {
+    "TalentLocalizationId": 2511,
+    "TalentId": 232,
+    "LanguageCode": "KO-KR",
+    "Name": "대마왕 우르노가"
+  },
+  {
+    "TalentLocalizationId": 2512,
+    "TalentId": 230,
+    "LanguageCode": "JP-JP",
+    "Name": "邪神ニズゼルファ"
+  },
+  {
+    "TalentLocalizationId": 2513,
+    "TalentId": 230,
+    "LanguageCode": "EN-GB",
+    "Name": "Calasmos"
+  },
+  {
+    "TalentLocalizationId": 2514,
+    "TalentId": 230,
+    "LanguageCode": "FR-FR",
+    "Name": "Kalasmos"
+  },
+  {
+    "TalentLocalizationId": 2515,
+    "TalentId": 230,
+    "LanguageCode": "IT-IT",
+    "Name": "Calasmos"
+  },
+  {
+    "TalentLocalizationId": 2516,
+    "TalentId": 230,
+    "LanguageCode": "DE-DE",
+    "Name": "Khalasmos"
+  },
+  {
+    "TalentLocalizationId": 2517,
+    "TalentId": 230,
+    "LanguageCode": "ES-ES",
+    "Name": "Khalasmos"
+  },
+  {
+    "TalentLocalizationId": 2518,
+    "TalentId": 230,
+    "LanguageCode": "ZH-TW",
+    "Name": "邪神尼茲傑爾法"
+  },
+  {
+    "TalentLocalizationId": 2519,
+    "TalentId": 230,
+    "LanguageCode": "ZH-CN",
+    "Name": "邪神尼兹杰尔法"
+  },
+  {
+    "TalentLocalizationId": 2520,
+    "TalentId": 230,
+    "LanguageCode": "KO-KR",
+    "Name": "사신 니즈젤파"
+  },
+  {
+    "TalentLocalizationId": 2521,
+    "TalentId": 225,
+    "LanguageCode": "JP-JP",
+    "Name": "キラーマジンガ"
+  },
+  {
+    "TalentLocalizationId": 2522,
+    "TalentId": 225,
+    "LanguageCode": "EN-GB",
+    "Name": "Überkilling Machine"
+  },
+  {
+    "TalentLocalizationId": 2523,
+    "TalentId": 225,
+    "LanguageCode": "FR-FR",
+    "Name": "Mékanocinglé"
+  },
+  {
+    "TalentLocalizationId": 2524,
+    "TalentId": 225,
+    "LanguageCode": "IT-IT",
+    "Name": "Cybercentauro"
+  },
+  {
+    "TalentLocalizationId": 2525,
+    "TalentId": 225,
+    "LanguageCode": "DE-DE",
+    "Name": "Obertodmaschine"
+  },
+  {
+    "TalentLocalizationId": 2526,
+    "TalentId": 225,
+    "LanguageCode": "ES-ES",
+    "Name": "máquina supermortal"
+  },
+  {
+    "TalentLocalizationId": 2527,
+    "TalentId": 225,
+    "LanguageCode": "ZH-TW",
+    "Name": "殺戮魔神"
+  },
+  {
+    "TalentLocalizationId": 2528,
+    "TalentId": 225,
+    "LanguageCode": "ZH-CN",
+    "Name": "杀戮魔神"
+  },
+  {
+    "TalentLocalizationId": 2529,
+    "TalentId": 225,
+    "LanguageCode": "KO-KR",
+    "Name": "킬러 마징가"
+  },
+  {
+    "TalentLocalizationId": 2530,
+    "TalentId": 222,
+    "LanguageCode": "JP-JP",
+    "Name": "じげんりゅう"
+  },
+  {
+    "TalentLocalizationId": 2531,
+    "TalentId": 222,
+    "LanguageCode": "EN-GB",
+    "Name": "Wyrmhole Dragon"
+  },
+  {
+    "TalentLocalizationId": 2532,
+    "TalentId": 222,
+    "LanguageCode": "FR-FR",
+    "Name": "Dragon du temps"
+  },
+  {
+    "TalentLocalizationId": 2533,
+    "TalentId": 222,
+    "LanguageCode": "IT-IT",
+    "Name": "Drago dimensionale"
+  },
+  {
+    "TalentLocalizationId": 2534,
+    "TalentId": 222,
+    "LanguageCode": "DE-DE",
+    "Name": "Wyrmlochdrache"
+  },
+  {
+    "TalentLocalizationId": 2535,
+    "TalentId": 222,
+    "LanguageCode": "ES-ES",
+    "Name": "guiverno de agujero negro"
+  },
+  {
+    "TalentLocalizationId": 2536,
+    "TalentId": 222,
+    "LanguageCode": "ZH-TW",
+    "Name": "次元龍"
+  },
+  {
+    "TalentLocalizationId": 2537,
+    "TalentId": 222,
+    "LanguageCode": "ZH-CN",
+    "Name": "次元龙"
+  },
+  {
+    "TalentLocalizationId": 2538,
+    "TalentId": 222,
+    "LanguageCode": "KO-KR",
+    "Name": "차원룡"
+  },
+  {
+    "TalentLocalizationId": 2539,
+    "TalentId": 206,
+    "LanguageCode": "JP-JP",
+    "Name": "バラモス"
+  },
+  {
+    "TalentLocalizationId": 2540,
+    "TalentId": 206,
+    "LanguageCode": "EN-GB",
+    "Name": "Baramos"
+  },
+  {
+    "TalentLocalizationId": 2541,
+    "TalentId": 206,
+    "LanguageCode": "FR-FR",
+    "Name": "Baramos"
+  },
+  {
+    "TalentLocalizationId": 2542,
+    "TalentId": 206,
+    "LanguageCode": "IT-IT",
+    "Name": "Padramos"
+  },
+  {
+    "TalentLocalizationId": 2543,
+    "TalentId": 206,
+    "LanguageCode": "DE-DE",
+    "Name": "Baramos"
+  },
+  {
+    "TalentLocalizationId": 2544,
+    "TalentId": 206,
+    "LanguageCode": "ES-ES",
+    "Name": "Baramos"
+  },
+  {
+    "TalentLocalizationId": 2545,
+    "TalentId": 206,
+    "LanguageCode": "ZH-TW",
+    "Name": "巴拉莫斯"
+  },
+  {
+    "TalentLocalizationId": 2546,
+    "TalentId": 206,
+    "LanguageCode": "ZH-CN",
+    "Name": "巴拉莫斯"
+  },
+  {
+    "TalentLocalizationId": 2547,
+    "TalentId": 206,
+    "LanguageCode": "KO-KR",
+    "Name": "바라모스"
+  },
+  {
+    "TalentLocalizationId": 2548,
+    "TalentId": 309,
+    "LanguageCode": "JP-JP",
+    "Name": "サージタウス"
+  },
+  {
+    "TalentLocalizationId": 2549,
+    "TalentId": 309,
+    "LanguageCode": "EN-GB",
+    "Name": "Sagittar"
+  },
+  {
+    "TalentLocalizationId": 2550,
+    "TalentId": 309,
+    "LanguageCode": "FR-FR",
+    "Name": "Sagitaure"
+  },
+  {
+    "TalentLocalizationId": 2551,
+    "TalentId": 309,
+    "LanguageCode": "IT-IT",
+    "Name": "Sagitta"
+  },
+  {
+    "TalentLocalizationId": 2552,
+    "TalentId": 309,
+    "LanguageCode": "DE-DE",
+    "Name": "Sagittar"
+  },
+  {
+    "TalentLocalizationId": 2553,
+    "TalentId": 309,
+    "LanguageCode": "ES-ES",
+    "Name": "Sagitarius"
+  },
+  {
+    "TalentLocalizationId": 2554,
+    "TalentId": 309,
+    "LanguageCode": "ZH-TW",
+    "Name": "半人馬機器"
+  },
+  {
+    "TalentLocalizationId": 2555,
+    "TalentId": 309,
+    "LanguageCode": "ZH-CN",
+    "Name": "半人马机器"
+  },
+  {
+    "TalentLocalizationId": 2556,
+    "TalentId": 309,
+    "LanguageCode": "KO-KR",
+    "Name": "서지타우스"
+  },
+  {
+    "TalentLocalizationId": 2557,
+    "TalentId": 310,
+    "LanguageCode": "JP-JP",
+    "Name": "ブオーン"
+  },
+  {
+    "TalentLocalizationId": 2558,
+    "TalentId": 310,
+    "LanguageCode": "EN-GB",
+    "Name": "Bjørn"
+  },
+  {
+    "TalentLocalizationId": 2559,
+    "TalentId": 310,
+    "LanguageCode": "FR-FR",
+    "Name": "Nhé"
+  },
+  {
+    "TalentLocalizationId": 2560,
+    "TalentId": 310,
+    "LanguageCode": "IT-IT",
+    "Name": "Wasen"
+  },
+  {
+    "TalentLocalizationId": 2561,
+    "TalentId": 310,
+    "LanguageCode": "DE-DE",
+    "Name": "Björn"
+  },
+  {
+    "TalentLocalizationId": 2562,
+    "TalentId": 310,
+    "LanguageCode": "ES-ES",
+    "Name": "Patxi"
+  },
+  {
+    "TalentLocalizationId": 2563,
+    "TalentId": 310,
+    "LanguageCode": "ZH-TW",
+    "Name": "布翁"
+  },
+  {
+    "TalentLocalizationId": 2564,
+    "TalentId": 310,
+    "LanguageCode": "ZH-CN",
+    "Name": "布翁"
+  },
+  {
+    "TalentLocalizationId": 2565,
+    "TalentId": 310,
+    "LanguageCode": "KO-KR",
+    "Name": "부온"
+  },
+  {
+    "TalentLocalizationId": 2566,
+    "TalentId": 311,
+    "LanguageCode": "JP-JP",
+    "Name": "ランディオル大帝"
+  },
+  {
+    "TalentLocalizationId": 2567,
+    "TalentId": 311,
+    "LanguageCode": "EN-GB",
+    "Name": "Randolfo the Tyrant"
+  },
+  {
+    "TalentLocalizationId": 2568,
+    "TalentId": 311,
+    "LanguageCode": "FR-FR",
+    "Name": "Randolfo le Tyran"
+  },
+  {
+    "TalentLocalizationId": 2569,
+    "TalentId": 311,
+    "LanguageCode": "IT-IT",
+    "Name": "Randolfo il Tiranno"
+  },
+  {
+    "TalentLocalizationId": 2570,
+    "TalentId": 311,
+    "LanguageCode": "DE-DE",
+    "Name": "Randolfo der Tyrann"
+  },
+  {
+    "TalentLocalizationId": 2571,
+    "TalentId": 311,
+    "LanguageCode": "ES-ES",
+    "Name": "Randolf el Tirano"
+  },
+  {
+    "TalentLocalizationId": 2572,
+    "TalentId": 311,
+    "LanguageCode": "ZH-TW",
+    "Name": "朗迪歐爾大帝"
+  },
+  {
+    "TalentLocalizationId": 2573,
+    "TalentId": 311,
+    "LanguageCode": "ZH-CN",
+    "Name": "兰迪欧尔大帝"
+  },
+  {
+    "TalentLocalizationId": 2574,
+    "TalentId": 311,
+    "LanguageCode": "KO-KR",
+    "Name": "란디올 대제"
+  },
+  {
+    "TalentLocalizationId": 2575,
+    "TalentId": 312,
+    "LanguageCode": "JP-JP",
+    "Name": "グルゴーマ２"
+  },
+  {
+    "TalentLocalizationId": 2576,
+    "TalentId": 312,
+    "LanguageCode": "EN-GB",
+    "Name": "Thespidor Revival"
+  },
+  {
+    "TalentLocalizationId": 2577,
+    "TalentId": 312,
+    "LanguageCode": "FR-FR",
+    "Name": "Bouffonas bis"
+  },
+  {
+    "TalentLocalizationId": 2578,
+    "TalentId": 312,
+    "LanguageCode": "IT-IT",
+    "Name": "Tragedicus Gran Finale"
+  },
+  {
+    "TalentLocalizationId": 2579,
+    "TalentId": 312,
+    "LanguageCode": "DE-DE",
+    "Name": "Bühnenfehlleiter Thespidor"
+  },
+  {
+    "TalentLocalizationId": 2580,
+    "TalentId": 312,
+    "LanguageCode": "ES-ES",
+    "Name": "Gran Maese Mostrofiero"
+  },
+  {
+    "TalentLocalizationId": 2581,
+    "TalentId": 312,
+    "LanguageCode": "ZH-TW",
+    "Name": "凶團長古爾格瑪"
+  },
+  {
+    "TalentLocalizationId": 2582,
+    "TalentId": 312,
+    "LanguageCode": "ZH-CN",
+    "Name": "凶团长古尔格玛"
+  },
+  {
+    "TalentLocalizationId": 2583,
+    "TalentId": 312,
+    "LanguageCode": "KO-KR",
+    "Name": "흉의 단장 구르고마"
+  },
+  {
+    "TalentLocalizationId": 2584,
+    "TalentId": 313,
+    "LanguageCode": "JP-JP",
+    "Name": "邪黒鳥テペル"
+  },
+  {
+    "TalentLocalizationId": 2585,
+    "TalentId": 313,
+    "LanguageCode": "EN-GB",
+    "Name": "Lucifus, the Fallen Eagle"
+  },
+  {
+    "TalentLocalizationId": 2586,
+    "TalentId": 313,
+    "LanguageCode": "FR-FR",
+    "Name": "Lucifus, l'Aigle déchu"
+  },
+  {
+    "TalentLocalizationId": 2587,
+    "TalentId": 313,
+    "LanguageCode": "IT-IT",
+    "Name": "Lucifus, Saggio oscuro"
+  },
+  {
+    "TalentLocalizationId": 2588,
+    "TalentId": 313,
+    "LanguageCode": "DE-DE",
+    "Name": "Luzifus der Gefallene"
+  },
+  {
+    "TalentLocalizationId": 2589,
+    "TalentId": 313,
+    "LanguageCode": "ES-ES",
+    "Name": "Lucifus, el alífero corrompido"
+  },
+  {
+    "TalentLocalizationId": 2590,
+    "TalentId": 313,
+    "LanguageCode": "ZH-TW",
+    "Name": "邪黑鳥提佩爾"
+  },
+  {
+    "TalentLocalizationId": 2591,
+    "TalentId": 313,
+    "LanguageCode": "ZH-CN",
+    "Name": "邪黑鸟提佩尔"
+  },
+  {
+    "TalentLocalizationId": 2592,
+    "TalentId": 313,
+    "LanguageCode": "KO-KR",
+    "Name": "사흑조 테펠"
+  },
+  {
+    "TalentLocalizationId": 2593,
+    "TalentId": 314,
+    "LanguageCode": "JP-JP",
+    "Name": "聖鳥テペル"
+  },
+  {
+    "TalentLocalizationId": 2594,
+    "TalentId": 314,
+    "LanguageCode": "EN-GB",
+    "Name": "Archeagle Lucifus"
+  },
+  {
+    "TalentLocalizationId": 2595,
+    "TalentId": 314,
+    "LanguageCode": "FR-FR",
+    "Name": "L'Archaigle Lucifus"
+  },
+  {
+    "TalentLocalizationId": 2596,
+    "TalentId": 314,
+    "LanguageCode": "IT-IT",
+    "Name": "Lucifus, Saggio alato"
+  },
+  {
+    "TalentLocalizationId": 2597,
+    "TalentId": 314,
+    "LanguageCode": "DE-DE",
+    "Name": "Erzadler Luzifus"
+  },
+  {
+    "TalentLocalizationId": 2598,
+    "TalentId": 314,
+    "LanguageCode": "ES-ES",
+    "Name": "Lucifus, el Sacralífero"
+  },
+  {
+    "TalentLocalizationId": 2599,
+    "TalentId": 314,
+    "LanguageCode": "ZH-TW",
+    "Name": "聖鳥提佩爾"
+  },
+  {
+    "TalentLocalizationId": 2600,
+    "TalentId": 314,
+    "LanguageCode": "ZH-CN",
+    "Name": "圣鸟提佩尔"
+  },
+  {
+    "TalentLocalizationId": 2601,
+    "TalentId": 314,
+    "LanguageCode": "KO-KR",
+    "Name": "성조 테펠"
+  },
+  {
+    "TalentLocalizationId": 2602,
+    "TalentId": 315,
+    "LanguageCode": "JP-JP",
+    "Name": "聖鳥エルロ"
+  },
+  {
+    "TalentLocalizationId": 2603,
+    "TalentId": 315,
+    "LanguageCode": "EN-GB",
+    "Name": "Archeagle Michelos"
+  },
+  {
+    "TalentLocalizationId": 2604,
+    "TalentId": 315,
+    "LanguageCode": "FR-FR",
+    "Name": "L'Archaigle Michalo"
+  },
+  {
+    "TalentLocalizationId": 2605,
+    "TalentId": 315,
+    "LanguageCode": "IT-IT",
+    "Name": "Milos, Saggio alato"
+  },
+  {
+    "TalentLocalizationId": 2606,
+    "TalentId": 315,
+    "LanguageCode": "DE-DE",
+    "Name": "Erzadler Michelos"
+  },
+  {
+    "TalentLocalizationId": 2607,
+    "TalentId": 315,
+    "LanguageCode": "ES-ES",
+    "Name": "Miquelión, el Sacralífero"
+  },
+  {
+    "TalentLocalizationId": 2608,
+    "TalentId": 315,
+    "LanguageCode": "ZH-TW",
+    "Name": "聖鳥艾魯羅"
+  },
+  {
+    "TalentLocalizationId": 2609,
+    "TalentId": 315,
+    "LanguageCode": "ZH-CN",
+    "Name": "圣鸟艾鲁罗"
+  },
+  {
+    "TalentLocalizationId": 2610,
+    "TalentId": 315,
+    "LanguageCode": "KO-KR",
+    "Name": "성조 엘로"
+  },
+  {
+    "TalentLocalizationId": 2611,
+    "TalentId": 243,
+    "LanguageCode": "JP-JP",
+    "Name": "ゾーマ"
+  },
+  {
+    "TalentLocalizationId": 2612,
+    "TalentId": 243,
+    "LanguageCode": "EN-GB",
+    "Name": "Zoma"
+  },
+  {
+    "TalentLocalizationId": 2613,
+    "TalentId": 243,
+    "LanguageCode": "FR-FR",
+    "Name": "Zoma"
+  },
+  {
+    "TalentLocalizationId": 2614,
+    "TalentId": 243,
+    "LanguageCode": "IT-IT",
+    "Name": "Zoma"
+  },
+  {
+    "TalentLocalizationId": 2615,
+    "TalentId": 243,
+    "LanguageCode": "DE-DE",
+    "Name": "Zoma"
+  },
+  {
+    "TalentLocalizationId": 2616,
+    "TalentId": 243,
+    "LanguageCode": "ES-ES",
+    "Name": "Zoma"
+  },
+  {
+    "TalentLocalizationId": 2617,
+    "TalentId": 243,
+    "LanguageCode": "ZH-TW",
+    "Name": "索瑪"
+  },
+  {
+    "TalentLocalizationId": 2618,
+    "TalentId": 243,
+    "LanguageCode": "ZH-CN",
+    "Name": "索玛"
+  },
+  {
+    "TalentLocalizationId": 2619,
+    "TalentId": 243,
+    "LanguageCode": "KO-KR",
+    "Name": "조마"
+  },
+  {
+    "TalentLocalizationId": 2620,
+    "TalentId": 157,
+    "LanguageCode": "JP-JP",
+    "Name": "神さま"
+  },
+  {
+    "TalentLocalizationId": 2621,
+    "TalentId": 157,
+    "LanguageCode": "EN-GB",
+    "Name": "The Almighty"
+  },
+  {
+    "TalentLocalizationId": 2622,
+    "TalentId": 157,
+    "LanguageCode": "FR-FR",
+    "Name": "Tout-puissant"
+  },
+  {
+    "TalentLocalizationId": 2623,
+    "TalentId": 157,
+    "LanguageCode": "IT-IT",
+    "Name": "Divino"
+  },
+  {
+    "TalentLocalizationId": 2624,
+    "TalentId": 157,
+    "LanguageCode": "DE-DE",
+    "Name": "Der Allmächtige"
+  },
+  {
+    "TalentLocalizationId": 2625,
+    "TalentId": 157,
+    "LanguageCode": "ES-ES",
+    "Name": "Todopoderoso"
+  },
+  {
+    "TalentLocalizationId": 2626,
+    "TalentId": 157,
+    "LanguageCode": "ZH-TW",
+    "Name": "天神"
+  },
+  {
+    "TalentLocalizationId": 2627,
+    "TalentId": 157,
+    "LanguageCode": "ZH-CN",
+    "Name": "天神"
+  },
+  {
+    "TalentLocalizationId": 2628,
+    "TalentId": 157,
+    "LanguageCode": "KO-KR",
+    "Name": "신"
+  },
+  {
+    "TalentLocalizationId": 2629,
+    "TalentId": 242,
+    "LanguageCode": "JP-JP",
+    "Name": "エスターク"
+  },
+  {
+    "TalentLocalizationId": 2630,
+    "TalentId": 242,
+    "LanguageCode": "EN-GB",
+    "Name": "Estark"
+  },
+  {
+    "TalentLocalizationId": 2631,
+    "TalentId": 242,
+    "LanguageCode": "FR-FR",
+    "Name": "Estark"
+  },
+  {
+    "TalentLocalizationId": 2632,
+    "TalentId": 242,
+    "LanguageCode": "IT-IT",
+    "Name": "Estark"
+  },
+  {
+    "TalentLocalizationId": 2633,
+    "TalentId": 242,
+    "LanguageCode": "DE-DE",
+    "Name": "Estark"
+  },
+  {
+    "TalentLocalizationId": 2634,
+    "TalentId": 242,
+    "LanguageCode": "ES-ES",
+    "Name": "Estark"
+  },
+  {
+    "TalentLocalizationId": 2635,
+    "TalentId": 242,
+    "LanguageCode": "ZH-TW",
+    "Name": "艾斯塔克"
+  },
+  {
+    "TalentLocalizationId": 2636,
+    "TalentId": 242,
+    "LanguageCode": "ZH-CN",
+    "Name": "艾斯塔克"
+  },
+  {
+    "TalentLocalizationId": 2637,
+    "TalentId": 242,
+    "LanguageCode": "KO-KR",
+    "Name": "에스타크"
+  },
+  {
+    "TalentLocalizationId": 2638,
+    "TalentId": 245,
+    "LanguageCode": "JP-JP",
+    "Name": "ラーミア"
+  },
+  {
+    "TalentLocalizationId": 2639,
+    "TalentId": 245,
+    "LanguageCode": "EN-GB",
+    "Name": "Ramia"
+  },
+  {
+    "TalentLocalizationId": 2640,
+    "TalentId": 245,
+    "LanguageCode": "FR-FR",
+    "Name": "Ramia"
+  },
+  {
+    "TalentLocalizationId": 2641,
+    "TalentId": 245,
+    "LanguageCode": "IT-IT",
+    "Name": "Ramia"
+  },
+  {
+    "TalentLocalizationId": 2642,
+    "TalentId": 245,
+    "LanguageCode": "DE-DE",
+    "Name": "Ramia"
+  },
+  {
+    "TalentLocalizationId": 2643,
+    "TalentId": 245,
+    "LanguageCode": "ES-ES",
+    "Name": "Ramia"
+  },
+  {
+    "TalentLocalizationId": 2644,
+    "TalentId": 245,
+    "LanguageCode": "ZH-TW",
+    "Name": "拉米亞"
+  },
+  {
+    "TalentLocalizationId": 2645,
+    "TalentId": 245,
+    "LanguageCode": "ZH-CN",
+    "Name": "拉米亚"
+  },
+  {
+    "TalentLocalizationId": 2646,
+    "TalentId": 245,
+    "LanguageCode": "KO-KR",
+    "Name": "라미아"
+  },
+  {
+    "TalentLocalizationId": 2647,
+    "TalentId": 217,
+    "LanguageCode": "JP-JP",
+    "Name": "竜神王"
+  },
+  {
+    "TalentLocalizationId": 2648,
+    "TalentId": 217,
+    "LanguageCode": "EN-GB",
+    "Name": "Lord of the Dragovians"
+  },
+  {
+    "TalentLocalizationId": 2649,
+    "TalentId": 217,
+    "LanguageCode": "FR-FR",
+    "Name": "Seigneur des Dragoviens"
+  },
+  {
+    "TalentLocalizationId": 2650,
+    "TalentId": 217,
+    "LanguageCode": "IT-IT",
+    "Name": "Signore dei Dragoviani"
+  },
+  {
+    "TalentLocalizationId": 2651,
+    "TalentId": 217,
+    "LanguageCode": "DE-DE",
+    "Name": "Fürst der Dragovianer"
+  },
+  {
+    "TalentLocalizationId": 2652,
+    "TalentId": 217,
+    "LanguageCode": "ES-ES",
+    "Name": "Amo de los Dragovianos"
+  },
+  {
+    "TalentLocalizationId": 2653,
+    "TalentId": 217,
+    "LanguageCode": "ZH-TW",
+    "Name": "龍神王"
+  },
+  {
+    "TalentLocalizationId": 2654,
+    "TalentId": 217,
+    "LanguageCode": "ZH-CN",
+    "Name": "龙神王"
+  },
+  {
+    "TalentLocalizationId": 2655,
+    "TalentId": 217,
+    "LanguageCode": "KO-KR",
+    "Name": "용신왕"
+  },
+  {
+    "TalentLocalizationId": 2656,
+    "TalentId": 224,
+    "LanguageCode": "JP-JP",
+    "Name": "しんりゅう"
+  },
+  {
+    "TalentLocalizationId": 2657,
+    "TalentId": 224,
+    "LanguageCode": "EN-GB",
+    "Name": "Xenlon"
+  },
+  {
+    "TalentLocalizationId": 2658,
+    "TalentId": 224,
+    "LanguageCode": "FR-FR",
+    "Name": "Xenlon"
+  },
+  {
+    "TalentLocalizationId": 2659,
+    "TalentId": 224,
+    "LanguageCode": "IT-IT",
+    "Name": "Xenlon"
+  },
+  {
+    "TalentLocalizationId": 2660,
+    "TalentId": 224,
+    "LanguageCode": "DE-DE",
+    "Name": "Xenlon"
+  },
+  {
+    "TalentLocalizationId": 2661,
+    "TalentId": 224,
+    "LanguageCode": "ES-ES",
+    "Name": "Xenlon"
+  },
+  {
+    "TalentLocalizationId": 2662,
+    "TalentId": 224,
+    "LanguageCode": "ZH-TW",
+    "Name": "神龍"
+  },
+  {
+    "TalentLocalizationId": 2663,
+    "TalentId": 224,
+    "LanguageCode": "ZH-CN",
+    "Name": "神龙"
+  },
+  {
+    "TalentLocalizationId": 2664,
+    "TalentId": 224,
+    "LanguageCode": "KO-KR",
+    "Name": "신룡"
+  },
+  {
+    "TalentLocalizationId": 2665,
+    "TalentId": 244,
+    "LanguageCode": "JP-JP",
+    "Name": "ダークドレアム"
+  },
+  {
+    "TalentLocalizationId": 2666,
+    "TalentId": 244,
+    "LanguageCode": "EN-GB",
+    "Name": "Nokturnus"
+  },
+  {
+    "TalentLocalizationId": 2667,
+    "TalentId": 244,
+    "LanguageCode": "FR-FR",
+    "Name": "Nokturnus"
+  },
+  {
+    "TalentLocalizationId": 2668,
+    "TalentId": 244,
+    "LanguageCode": "IT-IT",
+    "Name": "Nokturnus"
+  },
+  {
+    "TalentLocalizationId": 2669,
+    "TalentId": 244,
+    "LanguageCode": "DE-DE",
+    "Name": "Nokturnus"
+  },
+  {
+    "TalentLocalizationId": 2670,
+    "TalentId": 244,
+    "LanguageCode": "ES-ES",
+    "Name": "Nokturnus"
+  },
+  {
+    "TalentLocalizationId": 2671,
+    "TalentId": 244,
+    "LanguageCode": "ZH-TW",
+    "Name": "黑暗朵雷姆"
+  },
+  {
+    "TalentLocalizationId": 2672,
+    "TalentId": 244,
+    "LanguageCode": "ZH-CN",
+    "Name": "黑暗朵雷姆"
+  },
+  {
+    "TalentLocalizationId": 2673,
+    "TalentId": 244,
+    "LanguageCode": "KO-KR",
+    "Name": "다크 드레암"
+  },
+  {
+    "TalentLocalizationId": 2674,
+    "TalentId": 316,
+    "LanguageCode": "JP-JP",
+    "Name": "サージタウス２"
+  },
+  {
+    "TalentLocalizationId": 2675,
+    "TalentId": 316,
+    "LanguageCode": "EN-GB",
+    "Name": "Chiron"
+  },
+  {
+    "TalentLocalizationId": 2676,
+    "TalentId": 316,
+    "LanguageCode": "FR-FR",
+    "Name": "Kheiron"
+  },
+  {
+    "TalentLocalizationId": 2677,
+    "TalentId": 316,
+    "LanguageCode": "IT-IT",
+    "Name": "Trecentauro"
+  },
+  {
+    "TalentLocalizationId": 2678,
+    "TalentId": 316,
+    "LanguageCode": "DE-DE",
+    "Name": "Chiron"
+  },
+  {
+    "TalentLocalizationId": 2679,
+    "TalentId": 316,
+    "LanguageCode": "ES-ES",
+    "Name": "Queirón"
+  },
+  {
+    "TalentLocalizationId": 2680,
+    "TalentId": 316,
+    "LanguageCode": "ZH-TW",
+    "Name": "喀戎"
+  },
+  {
+    "TalentLocalizationId": 2681,
+    "TalentId": 316,
+    "LanguageCode": "ZH-CN",
+    "Name": "喀戎"
+  },
+  {
+    "TalentLocalizationId": 2682,
+    "TalentId": 316,
+    "LanguageCode": "KO-KR",
+    "Name": "케이론"
+  },
+  {
+    "TalentLocalizationId": 2683,
+    "TalentId": 317,
+    "LanguageCode": "JP-JP",
+    "Name": "邪黒鳥テペル２"
+  },
+  {
+    "TalentLocalizationId": 2684,
+    "TalentId": 317,
+    "LanguageCode": "EN-GB",
+    "Name": "Lucifus, Eagle of Death"
+  },
+  {
+    "TalentLocalizationId": 2685,
+    "TalentId": 317,
+    "LanguageCode": "FR-FR",
+    "Name": "Lucifus, l'Éveillé"
+  },
+  {
+    "TalentLocalizationId": 2686,
+    "TalentId": 317,
+    "LanguageCode": "IT-IT",
+    "Name": "Lucifus risvegliato"
+  },
+  {
+    "TalentLocalizationId": 2687,
+    "TalentId": 317,
+    "LanguageCode": "DE-DE",
+    "Name": "Luzifus der Verlorene"
+  },
+  {
+    "TalentLocalizationId": 2688,
+    "TalentId": 317,
+    "LanguageCode": "ES-ES",
+    "Name": "Lucifus, el encumbrado"
+  },
+  {
+    "TalentLocalizationId": 2689,
+    "TalentId": 317,
+    "LanguageCode": "ZH-TW",
+    "Name": "真邪黑鳥提佩爾"
+  },
+  {
+    "TalentLocalizationId": 2690,
+    "TalentId": 317,
+    "LanguageCode": "ZH-CN",
+    "Name": "真邪黑鸟提佩尔"
+  },
+  {
+    "TalentLocalizationId": 2691,
+    "TalentId": 317,
+    "LanguageCode": "KO-KR",
+    "Name": "진 사흑조 테펠"
+  },
+  {
+    "TalentLocalizationId": 2692,
+    "TalentId": 174,
+    "LanguageCode": "JP-JP",
+    "Name": "超回復SP"
+  },
+  {
+    "TalentLocalizationId": 2693,
+    "TalentId": 174,
+    "LanguageCode": "EN-GB",
+    "Name": "Supreme Healer"
+  },
+  {
+    "TalentLocalizationId": 2694,
+    "TalentId": 174,
+    "LanguageCode": "FR-FR",
+    "Name": "Guérisseur suprême SP"
+  },
+  {
+    "TalentLocalizationId": 2695,
+    "TalentId": 174,
+    "LanguageCode": "IT-IT",
+    "Name": "Guarigione suprema"
+  },
+  {
+    "TalentLocalizationId": 2696,
+    "TalentId": 174,
+    "LanguageCode": "DE-DE",
+    "Name": "Supererholung"
+  },
+  {
+    "TalentLocalizationId": 2697,
+    "TalentId": 174,
+    "LanguageCode": "ES-ES",
+    "Name": "Sanador supremo"
+  },
+  {
+    "TalentLocalizationId": 2698,
+    "TalentId": 174,
+    "LanguageCode": "ZH-TW",
+    "Name": "超恢復ＳＰ"
+  },
+  {
+    "TalentLocalizationId": 2699,
+    "TalentId": 174,
+    "LanguageCode": "ZH-CN",
+    "Name": "超恢复ＳＰ"
+  },
+  {
+    "TalentLocalizationId": 2700,
+    "TalentId": 174,
+    "LanguageCode": "KO-KR",
+    "Name": "슈퍼 회복 SP"
+  },
+  {
+    "TalentLocalizationId": 2701,
+    "TalentId": 318,
+    "LanguageCode": "JP-JP",
+    "Name": "混沌術士"
+  },
+  {
+    "TalentLocalizationId": 2702,
+    "TalentId": 318,
+    "LanguageCode": "EN-GB",
+    "Name": "Muddlemage"
+  },
+  {
+    "TalentLocalizationId": 2703,
+    "TalentId": 318,
+    "LanguageCode": "FR-FR",
+    "Name": "Artisan du chaos"
+  },
+  {
+    "TalentLocalizationId": 2704,
+    "TalentId": 318,
+    "LanguageCode": "IT-IT",
+    "Name": "Stregone del caos"
+  },
+  {
+    "TalentLocalizationId": 2705,
+    "TalentId": 318,
+    "LanguageCode": "DE-DE",
+    "Name": "Verwirrungsstifter"
+  },
+  {
+    "TalentLocalizationId": 2706,
+    "TalentId": 318,
+    "LanguageCode": "ES-ES",
+    "Name": "Fangomago"
+  },
+  {
+    "TalentLocalizationId": 2707,
+    "TalentId": 318,
+    "LanguageCode": "ZH-TW",
+    "Name": "混沌術士"
+  },
+  {
+    "TalentLocalizationId": 2708,
+    "TalentId": 318,
+    "LanguageCode": "ZH-CN",
+    "Name": "混沌术士"
+  },
+  {
+    "TalentLocalizationId": 2709,
+    "TalentId": 318,
+    "LanguageCode": "KO-KR",
+    "Name": "혼돈 술사"
+  },
+  {
+    "TalentLocalizationId": 2710,
+    "TalentId": 319,
+    "LanguageCode": "JP-JP",
+    "Name": "黒騎士"
+  },
+  {
+    "TalentLocalizationId": 2711,
+    "TalentId": 319,
+    "LanguageCode": "EN-GB",
+    "Name": "Shadow Knight"
+  },
+  {
+    "TalentLocalizationId": 2712,
+    "TalentId": 319,
+    "LanguageCode": "FR-FR",
+    "Name": "Chevalier noir"
+  },
+  {
+    "TalentLocalizationId": 2713,
+    "TalentId": 319,
+    "LanguageCode": "IT-IT",
+    "Name": "Cavaliere nero"
+  },
+  {
+    "TalentLocalizationId": 2714,
+    "TalentId": 319,
+    "LanguageCode": "DE-DE",
+    "Name": "Schwarzer Ritter"
+  },
+  {
+    "TalentLocalizationId": 2715,
+    "TalentId": 319,
+    "LanguageCode": "ES-ES",
+    "Name": "Caballero negro"
+  },
+  {
+    "TalentLocalizationId": 2716,
+    "TalentId": 319,
+    "LanguageCode": "ZH-TW",
+    "Name": "黑騎士"
+  },
+  {
+    "TalentLocalizationId": 2717,
+    "TalentId": 319,
+    "LanguageCode": "ZH-CN",
+    "Name": "黑骑士"
+  },
+  {
+    "TalentLocalizationId": 2718,
+    "TalentId": 319,
+    "LanguageCode": "KO-KR",
+    "Name": "흑기사"
+  },
+  {
+    "TalentLocalizationId": 2719,
+    "TalentId": 320,
+    "LanguageCode": "JP-JP",
+    "Name": "のぼり竜"
+  },
+  {
+    "TalentLocalizationId": 2720,
+    "TalentId": 320,
+    "LanguageCode": "EN-GB",
+    "Name": "Rising Dragon"
+  },
+  {
+    "TalentLocalizationId": 2721,
+    "TalentId": 320,
+    "LanguageCode": "FR-FR",
+    "Name": "Dragon ascendant"
+  },
+  {
+    "TalentLocalizationId": 2722,
+    "TalentId": 320,
+    "LanguageCode": "IT-IT",
+    "Name": "Dragoascesa"
+  },
+  {
+    "TalentLocalizationId": 2723,
+    "TalentId": 320,
+    "LanguageCode": "DE-DE",
+    "Name": "Steigender Drache"
+  },
+  {
+    "TalentLocalizationId": 2724,
+    "TalentId": 320,
+    "LanguageCode": "ES-ES",
+    "Name": "Dragón ascendente"
+  },
+  {
+    "TalentLocalizationId": 2725,
+    "TalentId": 320,
+    "LanguageCode": "ZH-TW",
+    "Name": "昇龍"
+  },
+  {
+    "TalentLocalizationId": 2726,
+    "TalentId": 320,
+    "LanguageCode": "ZH-CN",
+    "Name": "升龙"
+  },
+  {
+    "TalentLocalizationId": 2727,
+    "TalentId": 320,
+    "LanguageCode": "KO-KR",
+    "Name": "승천하는 용"
+  },
+  {
+    "TalentLocalizationId": 2728,
+    "TalentId": 321,
+    "LanguageCode": "JP-JP",
+    "Name": "大地の踊り子"
+  },
+  {
+    "TalentLocalizationId": 2729,
+    "TalentId": 321,
+    "LanguageCode": "EN-GB",
+    "Name": "Shiny Dancer"
+  },
+  {
+    "TalentLocalizationId": 2730,
+    "TalentId": 321,
+    "LanguageCode": "FR-FR",
+    "Name": "Danseur de la lumière"
+  },
+  {
+    "TalentLocalizationId": 2731,
+    "TalentId": 321,
+    "LanguageCode": "IT-IT",
+    "Name": "Danza lucente"
+  },
+  {
+    "TalentLocalizationId": 2732,
+    "TalentId": 321,
+    "LanguageCode": "DE-DE",
+    "Name": "Lichttänzer"
+  },
+  {
+    "TalentLocalizationId": 2733,
+    "TalentId": 321,
+    "LanguageCode": "ES-ES",
+    "Name": "Danzante fulgente"
+  },
+  {
+    "TalentLocalizationId": 2734,
+    "TalentId": 321,
+    "LanguageCode": "ZH-TW",
+    "Name": "光之舞者"
+  },
+  {
+    "TalentLocalizationId": 2735,
+    "TalentId": 321,
+    "LanguageCode": "ZH-CN",
+    "Name": "光之舞者"
+  },
+  {
+    "TalentLocalizationId": 2736,
+    "TalentId": 321,
+    "LanguageCode": "KO-KR",
+    "Name": "빛의 무희"
+  },
+  {
+    "TalentLocalizationId": 2737,
+    "TalentId": 322,
+    "LanguageCode": "JP-JP",
+    "Name": "覚醒術士"
+  },
+  {
+    "TalentLocalizationId": 2738,
+    "TalentId": 322,
+    "LanguageCode": "EN-GB",
+    "Name": "Mega Mage"
+  },
+  {
+    "TalentLocalizationId": 2739,
+    "TalentId": 322,
+    "LanguageCode": "FR-FR",
+    "Name": "Maître de l'éveil"
+  },
+  {
+    "TalentLocalizationId": 2740,
+    "TalentId": 322,
+    "LanguageCode": "IT-IT",
+    "Name": "Risvegliatore"
+  },
+  {
+    "TalentLocalizationId": 2741,
+    "TalentId": 322,
+    "LanguageCode": "DE-DE",
+    "Name": "Erwecker"
+  },
+  {
+    "TalentLocalizationId": 2742,
+    "TalentId": 322,
+    "LanguageCode": "ES-ES",
+    "Name": "Iluminación mágica"
+  },
+  {
+    "TalentLocalizationId": 2743,
+    "TalentId": 322,
+    "LanguageCode": "ZH-TW",
+    "Name": "覺醒術士"
+  },
+  {
+    "TalentLocalizationId": 2744,
+    "TalentId": 322,
+    "LanguageCode": "ZH-CN",
+    "Name": "觉醒术士"
+  },
+  {
+    "TalentLocalizationId": 2745,
+    "TalentId": 322,
+    "LanguageCode": "KO-KR",
+    "Name": "각성 술사"
+  },
+  {
+    "TalentLocalizationId": 2746,
+    "TalentId": 323,
+    "LanguageCode": "JP-JP",
+    "Name": "剣聖"
+  },
+  {
+    "TalentLocalizationId": 2747,
+    "TalentId": 323,
+    "LanguageCode": "EN-GB",
+    "Name": "Swordmaster"
+  },
+  {
+    "TalentLocalizationId": 2748,
+    "TalentId": 323,
+    "LanguageCode": "FR-FR",
+    "Name": "Maître épéiste"
+  },
+  {
+    "TalentLocalizationId": 2749,
+    "TalentId": 323,
+    "LanguageCode": "IT-IT",
+    "Name": "Maestro di spada"
+  },
+  {
+    "TalentLocalizationId": 2750,
+    "TalentId": 323,
+    "LanguageCode": "DE-DE",
+    "Name": "Schwertheiliger"
+  },
+  {
+    "TalentLocalizationId": 2751,
+    "TalentId": 323,
+    "LanguageCode": "ES-ES",
+    "Name": "Espada sacra"
+  },
+  {
+    "TalentLocalizationId": 2752,
+    "TalentId": 323,
+    "LanguageCode": "ZH-TW",
+    "Name": "劍聖"
+  },
+  {
+    "TalentLocalizationId": 2753,
+    "TalentId": 323,
+    "LanguageCode": "ZH-CN",
+    "Name": "剑圣"
+  },
+  {
+    "TalentLocalizationId": 2754,
+    "TalentId": 323,
+    "LanguageCode": "KO-KR",
+    "Name": "검성"
+  },
+  {
+    "TalentLocalizationId": 2755,
+    "TalentId": 324,
+    "LanguageCode": "JP-JP",
+    "Name": "覇竜"
+  },
+  {
+    "TalentLocalizationId": 2756,
+    "TalentId": 324,
+    "LanguageCode": "EN-GB",
+    "Name": "Dominator"
+  },
+  {
+    "TalentLocalizationId": 2757,
+    "TalentId": 324,
+    "LanguageCode": "FR-FR",
+    "Name": "Dragon suprême"
+  },
+  {
+    "TalentLocalizationId": 2758,
+    "TalentId": 324,
+    "LanguageCode": "IT-IT",
+    "Name": "Drago egemone"
+  },
+  {
+    "TalentLocalizationId": 2759,
+    "TalentId": 324,
+    "LanguageCode": "DE-DE",
+    "Name": "Herr der Drachen"
+  },
+  {
+    "TalentLocalizationId": 2760,
+    "TalentId": 324,
+    "LanguageCode": "ES-ES",
+    "Name": "Dragón desatado"
+  },
+  {
+    "TalentLocalizationId": 2761,
+    "TalentId": 324,
+    "LanguageCode": "ZH-TW",
+    "Name": "霸龍"
+  },
+  {
+    "TalentLocalizationId": 2762,
+    "TalentId": 324,
+    "LanguageCode": "ZH-CN",
+    "Name": "霸龙"
+  },
+  {
+    "TalentLocalizationId": 2763,
+    "TalentId": 324,
+    "LanguageCode": "KO-KR",
+    "Name": "패룡"
+  },
+  {
+    "TalentLocalizationId": 2764,
+    "TalentId": 325,
+    "LanguageCode": "JP-JP",
+    "Name": "スカイダンサー"
+  },
+  {
+    "TalentLocalizationId": 2765,
+    "TalentId": 325,
+    "LanguageCode": "EN-GB",
+    "Name": "Heavenly Hoofer"
+  },
+  {
+    "TalentLocalizationId": 2766,
+    "TalentId": 325,
+    "LanguageCode": "FR-FR",
+    "Name": "Danseur céleste"
+  },
+  {
+    "TalentLocalizationId": 2767,
+    "TalentId": 325,
+    "LanguageCode": "IT-IT",
+    "Name": "Danza celeste"
+  },
+  {
+    "TalentLocalizationId": 2768,
+    "TalentId": 325,
+    "LanguageCode": "DE-DE",
+    "Name": "Himmelstänzer"
+  },
+  {
+    "TalentLocalizationId": 2769,
+    "TalentId": 325,
+    "LanguageCode": "ES-ES",
+    "Name": "Danza celestial"
+  },
+  {
+    "TalentLocalizationId": 2770,
+    "TalentId": 325,
+    "LanguageCode": "ZH-TW",
+    "Name": "天舞"
+  },
+  {
+    "TalentLocalizationId": 2771,
+    "TalentId": 325,
+    "LanguageCode": "ZH-CN",
+    "Name": "天舞"
+  },
+  {
+    "TalentLocalizationId": 2772,
+    "TalentId": 325,
+    "LanguageCode": "KO-KR",
+    "Name": "천무"
+  },
+  {
+    "TalentLocalizationId": 2773,
+    "TalentId": 196,
+    "LanguageCode": "JP-JP",
+    "Name": "スーパーガードSP"
+  },
+  {
+    "TalentLocalizationId": 2774,
+    "TalentId": 196,
+    "LanguageCode": "EN-GB",
+    "Name": "Sparkling Warder"
+  },
+  {
+    "TalentLocalizationId": 2775,
+    "TalentId": 196,
+    "LanguageCode": "FR-FR",
+    "Name": "Protection géniale SP"
+  },
+  {
+    "TalentLocalizationId": 2776,
+    "TalentId": 196,
+    "LanguageCode": "IT-IT",
+    "Name": "Contrasto minore"
+  },
+  {
+    "TalentLocalizationId": 2777,
+    "TalentId": 196,
+    "LanguageCode": "DE-DE",
+    "Name": "Schutzmann"
+  },
+  {
+    "TalentLocalizationId": 2778,
+    "TalentId": 196,
+    "LanguageCode": "ES-ES",
+    "Name": "Guardián brillante"
+  },
+  {
+    "TalentLocalizationId": 2779,
+    "TalentId": 196,
+    "LanguageCode": "ZH-TW",
+    "Name": "超級防護ＳＰ"
+  },
+  {
+    "TalentLocalizationId": 2780,
+    "TalentId": 196,
+    "LanguageCode": "ZH-CN",
+    "Name": "超级防护ＳＰ"
+  },
+  {
+    "TalentLocalizationId": 2781,
+    "TalentId": 196,
+    "LanguageCode": "KO-KR",
+    "Name": "슈퍼 가드 SP"
+  },
+  {
+    "TalentLocalizationId": 2782,
+    "TalentId": 197,
+    "LanguageCode": "JP-JP",
+    "Name": "ウルトラガードSP"
+  },
+  {
+    "TalentLocalizationId": 2783,
+    "TalentId": 197,
+    "LanguageCode": "EN-GB",
+    "Name": "Hard Warder"
+  },
+  {
+    "TalentLocalizationId": 2784,
+    "TalentId": 197,
+    "LanguageCode": "FR-FR",
+    "Name": "Protection suprême SP"
+  },
+  {
+    "TalentLocalizationId": 2785,
+    "TalentId": 197,
+    "LanguageCode": "IT-IT",
+    "Name": "Contrasto elevato"
+  },
+  {
+    "TalentLocalizationId": 2786,
+    "TalentId": 197,
+    "LanguageCode": "DE-DE",
+    "Name": "Schutzpatron"
+  },
+  {
+    "TalentLocalizationId": 2787,
+    "TalentId": 197,
+    "LanguageCode": "ES-ES",
+    "Name": "Guardián recio"
+  },
+  {
+    "TalentLocalizationId": 2788,
+    "TalentId": 197,
+    "LanguageCode": "ZH-TW",
+    "Name": "終極防護ＳＰ"
+  },
+  {
+    "TalentLocalizationId": 2789,
+    "TalentId": 197,
+    "LanguageCode": "ZH-CN",
+    "Name": "究极防护ＳＰ"
+  },
+  {
+    "TalentLocalizationId": 2790,
+    "TalentId": 197,
+    "LanguageCode": "KO-KR",
+    "Name": "울트라 가드 SP"
+  },
+  {
+    "TalentLocalizationId": 2791,
+    "TalentId": 195,
+    "LanguageCode": "JP-JP",
+    "Name": "ミラクルガードSP"
+  },
+  {
+    "TalentLocalizationId": 2792,
+    "TalentId": 195,
+    "LanguageCode": "EN-GB",
+    "Name": "Holy Warder"
+  },
+  {
+    "TalentLocalizationId": 2793,
+    "TalentId": 195,
+    "LanguageCode": "FR-FR",
+    "Name": "Protection divine SP"
+  },
+  {
+    "TalentLocalizationId": 2794,
+    "TalentId": 195,
+    "LanguageCode": "IT-IT",
+    "Name": "Contrasto assoluto"
+  },
+  {
+    "TalentLocalizationId": 2795,
+    "TalentId": 195,
+    "LanguageCode": "DE-DE",
+    "Name": "Schutzgott"
+  },
+  {
+    "TalentLocalizationId": 2796,
+    "TalentId": 195,
+    "LanguageCode": "ES-ES",
+    "Name": "Guardián sagrado"
+  },
+  {
+    "TalentLocalizationId": 2797,
+    "TalentId": 195,
+    "LanguageCode": "ZH-TW",
+    "Name": "奇蹟防護ＳＰ"
+  },
+  {
+    "TalentLocalizationId": 2798,
+    "TalentId": 195,
+    "LanguageCode": "ZH-CN",
+    "Name": "奇迹防护ＳＰ"
+  },
+  {
+    "TalentLocalizationId": 2799,
+    "TalentId": 195,
+    "LanguageCode": "KO-KR",
+    "Name": "미라클 가드 SP"
+  },
+  {
+    "TalentLocalizationId": 2800,
+    "TalentId": 326,
+    "LanguageCode": "JP-JP",
+    "Name": "誘惑の香り"
+  },
+  {
+    "TalentLocalizationId": 2801,
+    "TalentId": 326,
+    "LanguageCode": "EN-GB",
+    "Name": "Sweet Dreamer"
+  },
+  {
+    "TalentLocalizationId": 2802,
+    "TalentId": 326,
+    "LanguageCode": "FR-FR",
+    "Name": "Fumet délicieux"
+  },
+  {
+    "TalentLocalizationId": 2803,
+    "TalentId": 326,
+    "LanguageCode": "IT-IT",
+    "Name": "Aroma ammaliante"
+  },
+  {
+    "TalentLocalizationId": 2804,
+    "TalentId": 326,
+    "LanguageCode": "DE-DE",
+    "Name": "Verlockender Duft"
+  },
+  {
+    "TalentLocalizationId": 2805,
+    "TalentId": 326,
+    "LanguageCode": "ES-ES",
+    "Name": "Aroma embriagador"
+  },
+  {
+    "TalentLocalizationId": 2806,
+    "TalentId": 326,
+    "LanguageCode": "ZH-TW",
+    "Name": "誘惑香味"
+  },
+  {
+    "TalentLocalizationId": 2807,
+    "TalentId": 326,
+    "LanguageCode": "ZH-CN",
+    "Name": "诱惑香味"
+  },
+  {
+    "TalentLocalizationId": 2808,
+    "TalentId": 326,
+    "LanguageCode": "KO-KR",
+    "Name": "유혹의 향기"
+  },
+  {
+    "TalentLocalizationId": 2809,
+    "TalentId": 327,
+    "LanguageCode": "JP-JP",
+    "Name": "悪魔のとりこ"
+  },
+  {
+    "TalentLocalizationId": 2810,
+    "TalentId": 327,
+    "LanguageCode": "EN-GB",
+    "Name": "Captive Taster"
+  },
+  {
+    "TalentLocalizationId": 2811,
+    "TalentId": 327,
+    "LanguageCode": "FR-FR",
+    "Name": "Envoûtement démoniaque"
+  },
+  {
+    "TalentLocalizationId": 2812,
+    "TalentId": 327,
+    "LanguageCode": "IT-IT",
+    "Name": "Tentazione diabolica"
+  },
+  {
+    "TalentLocalizationId": 2813,
+    "TalentId": 327,
+    "LanguageCode": "DE-DE",
+    "Name": "Teufelskind"
+  },
+  {
+    "TalentLocalizationId": 2814,
+    "TalentId": 327,
+    "LanguageCode": "ES-ES",
+    "Name": "Cautiverio diabólico"
+  },
+  {
+    "TalentLocalizationId": 2815,
+    "TalentId": 327,
+    "LanguageCode": "ZH-TW",
+    "Name": "惡魔的俘虜"
+  },
+  {
+    "TalentLocalizationId": 2816,
+    "TalentId": 327,
+    "LanguageCode": "ZH-CN",
+    "Name": "恶魔的俘虏"
+  },
+  {
+    "TalentLocalizationId": 2817,
+    "TalentId": 327,
+    "LanguageCode": "KO-KR",
+    "Name": "악마의 포로"
+  },
+  {
+    "TalentLocalizationId": 2818,
+    "TalentId": 328,
+    "LanguageCode": "JP-JP",
+    "Name": "フリースタイル"
+  },
+  {
+    "TalentLocalizationId": 2819,
+    "TalentId": 328,
+    "LanguageCode": "EN-GB",
+    "Name": "Freestyler"
+  },
+  {
+    "TalentLocalizationId": 2820,
+    "TalentId": 328,
+    "LanguageCode": "FR-FR",
+    "Name": "Improviste"
+  },
+  {
+    "TalentLocalizationId": 2821,
+    "TalentId": 328,
+    "LanguageCode": "IT-IT",
+    "Name": "Freestyle"
+  },
+  {
+    "TalentLocalizationId": 2822,
+    "TalentId": 328,
+    "LanguageCode": "DE-DE",
+    "Name": "Freestyle"
+  },
+  {
+    "TalentLocalizationId": 2823,
+    "TalentId": 328,
+    "LanguageCode": "ES-ES",
+    "Name": "Improvisación"
+  },
+  {
+    "TalentLocalizationId": 2824,
+    "TalentId": 328,
+    "LanguageCode": "ZH-TW",
+    "Name": "自由發揮"
+  },
+  {
+    "TalentLocalizationId": 2825,
+    "TalentId": 328,
+    "LanguageCode": "ZH-CN",
+    "Name": "自由发挥"
+  },
+  {
+    "TalentLocalizationId": 2826,
+    "TalentId": 328,
+    "LanguageCode": "KO-KR",
+    "Name": "프리 스타일"
+  },
+  {
+    "TalentLocalizationId": 2827,
+    "TalentId": 329,
+    "LanguageCode": "JP-JP",
+    "Name": "おたすけヒーロー"
+  },
+  {
+    "TalentLocalizationId": 2828,
+    "TalentId": 329,
+    "LanguageCode": "EN-GB",
+    "Name": "Egg of Steel"
+  },
+  {
+    "TalentLocalizationId": 2829,
+    "TalentId": 329,
+    "LanguageCode": "FR-FR",
+    "Name": "Héros à la rescousse"
+  },
+  {
+    "TalentLocalizationId": 2830,
+    "TalentId": 329,
+    "LanguageCode": "IT-IT",
+    "Name": "Salvataggio eroico"
+  },
+  {
+    "TalentLocalizationId": 2831,
+    "TalentId": 329,
+    "LanguageCode": "DE-DE",
+    "Name": "Aushilfsheld"
+  },
+  {
+    "TalentLocalizationId": 2832,
+    "TalentId": 329,
+    "LanguageCode": "ES-ES",
+    "Name": "Socorro heroico"
+  },
+  {
+    "TalentLocalizationId": 2833,
+    "TalentId": 329,
+    "LanguageCode": "ZH-TW",
+    "Name": "救援英雄"
+  },
+  {
+    "TalentLocalizationId": 2834,
+    "TalentId": 329,
+    "LanguageCode": "ZH-CN",
+    "Name": "救援英雄"
+  },
+  {
+    "TalentLocalizationId": 2835,
+    "TalentId": 329,
+    "LanguageCode": "KO-KR",
+    "Name": "구조 전문 히어로"
+  },
+  {
+    "TalentLocalizationId": 2836,
+    "TalentId": 330,
+    "LanguageCode": "JP-JP",
+    "Name": "Ｖパワー"
+  },
+  {
+    "TalentLocalizationId": 2837,
+    "TalentId": 330,
+    "LanguageCode": "EN-GB",
+    "Name": "V. Big Jumper"
+  },
+  {
+    "TalentLocalizationId": 2838,
+    "TalentId": 330,
+    "LanguageCode": "FR-FR",
+    "Name": "Grand pouVoir"
+  },
+  {
+    "TalentLocalizationId": 2839,
+    "TalentId": 330,
+    "LanguageCode": "IT-IT",
+    "Name": "Viva V"
+  },
+  {
+    "TalentLocalizationId": 2840,
+    "TalentId": 330,
+    "LanguageCode": "DE-DE",
+    "Name": "V-Kraft"
+  },
+  {
+    "TalentLocalizationId": 2841,
+    "TalentId": 330,
+    "LanguageCode": "ES-ES",
+    "Name": "Potencia V"
+  },
+  {
+    "TalentLocalizationId": 2842,
+    "TalentId": 330,
+    "LanguageCode": "ZH-TW",
+    "Name": "Ｖ之力"
+  },
+  {
+    "TalentLocalizationId": 2843,
+    "TalentId": 330,
+    "LanguageCode": "ZH-CN",
+    "Name": "Ｖ之力"
+  },
+  {
+    "TalentLocalizationId": 2844,
+    "TalentId": 330,
+    "LanguageCode": "KO-KR",
+    "Name": "V 파워"
+  },
+  {
+    "TalentLocalizationId": 2845,
+    "TalentId": 331,
+    "LanguageCode": "JP-JP",
+    "Name": "まごころ戦士"
+  },
+  {
+    "TalentLocalizationId": 2846,
+    "TalentId": 331,
+    "LanguageCode": "EN-GB",
+    "Name": "Ally of Convenience"
+  },
+  {
+    "TalentLocalizationId": 2847,
+    "TalentId": 331,
+    "LanguageCode": "FR-FR",
+    "Name": "Cœur pur"
+  },
+  {
+    "TalentLocalizationId": 2848,
+    "TalentId": 331,
+    "LanguageCode": "IT-IT",
+    "Name": "Onestà bellica"
+  },
+  {
+    "TalentLocalizationId": 2849,
+    "TalentId": 331,
+    "LanguageCode": "DE-DE",
+    "Name": "Ritterlichkeit"
+  },
+  {
+    "TalentLocalizationId": 2850,
+    "TalentId": 331,
+    "LanguageCode": "ES-ES",
+    "Name": "Integridad marcial "
+  },
+  {
+    "TalentLocalizationId": 2851,
+    "TalentId": 331,
+    "LanguageCode": "ZH-TW",
+    "Name": "真誠戰士"
+  },
+  {
+    "TalentLocalizationId": 2852,
+    "TalentId": 331,
+    "LanguageCode": "ZH-CN",
+    "Name": "真诚战士"
+  },
+  {
+    "TalentLocalizationId": 2853,
+    "TalentId": 331,
+    "LanguageCode": "KO-KR",
+    "Name": "참된 마음의 전사"
+  },
+  {
+    "TalentLocalizationId": 2854,
+    "TalentId": 332,
+    "LanguageCode": "JP-JP",
+    "Name": "コロコロソウル"
+  },
+  {
+    "TalentLocalizationId": 2855,
+    "TalentId": 332,
+    "LanguageCode": "EN-GB",
+    "Name": "Serpentine Soul"
+  },
+  {
+    "TalentLocalizationId": 2856,
+    "TalentId": 332,
+    "LanguageCode": "FR-FR",
+    "Name": "Lumiâme"
+  },
+  {
+    "TalentLocalizationId": 2857,
+    "TalentId": 332,
+    "LanguageCode": "IT-IT",
+    "Name": "Spirito spiritoso"
+  },
+  {
+    "TalentLocalizationId": 2858,
+    "TalentId": 332,
+    "LanguageCode": "DE-DE",
+    "Name": "Kullertrieb"
+  },
+  {
+    "TalentLocalizationId": 2859,
+    "TalentId": 332,
+    "LanguageCode": "ES-ES",
+    "Name": "Corocorazón"
+  },
+  {
+    "TalentLocalizationId": 2860,
+    "TalentId": 332,
+    "LanguageCode": "ZH-TW",
+    "Name": "快樂魂"
+  },
+  {
+    "TalentLocalizationId": 2861,
+    "TalentId": 332,
+    "LanguageCode": "ZH-CN",
+    "Name": "快乐魂"
+  },
+  {
+    "TalentLocalizationId": 2862,
+    "TalentId": 332,
+    "LanguageCode": "KO-KR",
+    "Name": "코로코로 소울"
   }
 ]

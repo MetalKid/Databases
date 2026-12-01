@@ -64,7 +64,25 @@
     "Parents": []
   },
   {
+    "Name": "Alabast Dragon",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Alarmist",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Alizarin",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Ally of Convenience",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -77,6 +95,12 @@
   },
   {
     "Name": "Anaesthetist",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Annihilator",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -95,6 +119,18 @@
   },
   {
     "Name": "Aquapothecary",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Archeagle Lucifus",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Archeagle Michelos",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -140,12 +176,6 @@
     "Parents": [
       "Attack Booster III"
     ]
-  },
-  {
-    "Name": "Bad Breather",
-    "IsEggOnly": false,
-    "Children": [],
-    "Parents": []
   },
   {
     "Name": "Bang Afficionado",
@@ -199,7 +229,25 @@
     "Parents": []
   },
   {
+    "Name": "Berserker",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Bewitcher",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Bishop Ladja",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Bjorn",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -220,6 +268,12 @@
   },
   {
     "Name": "Blighter",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Block Aide",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -262,6 +316,18 @@
     "Parents": []
   },
   {
+    "Name": "Booga",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Bottom Feeder",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Breath Taker",
     "IsEggOnly": false,
     "Children": [],
@@ -275,6 +341,12 @@
   },
   {
     "Name": "Calasmos",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Captive Taster",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -311,6 +383,12 @@
     "Children": [
       "Frosty Receptionist"
     ],
+    "Parents": []
+  },
+  {
+    "Name": "Chiron",
+    "IsEggOnly": false,
+    "Children": [],
     "Parents": []
   },
   {
@@ -449,6 +527,21 @@
     "Parents": []
   },
   {
+    "Name": "Dark Knight",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Dark Soldier",
+    "IsEggOnly": false,
+    "Children": [
+      "Muddlemage",
+      "Shadow Knight"
+    ],
+    "Parents": []
+  },
+  {
     "Name": "Death Defier",
     "IsEggOnly": false,
     "Children": [],
@@ -519,6 +612,12 @@
     "Parents": []
   },
   {
+    "Name": "Despot",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Destroyer",
     "IsEggOnly": false,
     "Children": [],
@@ -535,6 +634,14 @@
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
+  },
+  {
+    "Name": "Dominator",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": [
+      "Muddlemage + Rising Dragon"
+    ]
   },
   {
     "Name": "Doomsayer",
@@ -561,6 +668,12 @@
     "Parents": []
   },
   {
+    "Name": "Egg of Steel",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Empath",
     "IsEggOnly": false,
     "Children": [],
@@ -574,6 +687,18 @@
   },
   {
     "Name": "Enigma",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Enthusiast",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Environmentalist",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -609,6 +734,12 @@
     "Parents": []
   },
   {
+    "Name": "Firebreather",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Fluffy",
     "IsEggOnly": false,
     "Children": [],
@@ -616,6 +747,12 @@
   },
   {
     "Name": "Fortifier",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Freestyler",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -691,6 +828,12 @@
     "Parents": []
   },
   {
+    "Name": "Gize the Red",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Glacier Shield",
     "IsEggOnly": false,
     "Children": [],
@@ -729,6 +872,18 @@
     "Parents": []
   },
   {
+    "Name": "Guru",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Gyldygga",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Hair Splitter",
     "IsEggOnly": false,
     "Children": [],
@@ -754,6 +909,12 @@
     "Parents": []
   },
   {
+    "Name": "Hardman",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Hargon",
     "IsEggOnly": false,
     "Children": [],
@@ -761,6 +922,18 @@
   },
   {
     "Name": "Hater",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Haunter",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Headturner",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -775,6 +948,26 @@
   },
   {
     "Name": "Heavenly Herald",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Heavenly Hoofer",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": [
+      "Rising Dragon + Shiny Dancer"
+    ]
+  },
+  {
+    "Name": "Heavyweight",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Hellish Breather",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -846,6 +1039,18 @@
     ]
   },
   {
+    "Name": "Hunter",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Illusionist",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Impactor",
     "IsEggOnly": false,
     "Children": [
@@ -861,6 +1066,18 @@
     ]
   },
   {
+    "Name": "Indignus",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Infectious Agent",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Irritant",
     "IsEggOnly": false,
     "Children": [],
@@ -874,6 +1091,12 @@
   },
   {
     "Name": "Just Ruler",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "King Korol",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -897,6 +1120,18 @@
     "Parents": []
   },
   {
+    "Name": "Lucifus, Eagle of Death",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Lucifus, the Fallen Eagle",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Mad Scientist",
     "IsEggOnly": false,
     "Children": [],
@@ -904,6 +1139,12 @@
   },
   {
     "Name": "Magic Maven",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Magician",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -929,6 +1170,12 @@
     "Parents": []
   },
   {
+    "Name": "Manipulator",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Mariner",
     "IsEggOnly": false,
     "Children": [],
@@ -948,6 +1195,29 @@
   },
   {
     "Name": "Materialist",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Mega Mage",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": [
+      "Muddlemage + Shadow Knight"
+    ]
+  },
+  {
+    "Name": "Minor Mage",
+    "IsEggOnly": false,
+    "Children": [
+      "Muddlemage",
+      "Shiny Dancer"
+    ],
+    "Parents": []
+  },
+  {
+    "Name": "Monarch Marine",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -1004,6 +1274,17 @@
     "Children": [],
     "Parents": [
       "MP Booster III"
+    ]
+  },
+  {
+    "Name": "Muddlemage",
+    "IsEggOnly": false,
+    "Children": [
+      "Mega Mage",
+      "Dominator"
+    ],
+    "Parents": [
+      "Minor Mage + Dark Soldier"
     ]
   },
   {
@@ -1085,6 +1366,12 @@
     "Parents": []
   },
   {
+    "Name": "Paladin",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Paragon",
     "IsEggOnly": false,
     "Children": [],
@@ -1106,6 +1393,12 @@
   },
   {
     "Name": "Party Monster",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Peacemaker",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -1174,6 +1467,12 @@
     "Parents": []
   },
   {
+    "Name": "Prince",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Princess",
     "IsEggOnly": false,
     "Children": [],
@@ -1198,6 +1497,12 @@
     "Parents": []
   },
   {
+    "Name": "Raging Dragon",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Rainmaker",
     "IsEggOnly": false,
     "Children": [],
@@ -1205,6 +1510,12 @@
   },
   {
     "Name": "Ramia",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Randolfo the Tyrant",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -1234,6 +1545,17 @@
     "Parents": []
   },
   {
+    "Name": "Rising Dragon",
+    "IsEggOnly": false,
+    "Children": [
+      "Dominator",
+      "Heavenly Hoofer"
+    ],
+    "Parents": [
+      "Wise Dragon + Wind Dancer"
+    ]
+  },
+  {
     "Name": "Roaster",
     "IsEggOnly": false,
     "Children": [],
@@ -1252,7 +1574,25 @@
     "Parents": []
   },
   {
+    "Name": "Rug Shredder",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Sage",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Sagittar",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Samurai",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -1264,12 +1604,46 @@
     "Parents": []
   },
   {
+    "Name": "Self-Defender",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Serpentine Soul",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Shadow Knight",
+    "IsEggOnly": false,
+    "Children": [
+      "Mega Mage",
+      "Swordmaster"
+    ],
+    "Parents": [
+      "Dark Soldier + Wise Dragon"
+    ]
+  },
+  {
     "Name": "Shallow Breather",
     "IsEggOnly": false,
     "Children": [
       "Deep Breather"
     ],
     "Parents": []
+  },
+  {
+    "Name": "Shiny Dancer",
+    "IsEggOnly": false,
+    "Children": [
+      "Swordmaster",
+      "Heavenly Hoofer"
+    ],
+    "Parents": [
+      "Minor Mage + Wind Dancer"
+    ]
   },
   {
     "Name": "Sizz Afficionado",
@@ -1339,7 +1713,13 @@
     "Parents": []
   },
   {
-    "Name": "Snow Drifer",
+    "Name": "Sneak",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Snow Drifter",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -1366,8 +1746,20 @@
     "Parents": []
   },
   {
+    "Name": "Sparkler",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Sparkling Warder",
     "IsEggOnly": true,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Spearhead",
+    "IsEggOnly": false,
     "Children": [],
     "Parents": []
   },
@@ -1456,7 +1848,19 @@
     "Parents": []
   },
   {
+    "Name": "Sucker Puncher",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Super Naturalist",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Supersaint",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -1471,6 +1875,12 @@
     ]
   },
   {
+    "Name": "Sweet Dreamer",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Sweet-Talker",
     "IsEggOnly": false,
     "Children": [],
@@ -1483,7 +1893,21 @@
     "Parents": []
   },
   {
+    "Name": "Swordmaster",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": [
+      "Shadow Knight + Shiny Dancer"
+    ]
+  },
+  {
     "Name": "Taste Buddies",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Tempest",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -1501,6 +1925,30 @@
     "Parents": []
   },
   {
+    "Name": "The Mono-Pod",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Therapist",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Thespidor",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Thespidor Revival",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Thrill-Seeker",
     "IsEggOnly": false,
     "Children": [],
@@ -1508,6 +1956,12 @@
   },
   {
     "Name": "Tongue Twister",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Tormentor",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -1527,7 +1981,25 @@
     ]
   },
   {
+    "Name": "Troublemaker",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Tyriant",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Uberkilling Machine",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "V. Big Jumper",
     "IsEggOnly": false,
     "Children": [],
     "Parents": []
@@ -1569,6 +2041,12 @@
     "Parents": []
   },
   {
+    "Name": "Waylayer",
+    "IsEggOnly": false,
+    "Children": [],
+    "Parents": []
+  },
+  {
     "Name": "Wild Child",
     "IsEggOnly": false,
     "Children": [],
@@ -1578,6 +2056,15 @@
     "Name": "Willing Helper",
     "IsEggOnly": false,
     "Children": [],
+    "Parents": []
+  },
+  {
+    "Name": "Wind Dancer",
+    "IsEggOnly": false,
+    "Children": [
+      "Rising Dragon",
+      "Shiny Dancer"
+    ],
     "Parents": []
   },
   {
@@ -1615,6 +2102,15 @@
     "Parents": [
       "Wisdom Booster III"
     ]
+  },
+  {
+    "Name": "Wise Dragon",
+    "IsEggOnly": false,
+    "Children": [
+      "Shadow Knight",
+      "Rising Dragon"
+    ],
+    "Parents": []
   },
   {
     "Name": "Woosh Afficionado",

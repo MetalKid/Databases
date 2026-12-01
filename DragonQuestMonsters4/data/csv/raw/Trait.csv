@@ -9,66 +9,83 @@ TraitId,Name,Identifier,JapaneseName,Description,HPBonus,MPBonus,AttackBonus,Def
 206,Agility +20,agility-20,すばやさプラス２０,Raises agility by 20.,,,,,20,,,True
 162,Agility +24,agility-24,すばやさプラス２４,Raises agility by 24.,,,,,24,,,True
 213,Agility +30,agility-30,すばやさプラス３０,Raises agility by 30.,,,,,30,,,True
-163,Agility +32,agility-32,すばやさプラス３２,Raises agility by 32.,,,,,32,,,False
+163,Agility +32,agility-32,すばやさプラス３２,Raises agility by 32.,,,,,32,,,True
 214,Agility +36,agility-36,すばやさプラス３６,Raises agility by 36.,,,,,36,,,True
 158,Agility +4,agility-4,すばやさプラス４,Raises agility by 4.,,,,,4,,,True
-164,Agility +40,agility-40,すばやさプラス４０,Raises agility by 40.,,,,,40,,,False
+164,Agility +40,agility-40,すばやさプラス４０,Raises agility by 40.,,,,,40,,,True
 165,Agility +48,agility-48,すばやさプラス４８,Raises agility by 48.,,,,,48,,,True
-166,Agility +64,agility-64,すばやさプラス６４,Raises agility by 64.,,,,,64,,,False
+166,Agility +64,agility-64,すばやさプラス６４,Raises agility by 64.,,,,,64,,,True
 159,Agility +8,agility-8,すばやさプラス８,Raises agility by 8.,,,,,8,,,True
-185,Antitoxidant,antitoxidant,毒ガード,Slightly increases resistance to poison and severe poison.,,,,,,,Increases resistance by 10%.,False
+185,Antitoxidant,antitoxidant,毒ガード小,Slightly increases resistance to poison and severe poison.,,,,,,,Increases resistance by 10%.,True
+279,Artful Dodger,artful-dodger,みかわしアップ小,Makes it slightly easier to avoid enemy attacks.,,,,,,,,True
 142,Attack +12,attack-12,攻撃力プラス１２,Raises attack by 12.,,,12,,,,,True
 143,Attack +16,attack-16,攻撃力プラス１６,Raises attack by 16.,,,16,,,,,True
 226,Attack +2,attack-2,攻撃力プラス２,Raises attack by 2.,,,2,,,,,True
 222,Attack +20,attack-20,攻撃力プラス２０,Raises attack by 20.,,,20,,,,,True
 144,Attack +24,attack-24,攻撃力プラス２４,Raises attack by 24.,,,24,,,,,True
 228,Attack +30,attack-30,攻撃力プラス３０,Raises attack by 30.,,,30,,,,,True
-145,Attack +32,attack-32,攻撃力プラス３２,Raises attack by 32.,,,32,,,,,False
+145,Attack +32,attack-32,攻撃力プラス３２,Raises attack by 32.,,,32,,,,,True
 229,Attack +36,attack-36,攻撃力プラス３６,Raises attack by 36.,,,36,,,,,True
 140,Attack +4,attack-4,攻撃力プラス４,Raises attack by 4.,,,4,,,,,True
-146,Attack +40,attack-40,攻撃力プラス４０,Raises attack by 40.,,,40,,,,,False
+146,Attack +40,attack-40,攻撃力プラス４０,Raises attack by 40.,,,40,,,,,True
 147,Attack +48,attack-48,攻撃力プラス４８,Raises attack by 48.,,,48,,,,,True
-148,Attack +64,attack-64,攻撃力プラス６４,Raises attack by 64.,,,64,,,,,False
+148,Attack +64,attack-64,攻撃力プラス６４,Raises attack by 64.,,,64,,,,,True
 141,Attack +8,attack-8,攻撃力プラス８,Raises attack by 8.,,,8,,,,,True
 93,Attacking Impulse,attacking-impulse,とうそうほんのう,Increases damage inflicted when HP drop to 1/2.,,,,,,,,True
 50,Auto-Cadabra,auto-cadabra,自動MP回復,Restores a small amount of MP after each action.,,,,,,,,True
 49,Auto-Restora,auto-restora,自動HP回復,Restores a small amount of HP after each action.,,,,,,,,True
-247,Bang Ward,bang-ward,爆発ガード,Slightly increases resistance to explosion attacks.,,,,,,,Increases resistance by 10%.,False
+247,Bang Ward,bang-ward,爆発ガード小,Slightly increases resistance to explosive attacks.,,,,,,,Increases resistance by 10%.,True
 26,Bangmeister,bangmeister,爆発のコツ,Increases the potency of explosive attacks and decreases their MP consumption.,,,,,,,Increases damage by 15%.,True
-52,Beastsbane,beastsbane,魔獣キラー,Increases damage inflicted on monsters from the beast family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.,False
+52,Beastsbane,beastsbane,魔獣キラー,Increases damage inflicted on monsters from the beast family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.,True
 88,Benefaction,benefaction,最後の息吹,"Massively increases the attack, defence, agility and wisdom of allies when the monster dies.",,,,,,,,True
 73,Big Bully,big-bully,ラージキラー,Increases damage inflicted on L-size monsters.,,,,,,,Increases damage by 20%.,True
 82,Bigger Upper,bigger-upper,おだてじょうず,"Extends the duration of skills that raise the strength, defence, agility or wisdom of allies to 5 turns. In addition, randomly grants invincibility, the ability to reflect spells or breath attacks, or raises evasion.",,,,,,,,True
-243,Bossesbane,bossesbane,？？？キラー,Increases damage inflicted on monsters from the ??? family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.,False
+274,Bloodlust,bloodlust,バトルマニア,"If the monster's action causes the death of an enemy, it can perform another action. Only activates once per round.",,,,,,,,True
+243,Bossesbane,bossesbane,ハテナキラー,Increases damage inflicted on monsters from the ??? family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.,True
 273,Bubbling Rage,bubbling-rage,怒りの泉,Sometimes raises the Rage Gauge during battle.,,,,,,,,True
+282,Castcutter,castcutter,しょうひＭＰせつやく,Reduces MP consumption by 1/4.,,,,,,,,True
 51,Castslasher,castslasher,しょうひＭＰ半分,Reduces MP consumption by 1/2.,,,,,,,,True
-189,Clear Thinker,clear-thinker,混乱ガード,Slightly increases resistance to confusion.,,,,,,,Increases resistance by 10%.,False
+276,Charitable Status,charitable-status,おもてなし,Sometimes applies some kind of beneficial status to an ally during battle.,,,,,,,,True
+189,Clear Thinker,clear-thinker,混乱ガード小,Slightly increases resistance to confusion.,,,,,,,Increases resistance by 10%.,True
 84,Close Scraper,close-scraper,くじけぬ心,Sometimes allows the monster to survive at 1 HP after suffering an attack that would otherwise kill it.,,,,,,,,True
 97,Collective Punishment,collective-punishment,全体攻撃,Attacks that do more damage as the attack attribute increases and strike a single target will strike all enemies instead.,,,,,,,,True
 65,Confusing Touch,confusing-touch,こんらん攻撃,Regular attacks sometimes confuse the enemy.,,,,,,,,True
-244,Crack Ward,crack-ward,氷結ガード,Slightly increases resistance to ice-elemental attacks.,,,,,,,Increases resistance by 10%.,False
+244,Crack Ward,crack-ward,氷結ガード小,Slightly increases resistance to ice-elemental attacks.,,,,,,,Increases resistance by 10%.,True
 27,Crackmeister,crackmeister,氷結のコツ,Increases the potency of ice-elemental attacks and decreases their MP consumption.,,,,,,,Increases damage by 15%.,True
-248,Crafty Banger,crafty-banger,爆発ブレイク,Slightly increases the damage inflicted by explosion attacks.,,,,,,,Reduces enemy resistance by 10%.,False
-245,Crafty Cracker,crafty-cracker,氷結ブレイク,Slightly increases the damage inflicted by ice-elemental attacks.,,,,,,,Reduces enemy resistance by 10%.,False
-258,Crafty Cragger,crafty-cragger,地ブレイク,Slightly increases the damage inflicted by earth-elemental attacks.,,,,,,,Reduces enemy resistance by 10%.,False
+248,Crafty Banger,crafty-banger,爆発ブレイク小,Slightly increases the damage inflicted by explosive attacks.,,,,,,,Reduces enemy resistance by 10%.,True
+305,Crafty Confuser,crafty-confuser,混乱ブレイク小,Makes it slightly easier to confuse the enemy.,,,,,,,,True
+245,Crafty Cracker,crafty-cracker,氷結ブレイク小,Slightly increases the damage inflicted by ice-elemental attacks.,,,,,,,Reduces enemy resistance by 10%.,True
+258,Crafty Cragger,crafty-cragger,地ブレイク小,Slightly increases the damage inflicted by earth-elemental attacks.,,,,,,,Reduces enemy resistance by 10%.,True
+302,Crafty Dazzler,crafty-dazzler,幻惑ブレイク小,Makes it slightly easier to bedazzle the enemy.,,,,,,,,True
+301,Crafty Debilitator,crafty-debilitator,弱体化ブレイク小,"Makes it slightly easier to reduce an enemy's attack, defence, agility or wisdom.",,,,,,,,True
 121,Crafty Devil,crafty-devil,全ガードブレイク,Lowers all of an enemy monster's resistances.,,,,,,,,True
-255,Crafty Frizzer,crafty-frizzer,火ブレイク,Slightly increases the damage inflicted by fire-elemental attacks.,,,,,,,Reduces enemy resistance by 10%.,False
-256,Crafty Sizzer,crafty-sizzer,光ブレイク,Slightly increases the damage inflicted by light-elemental attacks.,,,,,,,Reduces enemy resistance by 10%.,False
-254,Crafty Splasher,crafty-spalsher,水ブレイク,Slightly increases the damage inflicted by water-elemental attacks.,,,,,,,Reduces enemy resistance by 10%.,False
-261,Crafty Woosher,crafty-woosher,風ブレイク,Slightly increases the damage inflicted by wind-elemental attacks.,,,,,,,Reduces enemy resistance by 10%.,False
-250,Crafty Zammer,crafty-zammer,闇ブレイク,Slightly increases the damage inflicted by dark-elemental attacks.,,,,,,,Reduces enemy resistance by 10%.,False
-259,Crafty Zapper,crafty-zapper,電撃ブレイク,Slightly increases the damage inflicted by electrical attacks.,,,,,,,Reduces enemy resistance by 10%.,False
-257,Crag Ward,crag-ward,地ガード,Slightly increases resistance to earth-elemental attacks.,,,,,,,Increases resistance by 10%.,False
+255,Crafty Frizzer,crafty-frizzer,火ブレイク小,Slightly increases the damage inflicted by fire-elemental attacks.,,,,,,,Reduces enemy resistance by 10%.,True
+304,Crafty Magic Drainer,crafty-magic-drainer,MP吸収ブレイク小,Makes it slightly easier to absorb MP.,,,,,,,,True
+307,Crafty Paralyser,crafty-paralyser,マヒブレイク小,Makes it slightly easier to paralyse the enemy.,,,,,,,,True
+309,Crafty Poisoner,crafty-poisoner,毒ブレイク小,Makes it slightly easier to poison or severely poison the enemy.,,,,,,,,True
+256,Crafty Sizzer,crafty-sizzer,光ブレイク小,Slightly increases the damage inflicted by light-elemental attacks.,,,,,,,Reduces enemy resistance by 10%.,True
+306,Crafty Sleeper,crafty-sleeper,眠りブレイク小,Makes it slightly easier to put the enemy to sleep.,,,,,,,,True
+303,Crafty Spellbinder,crafty-spellbinder,封じブレイク小,Makes it slightly easier to prevent spellcasting.,,,,,,,,True
+254,Crafty Splasher,crafty-spalsher,水ブレイク小,Slightly increases the damage inflicted by water-elemental attacks.,,,,,,,Reduces enemy resistance by 10%.,True
+308,Crafty Stunner,crafty-stunner,休みブレイク小,Makes it slightly easier to stun the enemy.,,,,,,,,True
+310,Crafty Whacker,crafty-whacker,即死ブレイク小,Makes it slightly easier to kill the enemy instantly.,,,,,,,,True
+261,Crafty Woosher,crafty-woosher,風ブレイク小,Slightly increases the damage inflicted by wind-elemental attacks.,,,,,,,Reduces enemy resistance by 10%.,True
+250,Crafty Zammer,crafty-zammer,闇ブレイク小,Slightly increases the damage inflicted by dark-elemental attacks.,,,,,,,Reduces enemy resistance by 10%.,True
+259,Crafty Zapper,crafty-zapper,電撃ブレイク小,Slightly increases the damage inflicted by electrical attacks.,,,,,,,Reduces enemy resistance by 10%.,True
+257,Crag Ward,crag-ward,地ガード小,Slightly increases resistance to earth-elemental attacks.,,,,,,,Increases resistance by 10%.,True
 25,Cragmeister,cragmeister,地のコツ,Increases the potency of earth-elemental attacks and decreases their MP consumption.,,,,,,,Increases damage by 15%.,True
+280,Critical Favourite,critical-favourite,会心率アップ小,Makes it slightly easier to inflict critical hits.,,,,,,,,True
 238,Critical Mastermind,critical-mastermind,超呪文会心率アップ,Makes it much easier to cast critical spells.,,,,,,,,True
 45,Critical Moment,critical-moment,ピンチで会心,"Makes it easier to inflict critical hits when HP drops to 1/2, and even more so when HP drops to 1/4.",,,,,,,,True
 44,Critical Sensation,critical-sensation,超会心率アップ,Makes it much easier to inflict critical hits.,,,,,,,,True
 46,Critical Theorist,critical-theorist,呪文会心率アップ大,Makes it somewhat easier to cast critical spells.,,,,,,,,True
+281,Critical Thinker,critical-thinker,呪文会心率アップ小,Makes it slightly easier to cast critical spells.,,,,,,,,True
 43,Critical Triumph,critical-triumph,会心率アップ大,Makes it somewhat easier to inflict critical hits.,,,,,,,,True
 67,Deadly Touch,deadly-touch,ザキ攻撃,Regular attacks sometimes kill the enemy instantly.,,,,,,,,True
-195,Death Defier,death-defier,即死ガード,Slightly increases resistance to instant death.,,,,,,,Increases resistance by 10%.,False
+195,Death Defier,death-defier,即死ガード小,Slightly increases resistance to instant death.,,,,,,,Increases resistance by 10%.,True
+278,Deathly Skin,deathly-skin,デスボディ,Sometimes reduces an enemy's HP to 1 if it lands a direct attack.,,,,,,,,True
 230,Decontaminate,decontaminate,医術士,"Sometimes cures allies of sleep, confusion, poison, severe poison, paralysis and stun.",,,,,,,,True
-151,Defence +12,defence-12,守備力プラス１２,Raises defence by 12.,,,,12,,,,False
+151,Defence +12,defence-12,守備力プラス１２,Raises defence by 12.,,,,12,,,,True
 152,Defence +16,defence-16,守備力プラス１６,Raises defence by 16.,,,,16,,,,True
 153,Defence +24,defence-24,守備力プラス２４,Raises defence by 24.,,,,24,,,,True
 154,Defence +32,defence-32,守備力プラス３２,Raises defence by 32.,,,,32,,,,True
@@ -76,24 +93,28 @@ TraitId,Name,Identifier,JapaneseName,Description,HPBonus,MPBonus,AttackBonus,Def
 155,Defence +40,defence-40,守備力プラス４０,Raises defence by 40.,,,,40,,,,True
 156,Defence +48,defence-48,守備力プラス４８,Raises defence by 48.,,,,48,,,,True
 215,Defence +60,defence-60,守備力プラス６０,Raises defence by 60.,,,,60,,,,True
-157,Defence +64,defence-64,守備力プラス６４,Raises defence by 64.,,,,64,,,,False
+157,Defence +64,defence-64,守備力プラス６４,Raises defence by 64.,,,,64,,,,True
 216,Defence +72,defence-72,守備力プラス７２,Raises defence by 72.,,,,72,,,,True
 150,Defence +8,defence-8,守備力プラス８,Raises defence by 8.,,,,8,,,,True
 217,Defence +96,defence-96,守備力プラス９６,Raises defence by 96.,,,,96,,,,True
 94,Defensive Impulse,defensive-impulse,ぼうえいほんのう,Reduces damage received when HP drop to 1/2.,,,,,,,,True
-240,Demonsbane,demonsbane,悪魔キラー,Increases damage inflicted on monsters from the demon family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.,False
+240,Demonsbane,demonsbane,悪魔キラー,Increases damage inflicted on monsters from the demon family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.,True
 48,Desperate Measures,desperate-measures,会心かんぜんガード,Negates all damage suffered from critical hits and critical spells.,,,,,,,,True
 81,Detox,detox,セラピー,"Sometimes cures allies of poison, severe poison, paralysis and stun.",,,,,,,,True
+313,Disruptive Wave,disruptive-wave,共闘_いてつくはどう,(EN-GB)敵専用特性のため翻訳不要,,,,,,,,True
 42,Dodge Denier,dodge-denier,アンチみかわし,Ensures the enemy cannot avoid attacks.,,,,,,,,True
-59,Dragonsbane,dragonsbane,ドラゴンキラー,Increases damage inflicted on monsters from the dragon family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.,False
-203,Drain Blocker,drain-blocker,MP吸収ガード,Slightly increases resistance to MP absorption.,,,,,,,Increases resistance by 10%.,False
+59,Dragonsbane,dragonsbane,ドラゴンキラー,Increases damage inflicted on monsters from the dragon family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.,True
+203,Drain Blocker,drain-blocker,MP吸収ガード小,Slightly increases resistance to MP absorption.,,,,,,,Increases resistance by 10%.,True
 99,Echonomist,echonomist,やまびこ,Sometimes casts the same spell twice. Consumes slightly more MP than usual.,,,,,,,,True
 95,Evasive Impulse,evasive-impulse,かいひほんのう,Sometimes increases evasion and greatly increases agility during battle when HP has dropped to 1/2. Only activates once per battle.,,,,,,,,True
-193,Fidget,fidget,マヒガード,Slightly increases resistance to paralysis.,,,,,,,Increases resistance by 10%.,False
-246,Frizz Ward,frizz-ward,火ガード,Slightly increases resistance to fire-elemental attacks.,,,,,,,Increases resistance by 10%.,False
+193,Fidget,fidget,マヒガード小,Slightly increases resistance to paralysis.,,,,,,,Increases resistance by 10%.,True
+246,Frizz Ward,frizz-ward,火ガード小,Slightly increases resistance to fire-elemental attacks.,,,,,,,Increases resistance by 10%.,True
 22,Frizzmeister,frizzmeister,火のコツ,Increases the potency of fire-elemental attacks and decreases their MP consumption.,,,,,,,Increases damage by 15%.,True
 272,Glowing Skin,glowing-skin,キラキラボディ,Sometimes nullifies status ailments inflicted by enemies.,,,,,,,,True
-188,Granite Chin,granite-chin,休みガード,Slightly increases resistance to being stunned.,,,,,,,Increases resistance by 10%.,False
+295,Gold Digger,gold-digger,ゴールドアップ中,Increases the amount of gold coins acquired from battle.,,,,,,,,True
+296,Gold Miner,gold-miner,ゴールドアップ大,Greatly increases the amount of gold coins acquired from battle.,,,,,,,,True
+294,Gold Panner,gold-panner,ゴールドアップ小,Slightly increases the amount of gold coins acquired from battle.,,,,,,,,True
+188,Granite Chin,granite-chin,休みガード小,Slightly increases resistance to being stunned.,,,,,,,Increases resistance by 10%.,True
 31,Health Professional,health-professional,回復のコツ,Increases the potency of healing skills and decreases their MP consumption.,,,,,,,Increases healing by 25%.,True
 233,Heaven-Sent,heaven-sent,星のおくりもの,"Sometimes greatly increases attack, defence, agility or wisdom.",,,,,,,,True
 19,High Heal,high-heal,癒しの大力,Sometimes restores 80 or more HP to all allies during battle. Higher wisdom makes the healing effect more powerful.,,,,,,,,True
@@ -101,17 +122,24 @@ TraitId,Name,Identifier,JapaneseName,Description,HPBonus,MPBonus,AttackBonus,Def
 264,Hit Squad x3,hit-squad-x3,れんぞく３,"Direct attacks hit multiple times, but the damage per hit decreases as the number of hits increases.",,,,,,,,True
 262,Hit Squad x4,hit-squad-xr4,れんぞく４,"Direct attacks hit multiple times, but the damage per hit decreases as the number of hits increases.",,,,,,,,True
 266,Hit Squad x6,hit-squad-x6,れんぞく６,"Direct attacks hit multiple times, but the damage per hit decreases as the number of hits increases.",,,,,,,,True
-236,Hothead,hothead,バースト確率アップ,"Makes it easier to activate a frenzied state, turning the monster into a formidable fighting force.",,,,,,,,False
+299,Hoarder,hoarder,ドロップ率アップ大,Greatly increases the likelihood of acquiring an item from battle.,,,,,,,,True
+287,Indefensibly Ignorant,indefensibly-ignorant,心眼,Allows monster to attack while ignoring the fact an enemy is defending or avoiding attacks.,,,,,,,,True
 34,Infected Skin,infected-skin,どくどくボディ,Sometimes poisons enemies that inflict direct attacks.,,,,,,,,True
 38,Insensitive Skin,insensitive-skin,ビリビリボディ,Sometimes paralyses enemies that inflict direct attacks.,,,,,,,,True
-191,Insomniac,insomniac,眠りガード,Slightly increases resistance to being put to sleep.,,,,,,,Increases resistance by 10%.,False
+191,Insomniac,insomniac,眠りガード小,Slightly increases resistance to being put to sleep.,,,,,,,Increases resistance by 10%.,True
 7,Insta-Accel,insta-accel,いきなりピオラ,Monster sometimes casts Accelerate on itself at the start of battle.,,,,,,,,True
 9,Insta-Bounce,insta-bounce,いきなりマホカンタ,Monster sometimes casts Bounce on itself at the start of battle.,,,,,,,,True
 6,Insta-Buff,insta-buff,いきなりスカラ,Monster sometimes casts Buff on itself at the start of battle.,,,,,,,,True
 5,Insta-Oomph,insta-oomph,いきなりバイキルト,Monster sometimes casts Oomph on itself at the start of battle.,,,,,,,,True
 8,Insta-Ping,insta-ping,いきなりインテ,Monster sometimes casts Ping on itself at the start of battle.,,,,,,,,True
+275,Instavincibility,instavincibility,聖なる護り,Monster sometimes uses Buffer Zone and Mist Me on itself at the start of battle.,,,,,,,,True
 74,Insult to Injury,insult-to-injury,おいうち,"Increases damage inflicted on enemies that are poisoned, severely poisoned, stunned, asleep, confused or paralysed.",,,,,,,,True
 75,Intimidating,intimidating,プレッシャー,Sometimes stuns the enemy during battle for 1 turn.,,,,,,,,True
+291,Iota of Experience,iota-of-experience,経験値アップ小,Slightly increases the amount of experience points earned from battle.,,,,,,,,True
+286,Irresistant Breath,irresistant-breath,神の息吹,Breath attacks lower all enemy resistances.,,,,,,,,True
+285,Irresistant Dance,irresistant-dance,神の踊り手,Dancing attacks lower all enemy resistances.,,,,,,,,True
+284,Irresistant Spell,irresistant-spell,大賢者,Attacking spells lower all enemy resistances.,,,,,,,,True
+283,Irresistant Strike,irresistant-strike,大剣豪,Direct attacks lower all enemy resistances.,,,,,,,,True
 21,Last Gasp,last-gasp,ふっかつの祈り,Revives a single ally after it falls in battle. Only works once per battle.,,,,,,,,True
 85,Last Legs,last-legs,ラストスタンド,Allows the monster to survive at 1 HP after suffering an attack that would otherwise kill it.,,,,,,,,True
 90,Late Bloomer,late-bloomer,秘めたるチカラ,"Increases attack, defence, agility and wisdom from round 3 onwards, and even more so from round 6.",,,,,,,,True
@@ -119,89 +147,101 @@ TraitId,Name,Identifier,JapaneseName,Description,HPBonus,MPBonus,AttackBonus,Def
 18,Low Heal,low-heal,癒しの力,Sometimes restores 30 or more HP to all allies during battle. Higher wisdom makes the healing effect more powerful.,,,,,,,,True
 47,Magical Moment,magical-moment,ピンチで呪文会心,Makes it easier to cast critical spells when HP drops to 1/2 or less<--->even more so when HP drops to 1/4 or less!,,,,,,,,True
 83,Major Downer,major-downer,いやがらせ,"Extends the duration of skills that lower the strength, defence, agility or wisdom of enemies to 5 turns. In addition, randomly prevents breath attacks, critical hits or the casting of magic, or bedazzles the enemy.",,,,,,,,True
-54,Matterbane,matterbane,物質キラー,Increases damage inflicted on monsters from the material family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.,False
+54,Matterbane,matterbane,物質キラー,Increases damage inflicted on monsters from the material family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.,True
 124,Max. HP +12,max-hp-12,最大HPプラス１２,Raises max. HP by 12.,12,,,,,,,True
 125,Max. HP +16,max-hp-16,最大HPプラス１６,Raises max. HP by 16.,16,,,,,,,True
 220,Max. HP +2,max-hp-2,最大HPプラス２,Raises max. HP by 2.,2,,,,,,,True
 209,Max. HP +20,max-hp-20,最大HPプラス２０,Raises max. HP by 20.,20,,,,,,,True
 126,Max. HP +24,max-hp-24,最大HPプラス２４,Raises max. HP by 24.,24,,,,,,,True
 221,Max. HP +30,max-hp-30,最大HPプラス３０,Raises max. HP by 30.,30,,,,,,,True
-127,Max. HP +32,max-hp-32,最大HPプラス３２,Raises max. HP by 32.,32,,,,,,,False
+127,Max. HP +32,max-hp-32,最大HPプラス３２,Raises max. HP by 32.,32,,,,,,,True
 210,Max. HP +36,max-hp-36,最大HPプラス３６,Raises max. HP by 36,36,,,,,,,True
 122,Max. HP +4,max-hp-4,最大HPプラス４,Raises max. HP by 4.,4,,,,,,,True
-128,Max. HP +40,max-hp-40,最大HPプラス４０,Raises max. HP by 40.,40,,,,,,,False
+128,Max. HP +40,max-hp-40,最大HPプラス４０,Raises max. HP by 40.,40,,,,,,,True
 129,Max. HP +48,max-hp-48,最大HPプラス４８,Raises max. HP by 48.,48,,,,,,,True
-130,Max. HP +64,max-hp-64,最大HPプラス６４,Raises max. HP by 64.,64,,,,,,,False
+130,Max. HP +64,max-hp-64,最大HPプラス６４,Raises max. HP by 64.,64,,,,,,,True
 123,Max. HP +8,max-hp-8,最大HPプラス８,Raises max. HP by 8.,8,,,,,,,True
 133,Max. MP +12,max-mp-12,最大MPプラス１２,Raises max. MP by 12.,,12,,,,,,True
 134,Max. MP +16,max-mp-16,最大MPプラス１６,Raises max. MP by 16.,,16,,,,,,True
-207,Max. MP +20,max-mp-20,最大MPプラス２０,Raises max. MP by 20.,,20,,,,,,False
+207,Max. MP +20,max-mp-20,最大MPプラス２０,Raises max. MP by 20.,,20,,,,,,True
 135,Max. MP +24,max-mp-24,最大MPプラス２４,Raises max. MP by 24.,,24,,,,,,True
 136,Max. MP +32,max-mp-32,最大MPプラス３２,Raises max. MP by 32.,,32,,,,,,True
 131,Max. MP +4,max-mp-4,最大MPプラス４,Raises max. MP by 4.,,4,,,,,,True
 137,Max. MP +40,max-mp-40,最大MPプラス４０,Raises max. MP by 40.,,40,,,,,,True
 138,Max. MP +48,max-mp-48,最大MPプラス４８,Raises max. MP by 48.,,48,,,,,,True
 218,Max. MP +60,max-mp-60,最大MPプラス６０,Raises max. MP by 60.,,60,,,,,,True
-139,Max. MP +64,max-mp-64,最大MPプラス６４,Raises max. MP by 64.,,64,,,,,,False
+139,Max. MP +64,max-mp-64,最大MPプラス６４,Raises max. MP by 64.,,64,,,,,,True
 208,Max. MP +72,max-mp-72,最大MPプラス７２,Raises max. MP by 72.,,72,,,,,,True
 132,Max. MP +8,max-mp-8,最大MPプラス８,Raises max. MP by 8.,,8,,,,,,True
 219,Max. MP +96,max-mp-96,最大MPプラス９６,Raises max. MP by 96.,,96,,,,,,True
 70,Metal Beater,metal-beater,メタルハンター,Inflicts additional damage on enemies. A higher level increases the effect. Works on enemies with the Metal Skin trait.,,,,,,,,True
 71,Metal Medley,metal-medley,メタルキラー,Ignores the damage-reducing effect that the Metal Skin trait provides.,,,,,,,,True
-239,Metal Skin,metal-skin,メタルボディ,"Reduces damage received by 1/3, but doubles the MP consumption of spells and abiltiies.",,,,,,,This also reduces the effective base HP to 1/3 as well. The true max value is reflected on the site.,False
+239,Metal Skin,metal-skin,メタルボディ,"Reduces damage received by 1/3, but doubles the MP consumption of spells and abilities.",,,,,,,This also reduces the effective base HP to 1/3 as well. The true max value is reflected on the site.,True
 68,Miraculous Touch,miraculous-touch,ミラクル攻撃,Regular attacks restore 1/2 of the damage they inflict on the enemy as HP.,,,,,,,,True
+292,Modicum of Experience,modicum-of-experience,経験値アップ中,Increases the amount of experience points earned from battle.,,,,,,,,True
 92,Naked Ambition,naked-ambition,徒手空拳,Increases the likelihood of critical hits and critical spells if no accessory is equipped.,,,,,,,,True
-58,Naturesbane,naturesbane,自然キラー,Increases damage inflicted on monsters from the nature family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.,False
+58,Naturesbane,naturesbane,自然キラー,Increases damage inflicted on monsters from the nature family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.,True
 66,Paralysing Touch,paralysing-touch,マヒ攻撃,Regular attacks sometimes paralyse the enemy.,,,,,,,,True
 87,Parting Gift,parting-gift,最後のあがき,Inflicts damage back on all enemies when the monster dies. The amount inflicted is proportional to the excess damage suffered after the monster's HP are reduced to zero.,,,,,,,,True
 98,Personal Grudge,personal-grudge,根に持つタイプ,"Greatly decreases the attack, defence, agility and wisdom of an enemy that lands a killer blow, and stuns them for the next turn. Only activates once per battle.",,,,,,,,True
 62,Poisonous Touch,poisonous-touch,どく攻撃,Regular attacks sometimes poison the enemy.,,,,,,,,True
+277,Quick Trick,quick-trick,フットワーク,Monster sometimes increases its own agility and evasion.,,,,,,,,True
 12,Rando-Accel,rando-accel,ときどきピオラ,Monster sometimes casts Accelerate on itself during battle.,,,,,,,,True
 11,Rando-Buff,rando-buff,ときどきスカラ,Monster sometimes casts Buff on itself during battle.,,,,,,,,True
-234,Rando-Disrupt,rando-disrupt,いてつくはどう,Sometimes uses Disruptive Wave during battle.,,,,,,,,False
+234,Rando-Disrupt,rando-disrupt,いてつくはどう,Sometimes uses Disruptive Wave during battle.,,,,,,,,True
+289,Random Act of Kindness,random-act-of-kindness,聖なる癒し,"If the monster dies, it fully heals a single ally and cures all its status ailments.",,,,,,,,True
 14,Rando-Mister,rando-mister,ときどきまもりの霧,Monster sometimes uses Mist Me on itself during battle.,,,,,,,,True
 17,Rando-Muster,rando-muster,ちからため,Sometimes uses Muster Strength during battle.,,,,,,,,True
 10,Rando-Oomph,rando-oomph,ときどきバイキルト,Monster sometimes casts Oomph on itself during battle.,,,,,,,,True
 16,Rando-Panic,rando-panic,やみのはどう,Sometimes uses Wave of Panic during battle.,,,,,,,,True
 13,Rando-Ping,rando-ping,ときどきインテ,Monster sometimes casts Ping on itself during battle.,,,,,,,,True
 15,Rando-Relief,rando-relief,ひかりのはどう,Sometimes uses Wave of Relief during battle.,,,,,,,,True
+297,Rummager,rummager,ドロップ率アップ小,Increases the likelihood of acquiring an item from battle.,,,,,,,,True
 268,Saving Grace,saving-grace,てんしのきまぐれ,Monster is sometimes resurrected after it dies.,,,,,,,,True
-251,Sizz Ward,sizz-ward,光ガード,Slightly increases resistance to light-elemental attacks.,,,,,,,Increases resistance by 10%.,False
+298,Scavenger,scavenger,ドロップ率アップ中,Somewhat increases the likelihood of acquiring an item from battle.,,,,,,,,True
+300,Scout's Honour,scouts-honour,スカウトアップ,Sometimes increases the likelihood of a successful show of force.,,,,,,,,True
+251,Sizz Ward,sizz-ward,光ガード小,Slightly increases resistance to light-elemental attacks.,,,,,,,Increases resistance by 10%.,True
 29,Sizzmeister,sizzmeister,光のコツ,Increases the potency of light-elemental attacks and decreases their MP consumption.,,,,,,,Increases damage by 15%.,True
 78,Sleep Twitch,sleep-twitch,ねがえり,Attacks all enemies when the monster is asleep.,,,,,,,,True
 64,Sleepy Touch,sleepy-touch,ねむり攻撃,Regular attacks sometimes put the enemy to sleep.,,,,,,,,True
 32,Slick Skin,slick-skin,ギャンブルボディ,Sometimes renders an enemy's direct attacks ineffective.,,,,,,,,True
-241,Slimesbane,slimesbane,スライムキラー,Increases damage inflicted on monsters from the slime family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.,False
+241,Slimesbane,slimesbane,スライムキラー,Increases damage inflicted on monsters from the slime family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.,True
 86,Snappy Comeback,snappy-comeback,わるあがき,Inflicts damage back on an enemy that lands a killer blow. The amount inflicted is proportional to the excess damage suffered after the monster's HP are reduced to zero.,,,,,,,,True
 80,Sobering Slap,sobering-slap,ツッコミ,Sometimes cures allies of sleep and confusion.,,,,,,,,True
 36,Somnolent Skin,somnolent-skin,スヤスヤボディ,Sometimes puts enemies that inflict direct attacks to sleep.,,,,,,,,True
-201,Spellbinder,spellbinder,封じガード,Slightly increases resistance to antimagic.,,,,,,,Increases resistance by 10%.,False
+201,Spellbinder,spellbinder,封じガード小,Slightly increases resistance to antimagic.,,,,,,,Increases resistance by 10%.,True
 33,Spiky Skin,spiky-skin,やいばのボディ,Returns 1/4 of the damage suffered from direct attacks back at the attacking enemy.,,,,,,,,True
-253,Splish Ward,splish-wrd,水ガード,Slightly increases resistance to water-elemental attacks.,,,,,,,Increases resistance by 10%.,False
+253,Splish Ward,splish-wrd,水ガード小,Slightly increases resistance to water-elemental attacks.,,,,,,,Increases resistance by 10%.,True
 23,Splishmeister,splishmeister,水のコツ,Increases the potency of water-elemental attacks and decreases their MP consumption.,,,,,,,Increases damage by 15%.,True
 39,Spongy Skin,spongy-skin,マホキテボディ,Sometimes absorbs MP from enemies that inflict direct attacks.,,,,,,,,True
 79,Static Discharge,static-discharge,たいでんたいしつ,Sometimes paralyses enemies that inflict direct attacks when the monster is paralysed itself.,,,,,,,,True
+290,Stench of Death,stench-of-death,死の瘴気,Sometimes causes instant death when inflicting poison-based damage on an enemy that is already poisoned or severely poisoned.,,,,,,,,True
 76,Strangely Alluring,strangely-alluring,ラブリー,Sometimes stuns the enemy during battle for 1 turn.,,,,,,,,True
 89,Strong Starter,strong-starter,ロケットスタート,"Raises damage inflicted on enemies up to round 3, but lowers it from round 4 onwards.",,,,,,,,True
 35,Stunning Skin,stunning-skin,ヘロヘロボディ,Sometimes stuns enemies that inflict direct attacks for 1 turn.,,,,,,,,True
 63,Stunning Touch,stunning-touch,ショック攻撃,Regular attacks sometimes stun the enemy for 1 turn.,,,,,,,,True
 37,Stupefying Skin,stupefying-skin,ぐるぐるボディ,Sometimes confuses enemies that inflict direct attacks.,,,,,,,,True
+314,Super Auto-Restora,super-auto-restora,共闘_自動HP回復,(EN-GB)敵専用特性のため翻訳不要,,,,,,,,True
+316,Super Crafty Devil,super-crafty-devil,共闘_全ガードブレイク,(EN-GB)敵専用特性のため翻訳不要,,,,,,,,True
+315,Super Ultra Crafty Frizzer,super-ultra-crafty-frizzer,共闘_火ブレイク大,(EN-GB)敵専用特性のため翻訳不要,,,,,,,,True
 41,Supreme Sidestepper,supreme-sidestepper,超みかわしアップ,Makes it much easier to avoid enemy attacks.,,,,,,,,True
+288,Suspended Reanimation,suspended-reanimation,再生,"If the monster dies, it is resurrected 2 rounds later at the end of the round, and with 1 HP.",,,,,,,,True
 2,Tactical Commander,tactical-commander,行動回数２,Performs 2 actions in a row. The number of actions is not affected if you don't issue specific orders. Slightly lowers the monster's max. attributes.,,,,,,,Reduces all stats by 20%.,True
 3,Tactical Genius,tactical-genius,行動回数１から３,Sometimes performs 2 or 3 actions in a row. The number of actions is not affected if you don't issue specific orders. Slightly lowers the monster's max. attributes.,,,,,,,Reduces all stats by 20%. Attacks 1 to 3 times.,True
+311,Tactical Guru,tactical-guru,共闘_行動回数３,(EN-GB)敵専用特性のため翻訳不要,,,,,,,,True
 4,Tactical Titan,tactical-titan,行動回数２から３,Performs 2 or 3 actions in a row. The number of actions is not affected if you don't issue specific orders. Lowers the monster's max. attributes.,,,,,,,Reduces all stats by 30%.,True
 1,Tactical Trooper,tactical-trooper,行動回数１から２,Sometimes performs 2 actions in a row. The number of actions is not affected if you don't issue specific orders. Very slightly lowers the monster's max. attributes.,,,,,,,"Reduces all stats by 10%. Attacks 1 to 2 times. ",True
 91,Tit for Tat,tit-for-tat,しっぺがえし,"When a monster is inflicted with a status ailment, the attacking enemy will have the same ailment inflicted back on them.",,,,,,,,True
-197,Tough Customer,tough-customer,弱体化ガード,Slightly increases resistance to debilitation.,,,,,,,Increases resistance by 10%.,False
+197,Tough Customer,tough-customer,弱体化ガード小,Slightly increases resistance to debilitation.,,,,,,,Increases resistance by 10%.,True
 101,Trance State,trance-state,マジシャンズハイ,Greatly increases wisdom after casting a critical spell.,,,,,,,,True
 56,Über Beastsbane,uber-beastsbane,超魔獣キラー,Greatly increases damage inflicted on monsters from the beast family and lowers all resistances.,,,,,,,Increases damage by 200%. Lowers all resistances by 10%.,True
-231,Über Bossesbane,uber-bossesbane,超？？？キラー,Greatly increases damage inflicted on monsters from the ??? family and lowers all resistances.,,,,,,,Increases damage by 200%. Lowers all resistances by 10%.,False
+231,Über Bossesbane,uber-bossesbane,超ハテナキラー,Greatly increases damage inflicted on monsters from the ??? family and lowers all resistances.,,,,,,,Increases damage by 200%. Lowers all resistances by 10%.,True
 242,Über Demonsbane,uber-demonsbane,超悪魔キラー,Greatly increases damage inflicted on monsters from the demon family and lowers all resistances.,,,,,,,Increases damage by 200%. Lowers all resistances by 10%.,True
-55,Über Dragonsbane,uber-dragonsbane,超ドラゴンキラー,Greatly increases damage inflicted on monsters from the dragon family and lowers all resistances.,,,,,,,Increases damage by 200%. Lowers all resistances by 10%.,False
-61,Über Matterbane,uber-matterbane,超物質キラー,Greatly increases damage inflicted on monsters from the material family and lowers all resistances.,,,,,,,Increases damage by 200%. Lowers all resistances by 10%.,False
+55,Über Dragonsbane,uber-dragonsbane,超ドラゴンキラー,Greatly increases damage inflicted on monsters from the dragon family and lowers all resistances.,,,,,,,Increases damage by 200%. Lowers all resistances by 10%.,True
+61,Über Matterbane,uber-matterbane,超物質キラー,Greatly increases damage inflicted on monsters from the material family and lowers all resistances.,,,,,,,Increases damage by 200%. Lowers all resistances by 10%.,True
 57,Über Naturesbane,uber-naturesbane,超自然キラー,Greatly increases damage inflicted on monsters from the nature family and lowers all resistances.,,,,,,,Increases damage by 200%. Lowers all resistances by 10%.,True
-232,Über Slimesbane,ubber-slimesbane,超スライムキラー,Greatly increases damage inflicted on monsters from the slime family and lowers all resistances.,,,,,,,Increases damage by 200%. Lowers all resistances by 10%.,False
-60,Über Zombiesbane,uber-zombiesbane,超ゾンビキラー,Greatly increases damage inflicted on monsters from the undead family and lowers all resistances.,,,,,,,Increases damage by 200%. Lowers all resistances by 10%.,False
+232,Über Slimesbane,ubber-slimesbane,超スライムキラー,Greatly increases damage inflicted on monsters from the slime family and lowers all resistances.,,,,,,,Increases damage by 200%. Lowers all resistances by 10%.,True
+60,Über Zombiesbane,uber-zombiesbane,超ゾンビキラー,Greatly increases damage inflicted on monsters from the undead family and lowers all resistances.,,,,,,,Increases damage by 200%. Lowers all resistances by 10%.,True
 186,Ultra Antitoxidant,ultra-antitoxidant,毒ガード大,Greatly increases resistance to poison and severe poison.,,,,,,,Increases resistance by 50%.,True
 180,Ultra Bang Ward,ultra-bang-ward,爆発ガード大,Greatly increases resistance to explosive attacks.,,,,,,,Increases resistance by 50%.,True
 190,Ultra Clear Thinker,ultra-clear-thinker,混乱ガード大,Greatly increases resistance to confusion.,,,,,,,Increases resistance by 50%.,True
@@ -216,7 +256,7 @@ TraitId,Name,Identifier,JapaneseName,Description,HPBonus,MPBonus,AttackBonus,Def
 114,Ultra Crafty Magic Drainer,ultra-crafty-magic-drainer,MP吸収ブレイク大,Makes it much easier to absorb MP.,,,,,,,,True
 117,Ultra Crafty Paralyser,ultra-crafty-paralyser,マヒブレイク大,Makes it much easier to paralyse the enemy.,,,,,,,,True
 119,Ultra Crafty Poisoner,ultra-crafty-poisoner,毒ブレイク大,Makes it much easier to poison or severely poison the enemy.,,,,,,,,True
-109,Ultra Crafty Sizzer,ultra-crafty-sizzer,光ブレイク大,Greatly increases the damage inflicted by light-elemental attacks.,,,,,,,,False
+109,Ultra Crafty Sizzer,ultra-crafty-sizzer,光ブレイク大,Greatly increases the damage inflicted by light-elemental attacks.,,,,,,,,True
 116,Ultra Crafty Sleeper,ultra-crafty-sleeper,眠りブレイク大,Makes it much easier to put the enemy to sleep.,,,,,,,,True
 113,Ultra Crafty Spellbinder,ultra-crafty-spellbinder,封じブレイク大,Makes it much easier to prevent spellcasting.,,,,,,,,True
 103,Ultra Crafty Splasher,ultra-crafty-splasher,水ブレイク大,Greatly increases the damage inflicted by water-elemental attacks.,,,,,,,,True
@@ -241,9 +281,11 @@ TraitId,Name,Identifier,JapaneseName,Description,HPBonus,MPBonus,AttackBonus,Def
 184,Ultra Zam Ward,ultra-zam-ward,闇ガード大,Greatly increases resistance to dark-elemental attacks.,,,,,,,Increases resistance by 50%.,True
 182,Ultra Zap Ward,ultra-zap-ward,電撃ガード大,Greatly increases resistance to electrical attacks.,,,,,,,Increases resistance by 50%.,True
 96,Unhealthy Advantage,unhealthy-advantage,背水の陣,Inflicts increasing amounts of damage as remaining HP gets lower.,,,,,,,,True
-199,Visionary,visionary,幻惑ガード,Slightly increases resistance to bedazzlement.,,,,,,,Increases resistance by 10%.,False
+199,Visionary,visionary,幻惑ガード小,Slightly increases resistance to bedazzlement.,,,,,,,Increases resistance by 10%.,True
+312,Wave of Panic,wave-of-panic,共闘_やみのはどう,(EN-GB)敵専用特性のため翻訳不要,,,,,,,,True
+293,Wealth of Experience,wealth-of-experience,経験値アップ大,Greatly increases the amount of experience points earned from battle.,,,,,,,,True
 267,Weedy Touch,weedy-touch,パワードレイン,"Regular attacks sometimes absorb a portion of the enemy's attack, defence, agility, wisdom, or resistance attributes.",,,,,,,,True
-169,Wisdom +12,wisdom-12,かしこさプラス１２,Raises wisdom by 12.,,,,,,12,,False
+169,Wisdom +12,wisdom-12,かしこさプラス１２,Raises wisdom by 12.,,,,,,12,,True
 170,Wisdom +16,wisdom-16,かしこさプラス１６,Raises wisdom by 16.,,,,,,16,,True
 171,Wisdom +24,wisdom-24,かしこさプラス２４,Raises wisdom by 24.,,,,,,24,,True
 172,Wisdom +32,wisdom-32,かしこさプラス３２,Raises wisdom by 32.,,,,,,32,,True
@@ -251,17 +293,17 @@ TraitId,Name,Identifier,JapaneseName,Description,HPBonus,MPBonus,AttackBonus,Def
 173,Wisdom +40,wisdom-40,かしこさプラス４０,Raises wisdom by 40.,,,,,,40,,True
 174,Wisdom +48,wisdom-48,かしこさプラス４８,Raises wisdom by 48.,,,,,,48,,True
 223,Wisdom +60,wisdom-60,かしこさプラス６０,Raises wisdom by 60.,,,,,,60,,True
-175,Wisdom +64,wisdom-64,かしこさプラス６４,Raises wisdom by 64.,,,,,,64,,False
+175,Wisdom +64,wisdom-64,かしこさプラス６４,Raises wisdom by 64.,,,,,,64,,True
 224,Wisdom +72,wisdom-72,かしこさプラス７２,Raises wisdom by 72.,,,,,,72,,True
 168,Wisdom +8,wisdom-8,かしこさプラス８,Raises wisdom by 8.,,,,,,8,,True
 225,Wisdom +96,wisdom-96,かしこさプラス９６,Raises wisdom by 96.,,,,,,96,,True
 205,Wizardly Waft,wizardly-waft,魔力の風,Sometimes restores 1 or more MP to all allies during battle. A higher level increases the restored amount.,,,,,,,,True
 20,Wizardly Wind,wizardly-wind,魔力の強風,Sometimes restores 5 or more MP to all allies during battle. A higher level increases the restored amount.,,,,,,,,True
-260,Woosh Ward,woosh-ward,風ガード,Slightly increases resistance to wind-elemental attacks.,,,,,,,Increases resistance by 10%.,False
+260,Woosh Ward,woosh-ward,風ガード小,Slightly increases resistance to wind-elemental attacks.,,,,,,,Increases resistance by 10%.,True
 24,Wooshmeister,wooshmeister,風のコツ,Increases the potency of wind-elemental attacks and decreases their MP consumption.,,,,,,,Increases damage by 15%.,True
-249,Zam Ward,zam-ward,闇ガード,Slightly increases resistance to dark-elemental attacks.,,,,,,,Increases resistance by 10%.,False
+249,Zam Ward,zam-ward,闇ガード小,Slightly increases resistance to dark-elemental attacks.,,,,,,,Increases resistance by 10%.,True
 30,Zammeister,zammeister,闇のコツ,Increases the potency of dark-elemental attacks and decreases their MP consumption.,,,,,,,Increases damage by 15%.,True
-252,Zap Ward,zap-ward,電撃ガード,Slightly increases resistance to electrical attacks.,,,,,,,Increases resistance by 10%.,False
+252,Zap Ward,zap-ward,電撃ガード小,Slightly increases resistance to electrical attacks.,,,,,,,Increases resistance by 10%.,True
 28,Zapmeister,zapmeister,電撃のコツ,Increases the potency of electrical attacks and decreases their MP consumption.,,,,,,,Increases damage by 15%.,True
 269,Zinger Zongwriter,zinger-zongwriter,てんしの音色,"If the monster dies, it casts Prezing on a single ally.",,,,,,,,True
-53,Zombiesbane,zombiesbane,ゾンビキラー,Increases damage inflicted on monsters from the undead family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.,False
+53,Zombiesbane,zombiesbane,ゾンビキラー,Increases damage inflicted on monsters from the undead family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.,True
