@@ -359,12 +359,354 @@ LocationLocalizationId,LocationId,LanguageCode,Name
 367,52,ZH-TW,愁嘆魔巢‧頂部
 368,52,ZH-CN,愁叹魔巢·顶部
 369,52,KO-KR,비탄의 둥지 정상
-370,53,JP-JP,潜ダンジョン - フロア - 15
-371,53,EN-GB,The Mega Mole Hole
-372,53,FR-FR,Super Tauppidum
-373,53,IT-IT,Tana delle Talpe Deluxe
-374,53,DE-DE,Mega-Maulwurfbau
-375,53,ES-ES,La Topera Limonera
-376,53,ZH-TW,真追憶的鼴鼠迷宮
-377,53,ZH-CN,真回忆的鼹鼠迷宫
-378,53,KO-KR,진 추억의 두더지 던전
+379,54,JP-JP,?????_???
+380,54,EN-GB,"Lament's Roost, Michelos's Enchantment"
+381,54,FR-FR,Perchoir des Complaintes - espace alternatif
+382,54,IT-IT,Nido del lamento - Iperspazio
+383,54,DE-DE,Klagenest – Spiegeldimension
+384,54,ES-ES,Guarida de la Desdicha - Grieta
+385,54,ZH-TW,愁嘆魔巢‧異空間
+386,54,ZH-CN,愁叹魔巢·异空间
+387,54,KO-KR,비탄의 둥지 이공간
+388,55,JP-JP,拠点 - サファリパーク
+389,55,EN-GB,The Scout Run
+390,55,FR-FR,Parc safari
+391,55,IT-IT,Parco Safari
+392,55,DE-DE,Safaripark
+393,55,ES-ES,Parque safari
+394,55,ZH-TW,馴服公園
+395,55,ZH-CN,驯服公园
+396,55,KO-KR,스카우트 파크
+406,57,JP-JP,タイボク - 棚田
+407,57,EN-GB,Shiden's Terraces
+408,57,FR-FR,Rizières aux terreurs
+409,57,IT-IT,Risaia triste
+410,57,DE-DE,Shidens Terrassen
+411,57,ES-ES,Campos Escalofrío
+412,57,ZH-TW,紫電梯田
+413,57,ZH-CN,紫电梯田
+414,57,KO-KR,시덴 다랑논
+415,58,JP-JP,タイボク - 庭園
+416,58,EN-GB,Memory Hall Gardens
+417,58,FR-FR,Parc aux pièges
+418,58,IT-IT,Giardino dei tranelli
+419,58,DE-DE,Garten der Ehre
+420,58,ES-ES,Jardín Artimaña
+421,58,ZH-TW,機關庭園
+422,58,ZH-CN,机关庭园
+423,58,KO-KR,기계 장치 정원
+424,59,JP-JP,タイボク - からくり屋敷 - 1F
+425,59,EN-GB,"Memory Hall, Level 1"
+426,59,FR-FR,Parc aux pièges - rez-de-chaussée
+427,59,IT-IT,Maniero dei tranelli - PT
+428,59,DE-DE,Ruhmeshalle – EG
+429,59,ES-ES,Jardín Artimaña - P1
+430,59,ZH-TW,機關大宅‧１樓
+431,59,ZH-CN,机关大宅·１楼
+432,59,KO-KR,기계 장치 저택 1층
+433,60,JP-JP,タイボク - からくり屋敷 - B1F
+434,60,EN-GB,"Memory Hall, Basement"
+435,60,FR-FR,Parc aux pièges -1er sous-sol
+436,60,IT-IT,Maniero dei tranelli - S1
+437,60,DE-DE,Ruhmeshalle – 1. UG
+438,60,ES-ES,Jardín Artimaña - PB
+439,60,ZH-TW,機關大宅‧地下１樓
+440,60,ZH-CN,机关大宅·地下１楼
+441,60,KO-KR,기계 장치 저택 지하 1층
+442,61,JP-JP,タイボク - からくり屋敷 - B2F
+443,61,EN-GB,"Memory Hall, Shrine"
+444,61,FR-FR,Parc aux pièges - profondeurs
+445,61,IT-IT,Maniero dei tranelli - Recesso
+446,61,DE-DE,Ruhmeshalle – Anbetungsstätte
+447,61,ES-ES,Jardín Artimaña - Profundidades
+448,61,ZH-TW,機關大宅‧最深處
+449,61,ZH-CN,机关大宅·最深处
+450,61,KO-KR,기계 장치 저택 최심부
+451,62,JP-JP,ジュヒョウ - 氷原
+452,62,EN-GB,Jokull Glacier
+453,62,FR-FR,Glacier du Glagla
+454,62,IT-IT,Ghiacciaio Sijela
+455,62,DE-DE,Jokull-Gletscher
+456,62,ES-ES,Glaciar Catacrac
+457,62,ZH-TW,堅凍冰河
+458,62,ZH-CN,坚冻冰河
+459,62,KO-KR,깡깡 빙하
+460,63,JP-JP,ジュヒョウ - 雪山のふもと
+461,63,EN-GB,Klakatorf Icefield
+462,63,FR-FR,Neiges de la Paralysie
+463,63,IT-IT,Distesa Kefred
+464,63,DE-DE,Klakatorf-Ebene
+465,63,ES-ES,Nevero Congelador
+466,63,ZH-TW,僵冷雪原
+467,63,ZH-CN,僵冷雪原
+468,63,KO-KR,칼바람 설원
+469,64,JP-JP,ジュヒョウ - 山頂
+470,64,EN-GB,Mount Snorfjall
+471,64,FR-FR,Pic aux blizzards
+472,64,IT-IT,Picco Bufera
+473,64,DE-DE,Snorfjall-Massiv
+474,64,ES-ES,Pico Ippala
+475,64,ZH-TW,豪雪岳
+476,64,ZH-CN,豪雪岳
+477,64,KO-KR,폭설산
+478,65,JP-JP,ジュヒョウ - 塔 - 1F
+479,65,EN-GB,"Doomboog, Level 1"
+480,65,FR-FR,Colonne de la Calamité - rez-de-chaussée
+481,65,IT-IT,Torre Tetra - PT
+482,65,DE-DE,Urdborg – EG
+483,65,ES-ES,Törre del Infortunio - P1
+484,65,ZH-TW,災禍之塔‧１樓
+485,65,ZH-CN,灾祸之塔·１楼
+486,65,KO-KR,재앙의 탑 1층
+487,66,JP-JP,ジュヒョウ - 塔 - 2F
+488,66,EN-GB,"Doomboog, Level 2"
+489,66,FR-FR,Colonne de la Calamité - 1er étage
+490,66,IT-IT,Torre Tetra - P1
+491,66,DE-DE,Urdborg – 1. OG
+492,66,ES-ES,Törre del Infortunio - P2
+493,66,ZH-TW,災禍之塔‧２樓
+494,66,ZH-CN,灾祸之塔·２楼
+495,66,KO-KR,재앙의 탑 2층
+496,67,JP-JP,ジュヒョウ - 塔 - 3F
+497,67,EN-GB,"Doomboog, Level 3"
+498,67,FR-FR,Colonne de la Calamité - 2e étage
+499,67,IT-IT,Torre Tetra - P2
+500,67,DE-DE,Urdborg – 2. OG
+501,67,ES-ES,Törre del Infortunio - P3
+502,67,ZH-TW,災禍之塔‧３樓
+503,67,ZH-CN,灾祸之塔·３楼
+504,67,KO-KR,재앙의 탑 3층
+505,68,JP-JP,ジュヒョウ - 塔 - 屋上
+506,68,EN-GB,"Doomborg, Roof"
+507,68,FR-FR,Colonne de la Calamité - dernier étage
+508,68,IT-IT,Torre Tetra - Cima
+509,68,DE-DE,Urdborg – Turmspitze
+510,68,ES-ES,Törre del Infortunio - Cima
+511,68,ZH-TW,災禍之塔‧頂部
+512,68,ZH-CN,灾祸之塔·顶部
+513,68,KO-KR,재앙의 탑 정상
+514,69,JP-JP,タイジュ - 草原
+515,69,EN-GB,The Growing Plains
+516,69,FR-FR,Plaine de la Plénitude
+517,69,IT-IT,Piana rigogliosa
+518,69,DE-DE,Wuchernde Weiten
+519,69,ES-ES,Llanuras Bonanza
+520,69,ZH-TW,黃綠平原
+521,69,ZH-CN,黄绿平原
+522,69,KO-KR,녹황색 평원
+523,70,JP-JP,タイジュ - 森
+524,70,EN-GB,Fruit Platteau
+525,70,FR-FR,Plateau aux plantes
+526,70,IT-IT,Altopiano delle messi
+527,70,DE-DE,Obstplateau
+528,70,ES-ES,Meseta Maceta
+529,70,ZH-TW,擰擰台地
+530,70,ZH-CN,拧拧台地
+531,70,KO-KR,주렁주렁 대지
+532,71,JP-JP,タイジュ - 湖
+533,71,EN-GB,Lake Nectarine
+534,71,FR-FR,Lac Nectarie
+535,71,IT-IT,Lago Nectaria
+536,71,DE-DE,Nektarinensee
+537,71,ES-ES,Lago Néctares
+538,71,ZH-TW,捏大利亞湖
+539,71,ZH-CN,捏大利亚湖
+540,71,KO-KR,넥타리아 호수
+541,72,JP-JP,タイジュ - パインパレス - 1F
+542,72,EN-GB,"Pineapple Palace, Lower Ring"
+543,72,FR-FR,Palace de l'Ananas - étage inférieur
+544,72,IT-IT,Palananas - Inferiore
+545,72,DE-DE,Ananaspalast – Unterschale
+546,72,ES-ES,Piñalacio - Nivel inferior
+547,72,ZH-TW,鳳梨宮殿‧下層
+548,72,ZH-CN,菠萝宫殿·下层
+549,72,KO-KR,파인 팰리스 하층
+550,73,JP-JP,タイジュ - パインパレス - 2F
+551,73,EN-GB,"Pineapple Palace, Upper Ring"
+552,73,FR-FR,Palace de l'Ananas - étage supérieur
+553,73,IT-IT,Palananas - Superiore
+554,73,DE-DE,Ananaspalast – Oberschale
+555,73,ES-ES,Piñalacio - Nivel superior
+556,73,ZH-TW,鳳梨宮殿‧上層
+557,73,ZH-CN,菠萝宫殿·上层
+558,73,KO-KR,파인 팰리스 상층
+559,74,JP-JP,タイジュ - 神殿 - B1F
+560,74,EN-GB,"The Cornucopion, Basement"
+561,74,FR-FR,Temple des Vendanges - 1er sous-sol
+562,74,IT-IT,Tempio della mietitura - S1
+563,74,DE-DE,Füllhorn – 1. UG
+564,74,ES-ES,Templos de la Cosecha - PB
+565,74,ZH-TW,豐收神殿‧地下１樓
+566,74,ZH-CN,丰收神殿·地下１楼
+567,74,KO-KR,풍작의 신전 지하 1층
+568,75,JP-JP,タイジュ - 神殿 - 1F
+569,75,EN-GB,"The Cornucopion, Level 1"
+570,75,FR-FR,Temple des Vendanges - rez-de-chaussée
+571,75,IT-IT,Tempio della mietitura - PT
+572,75,DE-DE,Füllhorn – EG
+573,75,ES-ES,Templos de la Cosecha - P1
+574,75,ZH-TW,豐收神殿‧１樓
+575,75,ZH-CN,丰收神殿·１楼
+576,75,KO-KR,풍작의 신전 1층
+577,76,JP-JP,タイジュ - 神殿 - 2F
+578,76,EN-GB,"The Cornucopion, Level 2"
+579,76,FR-FR,Temple des Vendanges - 1er étage
+580,76,IT-IT,Tempio della mietitura - P1
+581,76,DE-DE,Füllhorn – 1. OG
+582,76,ES-ES,Templos de la Cosecha - P2
+583,76,ZH-TW,豐收神殿‧２樓
+584,76,ZH-CN,丰收神殿·２楼
+585,76,KO-KR,풍작의 신전 2층
+586,77,JP-JP,タイジュ - 神殿 - 3F
+587,77,EN-GB,"The Cornucopion, Festival Hall"
+588,77,FR-FR,Temple des Vendanges - Grande Chapelle
+589,77,IT-IT,Sala del raccolto
+590,77,DE-DE,Füllhorn – Erntehalle
+591,77,ES-ES,Templo de la Cosecha - Cámara Mayor
+592,77,ZH-TW,豐收神殿‧大聖堂
+593,77,ZH-CN,丰收神殿·大圣堂
+594,77,KO-KR,풍작의 신전 대성당
+730,98,JP-JP,潜ダンジョン - ルーム
+731,98,EN-GB,The Mega Mole Hole
+732,98,FR-FR,Super Tauppidum
+733,98,IT-IT,Tana delle Talpe Deluxe
+734,98,DE-DE,Mega-Maulwurfbau
+735,98,ES-ES,La Topera Limonera
+736,98,ZH-TW,真追憶的鼴鼠迷宮
+737,98,ZH-CN,真回忆的鼹鼠迷宫
+738,98,KO-KR,진 추억의 두더지 던전
+739,99,JP-JP,潜ダンジョン - フロア - 1
+740,99,EN-GB,The Mega Mole Hole - 1
+741,99,FR-FR,Super Tauppidum - 1
+742,99,IT-IT,Tana delle Talpe Deluxe - 1
+743,99,DE-DE,Mega-Maulwurfbau - 1
+744,99,ES-ES,La Topera Limonera - 1
+745,99,ZH-TW,真追憶的鼴鼠迷宮 - 1
+746,99,ZH-CN,真回忆的鼹鼠迷宫 - 1
+747,99,KO-KR,진 추억의 두더지 던전 - 1
+748,100,JP-JP,潜ダンジョン - フロア - 2
+749,100,EN-GB,The Mega Mole Hole - 2
+750,100,FR-FR,Super Tauppidum - 2
+751,100,IT-IT,Tana delle Talpe Deluxe - 2
+752,100,DE-DE,Mega-Maulwurfbau - 2
+753,100,ES-ES,La Topera Limonera - 2
+754,100,ZH-TW,真追憶的鼴鼠迷宮 - 2
+755,100,ZH-CN,真回忆的鼹鼠迷宫 - 2
+756,100,KO-KR,진 추억의 두더지 던전 - 2
+757,101,JP-JP,潜ダンジョン - フロア - 3
+758,101,EN-GB,The Mega Mole Hole - 3
+759,101,FR-FR,Super Tauppidum - 3
+760,101,IT-IT,Tana delle Talpe Deluxe - 3
+761,101,DE-DE,Mega-Maulwurfbau - 3
+762,101,ES-ES,La Topera Limonera - 3
+763,101,ZH-TW,真追憶的鼴鼠迷宮 - 3
+764,101,ZH-CN,真回忆的鼹鼠迷宫 - 3
+765,101,KO-KR,진 추억의 두더지 던전 - 3
+766,102,JP-JP,潜ダンジョン - フロア - 4
+767,102,EN-GB,The Mega Mole Hole - 4
+768,102,FR-FR,Super Tauppidum - 4
+769,102,IT-IT,Tana delle Talpe Deluxe - 4
+770,102,DE-DE,Mega-Maulwurfbau - 4
+771,102,ES-ES,La Topera Limonera - 4
+772,102,ZH-TW,真追憶的鼴鼠迷宮 - 4
+773,102,ZH-CN,真回忆的鼹鼠迷宫 - 4
+774,102,KO-KR,진 추억의 두더지 던전 - 4
+775,103,JP-JP,潜ダンジョン - フロア - 5
+776,103,EN-GB,The Mega Mole Hole - 5
+777,103,FR-FR,Super Tauppidum - 5
+778,103,IT-IT,Tana delle Talpe Deluxe - 5
+779,103,DE-DE,Mega-Maulwurfbau - 5
+780,103,ES-ES,La Topera Limonera - 5
+781,103,ZH-TW,真追憶的鼴鼠迷宮 - 5
+782,103,ZH-CN,真回忆的鼹鼠迷宫 - 5
+783,103,KO-KR,진 추억의 두더지 던전 - 5
+784,104,JP-JP,潜ダンジョン - フロア - 6
+785,104,EN-GB,The Mega Mole Hole - 6
+786,104,FR-FR,Super Tauppidum - 6
+787,104,IT-IT,Tana delle Talpe Deluxe - 6
+788,104,DE-DE,Mega-Maulwurfbau - 6
+789,104,ES-ES,La Topera Limonera - 6
+790,104,ZH-TW,真追憶的鼴鼠迷宮 - 6
+791,104,ZH-CN,真回忆的鼹鼠迷宫 - 6
+792,104,KO-KR,진 추억의 두더지 던전 - 6
+793,105,JP-JP,潜ダンジョン - フロア - 7
+794,105,EN-GB,The Mega Mole Hole - 7
+795,105,FR-FR,Super Tauppidum - 7
+796,105,IT-IT,Tana delle Talpe Deluxe - 7
+797,105,DE-DE,Mega-Maulwurfbau - 7
+798,105,ES-ES,La Topera Limonera - 7
+799,105,ZH-TW,真追憶的鼴鼠迷宮 - 7
+800,105,ZH-CN,真回忆的鼹鼠迷宫 - 7
+801,105,KO-KR,진 추억의 두더지 던전 - 7
+802,106,JP-JP,潜ダンジョン - フロア - 8
+803,106,EN-GB,The Mega Mole Hole - 8
+804,106,FR-FR,Super Tauppidum - 8
+805,106,IT-IT,Tana delle Talpe Deluxe - 8
+806,106,DE-DE,Mega-Maulwurfbau - 8
+807,106,ES-ES,La Topera Limonera - 8
+808,106,ZH-TW,真追憶的鼴鼠迷宮 - 8
+809,106,ZH-CN,真回忆的鼹鼠迷宫 - 8
+810,106,KO-KR,진 추억의 두더지 던전 - 8
+811,107,JP-JP,潜ダンジョン - フロア - 9
+812,107,EN-GB,The Mega Mole Hole - 9
+813,107,FR-FR,Super Tauppidum - 9
+814,107,IT-IT,Tana delle Talpe Deluxe - 9
+815,107,DE-DE,Mega-Maulwurfbau - 9
+816,107,ES-ES,La Topera Limonera - 9
+817,107,ZH-TW,真追憶的鼴鼠迷宮 - 9
+818,107,ZH-CN,真回忆的鼹鼠迷宫 - 9
+819,107,KO-KR,진 추억의 두더지 던전 - 9
+820,108,JP-JP,潜ダンジョン - フロア - 10
+821,108,EN-GB,The Mega Mole Hole - 10
+822,108,FR-FR,Super Tauppidum - 10
+823,108,IT-IT,Tana delle Talpe Deluxe - 10
+824,108,DE-DE,Mega-Maulwurfbau - 10
+825,108,ES-ES,La Topera Limonera - 10
+826,108,ZH-TW,真追憶的鼴鼠迷宮 - 10
+827,108,ZH-CN,真回忆的鼹鼠迷宫 - 10
+828,108,KO-KR,진 추억의 두더지 던전 - 10
+829,109,JP-JP,潜ダンジョン - フロア - 11
+830,109,EN-GB,The Mega Mole Hole - 11
+831,109,FR-FR,Super Tauppidum - 11
+832,109,IT-IT,Tana delle Talpe Deluxe - 11
+833,109,DE-DE,Mega-Maulwurfbau - 11
+834,109,ES-ES,La Topera Limonera - 11
+835,109,ZH-TW,真追憶的鼴鼠迷宮 - 11
+836,109,ZH-CN,真回忆的鼹鼠迷宫 - 11
+837,109,KO-KR,진 추억의 두더지 던전 - 11
+838,111,JP-JP,潜ダンジョン - フロア - 12
+839,111,EN-GB,The Mega Mole Hole - 12
+840,111,FR-FR,Super Tauppidum - 12
+841,111,IT-IT,Tana delle Talpe Deluxe - 12
+842,111,DE-DE,Mega-Maulwurfbau - 12
+843,111,ES-ES,La Topera Limonera - 12
+844,111,ZH-TW,真追憶的鼴鼠迷宮 - 12
+845,111,ZH-CN,真回忆的鼹鼠迷宫 - 12
+846,111,KO-KR,진 추억의 두더지 던전 - 12
+847,112,JP-JP,潜ダンジョン - フロア - 13
+848,112,EN-GB,The Mega Mole Hole - 13
+849,112,FR-FR,Super Tauppidum - 13
+850,112,IT-IT,Tana delle Talpe Deluxe - 13
+851,112,DE-DE,Mega-Maulwurfbau - 13
+852,112,ES-ES,La Topera Limonera - 13
+853,112,ZH-TW,真追憶的鼴鼠迷宮 - 13
+854,112,ZH-CN,真回忆的鼹鼠迷宫 - 13
+855,112,KO-KR,진 추억의 두더지 던전 - 13
+856,113,JP-JP,潜ダンジョン - フロア - 15
+857,113,EN-GB,The Mega Mole Hole - 15
+858,113,FR-FR,Super Tauppidum - 15
+859,113,IT-IT,Tana delle Talpe Deluxe - 15
+860,113,DE-DE,Mega-Maulwurfbau - 15
+861,113,ES-ES,La Topera Limonera - 15
+862,113,ZH-TW,真追憶的鼴鼠迷宮 - 15
+863,113,ZH-CN,真回忆的鼹鼠迷宫 - 15
+864,113,KO-KR,진 추억의 두더지 던전 - 15
+865,114,JP-JP,潜ダンジョン - フロア - 14
+866,114,EN-GB,The Mega Mole Hole - 14
+867,114,FR-FR,Super Tauppidum - 14
+868,114,IT-IT,Tana delle Talpe Deluxe - 14
+869,114,DE-DE,Mega-Maulwurfbau - 14
+870,114,ES-ES,La Topera Limonera - 14
+871,114,ZH-TW,真追憶的鼴鼠迷宮 - 14
+872,114,ZH-CN,真回忆的鼹鼠迷宫 - 14
+873,114,KO-KR,진 추억의 두더지 던전 - 14

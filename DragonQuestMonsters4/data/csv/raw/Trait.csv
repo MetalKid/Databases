@@ -101,7 +101,6 @@ TraitId,Name,Identifier,JapaneseName,Description,HPBonus,MPBonus,AttackBonus,Def
 240,Demonsbane,demonsbane,悪魔キラー,Increases damage inflicted on monsters from the demon family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.,True
 48,Desperate Measures,desperate-measures,会心かんぜんガード,Negates all damage suffered from critical hits and critical spells.,,,,,,,,True
 81,Detox,detox,セラピー,"Sometimes cures allies of poison, severe poison, paralysis and stun.",,,,,,,,True
-313,Disruptive Wave,disruptive-wave,共闘_いてつくはどう,(EN-GB)敵専用特性のため翻訳不要,,,,,,,,True
 42,Dodge Denier,dodge-denier,アンチみかわし,Ensures the enemy cannot avoid attacks.,,,,,,,,True
 59,Dragonsbane,dragonsbane,ドラゴンキラー,Increases damage inflicted on monsters from the dragon family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.,True
 203,Drain Blocker,drain-blocker,MP吸収ガード小,Slightly increases resistance to MP absorption.,,,,,,,Increases resistance by 10%.,True
@@ -221,14 +220,10 @@ TraitId,Name,Identifier,JapaneseName,Description,HPBonus,MPBonus,AttackBonus,Def
 35,Stunning Skin,stunning-skin,ヘロヘロボディ,Sometimes stuns enemies that inflict direct attacks for 1 turn.,,,,,,,,True
 63,Stunning Touch,stunning-touch,ショック攻撃,Regular attacks sometimes stun the enemy for 1 turn.,,,,,,,,True
 37,Stupefying Skin,stupefying-skin,ぐるぐるボディ,Sometimes confuses enemies that inflict direct attacks.,,,,,,,,True
-314,Super Auto-Restora,super-auto-restora,共闘_自動HP回復,(EN-GB)敵専用特性のため翻訳不要,,,,,,,,True
-316,Super Crafty Devil,super-crafty-devil,共闘_全ガードブレイク,(EN-GB)敵専用特性のため翻訳不要,,,,,,,,True
-315,Super Ultra Crafty Frizzer,super-ultra-crafty-frizzer,共闘_火ブレイク大,(EN-GB)敵専用特性のため翻訳不要,,,,,,,,True
 41,Supreme Sidestepper,supreme-sidestepper,超みかわしアップ,Makes it much easier to avoid enemy attacks.,,,,,,,,True
 288,Suspended Reanimation,suspended-reanimation,再生,"If the monster dies, it is resurrected 2 rounds later at the end of the round, and with 1 HP.",,,,,,,,True
 2,Tactical Commander,tactical-commander,行動回数２,Performs 2 actions in a row. The number of actions is not affected if you don't issue specific orders. Slightly lowers the monster's max. attributes.,,,,,,,Reduces all stats by 20%.,True
 3,Tactical Genius,tactical-genius,行動回数１から３,Sometimes performs 2 or 3 actions in a row. The number of actions is not affected if you don't issue specific orders. Slightly lowers the monster's max. attributes.,,,,,,,Reduces all stats by 20%. Attacks 1 to 3 times.,True
-311,Tactical Guru,tactical-guru,共闘_行動回数３,(EN-GB)敵専用特性のため翻訳不要,,,,,,,,True
 4,Tactical Titan,tactical-titan,行動回数２から３,Performs 2 or 3 actions in a row. The number of actions is not affected if you don't issue specific orders. Lowers the monster's max. attributes.,,,,,,,Reduces all stats by 30%.,True
 1,Tactical Trooper,tactical-trooper,行動回数１から２,Sometimes performs 2 actions in a row. The number of actions is not affected if you don't issue specific orders. Very slightly lowers the monster's max. attributes.,,,,,,,"Reduces all stats by 10%. Attacks 1 to 2 times. ",True
 91,Tit for Tat,tit-for-tat,しっぺがえし,"When a monster is inflicted with a status ailment, the attacking enemy will have the same ailment inflicted back on them.",,,,,,,,True
@@ -282,7 +277,6 @@ TraitId,Name,Identifier,JapaneseName,Description,HPBonus,MPBonus,AttackBonus,Def
 182,Ultra Zap Ward,ultra-zap-ward,電撃ガード大,Greatly increases resistance to electrical attacks.,,,,,,,Increases resistance by 50%.,True
 96,Unhealthy Advantage,unhealthy-advantage,背水の陣,Inflicts increasing amounts of damage as remaining HP gets lower.,,,,,,,,True
 199,Visionary,visionary,幻惑ガード小,Slightly increases resistance to bedazzlement.,,,,,,,Increases resistance by 10%.,True
-312,Wave of Panic,wave-of-panic,共闘_やみのはどう,(EN-GB)敵専用特性のため翻訳不要,,,,,,,,True
 293,Wealth of Experience,wealth-of-experience,経験値アップ大,Greatly increases the amount of experience points earned from battle.,,,,,,,,True
 267,Weedy Touch,weedy-touch,パワードレイン,"Regular attacks sometimes absorb a portion of the enemy's attack, defence, agility, wisdom, or resistance attributes.",,,,,,,,True
 169,Wisdom +12,wisdom-12,かしこさプラス１２,Raises wisdom by 12.,,,,,,12,,True

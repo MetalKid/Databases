@@ -1,6 +1,12 @@
 MapPointTypeId,Name,Identifier
+6,Down Exit,down-exit
 4,Dungeon,dungeon
+11,Dungeon Warp,dungeon-warp
 2,Flower,flower
+8,Gimmick,gimmick
+10,Ladder,ladder
 3,Map Exit,map-exit
 5,Matchmaking NPC,matchmaking-npc
 1,Root,root
+9,Teleportal,teleportal
+7,Up Exit,up-exit

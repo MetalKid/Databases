@@ -7,8 +7,16 @@ LocationId,Name,JapaneseName,Identifier,MapId
 24,Boughborough - House #3,拠点 - 民家 - 2,boughborough-house-3,11
 25,Boughborough - House #4,拠点 - 民家 - 3,boughborough-house-4,12
 27,Boughborough - Medal Shop,拠点 - ちいさなメダル交換所,boughborough-medal-shop,14
+65,"Doomboog, Level 1",ジュヒョウ - 塔 - 1F,doomboog-level-1,29
+66,"Doomboog, Level 2",ジュヒョウ - 塔 - 2F,doomboog-level-2,30
+67,"Doomboog, Level 3",ジュヒョウ - 塔 - 3F,doomboog-level-3,31
+68,"Doomborg, Roof",ジュヒョウ - 塔 - 屋上,doomborg-roof,32
+70,Fruit Platteau,タイジュ - 森,fruit-platteau,40
 35,Grave Grove,タイボク - 竹林,grave-grove,28
 13,Item Shop,拠点 - 道具屋,item-shop,13
+62,Jokull Glacier,ジュヒョウ - 氷原,jokull-glacier,33
+63,Klakatorf Icefield,ジュヒョウ - 雪山のふもと,klakatorf-icefield,33
+71,Lake Nectarine,タイジュ - 湖,lake-nectarine,40
 36,"Lament's Roost, Entrance",魔界 - エリア,"laments-roost,-entrance",57
 37,"Lament's Roost, Level 1",魔界 - 愁嘆の魔巣 - 1F,"laments-roost,-level-1",41
 46,"Lament's Roost, Level 10",魔界 - 愁嘆の魔巣 - 10F,"laments-roost,-level-10",50
@@ -26,16 +34,46 @@ LocationId,Name,JapaneseName,Identifier,MapId
 44,"Lament's Roost, Level 8",魔界 - 愁嘆の魔巣 - 8F,"laments-roost,-level-8",48
 45,"Lament's Roost, Level 9",魔界 - 愁嘆の魔巣 - 9F,"laments-roost,-level-9",49
 52,"Lament's Roost, Lucifus's Nest",魔界 - 愁嘆の魔巣 - 頂上,"laments-roost,-lucifuss-nest",56
+54,"Lament's Roost, Michelos's Enchantment",愁嘆の魔巣_異空間,laments-roost-micheloss-enchantment,60
+58,Memory Hall Gardens,タイボク - 庭園,memory-hall-gardens,28
+60,"Memory Hall, Basement",タイボク - からくり屋敷 - B1F,memory-hall-basement,26
+59,"Memory Hall, Level 1",タイボク - からくり屋敷 - 1F,memory-hall-level-1,25
+61,"Memory Hall, Shrine",タイボク - からくり屋敷 - B2F,memory-hall-shrine,27
 15,Mini Medal Swap Shop,拠点 - メダル交換所,mini-medal-swap-shop,14
+64,Mount Snorfjall,ジュヒョウ - 山頂,mount-snorfjall,33
 17,Paddock,拠点 - 牧場,paddock,5
+72,"Pineapple Palace, Lower Ring",タイジュ - パインパレス - 1F,pineapple-palace-lower-ring,34
+73,"Pineapple Palace, Upper Ring",タイジュ - パインパレス - 2F,pineapple-palace-upper-ring,35
+57,Shiden's Terraces,タイボク - 棚田,shidens-terraces,28
 5,"Shrine of Serenity, Interior",カレキ - 祠ダンジョンB1F,shrine-of-serenity-interior,16
 7,"Shrine of Serenity, the Avian Haven",カレキ - 祠ダンジョン祭壇,shrine-of-serenity,18
 6,"Shrine of Serenity, the Place of Peace",カレキ - 祠ダンジョンB2F,shrine-of-serenity-the-place-of-peace,17
 30,Soleil Sands,マルタ - 地上,soleil-sands,23
 16,Tavern,拠点 - 酒場,tavern,8
-53,The Mega Mole Hole,潜ダンジョン - フロア - 15,the-mega-mole-hole,72
+74,"The Cornucopion, Basement",タイジュ - 神殿 - B1F,the-cornucopion-basement,36
+77,"The Cornucopion, Festival Hall",タイジュ - 神殿 - 3F,the-cornucopion-festival-hall,39
+75,"The Cornucopion, Level 1",タイジュ - 神殿 - 1F,the-cornucopion-level-1,37
+76,"The Cornucopion, Level 2",タイジュ - 神殿 - 2F,the-cornucopion-level-2,38
+69,The Growing Plains,タイジュ - 草原,the-growing-plains,40
+98,The Mega Mole Hole,潜ダンジョン - ルーム,the-mega-mole-hole,58
+99,The Mega Mole Hole - 1,潜ダンジョン - フロア - 1,the-mega-mole-hole---1,59
+108,The Mega Mole Hole - 10,潜ダンジョン - フロア - 10,the-mega-mole-hole---10,68
+109,The Mega Mole Hole - 11,潜ダンジョン - フロア - 11,the-mega-mole-hole---11,69
+111,The Mega Mole Hole - 12,潜ダンジョン - フロア - 12,the-mega-mole-hole---12,70
+112,The Mega Mole Hole - 13,潜ダンジョン - フロア - 13,the-mega-mole-hole---13,71
+114,The Mega Mole Hole - 14,潜ダンジョン - フロア - 14,the-mega-mole-hole---14,82
+113,The Mega Mole Hole - 15,潜ダンジョン - フロア - 15,the-mega-mole-hole---15,72
+100,The Mega Mole Hole - 2,潜ダンジョン - フロア - 2,the-mega-mole-hole---2,60
+101,The Mega Mole Hole - 3,潜ダンジョン - フロア - 3,the-mega-mole-hole---3,61
+102,The Mega Mole Hole - 4,潜ダンジョン - フロア - 4,the-mega-mole-hole---4,62
+103,The Mega Mole Hole - 5,潜ダンジョン - フロア - 5,the-mega-mole-hole---5,63
+104,The Mega Mole Hole - 6,潜ダンジョン - フロア - 6,the-mega-mole-hole---6,64
+105,The Mega Mole Hole - 7,潜ダンジョン - フロア - 7,the-mega-mole-hole---7,65
+106,The Mega Mole Hole - 8,潜ダンジョン - フロア - 8,the-mega-mole-hole---8,66
+107,The Mega Mole Hole - 9,潜ダンジョン - フロア - 9,the-mega-mole-hole---9,67
 2,The Parchland,カレキ - 荒野,the-parchland,19
 10,The Petal Portals,拠点 - 扉の間,the-petal-portals,3
+55,The Scout Run,拠点 - サファリパーク,the-scout-run,91
 4,The Sogswamp,カレキ - 湿原,the-sogswamp,19
 3,The Spelunk,カレキ - 洞窟ダンジョン,the-spelunk,15
 11,The Starry Shrine,拠点 - 星降りのほこら,the-starry-shrine,3

@@ -776,7 +776,7 @@
   {
     "ItemId": 385,
     "Name": "Bjørn's Scroll",
-    "Identifier": "bjørns-scroll",
+    "Identifier": "bjorns-scroll",
     "JapaneseName": "ブオーンの証",
     "Description": "Teaches the Bjørn talent.",
     "MaxCount": 999,
@@ -3314,7 +3314,7 @@
   {
     "ItemId": 128,
     "Name": "Going, Going, Got",
-    "Identifier": "going,-going,-got",
+    "Identifier": "going-going-got",
     "JapaneseName": "せっきょくてきの本",
     "Description": "A book so brisk that it changes a monster's personality to <6>go-getter<9>. The monster will develop high max. MP and agility.",
     "MaxCount": 999,
@@ -4232,7 +4232,7 @@
   {
     "ItemId": 127,
     "Name": "Lose Sore, Win More",
-    "Identifier": "lose-sore,-win-more",
+    "Identifier": "lose-sore-win-more",
     "JapaneseName": "まけずぎらいの本",
     "Description": "A book so miserable that it changes a monster's personality to <6>sore loser<9>. The monster will develop very high defence.",
     "MaxCount": 999,
@@ -6014,7 +6014,7 @@
   {
     "ItemId": 158,
     "Name": "Pirate's Puzzle, Part I",
-    "Identifier": "pirates-puzzle,-part-i",
+    "Identifier": "pirates-puzzle-part-i",
     "JapaneseName": "宝箱ヒント１",
     "Description": "<6>Open ye first the chest of symple mayke founde hard by the bedde. Open ye third the chest that fayces away from the reste. Two chests of magnifisent desyne must ye open in successionne.<9>",
     "MaxCount": 999,
@@ -6032,7 +6032,7 @@
   {
     "ItemId": 159,
     "Name": "Pirate's Puzzle, Part II",
-    "Identifier": "pirates-puzzle,-part-ii",
+    "Identifier": "pirates-puzzle-part-ii",
     "JapaneseName": "宝箱ヒント２",
     "Description": "<6>Open ye fourth the chest that sittes farthest fromme the third. Open ye last the chest oppositte the first.<6>",
     "MaxCount": 999,

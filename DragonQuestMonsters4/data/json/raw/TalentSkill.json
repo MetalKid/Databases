@@ -13072,5 +13072,119 @@
     "TalentId": 332,
     "SkillId": 148,
     "Points": 85
+  },
+  {
+    "TalentSkillId": 2891,
+    "TalentId": 194,
+    "SkillId": 201,
+    "Points": 150
+  },
+  {
+    "TalentSkillId": 2892,
+    "TalentId": 304,
+    "SkillId": 201,
+    "Points": 150
+  },
+  {
+    "TalentSkillId": 2893,
+    "TalentId": 235,
+    "SkillId": 201,
+    "Points": 200
+  },
+  {
+    "TalentSkillId": 2894,
+    "TalentId": 308,
+    "SkillId": 201,
+    "Points": 200
+  },
+  {
+    "TalentSkillId": 2895,
+    "TalentId": 239,
+    "SkillId": 201,
+    "Points": 200
+  },
+  {
+    "TalentSkillId": 2896,
+    "TalentId": 234,
+    "SkillId": 201,
+    "Points": 150
+  },
+  {
+    "TalentSkillId": 2897,
+    "TalentId": 214,
+    "SkillId": 201,
+    "Points": 150
+  },
+  {
+    "TalentSkillId": 2898,
+    "TalentId": 236,
+    "SkillId": 201,
+    "Points": 200
+  },
+  {
+    "TalentSkillId": 2899,
+    "TalentId": 227,
+    "SkillId": 201,
+    "Points": 150
+  },
+  {
+    "TalentSkillId": 2900,
+    "TalentId": 231,
+    "SkillId": 201,
+    "Points": 150
+  },
+  {
+    "TalentSkillId": 2901,
+    "TalentId": 241,
+    "SkillId": 201,
+    "Points": 200
+  },
+  {
+    "TalentSkillId": 2902,
+    "TalentId": 232,
+    "SkillId": 201,
+    "Points": 200
+  },
+  {
+    "TalentSkillId": 2903,
+    "TalentId": 188,
+    "SkillId": 201,
+    "Points": 200
+  },
+  {
+    "TalentSkillId": 2904,
+    "TalentId": 206,
+    "SkillId": 201,
+    "Points": 200
+  },
+  {
+    "TalentSkillId": 2905,
+    "TalentId": 311,
+    "SkillId": 201,
+    "Points": 200
+  },
+  {
+    "TalentSkillId": 2906,
+    "TalentId": 243,
+    "SkillId": 201,
+    "Points": 150
+  },
+  {
+    "TalentSkillId": 2907,
+    "TalentId": 242,
+    "SkillId": 201,
+    "Points": 200
+  },
+  {
+    "TalentSkillId": 2908,
+    "TalentId": 244,
+    "SkillId": 201,
+    "Points": 200
+  },
+  {
+    "TalentSkillId": 2909,
+    "TalentId": 317,
+    "SkillId": 201,
+    "Points": 150
   }
 ]

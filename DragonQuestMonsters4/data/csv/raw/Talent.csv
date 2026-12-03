@@ -161,8 +161,8 @@ TalentId,Name,Identifier,JapaneseName,IsEggOnly,IsVerified
 147,Leading Light,leading-light,ジェネラル,False,True
 159,Lightning Rod,lightning-rod,ライトニング,False,True
 217,Lord of the Dragovians,lord-of-the-dragovians,竜神王,False,True
-317,"Lucifus, Eagle of Death","lucifus,-eagle-of-death",邪黒鳥テペル２,False,True
-313,"Lucifus, the Fallen Eagle","lucifus,-the-fallen-eagle",邪黒鳥テペル,False,True
+317,"Lucifus, Eagle of Death",lucifus-eagle-of-death,邪黒鳥テペル２,False,True
+313,"Lucifus, the Fallen Eagle",lucifus-the-fallen-eagle,邪黒鳥テペル,False,True
 208,Mad Scientist,mad-scientist,かがくしゃ,False,True
 106,Magic Maven,magic-maven,魔術,False,True
 266,Magician,magician,まどう,False,True

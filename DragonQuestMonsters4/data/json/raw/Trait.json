@@ -1530,21 +1530,6 @@
     "IsVerified": true
   },
   {
-    "TraitId": 313,
-    "Name": "Disruptive Wave",
-    "Identifier": "disruptive-wave",
-    "JapaneseName": "共闘_いてつくはどう",
-    "Description": "(EN-GB)敵専用特性のため翻訳不要",
-    "HPBonus": null,
-    "MPBonus": null,
-    "AttackBonus": null,
-    "DefenceBonus": null,
-    "AgilityBonus": null,
-    "WisdomBonus": null,
-    "Notes": null,
-    "IsVerified": true
-  },
-  {
     "TraitId": 42,
     "Name": "Dodge Denier",
     "Identifier": "dodge-denier",
@@ -3330,51 +3315,6 @@
     "IsVerified": true
   },
   {
-    "TraitId": 314,
-    "Name": "Super Auto-Restora",
-    "Identifier": "super-auto-restora",
-    "JapaneseName": "共闘_自動HP回復",
-    "Description": "(EN-GB)敵専用特性のため翻訳不要",
-    "HPBonus": null,
-    "MPBonus": null,
-    "AttackBonus": null,
-    "DefenceBonus": null,
-    "AgilityBonus": null,
-    "WisdomBonus": null,
-    "Notes": null,
-    "IsVerified": true
-  },
-  {
-    "TraitId": 316,
-    "Name": "Super Crafty Devil",
-    "Identifier": "super-crafty-devil",
-    "JapaneseName": "共闘_全ガードブレイク",
-    "Description": "(EN-GB)敵専用特性のため翻訳不要",
-    "HPBonus": null,
-    "MPBonus": null,
-    "AttackBonus": null,
-    "DefenceBonus": null,
-    "AgilityBonus": null,
-    "WisdomBonus": null,
-    "Notes": null,
-    "IsVerified": true
-  },
-  {
-    "TraitId": 315,
-    "Name": "Super Ultra Crafty Frizzer",
-    "Identifier": "super-ultra-crafty-frizzer",
-    "JapaneseName": "共闘_火ブレイク大",
-    "Description": "(EN-GB)敵専用特性のため翻訳不要",
-    "HPBonus": null,
-    "MPBonus": null,
-    "AttackBonus": null,
-    "DefenceBonus": null,
-    "AgilityBonus": null,
-    "WisdomBonus": null,
-    "Notes": null,
-    "IsVerified": true
-  },
-  {
     "TraitId": 41,
     "Name": "Supreme Sidestepper",
     "Identifier": "supreme-sidestepper",
@@ -3432,21 +3372,6 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Reduces all stats by 20%. Attacks 1 to 3 times.",
-    "IsVerified": true
-  },
-  {
-    "TraitId": 311,
-    "Name": "Tactical Guru",
-    "Identifier": "tactical-guru",
-    "JapaneseName": "共闘_行動回数３",
-    "Description": "(EN-GB)敵専用特性のため翻訳不要",
-    "HPBonus": null,
-    "MPBonus": null,
-    "AttackBonus": null,
-    "DefenceBonus": null,
-    "AgilityBonus": null,
-    "WisdomBonus": null,
-    "Notes": null,
     "IsVerified": true
   },
   {
@@ -4242,21 +4167,6 @@
     "AgilityBonus": null,
     "WisdomBonus": null,
     "Notes": "Increases resistance by 10%.",
-    "IsVerified": true
-  },
-  {
-    "TraitId": 312,
-    "Name": "Wave of Panic",
-    "Identifier": "wave-of-panic",
-    "JapaneseName": "共闘_やみのはどう",
-    "Description": "(EN-GB)敵専用特性のため翻訳不要",
-    "HPBonus": null,
-    "MPBonus": null,
-    "AttackBonus": null,
-    "DefenceBonus": null,
-    "AgilityBonus": null,
-    "WisdomBonus": null,
-    "Notes": null,
     "IsVerified": true
   },
   {

@@ -592,5 +592,2750 @@
     "LocationX": 49370.000000,
     "LocationY": 5714.000000,
     "Angle": null
+  },
+  {
+    "MapPointId": 67,
+    "MapId": 2,
+    "MapPointTypeId": 5,
+    "NextLocationId": null,
+    "LocationX": -1482.000000,
+    "LocationY": -3339.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 68,
+    "MapId": 2,
+    "MapPointTypeId": 5,
+    "NextLocationId": null,
+    "LocationX": -2290.000000,
+    "LocationY": 574.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 69,
+    "MapId": 2,
+    "MapPointTypeId": 5,
+    "NextLocationId": null,
+    "LocationX": -970.000000,
+    "LocationY": -1506.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 70,
+    "MapId": 6,
+    "MapPointTypeId": 5,
+    "NextLocationId": null,
+    "LocationX": -614.000000,
+    "LocationY": 2927.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 71,
+    "MapId": 6,
+    "MapPointTypeId": 5,
+    "NextLocationId": null,
+    "LocationX": -3671.000000,
+    "LocationY": 1815.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 72,
+    "MapId": 6,
+    "MapPointTypeId": 5,
+    "NextLocationId": null,
+    "LocationX": -1060.000000,
+    "LocationY": -3320.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 73,
+    "MapId": 6,
+    "MapPointTypeId": 5,
+    "NextLocationId": null,
+    "LocationX": 6877.000000,
+    "LocationY": 5233.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 74,
+    "MapId": 6,
+    "MapPointTypeId": 5,
+    "NextLocationId": null,
+    "LocationX": -2972.000000,
+    "LocationY": 4256.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 75,
+    "MapId": 6,
+    "MapPointTypeId": 5,
+    "NextLocationId": null,
+    "LocationX": 1080.000000,
+    "LocationY": -3320.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 76,
+    "MapId": 7,
+    "MapPointTypeId": 5,
+    "NextLocationId": null,
+    "LocationX": 48097.000000,
+    "LocationY": -5625.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 77,
+    "MapId": 7,
+    "MapPointTypeId": 5,
+    "NextLocationId": null,
+    "LocationX": 51764.000000,
+    "LocationY": -5657.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 78,
+    "MapId": 20,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 14605.000000,
+    "LocationY": 12210.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 79,
+    "MapId": 23,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 35050.426000,
+    "LocationY": 33592.840000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 80,
+    "MapId": 23,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 21450.000000,
+    "LocationY": 23700.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 81,
+    "MapId": 23,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 13540.753000,
+    "LocationY": 14991.360000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 82,
+    "MapId": 23,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 30028.553000,
+    "LocationY": 27800.266000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 83,
+    "MapId": 23,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 23425.506000,
+    "LocationY": -15759.152000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 84,
+    "MapId": 23,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 22344.000000,
+    "LocationY": 26894.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 85,
+    "MapId": 23,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 11864.000000,
+    "LocationY": 25232.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 86,
+    "MapId": 23,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 25574.000000,
+    "LocationY": 30952.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 87,
+    "MapId": 23,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 10894.000000,
+    "LocationY": 12222.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 88,
+    "MapId": 23,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 25550.000000,
+    "LocationY": 20850.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 89,
+    "MapId": 24,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 27390.000000,
+    "LocationY": -36500.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 90,
+    "MapId": 24,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 36121.000000,
+    "LocationY": -23018.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 91,
+    "MapId": 24,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 13770.000000,
+    "LocationY": -17380.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 92,
+    "MapId": 24,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 12490.000000,
+    "LocationY": -11720.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 93,
+    "MapId": 24,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 30250.000000,
+    "LocationY": -18890.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 94,
+    "MapId": 24,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 14260.000000,
+    "LocationY": -42280.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 95,
+    "MapId": 24,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 27059.943000,
+    "LocationY": -40311.875000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 96,
+    "MapId": 24,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 36680.000000,
+    "LocationY": -41790.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 97,
+    "MapId": 24,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 35960.000000,
+    "LocationY": -36080.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 98,
+    "MapId": 24,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 40400.000000,
+    "LocationY": -16350.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 99,
+    "MapId": 24,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 23425.506000,
+    "LocationY": -15759.152000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 100,
+    "MapId": 24,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 13710.000000,
+    "LocationY": -31540.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 101,
+    "MapId": 26,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": -5749.856400,
+    "LocationY": -11316.437000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 102,
+    "MapId": 28,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": -2819.217000,
+    "LocationY": 14707.661000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 103,
+    "MapId": 28,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 22067.604000,
+    "LocationY": -2107.897000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 104,
+    "MapId": 28,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 840.000000,
+    "LocationY": 3810.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 105,
+    "MapId": 28,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 17251.280000,
+    "LocationY": -23756.252000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 106,
+    "MapId": 28,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 10125.567000,
+    "LocationY": -5773.598600,
+    "Angle": null
+  },
+  {
+    "MapPointId": 107,
+    "MapId": 28,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": -11233.782000,
+    "LocationY": 19405.525000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 108,
+    "MapId": 28,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 20372.994000,
+    "LocationY": 22573.129000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 109,
+    "MapId": 28,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 2810.000000,
+    "LocationY": 24380.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 110,
+    "MapId": 28,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 20304.092000,
+    "LocationY": 8901.229000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 111,
+    "MapId": 28,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 389.116270,
+    "LocationY": 18582.688000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 112,
+    "MapId": 28,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 17200.000000,
+    "LocationY": 15210.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 113,
+    "MapId": 28,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": -10256.534000,
+    "LocationY": 11820.675000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 114,
+    "MapId": 28,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 11830.000000,
+    "LocationY": -23890.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 115,
+    "MapId": 28,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": -18890.000000,
+    "LocationY": 17370.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 116,
+    "MapId": 28,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 15620.000000,
+    "LocationY": -590.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 117,
+    "MapId": 28,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": -4120.000000,
+    "LocationY": -15.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 118,
+    "MapId": 28,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": -17405.137000,
+    "LocationY": 24569.994000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 119,
+    "MapId": 28,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 15310.760000,
+    "LocationY": -20193.318000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 120,
+    "MapId": 28,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 11190.813000,
+    "LocationY": 25080.334000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 121,
+    "MapId": 28,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 7760.000000,
+    "LocationY": 11610.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 122,
+    "MapId": 28,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 22630.000000,
+    "LocationY": -8780.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 123,
+    "MapId": 28,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 1701.367300,
+    "LocationY": -21340.883000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 124,
+    "MapId": 28,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 10013.093000,
+    "LocationY": -9246.729500,
+    "Angle": null
+  },
+  {
+    "MapPointId": 125,
+    "MapId": 31,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": -464.629430,
+    "LocationY": 3625.398200,
+    "Angle": null
+  },
+  {
+    "MapPointId": 126,
+    "MapId": 33,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 26759.996000,
+    "LocationY": 35369.320000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 127,
+    "MapId": 33,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 17480.998000,
+    "LocationY": 43179.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 128,
+    "MapId": 33,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 29566.998000,
+    "LocationY": 48447.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 129,
+    "MapId": 33,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 33742.000000,
+    "LocationY": 13690.001000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 130,
+    "MapId": 33,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 24479.000000,
+    "LocationY": 18520.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 131,
+    "MapId": 33,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 35535.390000,
+    "LocationY": 40276.992000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 132,
+    "MapId": 33,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 25833.000000,
+    "LocationY": 14907.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 133,
+    "MapId": 33,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 35664.260000,
+    "LocationY": 33062.530000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 134,
+    "MapId": 33,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 17324.918000,
+    "LocationY": 29986.463000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 135,
+    "MapId": 33,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 34451.600000,
+    "LocationY": 51513.110000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 136,
+    "MapId": 33,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 20561.000000,
+    "LocationY": 22774.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 137,
+    "MapId": 33,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 25832.852000,
+    "LocationY": 7492.242700,
+    "Angle": null
+  },
+  {
+    "MapPointId": 138,
+    "MapId": 33,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 16544.420000,
+    "LocationY": 40992.870000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 139,
+    "MapId": 33,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 28930.715000,
+    "LocationY": 38633.242000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 140,
+    "MapId": 33,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 17365.725000,
+    "LocationY": 12360.011000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 141,
+    "MapId": 33,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 28573.137000,
+    "LocationY": 25804.332000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 142,
+    "MapId": 33,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 27150.127000,
+    "LocationY": 50583.440000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 143,
+    "MapId": 33,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 35415.613000,
+    "LocationY": 11227.757000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 144,
+    "MapId": 33,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 16037.284000,
+    "LocationY": 22877.730000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 145,
+    "MapId": 33,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 34636.530000,
+    "LocationY": 20336.424000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 146,
+    "MapId": 33,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 28840.805000,
+    "LocationY": 31571.254000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 147,
+    "MapId": 35,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": -4017.000000,
+    "LocationY": -1685.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 148,
+    "MapId": 38,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 1105.000000,
+    "LocationY": 4868.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 149,
+    "MapId": 40,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 17283.000000,
+    "LocationY": 7299.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 150,
+    "MapId": 40,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": -17818.000000,
+    "LocationY": 11333.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 151,
+    "MapId": 40,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": -5370.000000,
+    "LocationY": -2094.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 152,
+    "MapId": 40,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": -2505.000000,
+    "LocationY": 11103.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 153,
+    "MapId": 40,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": -9636.000000,
+    "LocationY": -10314.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 154,
+    "MapId": 40,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 2972.000000,
+    "LocationY": -8184.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 155,
+    "MapId": 40,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": -25153.000000,
+    "LocationY": -2774.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 156,
+    "MapId": 40,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 7915.000000,
+    "LocationY": 9903.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 157,
+    "MapId": 40,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 20471.000000,
+    "LocationY": 9959.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 158,
+    "MapId": 40,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 849.898000,
+    "LocationY": -1829.174400,
+    "Angle": null
+  },
+  {
+    "MapPointId": 159,
+    "MapId": 40,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": -27421.000000,
+    "LocationY": -8721.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 160,
+    "MapId": 40,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": -23512.725000,
+    "LocationY": -15405.791000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 161,
+    "MapId": 40,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 4636.000000,
+    "LocationY": 9861.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 162,
+    "MapId": 40,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 14391.000000,
+    "LocationY": -2978.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 163,
+    "MapId": 40,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": -5489.113000,
+    "LocationY": 12511.961000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 164,
+    "MapId": 40,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": -11428.000000,
+    "LocationY": 16194.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 165,
+    "MapId": 40,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 20247.299000,
+    "LocationY": 5155.296000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 166,
+    "MapId": 40,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 19242.570000,
+    "LocationY": -7547.148400,
+    "Angle": null
+  },
+  {
+    "MapPointId": 167,
+    "MapId": 40,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": -310.369750,
+    "LocationY": -12543.159000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 168,
+    "MapId": 40,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": -14287.000000,
+    "LocationY": -16293.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 169,
+    "MapId": 40,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 5511.000000,
+    "LocationY": -11210.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 170,
+    "MapId": 40,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": -22508.000000,
+    "LocationY": 11784.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 171,
+    "MapId": 40,
+    "MapPointTypeId": 2,
+    "NextLocationId": null,
+    "LocationX": 18312.000000,
+    "LocationY": -16682.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 172,
+    "MapId": 41,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 500.000000,
+    "LocationY": 4600.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 173,
+    "MapId": 44,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 500.000000,
+    "LocationY": 4600.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 174,
+    "MapId": 47,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 500.000000,
+    "LocationY": 4600.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 175,
+    "MapId": 49,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 500.000000,
+    "LocationY": 4600.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 176,
+    "MapId": 53,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": 500.000000,
+    "LocationY": 4600.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 177,
+    "MapId": 55,
+    "MapPointTypeId": 1,
+    "NextLocationId": null,
+    "LocationX": -628.140140,
+    "LocationY": 4943.209000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 178,
+    "MapId": 20,
+    "MapPointTypeId": 3,
+    "NextLocationId": 34,
+    "LocationX": 15660.000000,
+    "LocationY": 12330.000000,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 179,
+    "MapId": 20,
+    "MapPointTypeId": 3,
+    "NextLocationId": 31,
+    "LocationX": 5209.871600,
+    "LocationY": 12035.601000,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 180,
+    "MapId": 22,
+    "MapPointTypeId": 3,
+    "NextLocationId": 32,
+    "LocationX": 6578.243000,
+    "LocationY": 21243.824000,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 181,
+    "MapId": 24,
+    "MapPointTypeId": 4,
+    "NextLocationId": 32,
+    "LocationX": 25190.889000,
+    "LocationY": -36832.220000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 182,
+    "MapId": 25,
+    "MapPointTypeId": 3,
+    "NextLocationId": 58,
+    "LocationX": -394.394840,
+    "LocationY": 7708.912000,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 183,
+    "MapId": 25,
+    "MapPointTypeId": 3,
+    "NextLocationId": 58,
+    "LocationX": 11415.605000,
+    "LocationY": 4768.912000,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 184,
+    "MapId": 28,
+    "MapPointTypeId": 4,
+    "NextLocationId": 59,
+    "LocationX": -13075.000000,
+    "LocationY": 18040.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 185,
+    "MapId": 28,
+    "MapPointTypeId": 4,
+    "NextLocationId": 59,
+    "LocationX": -14090.000000,
+    "LocationY": 18360.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 186,
+    "MapId": 29,
+    "MapPointTypeId": 3,
+    "NextLocationId": 64,
+    "LocationX": 13.594199,
+    "LocationY": 7002.212000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 187,
+    "MapId": 33,
+    "MapPointTypeId": 4,
+    "NextLocationId": 65,
+    "LocationX": 25880.000000,
+    "LocationY": 17039.043000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 188,
+    "MapId": 34,
+    "MapPointTypeId": 3,
+    "NextLocationId": 70,
+    "LocationX": 8375.164000,
+    "LocationY": 0.000000,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 189,
+    "MapId": 37,
+    "MapPointTypeId": 3,
+    "NextLocationId": 71,
+    "LocationX": -3.731768,
+    "LocationY": -8203.081000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 190,
+    "MapId": 40,
+    "MapPointTypeId": 4,
+    "NextLocationId": 72,
+    "LocationX": -27924.854000,
+    "LocationY": -3666.042200,
+    "Angle": null
+  },
+  {
+    "MapPointId": 191,
+    "MapId": 40,
+    "MapPointTypeId": 4,
+    "NextLocationId": 75,
+    "LocationX": -4123.262700,
+    "LocationY": 17707.828000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 192,
+    "MapId": 41,
+    "MapPointTypeId": 3,
+    "NextLocationId": 36,
+    "LocationX": 4.112665,
+    "LocationY": 6910.525000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 193,
+    "MapId": 57,
+    "MapPointTypeId": 4,
+    "NextLocationId": 37,
+    "LocationX": 0.000002,
+    "LocationY": 1145.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 194,
+    "MapId": 3,
+    "MapPointTypeId": 9,
+    "NextLocationId": null,
+    "LocationX": -700.000000,
+    "LocationY": 10530.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 195,
+    "MapId": 3,
+    "MapPointTypeId": 9,
+    "NextLocationId": null,
+    "LocationX": 700.000000,
+    "LocationY": 10530.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 196,
+    "MapId": 3,
+    "MapPointTypeId": 9,
+    "NextLocationId": null,
+    "LocationX": -1045.000000,
+    "LocationY": 9920.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 197,
+    "MapId": 3,
+    "MapPointTypeId": 9,
+    "NextLocationId": null,
+    "LocationX": 1045.000000,
+    "LocationY": 9920.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 198,
+    "MapId": 16,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 5008.473000,
+    "LocationY": 2026.445800,
+    "Angle": null
+  },
+  {
+    "MapPointId": 199,
+    "MapId": 16,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -4426.427700,
+    "LocationY": 350.473500,
+    "Angle": null
+  },
+  {
+    "MapPointId": 200,
+    "MapId": 20,
+    "MapPointTypeId": 7,
+    "NextLocationId": 33,
+    "LocationX": 10600.000000,
+    "LocationY": 620.000000,
+    "Angle": 180.0000
+  },
+  {
+    "MapPointId": 201,
+    "MapId": 20,
+    "MapPointTypeId": 7,
+    "NextLocationId": 33,
+    "LocationX": 11991.337000,
+    "LocationY": 10790.000000,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 202,
+    "MapId": 20,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 9410.000000,
+    "LocationY": 9545.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 203,
+    "MapId": 20,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 13790.000000,
+    "LocationY": 12015.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 204,
+    "MapId": 20,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 12800.000000,
+    "LocationY": -1880.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 205,
+    "MapId": 21,
+    "MapPointTypeId": 6,
+    "NextLocationId": 32,
+    "LocationX": -3170.000000,
+    "LocationY": 490.000000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 206,
+    "MapId": 21,
+    "MapPointTypeId": 6,
+    "NextLocationId": 32,
+    "LocationX": -910.000000,
+    "LocationY": 10440.000000,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 207,
+    "MapId": 21,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -5760.000000,
+    "LocationY": 6570.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 208,
+    "MapId": 21,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -5790.000000,
+    "LocationY": 7680.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 209,
+    "MapId": 21,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -6710.000000,
+    "LocationY": 7160.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 210,
+    "MapId": 21,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -6390.000000,
+    "LocationY": 6600.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 211,
+    "MapId": 21,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -5480.000000,
+    "LocationY": 7160.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 212,
+    "MapId": 21,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -6410.000000,
+    "LocationY": 7650.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 213,
+    "MapId": 21,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 990.000000,
+    "LocationY": 1510.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 214,
+    "MapId": 23,
+    "MapPointTypeId": 9,
+    "NextLocationId": null,
+    "LocationX": 28570.000000,
+    "LocationY": 26420.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 215,
+    "MapId": 23,
+    "MapPointTypeId": 6,
+    "NextLocationId": 31,
+    "LocationX": 36023.000000,
+    "LocationY": 36177.000000,
+    "Angle": 298.0000
+  },
+  {
+    "MapPointId": 216,
+    "MapId": 23,
+    "MapPointTypeId": 6,
+    "NextLocationId": 31,
+    "LocationX": 12700.000000,
+    "LocationY": 26767.000000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 217,
+    "MapId": 23,
+    "MapPointTypeId": 6,
+    "NextLocationId": 31,
+    "LocationX": 18560.000000,
+    "LocationY": 18555.000000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 218,
+    "MapId": 24,
+    "MapPointTypeId": 7,
+    "NextLocationId": 30,
+    "LocationX": 19219.000000,
+    "LocationY": -31944.000000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 219,
+    "MapId": 24,
+    "MapPointTypeId": 7,
+    "NextLocationId": 30,
+    "LocationX": 13458.000000,
+    "LocationY": -24786.000000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 220,
+    "MapId": 24,
+    "MapPointTypeId": 7,
+    "NextLocationId": 30,
+    "LocationX": 36584.000000,
+    "LocationY": -15280.000000,
+    "Angle": 298.0000
+  },
+  {
+    "MapPointId": 221,
+    "MapId": 25,
+    "MapPointTypeId": 6,
+    "NextLocationId": 60,
+    "LocationX": 5856.000000,
+    "LocationY": 5753.912000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 222,
+    "MapId": 6,
+    "MapPointTypeId": 10,
+    "NextLocationId": null,
+    "LocationX": -4846.683600,
+    "LocationY": 574.928300,
+    "Angle": null
+  },
+  {
+    "MapPointId": 223,
+    "MapId": 13,
+    "MapPointTypeId": 10,
+    "NextLocationId": null,
+    "LocationX": 38854.000000,
+    "LocationY": -5414.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 224,
+    "MapId": 25,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 3030.000000,
+    "LocationY": 3290.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 225,
+    "MapId": 25,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 5165.000000,
+    "LocationY": 2485.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 226,
+    "MapId": 25,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 1220.000000,
+    "LocationY": 6410.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 227,
+    "MapId": 25,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 5430.000000,
+    "LocationY": 6000.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 228,
+    "MapId": 26,
+    "MapPointTypeId": 7,
+    "NextLocationId": 58,
+    "LocationX": -9316.000000,
+    "LocationY": -1820.000000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 229,
+    "MapId": 26,
+    "MapPointTypeId": 7,
+    "NextLocationId": 59,
+    "LocationX": -566.000000,
+    "LocationY": -2847.492000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 230,
+    "MapId": 26,
+    "MapPointTypeId": 6,
+    "NextLocationId": 61,
+    "LocationX": -5725.000000,
+    "LocationY": -12350.000000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 231,
+    "MapId": 26,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -4290.000000,
+    "LocationY": -14320.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 232,
+    "MapId": 26,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -10705.000000,
+    "LocationY": -8230.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 233,
+    "MapId": 26,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -9240.000000,
+    "LocationY": -13305.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 234,
+    "MapId": 26,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -10760.000000,
+    "LocationY": -1305.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 235,
+    "MapId": 27,
+    "MapPointTypeId": 7,
+    "NextLocationId": 60,
+    "LocationX": 2495.000000,
+    "LocationY": 390.000000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 236,
+    "MapId": 28,
+    "MapPointTypeId": 6,
+    "NextLocationId": 60,
+    "LocationX": -17110.000000,
+    "LocationY": 18450.000000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 237,
+    "MapId": 28,
+    "MapPointTypeId": 9,
+    "NextLocationId": null,
+    "LocationX": -7240.000000,
+    "LocationY": -20520.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 238,
+    "MapId": 29,
+    "MapPointTypeId": 7,
+    "NextLocationId": 66,
+    "LocationX": -6350.692000,
+    "LocationY": -930.516400,
+    "Angle": 10.0000
+  },
+  {
+    "MapPointId": 239,
+    "MapId": 29,
+    "MapPointTypeId": 7,
+    "NextLocationId": 66,
+    "LocationX": -3800.000000,
+    "LocationY": -4965.319000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 240,
+    "MapId": 29,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 10.000000,
+    "LocationY": 1110.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 241,
+    "MapId": 29,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -4750.000000,
+    "LocationY": 1160.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 242,
+    "MapId": 29,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -4610.000000,
+    "LocationY": 2420.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 243,
+    "MapId": 29,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 3270.000000,
+    "LocationY": -3310.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 244,
+    "MapId": 29,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -50.000000,
+    "LocationY": -5410.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 245,
+    "MapId": 29,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 170.000000,
+    "LocationY": 3990.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 246,
+    "MapId": 30,
+    "MapPointTypeId": 7,
+    "NextLocationId": 67,
+    "LocationX": 1048.109100,
+    "LocationY": -6333.942400,
+    "Angle": 105.0000
+  },
+  {
+    "MapPointId": 247,
+    "MapId": 30,
+    "MapPointTypeId": 7,
+    "NextLocationId": 67,
+    "LocationX": 1914.707800,
+    "LocationY": 5325.382000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 248,
+    "MapId": 30,
+    "MapPointTypeId": 6,
+    "NextLocationId": 65,
+    "LocationX": -3742.993000,
+    "LocationY": -4250.677700,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 249,
+    "MapId": 30,
+    "MapPointTypeId": 6,
+    "NextLocationId": 65,
+    "LocationX": -6317.886000,
+    "LocationY": 1165.367900,
+    "Angle": 350.0000
+  },
+  {
+    "MapPointId": 250,
+    "MapId": 30,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 3080.000000,
+    "LocationY": 10.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 251,
+    "MapId": 30,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 2380.000000,
+    "LocationY": -5250.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 252,
+    "MapId": 30,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -4260.000000,
+    "LocationY": -1855.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 253,
+    "MapId": 30,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -830.000000,
+    "LocationY": -4985.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 254,
+    "MapId": 30,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -3140.000000,
+    "LocationY": 160.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 255,
+    "MapId": 30,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -1920.000000,
+    "LocationY": 3670.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 256,
+    "MapId": 30,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 2930.000000,
+    "LocationY": -1850.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 257,
+    "MapId": 31,
+    "MapPointTypeId": 7,
+    "NextLocationId": 68,
+    "LocationX": -978.105900,
+    "LocationY": 6340.207500,
+    "Angle": 275.0000
+  },
+  {
+    "MapPointId": 258,
+    "MapId": 31,
+    "MapPointTypeId": 6,
+    "NextLocationId": 66,
+    "LocationX": 1876.404000,
+    "LocationY": 5983.411600,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 259,
+    "MapId": 31,
+    "MapPointTypeId": 6,
+    "NextLocationId": 66,
+    "LocationX": -1156.702800,
+    "LocationY": -6345.814500,
+    "Angle": 80.0000
+  },
+  {
+    "MapPointId": 260,
+    "MapId": 31,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 395.000000,
+    "LocationY": -4140.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 261,
+    "MapId": 31,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 3910.076200,
+    "LocationY": -4280.076000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 262,
+    "MapId": 31,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 5305.000000,
+    "LocationY": -1130.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 263,
+    "MapId": 31,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -1990.000000,
+    "LocationY": -4910.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 264,
+    "MapId": 31,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -330.000000,
+    "LocationY": 270.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 265,
+    "MapId": 31,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -510.000000,
+    "LocationY": -4130.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 266,
+    "MapId": 31,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 770.000000,
+    "LocationY": 3765.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 267,
+    "MapId": 31,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 5305.000000,
+    "LocationY": -470.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 268,
+    "MapId": 31,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 1716.000000,
+    "LocationY": 3830.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 269,
+    "MapId": 31,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 1850.000000,
+    "LocationY": 1780.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 270,
+    "MapId": 32,
+    "MapPointTypeId": 6,
+    "NextLocationId": 67,
+    "LocationX": 12.054884,
+    "LocationY": 6385.124500,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 271,
+    "MapId": 33,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 25410.000000,
+    "LocationY": 29000.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 272,
+    "MapId": 33,
+    "MapPointTypeId": 9,
+    "NextLocationId": null,
+    "LocationX": 15740.000000,
+    "LocationY": 54160.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 273,
+    "MapId": 34,
+    "MapPointTypeId": 7,
+    "NextLocationId": 73,
+    "LocationX": 3610.000000,
+    "LocationY": 554.436200,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 274,
+    "MapId": 34,
+    "MapPointTypeId": 7,
+    "NextLocationId": 73,
+    "LocationX": 1370.302500,
+    "LocationY": 6804.922400,
+    "Angle": 75.0000
+  },
+  {
+    "MapPointId": 275,
+    "MapId": 34,
+    "MapPointTypeId": 7,
+    "NextLocationId": 73,
+    "LocationX": 2228.175500,
+    "LocationY": 4724.658700,
+    "Angle": 65.0000
+  },
+  {
+    "MapPointId": 276,
+    "MapId": 34,
+    "MapPointTypeId": 7,
+    "NextLocationId": 73,
+    "LocationX": -3630.000000,
+    "LocationY": -7082.533700,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 277,
+    "MapId": 34,
+    "MapPointTypeId": 7,
+    "NextLocationId": 73,
+    "LocationX": 3298.164000,
+    "LocationY": -4108.188500,
+    "Angle": 310.0000
+  },
+  {
+    "MapPointId": 278,
+    "MapId": 35,
+    "MapPointTypeId": 6,
+    "NextLocationId": 72,
+    "LocationX": 2295.518800,
+    "LocationY": 4677.570300,
+    "Angle": 60.0000
+  },
+  {
+    "MapPointId": 279,
+    "MapId": 35,
+    "MapPointTypeId": 6,
+    "NextLocationId": 72,
+    "LocationX": 3604.320600,
+    "LocationY": 1399.851600,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 280,
+    "MapId": 35,
+    "MapPointTypeId": 6,
+    "NextLocationId": 72,
+    "LocationX": 1206.883400,
+    "LocationY": 6821.403300,
+    "Angle": 75.0000
+  },
+  {
+    "MapPointId": 281,
+    "MapId": 35,
+    "MapPointTypeId": 6,
+    "NextLocationId": 72,
+    "LocationX": -3588.439000,
+    "LocationY": -6150.303000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 282,
+    "MapId": 35,
+    "MapPointTypeId": 6,
+    "NextLocationId": 72,
+    "LocationX": 2988.345200,
+    "LocationY": -4304.511700,
+    "Angle": 300.0000
+  },
+  {
+    "MapPointId": 283,
+    "MapId": 36,
+    "MapPointTypeId": 7,
+    "NextLocationId": 75,
+    "LocationX": -5515.095000,
+    "LocationY": 6797.758000,
+    "Angle": 180.0000
+  },
+  {
+    "MapPointId": 284,
+    "MapId": 36,
+    "MapPointTypeId": 7,
+    "NextLocationId": 75,
+    "LocationX": -7117.928700,
+    "LocationY": -216.728270,
+    "Angle": 270.0000
+  },
+  {
+    "MapPointId": 285,
+    "MapId": 36,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -3615.000000,
+    "LocationY": 5356.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 286,
+    "MapId": 36,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -4459.000000,
+    "LocationY": -6516.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 287,
+    "MapId": 36,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 2907.000000,
+    "LocationY": 6586.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 288,
+    "MapId": 37,
+    "MapPointTypeId": 7,
+    "NextLocationId": 76,
+    "LocationX": 629.096440,
+    "LocationY": 5627.504400,
+    "Angle": 180.0000
+  },
+  {
+    "MapPointId": 289,
+    "MapId": 37,
+    "MapPointTypeId": 7,
+    "NextLocationId": 76,
+    "LocationX": -592.033900,
+    "LocationY": 5629.859400,
+    "Angle": 180.0000
+  },
+  {
+    "MapPointId": 290,
+    "MapId": 37,
+    "MapPointTypeId": 6,
+    "NextLocationId": 76,
+    "LocationX": -5530.732000,
+    "LocationY": 6864.918500,
+    "Angle": 180.0000
+  },
+  {
+    "MapPointId": 291,
+    "MapId": 37,
+    "MapPointTypeId": 6,
+    "NextLocationId": 74,
+    "LocationX": -7140.732000,
+    "LocationY": 434.918500,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 292,
+    "MapId": 37,
+    "MapPointTypeId": 7,
+    "NextLocationId": 74,
+    "LocationX": -5530.732000,
+    "LocationY": 6284.918500,
+    "Angle": 180.0000
+  },
+  {
+    "MapPointId": 293,
+    "MapId": 38,
+    "MapPointTypeId": 7,
+    "NextLocationId": 77,
+    "LocationX": -2.614542,
+    "LocationY": 3381.300500,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 294,
+    "MapId": 38,
+    "MapPointTypeId": 6,
+    "NextLocationId": 75,
+    "LocationX": -13.567790,
+    "LocationY": 6121.342300,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 295,
+    "MapId": 38,
+    "MapPointTypeId": 6,
+    "NextLocationId": 75,
+    "LocationX": -6014.789600,
+    "LocationY": 6686.739000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 296,
+    "MapId": 38,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -5379.000000,
+    "LocationY": 29.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 297,
+    "MapId": 38,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 4761.000000,
+    "LocationY": -1747.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 298,
+    "MapId": 38,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -2500.000000,
+    "LocationY": -5119.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 299,
+    "MapId": 38,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -1249.000000,
+    "LocationY": 4633.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 300,
+    "MapId": 39,
+    "MapPointTypeId": 6,
+    "NextLocationId": 76,
+    "LocationX": 39.542904,
+    "LocationY": 3380.020300,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 301,
+    "MapId": 40,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -14635.063000,
+    "LocationY": 2493.131800,
+    "Angle": null
+  },
+  {
+    "MapPointId": 302,
+    "MapId": 40,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -6706.000000,
+    "LocationY": -12846.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 303,
+    "MapId": 40,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -8755.063000,
+    "LocationY": 16662.130000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 304,
+    "MapId": 40,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -11994.000000,
+    "LocationY": -4558.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 305,
+    "MapId": 40,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -26296.062000,
+    "LocationY": -12313.868000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 306,
+    "MapId": 40,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -17066.062000,
+    "LocationY": 2845.131800,
+    "Angle": null
+  },
+  {
+    "MapPointId": 307,
+    "MapId": 40,
+    "MapPointTypeId": 9,
+    "NextLocationId": null,
+    "LocationX": 19330.000000,
+    "LocationY": -11810.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 308,
+    "MapId": 41,
+    "MapPointTypeId": 7,
+    "NextLocationId": 38,
+    "LocationX": 561.663800,
+    "LocationY": -6441.195300,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 309,
+    "MapId": 42,
+    "MapPointTypeId": 7,
+    "NextLocationId": 39,
+    "LocationX": -6429.838000,
+    "LocationY": -529.999300,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 310,
+    "MapId": 42,
+    "MapPointTypeId": 6,
+    "NextLocationId": 37,
+    "LocationX": -720.000000,
+    "LocationY": -6420.000000,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 311,
+    "MapId": 43,
+    "MapPointTypeId": 7,
+    "NextLocationId": 40,
+    "LocationX": -550.000000,
+    "LocationY": 6440.000000,
+    "Angle": 270.0000
+  },
+  {
+    "MapPointId": 312,
+    "MapId": 43,
+    "MapPointTypeId": 6,
+    "NextLocationId": 38,
+    "LocationX": -6440.000000,
+    "LocationY": 650.000000,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 313,
+    "MapId": 44,
+    "MapPointTypeId": 7,
+    "NextLocationId": 41,
+    "LocationX": 556.537600,
+    "LocationY": -6454.991700,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 314,
+    "MapId": 44,
+    "MapPointTypeId": 6,
+    "NextLocationId": 39,
+    "LocationX": 552.189500,
+    "LocationY": 6446.845000,
+    "Angle": 270.0000
+  },
+  {
+    "MapPointId": 315,
+    "MapId": 45,
+    "MapPointTypeId": 6,
+    "NextLocationId": 40,
+    "LocationX": -580.000000,
+    "LocationY": -6400.000000,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 316,
+    "MapId": 45,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 4500.000000,
+    "LocationY": -1500.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 317,
+    "MapId": 46,
+    "MapPointTypeId": 7,
+    "NextLocationId": 43,
+    "LocationX": -550.000000,
+    "LocationY": 6400.000000,
+    "Angle": 270.0000
+  },
+  {
+    "MapPointId": 318,
+    "MapId": 46,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 20.000000,
+    "LocationY": 188.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 319,
+    "MapId": 46,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 3199.000000,
+    "LocationY": 2265.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 320,
+    "MapId": 46,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 5440.000000,
+    "LocationY": -9.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 321,
+    "MapId": 47,
+    "MapPointTypeId": 7,
+    "NextLocationId": 44,
+    "LocationX": 530.000000,
+    "LocationY": -6450.000000,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 322,
+    "MapId": 47,
+    "MapPointTypeId": 6,
+    "NextLocationId": 42,
+    "LocationX": 530.000000,
+    "LocationY": 6460.000000,
+    "Angle": 270.0000
+  },
+  {
+    "MapPointId": 323,
+    "MapId": 48,
+    "MapPointTypeId": 7,
+    "NextLocationId": 45,
+    "LocationX": -570.000000,
+    "LocationY": 6450.000000,
+    "Angle": 270.0000
+  },
+  {
+    "MapPointId": 324,
+    "MapId": 48,
+    "MapPointTypeId": 6,
+    "NextLocationId": 43,
+    "LocationX": -570.000000,
+    "LocationY": -6450.000000,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 325,
+    "MapId": 48,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 1100.000000,
+    "LocationY": 980.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 326,
+    "MapId": 48,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 0.000000,
+    "LocationY": 4500.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 327,
+    "MapId": 49,
+    "MapPointTypeId": 7,
+    "NextLocationId": 46,
+    "LocationX": 540.000000,
+    "LocationY": -6450.000000,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 328,
+    "MapId": 49,
+    "MapPointTypeId": 6,
+    "NextLocationId": 44,
+    "LocationX": 520.000000,
+    "LocationY": 6450.000000,
+    "Angle": 270.0000
+  },
+  {
+    "MapPointId": 329,
+    "MapId": 50,
+    "MapPointTypeId": 6,
+    "NextLocationId": 45,
+    "LocationX": -592.264160,
+    "LocationY": -6429.871600,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 330,
+    "MapId": 50,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 1500.000000,
+    "LocationY": 2100.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 331,
+    "MapId": 51,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -438.000000,
+    "LocationY": 5222.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 332,
+    "MapId": 51,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 4270.000000,
+    "LocationY": -1000.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 333,
+    "MapId": 51,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 5440.000000,
+    "LocationY": -9.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 334,
+    "MapId": 51,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 1000.000000,
+    "LocationY": 0.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 335,
+    "MapId": 52,
+    "MapPointTypeId": 7,
+    "NextLocationId": 49,
+    "LocationX": -690.000000,
+    "LocationY": 6400.000000,
+    "Angle": 270.0000
+  },
+  {
+    "MapPointId": 336,
+    "MapId": 52,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": -7.000000,
+    "LocationY": -5489.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 337,
+    "MapId": 53,
+    "MapPointTypeId": 7,
+    "NextLocationId": 50,
+    "LocationX": 540.000000,
+    "LocationY": -6440.000000,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 338,
+    "MapId": 53,
+    "MapPointTypeId": 6,
+    "NextLocationId": 48,
+    "LocationX": 520.000000,
+    "LocationY": 6450.000000,
+    "Angle": 270.0000
+  },
+  {
+    "MapPointId": 339,
+    "MapId": 54,
+    "MapPointTypeId": 7,
+    "NextLocationId": 51,
+    "LocationX": -6429.838000,
+    "LocationY": -579.999300,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 340,
+    "MapId": 54,
+    "MapPointTypeId": 6,
+    "NextLocationId": 49,
+    "LocationX": -500.000000,
+    "LocationY": -6430.000000,
+    "Angle": 90.0000
+  },
+  {
+    "MapPointId": 341,
+    "MapId": 54,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -795.000000,
+    "LocationY": 5320.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 342,
+    "MapId": 54,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 4740.000000,
+    "LocationY": -2900.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 343,
+    "MapId": 54,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -800.000000,
+    "LocationY": -5270.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 344,
+    "MapId": 54,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 1800.000000,
+    "LocationY": 2980.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 345,
+    "MapId": 54,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -920.000000,
+    "LocationY": -2900.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 346,
+    "MapId": 54,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 4280.000000,
+    "LocationY": -2300.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 347,
+    "MapId": 54,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -5635.000000,
+    "LocationY": 1100.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 348,
+    "MapId": 54,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 4990.000000,
+    "LocationY": -700.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 349,
+    "MapId": 54,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 1695.000000,
+    "LocationY": 1245.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 350,
+    "MapId": 54,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 1800.000000,
+    "LocationY": 2650.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 351,
+    "MapId": 55,
+    "MapPointTypeId": 7,
+    "NextLocationId": 52,
+    "LocationX": -550.000000,
+    "LocationY": 6460.000000,
+    "Angle": 270.0000
+  },
+  {
+    "MapPointId": 352,
+    "MapId": 55,
+    "MapPointTypeId": 6,
+    "NextLocationId": 50,
+    "LocationX": -6439.010300,
+    "LocationY": 632.830570,
+    "Angle": 0.0000
+  },
+  {
+    "MapPointId": 353,
+    "MapId": 55,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": 3260.000000,
+    "LocationY": -2088.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 354,
+    "MapId": 55,
+    "MapPointTypeId": 8,
+    "NextLocationId": null,
+    "LocationX": -4747.000000,
+    "LocationY": -1992.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 355,
+    "MapId": 56,
+    "MapPointTypeId": 6,
+    "NextLocationId": 51,
+    "LocationX": 560.000000,
+    "LocationY": 6460.000000,
+    "Angle": 270.0000
+  },
+  {
+    "MapPointId": 356,
+    "MapId": 58,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 0.000000,
+    "LocationY": 0.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 357,
+    "MapId": 58,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 0.000000,
+    "LocationY": 0.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 358,
+    "MapId": 59,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 0.000000,
+    "LocationY": 0.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 359,
+    "MapId": 60,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 0.000000,
+    "LocationY": 0.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 360,
+    "MapId": 61,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 0.000000,
+    "LocationY": 0.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 361,
+    "MapId": 62,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 0.000000,
+    "LocationY": 0.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 362,
+    "MapId": 63,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 0.000000,
+    "LocationY": 0.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 363,
+    "MapId": 64,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 0.000000,
+    "LocationY": 0.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 364,
+    "MapId": 65,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 0.000000,
+    "LocationY": 0.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 365,
+    "MapId": 66,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 0.000000,
+    "LocationY": 0.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 366,
+    "MapId": 67,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 0.000000,
+    "LocationY": 0.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 367,
+    "MapId": 68,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 0.000000,
+    "LocationY": 0.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 368,
+    "MapId": 69,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 0.000000,
+    "LocationY": 0.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 369,
+    "MapId": 70,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 0.000000,
+    "LocationY": 0.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 370,
+    "MapId": 71,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 0.000000,
+    "LocationY": 0.000000,
+    "Angle": null
+  },
+  {
+    "MapPointId": 371,
+    "MapId": 72,
+    "MapPointTypeId": 11,
+    "NextLocationId": null,
+    "LocationX": 0.000000,
+    "LocationY": 0.000000,
+    "Angle": null
   }
 ]

@@ -4164,12 +4164,6 @@
     "Points": 150
   },
   {
-    "TalentTraitId": 797,
-    "TalentId": 194,
-    "TraitId": 234,
-    "Points": 150
-  },
-  {
     "TalentTraitId": 798,
     "TalentId": 155,
     "TraitId": 171,
@@ -4290,12 +4284,6 @@
     "Points": 85
   },
   {
-    "TalentTraitId": 818,
-    "TalentId": 304,
-    "TraitId": 234,
-    "Points": 150
-  },
-  {
     "TalentTraitId": 819,
     "TalentId": 305,
     "TraitId": 182,
@@ -4312,78 +4300,6 @@
     "TalentId": 306,
     "TraitId": 186,
     "Points": 85
-  },
-  {
-    "TalentTraitId": 822,
-    "TalentId": 235,
-    "TraitId": 234,
-    "Points": 200
-  },
-  {
-    "TalentTraitId": 823,
-    "TalentId": 308,
-    "TraitId": 234,
-    "Points": 200
-  },
-  {
-    "TalentTraitId": 824,
-    "TalentId": 239,
-    "TraitId": 234,
-    "Points": 200
-  },
-  {
-    "TalentTraitId": 825,
-    "TalentId": 234,
-    "TraitId": 234,
-    "Points": 150
-  },
-  {
-    "TalentTraitId": 826,
-    "TalentId": 214,
-    "TraitId": 234,
-    "Points": 150
-  },
-  {
-    "TalentTraitId": 827,
-    "TalentId": 236,
-    "TraitId": 234,
-    "Points": 200
-  },
-  {
-    "TalentTraitId": 828,
-    "TalentId": 227,
-    "TraitId": 234,
-    "Points": 150
-  },
-  {
-    "TalentTraitId": 829,
-    "TalentId": 231,
-    "TraitId": 234,
-    "Points": 150
-  },
-  {
-    "TalentTraitId": 830,
-    "TalentId": 241,
-    "TraitId": 234,
-    "Points": 200
-  },
-  {
-    "TalentTraitId": 831,
-    "TalentId": 232,
-    "TraitId": 234,
-    "Points": 200
-  },
-  {
-    "TalentTraitId": 832,
-    "TalentId": 188,
-    "TraitId": 234,
-    "Points": 200
-  },
-  {
-    "TalentTraitId": 833,
-    "TalentId": 206,
-    "TraitId": 234,
-    "Points": 200
   },
   {
     "TalentTraitId": 834,
@@ -4404,34 +4320,10 @@
     "Points": 200
   },
   {
-    "TalentTraitId": 837,
-    "TalentId": 311,
-    "TraitId": 234,
-    "Points": 200
-  },
-  {
     "TalentTraitId": 838,
     "TalentId": 243,
     "TraitId": 170,
     "Points": 50
-  },
-  {
-    "TalentTraitId": 839,
-    "TalentId": 243,
-    "TraitId": 234,
-    "Points": 150
-  },
-  {
-    "TalentTraitId": 840,
-    "TalentId": 242,
-    "TraitId": 234,
-    "Points": 200
-  },
-  {
-    "TalentTraitId": 841,
-    "TalentId": 244,
-    "TraitId": 234,
-    "Points": 200
   },
   {
     "TalentTraitId": 842,
@@ -4444,12 +4336,6 @@
     "TalentId": 316,
     "TraitId": 190,
     "Points": 200
-  },
-  {
-    "TalentTraitId": 844,
-    "TalentId": 317,
-    "TraitId": 234,
-    "Points": 150
   },
   {
     "TalentTraitId": 845,

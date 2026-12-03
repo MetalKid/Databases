@@ -1298,7 +1298,7 @@
   {
     "TalentId": 317,
     "Name": "Lucifus, Eagle of Death",
-    "Identifier": "lucifus,-eagle-of-death",
+    "Identifier": "lucifus-eagle-of-death",
     "JapaneseName": "邪黒鳥テペル２",
     "IsEggOnly": false,
     "IsVerified": true
@@ -1306,7 +1306,7 @@
   {
     "TalentId": 313,
     "Name": "Lucifus, the Fallen Eagle",
-    "Identifier": "lucifus,-the-fallen-eagle",
+    "Identifier": "lucifus-the-fallen-eagle",
     "JapaneseName": "邪黒鳥テペル",
     "IsEggOnly": false,
     "IsVerified": true

@@ -2160,57 +2160,2109 @@
     "Name": "비탄의 둥지 정상"
   },
   {
-    "LocationLocalizationId": 370,
-    "LocationId": 53,
+    "LocationLocalizationId": 379,
+    "LocationId": 54,
     "LanguageCode": "JP-JP",
-    "Name": "潜ダンジョン - フロア - 15"
+    "Name": "?????_???"
   },
   {
-    "LocationLocalizationId": 371,
-    "LocationId": 53,
+    "LocationLocalizationId": 380,
+    "LocationId": 54,
+    "LanguageCode": "EN-GB",
+    "Name": "Lament's Roost, Michelos's Enchantment"
+  },
+  {
+    "LocationLocalizationId": 381,
+    "LocationId": 54,
+    "LanguageCode": "FR-FR",
+    "Name": "Perchoir des Complaintes - espace alternatif"
+  },
+  {
+    "LocationLocalizationId": 382,
+    "LocationId": 54,
+    "LanguageCode": "IT-IT",
+    "Name": "Nido del lamento - Iperspazio"
+  },
+  {
+    "LocationLocalizationId": 383,
+    "LocationId": 54,
+    "LanguageCode": "DE-DE",
+    "Name": "Klagenest – Spiegeldimension"
+  },
+  {
+    "LocationLocalizationId": 384,
+    "LocationId": 54,
+    "LanguageCode": "ES-ES",
+    "Name": "Guarida de la Desdicha - Grieta"
+  },
+  {
+    "LocationLocalizationId": 385,
+    "LocationId": 54,
+    "LanguageCode": "ZH-TW",
+    "Name": "愁嘆魔巢‧異空間"
+  },
+  {
+    "LocationLocalizationId": 386,
+    "LocationId": 54,
+    "LanguageCode": "ZH-CN",
+    "Name": "愁叹魔巢·异空间"
+  },
+  {
+    "LocationLocalizationId": 387,
+    "LocationId": 54,
+    "LanguageCode": "KO-KR",
+    "Name": "비탄의 둥지 이공간"
+  },
+  {
+    "LocationLocalizationId": 388,
+    "LocationId": 55,
+    "LanguageCode": "JP-JP",
+    "Name": "拠点 - サファリパーク"
+  },
+  {
+    "LocationLocalizationId": 389,
+    "LocationId": 55,
+    "LanguageCode": "EN-GB",
+    "Name": "The Scout Run"
+  },
+  {
+    "LocationLocalizationId": 390,
+    "LocationId": 55,
+    "LanguageCode": "FR-FR",
+    "Name": "Parc safari"
+  },
+  {
+    "LocationLocalizationId": 391,
+    "LocationId": 55,
+    "LanguageCode": "IT-IT",
+    "Name": "Parco Safari"
+  },
+  {
+    "LocationLocalizationId": 392,
+    "LocationId": 55,
+    "LanguageCode": "DE-DE",
+    "Name": "Safaripark"
+  },
+  {
+    "LocationLocalizationId": 393,
+    "LocationId": 55,
+    "LanguageCode": "ES-ES",
+    "Name": "Parque safari"
+  },
+  {
+    "LocationLocalizationId": 394,
+    "LocationId": 55,
+    "LanguageCode": "ZH-TW",
+    "Name": "馴服公園"
+  },
+  {
+    "LocationLocalizationId": 395,
+    "LocationId": 55,
+    "LanguageCode": "ZH-CN",
+    "Name": "驯服公园"
+  },
+  {
+    "LocationLocalizationId": 396,
+    "LocationId": 55,
+    "LanguageCode": "KO-KR",
+    "Name": "스카우트 파크"
+  },
+  {
+    "LocationLocalizationId": 406,
+    "LocationId": 57,
+    "LanguageCode": "JP-JP",
+    "Name": "タイボク - 棚田"
+  },
+  {
+    "LocationLocalizationId": 407,
+    "LocationId": 57,
+    "LanguageCode": "EN-GB",
+    "Name": "Shiden's Terraces"
+  },
+  {
+    "LocationLocalizationId": 408,
+    "LocationId": 57,
+    "LanguageCode": "FR-FR",
+    "Name": "Rizières aux terreurs"
+  },
+  {
+    "LocationLocalizationId": 409,
+    "LocationId": 57,
+    "LanguageCode": "IT-IT",
+    "Name": "Risaia triste"
+  },
+  {
+    "LocationLocalizationId": 410,
+    "LocationId": 57,
+    "LanguageCode": "DE-DE",
+    "Name": "Shidens Terrassen"
+  },
+  {
+    "LocationLocalizationId": 411,
+    "LocationId": 57,
+    "LanguageCode": "ES-ES",
+    "Name": "Campos Escalofrío"
+  },
+  {
+    "LocationLocalizationId": 412,
+    "LocationId": 57,
+    "LanguageCode": "ZH-TW",
+    "Name": "紫電梯田"
+  },
+  {
+    "LocationLocalizationId": 413,
+    "LocationId": 57,
+    "LanguageCode": "ZH-CN",
+    "Name": "紫电梯田"
+  },
+  {
+    "LocationLocalizationId": 414,
+    "LocationId": 57,
+    "LanguageCode": "KO-KR",
+    "Name": "시덴 다랑논"
+  },
+  {
+    "LocationLocalizationId": 415,
+    "LocationId": 58,
+    "LanguageCode": "JP-JP",
+    "Name": "タイボク - 庭園"
+  },
+  {
+    "LocationLocalizationId": 416,
+    "LocationId": 58,
+    "LanguageCode": "EN-GB",
+    "Name": "Memory Hall Gardens"
+  },
+  {
+    "LocationLocalizationId": 417,
+    "LocationId": 58,
+    "LanguageCode": "FR-FR",
+    "Name": "Parc aux pièges"
+  },
+  {
+    "LocationLocalizationId": 418,
+    "LocationId": 58,
+    "LanguageCode": "IT-IT",
+    "Name": "Giardino dei tranelli"
+  },
+  {
+    "LocationLocalizationId": 419,
+    "LocationId": 58,
+    "LanguageCode": "DE-DE",
+    "Name": "Garten der Ehre"
+  },
+  {
+    "LocationLocalizationId": 420,
+    "LocationId": 58,
+    "LanguageCode": "ES-ES",
+    "Name": "Jardín Artimaña"
+  },
+  {
+    "LocationLocalizationId": 421,
+    "LocationId": 58,
+    "LanguageCode": "ZH-TW",
+    "Name": "機關庭園"
+  },
+  {
+    "LocationLocalizationId": 422,
+    "LocationId": 58,
+    "LanguageCode": "ZH-CN",
+    "Name": "机关庭园"
+  },
+  {
+    "LocationLocalizationId": 423,
+    "LocationId": 58,
+    "LanguageCode": "KO-KR",
+    "Name": "기계 장치 정원"
+  },
+  {
+    "LocationLocalizationId": 424,
+    "LocationId": 59,
+    "LanguageCode": "JP-JP",
+    "Name": "タイボク - からくり屋敷 - 1F"
+  },
+  {
+    "LocationLocalizationId": 425,
+    "LocationId": 59,
+    "LanguageCode": "EN-GB",
+    "Name": "Memory Hall, Level 1"
+  },
+  {
+    "LocationLocalizationId": 426,
+    "LocationId": 59,
+    "LanguageCode": "FR-FR",
+    "Name": "Parc aux pièges - rez-de-chaussée"
+  },
+  {
+    "LocationLocalizationId": 427,
+    "LocationId": 59,
+    "LanguageCode": "IT-IT",
+    "Name": "Maniero dei tranelli - PT"
+  },
+  {
+    "LocationLocalizationId": 428,
+    "LocationId": 59,
+    "LanguageCode": "DE-DE",
+    "Name": "Ruhmeshalle – EG"
+  },
+  {
+    "LocationLocalizationId": 429,
+    "LocationId": 59,
+    "LanguageCode": "ES-ES",
+    "Name": "Jardín Artimaña - P1"
+  },
+  {
+    "LocationLocalizationId": 430,
+    "LocationId": 59,
+    "LanguageCode": "ZH-TW",
+    "Name": "機關大宅‧１樓"
+  },
+  {
+    "LocationLocalizationId": 431,
+    "LocationId": 59,
+    "LanguageCode": "ZH-CN",
+    "Name": "机关大宅·１楼"
+  },
+  {
+    "LocationLocalizationId": 432,
+    "LocationId": 59,
+    "LanguageCode": "KO-KR",
+    "Name": "기계 장치 저택 1층"
+  },
+  {
+    "LocationLocalizationId": 433,
+    "LocationId": 60,
+    "LanguageCode": "JP-JP",
+    "Name": "タイボク - からくり屋敷 - B1F"
+  },
+  {
+    "LocationLocalizationId": 434,
+    "LocationId": 60,
+    "LanguageCode": "EN-GB",
+    "Name": "Memory Hall, Basement"
+  },
+  {
+    "LocationLocalizationId": 435,
+    "LocationId": 60,
+    "LanguageCode": "FR-FR",
+    "Name": "Parc aux pièges -1er sous-sol"
+  },
+  {
+    "LocationLocalizationId": 436,
+    "LocationId": 60,
+    "LanguageCode": "IT-IT",
+    "Name": "Maniero dei tranelli - S1"
+  },
+  {
+    "LocationLocalizationId": 437,
+    "LocationId": 60,
+    "LanguageCode": "DE-DE",
+    "Name": "Ruhmeshalle – 1. UG"
+  },
+  {
+    "LocationLocalizationId": 438,
+    "LocationId": 60,
+    "LanguageCode": "ES-ES",
+    "Name": "Jardín Artimaña - PB"
+  },
+  {
+    "LocationLocalizationId": 439,
+    "LocationId": 60,
+    "LanguageCode": "ZH-TW",
+    "Name": "機關大宅‧地下１樓"
+  },
+  {
+    "LocationLocalizationId": 440,
+    "LocationId": 60,
+    "LanguageCode": "ZH-CN",
+    "Name": "机关大宅·地下１楼"
+  },
+  {
+    "LocationLocalizationId": 441,
+    "LocationId": 60,
+    "LanguageCode": "KO-KR",
+    "Name": "기계 장치 저택 지하 1층"
+  },
+  {
+    "LocationLocalizationId": 442,
+    "LocationId": 61,
+    "LanguageCode": "JP-JP",
+    "Name": "タイボク - からくり屋敷 - B2F"
+  },
+  {
+    "LocationLocalizationId": 443,
+    "LocationId": 61,
+    "LanguageCode": "EN-GB",
+    "Name": "Memory Hall, Shrine"
+  },
+  {
+    "LocationLocalizationId": 444,
+    "LocationId": 61,
+    "LanguageCode": "FR-FR",
+    "Name": "Parc aux pièges - profondeurs"
+  },
+  {
+    "LocationLocalizationId": 445,
+    "LocationId": 61,
+    "LanguageCode": "IT-IT",
+    "Name": "Maniero dei tranelli - Recesso"
+  },
+  {
+    "LocationLocalizationId": 446,
+    "LocationId": 61,
+    "LanguageCode": "DE-DE",
+    "Name": "Ruhmeshalle – Anbetungsstätte"
+  },
+  {
+    "LocationLocalizationId": 447,
+    "LocationId": 61,
+    "LanguageCode": "ES-ES",
+    "Name": "Jardín Artimaña - Profundidades"
+  },
+  {
+    "LocationLocalizationId": 448,
+    "LocationId": 61,
+    "LanguageCode": "ZH-TW",
+    "Name": "機關大宅‧最深處"
+  },
+  {
+    "LocationLocalizationId": 449,
+    "LocationId": 61,
+    "LanguageCode": "ZH-CN",
+    "Name": "机关大宅·最深处"
+  },
+  {
+    "LocationLocalizationId": 450,
+    "LocationId": 61,
+    "LanguageCode": "KO-KR",
+    "Name": "기계 장치 저택 최심부"
+  },
+  {
+    "LocationLocalizationId": 451,
+    "LocationId": 62,
+    "LanguageCode": "JP-JP",
+    "Name": "ジュヒョウ - 氷原"
+  },
+  {
+    "LocationLocalizationId": 452,
+    "LocationId": 62,
+    "LanguageCode": "EN-GB",
+    "Name": "Jokull Glacier"
+  },
+  {
+    "LocationLocalizationId": 453,
+    "LocationId": 62,
+    "LanguageCode": "FR-FR",
+    "Name": "Glacier du Glagla"
+  },
+  {
+    "LocationLocalizationId": 454,
+    "LocationId": 62,
+    "LanguageCode": "IT-IT",
+    "Name": "Ghiacciaio Sijela"
+  },
+  {
+    "LocationLocalizationId": 455,
+    "LocationId": 62,
+    "LanguageCode": "DE-DE",
+    "Name": "Jokull-Gletscher"
+  },
+  {
+    "LocationLocalizationId": 456,
+    "LocationId": 62,
+    "LanguageCode": "ES-ES",
+    "Name": "Glaciar Catacrac"
+  },
+  {
+    "LocationLocalizationId": 457,
+    "LocationId": 62,
+    "LanguageCode": "ZH-TW",
+    "Name": "堅凍冰河"
+  },
+  {
+    "LocationLocalizationId": 458,
+    "LocationId": 62,
+    "LanguageCode": "ZH-CN",
+    "Name": "坚冻冰河"
+  },
+  {
+    "LocationLocalizationId": 459,
+    "LocationId": 62,
+    "LanguageCode": "KO-KR",
+    "Name": "깡깡 빙하"
+  },
+  {
+    "LocationLocalizationId": 460,
+    "LocationId": 63,
+    "LanguageCode": "JP-JP",
+    "Name": "ジュヒョウ - 雪山のふもと"
+  },
+  {
+    "LocationLocalizationId": 461,
+    "LocationId": 63,
+    "LanguageCode": "EN-GB",
+    "Name": "Klakatorf Icefield"
+  },
+  {
+    "LocationLocalizationId": 462,
+    "LocationId": 63,
+    "LanguageCode": "FR-FR",
+    "Name": "Neiges de la Paralysie"
+  },
+  {
+    "LocationLocalizationId": 463,
+    "LocationId": 63,
+    "LanguageCode": "IT-IT",
+    "Name": "Distesa Kefred"
+  },
+  {
+    "LocationLocalizationId": 464,
+    "LocationId": 63,
+    "LanguageCode": "DE-DE",
+    "Name": "Klakatorf-Ebene"
+  },
+  {
+    "LocationLocalizationId": 465,
+    "LocationId": 63,
+    "LanguageCode": "ES-ES",
+    "Name": "Nevero Congelador"
+  },
+  {
+    "LocationLocalizationId": 466,
+    "LocationId": 63,
+    "LanguageCode": "ZH-TW",
+    "Name": "僵冷雪原"
+  },
+  {
+    "LocationLocalizationId": 467,
+    "LocationId": 63,
+    "LanguageCode": "ZH-CN",
+    "Name": "僵冷雪原"
+  },
+  {
+    "LocationLocalizationId": 468,
+    "LocationId": 63,
+    "LanguageCode": "KO-KR",
+    "Name": "칼바람 설원"
+  },
+  {
+    "LocationLocalizationId": 469,
+    "LocationId": 64,
+    "LanguageCode": "JP-JP",
+    "Name": "ジュヒョウ - 山頂"
+  },
+  {
+    "LocationLocalizationId": 470,
+    "LocationId": 64,
+    "LanguageCode": "EN-GB",
+    "Name": "Mount Snorfjall"
+  },
+  {
+    "LocationLocalizationId": 471,
+    "LocationId": 64,
+    "LanguageCode": "FR-FR",
+    "Name": "Pic aux blizzards"
+  },
+  {
+    "LocationLocalizationId": 472,
+    "LocationId": 64,
+    "LanguageCode": "IT-IT",
+    "Name": "Picco Bufera"
+  },
+  {
+    "LocationLocalizationId": 473,
+    "LocationId": 64,
+    "LanguageCode": "DE-DE",
+    "Name": "Snorfjall-Massiv"
+  },
+  {
+    "LocationLocalizationId": 474,
+    "LocationId": 64,
+    "LanguageCode": "ES-ES",
+    "Name": "Pico Ippala"
+  },
+  {
+    "LocationLocalizationId": 475,
+    "LocationId": 64,
+    "LanguageCode": "ZH-TW",
+    "Name": "豪雪岳"
+  },
+  {
+    "LocationLocalizationId": 476,
+    "LocationId": 64,
+    "LanguageCode": "ZH-CN",
+    "Name": "豪雪岳"
+  },
+  {
+    "LocationLocalizationId": 477,
+    "LocationId": 64,
+    "LanguageCode": "KO-KR",
+    "Name": "폭설산"
+  },
+  {
+    "LocationLocalizationId": 478,
+    "LocationId": 65,
+    "LanguageCode": "JP-JP",
+    "Name": "ジュヒョウ - 塔 - 1F"
+  },
+  {
+    "LocationLocalizationId": 479,
+    "LocationId": 65,
+    "LanguageCode": "EN-GB",
+    "Name": "Doomboog, Level 1"
+  },
+  {
+    "LocationLocalizationId": 480,
+    "LocationId": 65,
+    "LanguageCode": "FR-FR",
+    "Name": "Colonne de la Calamité - rez-de-chaussée"
+  },
+  {
+    "LocationLocalizationId": 481,
+    "LocationId": 65,
+    "LanguageCode": "IT-IT",
+    "Name": "Torre Tetra - PT"
+  },
+  {
+    "LocationLocalizationId": 482,
+    "LocationId": 65,
+    "LanguageCode": "DE-DE",
+    "Name": "Urdborg – EG"
+  },
+  {
+    "LocationLocalizationId": 483,
+    "LocationId": 65,
+    "LanguageCode": "ES-ES",
+    "Name": "Törre del Infortunio - P1"
+  },
+  {
+    "LocationLocalizationId": 484,
+    "LocationId": 65,
+    "LanguageCode": "ZH-TW",
+    "Name": "災禍之塔‧１樓"
+  },
+  {
+    "LocationLocalizationId": 485,
+    "LocationId": 65,
+    "LanguageCode": "ZH-CN",
+    "Name": "灾祸之塔·１楼"
+  },
+  {
+    "LocationLocalizationId": 486,
+    "LocationId": 65,
+    "LanguageCode": "KO-KR",
+    "Name": "재앙의 탑 1층"
+  },
+  {
+    "LocationLocalizationId": 487,
+    "LocationId": 66,
+    "LanguageCode": "JP-JP",
+    "Name": "ジュヒョウ - 塔 - 2F"
+  },
+  {
+    "LocationLocalizationId": 488,
+    "LocationId": 66,
+    "LanguageCode": "EN-GB",
+    "Name": "Doomboog, Level 2"
+  },
+  {
+    "LocationLocalizationId": 489,
+    "LocationId": 66,
+    "LanguageCode": "FR-FR",
+    "Name": "Colonne de la Calamité - 1er étage"
+  },
+  {
+    "LocationLocalizationId": 490,
+    "LocationId": 66,
+    "LanguageCode": "IT-IT",
+    "Name": "Torre Tetra - P1"
+  },
+  {
+    "LocationLocalizationId": 491,
+    "LocationId": 66,
+    "LanguageCode": "DE-DE",
+    "Name": "Urdborg – 1. OG"
+  },
+  {
+    "LocationLocalizationId": 492,
+    "LocationId": 66,
+    "LanguageCode": "ES-ES",
+    "Name": "Törre del Infortunio - P2"
+  },
+  {
+    "LocationLocalizationId": 493,
+    "LocationId": 66,
+    "LanguageCode": "ZH-TW",
+    "Name": "災禍之塔‧２樓"
+  },
+  {
+    "LocationLocalizationId": 494,
+    "LocationId": 66,
+    "LanguageCode": "ZH-CN",
+    "Name": "灾祸之塔·２楼"
+  },
+  {
+    "LocationLocalizationId": 495,
+    "LocationId": 66,
+    "LanguageCode": "KO-KR",
+    "Name": "재앙의 탑 2층"
+  },
+  {
+    "LocationLocalizationId": 496,
+    "LocationId": 67,
+    "LanguageCode": "JP-JP",
+    "Name": "ジュヒョウ - 塔 - 3F"
+  },
+  {
+    "LocationLocalizationId": 497,
+    "LocationId": 67,
+    "LanguageCode": "EN-GB",
+    "Name": "Doomboog, Level 3"
+  },
+  {
+    "LocationLocalizationId": 498,
+    "LocationId": 67,
+    "LanguageCode": "FR-FR",
+    "Name": "Colonne de la Calamité - 2e étage"
+  },
+  {
+    "LocationLocalizationId": 499,
+    "LocationId": 67,
+    "LanguageCode": "IT-IT",
+    "Name": "Torre Tetra - P2"
+  },
+  {
+    "LocationLocalizationId": 500,
+    "LocationId": 67,
+    "LanguageCode": "DE-DE",
+    "Name": "Urdborg – 2. OG"
+  },
+  {
+    "LocationLocalizationId": 501,
+    "LocationId": 67,
+    "LanguageCode": "ES-ES",
+    "Name": "Törre del Infortunio - P3"
+  },
+  {
+    "LocationLocalizationId": 502,
+    "LocationId": 67,
+    "LanguageCode": "ZH-TW",
+    "Name": "災禍之塔‧３樓"
+  },
+  {
+    "LocationLocalizationId": 503,
+    "LocationId": 67,
+    "LanguageCode": "ZH-CN",
+    "Name": "灾祸之塔·３楼"
+  },
+  {
+    "LocationLocalizationId": 504,
+    "LocationId": 67,
+    "LanguageCode": "KO-KR",
+    "Name": "재앙의 탑 3층"
+  },
+  {
+    "LocationLocalizationId": 505,
+    "LocationId": 68,
+    "LanguageCode": "JP-JP",
+    "Name": "ジュヒョウ - 塔 - 屋上"
+  },
+  {
+    "LocationLocalizationId": 506,
+    "LocationId": 68,
+    "LanguageCode": "EN-GB",
+    "Name": "Doomborg, Roof"
+  },
+  {
+    "LocationLocalizationId": 507,
+    "LocationId": 68,
+    "LanguageCode": "FR-FR",
+    "Name": "Colonne de la Calamité - dernier étage"
+  },
+  {
+    "LocationLocalizationId": 508,
+    "LocationId": 68,
+    "LanguageCode": "IT-IT",
+    "Name": "Torre Tetra - Cima"
+  },
+  {
+    "LocationLocalizationId": 509,
+    "LocationId": 68,
+    "LanguageCode": "DE-DE",
+    "Name": "Urdborg – Turmspitze"
+  },
+  {
+    "LocationLocalizationId": 510,
+    "LocationId": 68,
+    "LanguageCode": "ES-ES",
+    "Name": "Törre del Infortunio - Cima"
+  },
+  {
+    "LocationLocalizationId": 511,
+    "LocationId": 68,
+    "LanguageCode": "ZH-TW",
+    "Name": "災禍之塔‧頂部"
+  },
+  {
+    "LocationLocalizationId": 512,
+    "LocationId": 68,
+    "LanguageCode": "ZH-CN",
+    "Name": "灾祸之塔·顶部"
+  },
+  {
+    "LocationLocalizationId": 513,
+    "LocationId": 68,
+    "LanguageCode": "KO-KR",
+    "Name": "재앙의 탑 정상"
+  },
+  {
+    "LocationLocalizationId": 514,
+    "LocationId": 69,
+    "LanguageCode": "JP-JP",
+    "Name": "タイジュ - 草原"
+  },
+  {
+    "LocationLocalizationId": 515,
+    "LocationId": 69,
+    "LanguageCode": "EN-GB",
+    "Name": "The Growing Plains"
+  },
+  {
+    "LocationLocalizationId": 516,
+    "LocationId": 69,
+    "LanguageCode": "FR-FR",
+    "Name": "Plaine de la Plénitude"
+  },
+  {
+    "LocationLocalizationId": 517,
+    "LocationId": 69,
+    "LanguageCode": "IT-IT",
+    "Name": "Piana rigogliosa"
+  },
+  {
+    "LocationLocalizationId": 518,
+    "LocationId": 69,
+    "LanguageCode": "DE-DE",
+    "Name": "Wuchernde Weiten"
+  },
+  {
+    "LocationLocalizationId": 519,
+    "LocationId": 69,
+    "LanguageCode": "ES-ES",
+    "Name": "Llanuras Bonanza"
+  },
+  {
+    "LocationLocalizationId": 520,
+    "LocationId": 69,
+    "LanguageCode": "ZH-TW",
+    "Name": "黃綠平原"
+  },
+  {
+    "LocationLocalizationId": 521,
+    "LocationId": 69,
+    "LanguageCode": "ZH-CN",
+    "Name": "黄绿平原"
+  },
+  {
+    "LocationLocalizationId": 522,
+    "LocationId": 69,
+    "LanguageCode": "KO-KR",
+    "Name": "녹황색 평원"
+  },
+  {
+    "LocationLocalizationId": 523,
+    "LocationId": 70,
+    "LanguageCode": "JP-JP",
+    "Name": "タイジュ - 森"
+  },
+  {
+    "LocationLocalizationId": 524,
+    "LocationId": 70,
+    "LanguageCode": "EN-GB",
+    "Name": "Fruit Platteau"
+  },
+  {
+    "LocationLocalizationId": 525,
+    "LocationId": 70,
+    "LanguageCode": "FR-FR",
+    "Name": "Plateau aux plantes"
+  },
+  {
+    "LocationLocalizationId": 526,
+    "LocationId": 70,
+    "LanguageCode": "IT-IT",
+    "Name": "Altopiano delle messi"
+  },
+  {
+    "LocationLocalizationId": 527,
+    "LocationId": 70,
+    "LanguageCode": "DE-DE",
+    "Name": "Obstplateau"
+  },
+  {
+    "LocationLocalizationId": 528,
+    "LocationId": 70,
+    "LanguageCode": "ES-ES",
+    "Name": "Meseta Maceta"
+  },
+  {
+    "LocationLocalizationId": 529,
+    "LocationId": 70,
+    "LanguageCode": "ZH-TW",
+    "Name": "擰擰台地"
+  },
+  {
+    "LocationLocalizationId": 530,
+    "LocationId": 70,
+    "LanguageCode": "ZH-CN",
+    "Name": "拧拧台地"
+  },
+  {
+    "LocationLocalizationId": 531,
+    "LocationId": 70,
+    "LanguageCode": "KO-KR",
+    "Name": "주렁주렁 대지"
+  },
+  {
+    "LocationLocalizationId": 532,
+    "LocationId": 71,
+    "LanguageCode": "JP-JP",
+    "Name": "タイジュ - 湖"
+  },
+  {
+    "LocationLocalizationId": 533,
+    "LocationId": 71,
+    "LanguageCode": "EN-GB",
+    "Name": "Lake Nectarine"
+  },
+  {
+    "LocationLocalizationId": 534,
+    "LocationId": 71,
+    "LanguageCode": "FR-FR",
+    "Name": "Lac Nectarie"
+  },
+  {
+    "LocationLocalizationId": 535,
+    "LocationId": 71,
+    "LanguageCode": "IT-IT",
+    "Name": "Lago Nectaria"
+  },
+  {
+    "LocationLocalizationId": 536,
+    "LocationId": 71,
+    "LanguageCode": "DE-DE",
+    "Name": "Nektarinensee"
+  },
+  {
+    "LocationLocalizationId": 537,
+    "LocationId": 71,
+    "LanguageCode": "ES-ES",
+    "Name": "Lago Néctares"
+  },
+  {
+    "LocationLocalizationId": 538,
+    "LocationId": 71,
+    "LanguageCode": "ZH-TW",
+    "Name": "捏大利亞湖"
+  },
+  {
+    "LocationLocalizationId": 539,
+    "LocationId": 71,
+    "LanguageCode": "ZH-CN",
+    "Name": "捏大利亚湖"
+  },
+  {
+    "LocationLocalizationId": 540,
+    "LocationId": 71,
+    "LanguageCode": "KO-KR",
+    "Name": "넥타리아 호수"
+  },
+  {
+    "LocationLocalizationId": 541,
+    "LocationId": 72,
+    "LanguageCode": "JP-JP",
+    "Name": "タイジュ - パインパレス - 1F"
+  },
+  {
+    "LocationLocalizationId": 542,
+    "LocationId": 72,
+    "LanguageCode": "EN-GB",
+    "Name": "Pineapple Palace, Lower Ring"
+  },
+  {
+    "LocationLocalizationId": 543,
+    "LocationId": 72,
+    "LanguageCode": "FR-FR",
+    "Name": "Palace de l'Ananas - étage inférieur"
+  },
+  {
+    "LocationLocalizationId": 544,
+    "LocationId": 72,
+    "LanguageCode": "IT-IT",
+    "Name": "Palananas - Inferiore"
+  },
+  {
+    "LocationLocalizationId": 545,
+    "LocationId": 72,
+    "LanguageCode": "DE-DE",
+    "Name": "Ananaspalast – Unterschale"
+  },
+  {
+    "LocationLocalizationId": 546,
+    "LocationId": 72,
+    "LanguageCode": "ES-ES",
+    "Name": "Piñalacio - Nivel inferior"
+  },
+  {
+    "LocationLocalizationId": 547,
+    "LocationId": 72,
+    "LanguageCode": "ZH-TW",
+    "Name": "鳳梨宮殿‧下層"
+  },
+  {
+    "LocationLocalizationId": 548,
+    "LocationId": 72,
+    "LanguageCode": "ZH-CN",
+    "Name": "菠萝宫殿·下层"
+  },
+  {
+    "LocationLocalizationId": 549,
+    "LocationId": 72,
+    "LanguageCode": "KO-KR",
+    "Name": "파인 팰리스 하층"
+  },
+  {
+    "LocationLocalizationId": 550,
+    "LocationId": 73,
+    "LanguageCode": "JP-JP",
+    "Name": "タイジュ - パインパレス - 2F"
+  },
+  {
+    "LocationLocalizationId": 551,
+    "LocationId": 73,
+    "LanguageCode": "EN-GB",
+    "Name": "Pineapple Palace, Upper Ring"
+  },
+  {
+    "LocationLocalizationId": 552,
+    "LocationId": 73,
+    "LanguageCode": "FR-FR",
+    "Name": "Palace de l'Ananas - étage supérieur"
+  },
+  {
+    "LocationLocalizationId": 553,
+    "LocationId": 73,
+    "LanguageCode": "IT-IT",
+    "Name": "Palananas - Superiore"
+  },
+  {
+    "LocationLocalizationId": 554,
+    "LocationId": 73,
+    "LanguageCode": "DE-DE",
+    "Name": "Ananaspalast – Oberschale"
+  },
+  {
+    "LocationLocalizationId": 555,
+    "LocationId": 73,
+    "LanguageCode": "ES-ES",
+    "Name": "Piñalacio - Nivel superior"
+  },
+  {
+    "LocationLocalizationId": 556,
+    "LocationId": 73,
+    "LanguageCode": "ZH-TW",
+    "Name": "鳳梨宮殿‧上層"
+  },
+  {
+    "LocationLocalizationId": 557,
+    "LocationId": 73,
+    "LanguageCode": "ZH-CN",
+    "Name": "菠萝宫殿·上层"
+  },
+  {
+    "LocationLocalizationId": 558,
+    "LocationId": 73,
+    "LanguageCode": "KO-KR",
+    "Name": "파인 팰리스 상층"
+  },
+  {
+    "LocationLocalizationId": 559,
+    "LocationId": 74,
+    "LanguageCode": "JP-JP",
+    "Name": "タイジュ - 神殿 - B1F"
+  },
+  {
+    "LocationLocalizationId": 560,
+    "LocationId": 74,
+    "LanguageCode": "EN-GB",
+    "Name": "The Cornucopion, Basement"
+  },
+  {
+    "LocationLocalizationId": 561,
+    "LocationId": 74,
+    "LanguageCode": "FR-FR",
+    "Name": "Temple des Vendanges - 1er sous-sol"
+  },
+  {
+    "LocationLocalizationId": 562,
+    "LocationId": 74,
+    "LanguageCode": "IT-IT",
+    "Name": "Tempio della mietitura - S1"
+  },
+  {
+    "LocationLocalizationId": 563,
+    "LocationId": 74,
+    "LanguageCode": "DE-DE",
+    "Name": "Füllhorn – 1. UG"
+  },
+  {
+    "LocationLocalizationId": 564,
+    "LocationId": 74,
+    "LanguageCode": "ES-ES",
+    "Name": "Templos de la Cosecha - PB"
+  },
+  {
+    "LocationLocalizationId": 565,
+    "LocationId": 74,
+    "LanguageCode": "ZH-TW",
+    "Name": "豐收神殿‧地下１樓"
+  },
+  {
+    "LocationLocalizationId": 566,
+    "LocationId": 74,
+    "LanguageCode": "ZH-CN",
+    "Name": "丰收神殿·地下１楼"
+  },
+  {
+    "LocationLocalizationId": 567,
+    "LocationId": 74,
+    "LanguageCode": "KO-KR",
+    "Name": "풍작의 신전 지하 1층"
+  },
+  {
+    "LocationLocalizationId": 568,
+    "LocationId": 75,
+    "LanguageCode": "JP-JP",
+    "Name": "タイジュ - 神殿 - 1F"
+  },
+  {
+    "LocationLocalizationId": 569,
+    "LocationId": 75,
+    "LanguageCode": "EN-GB",
+    "Name": "The Cornucopion, Level 1"
+  },
+  {
+    "LocationLocalizationId": 570,
+    "LocationId": 75,
+    "LanguageCode": "FR-FR",
+    "Name": "Temple des Vendanges - rez-de-chaussée"
+  },
+  {
+    "LocationLocalizationId": 571,
+    "LocationId": 75,
+    "LanguageCode": "IT-IT",
+    "Name": "Tempio della mietitura - PT"
+  },
+  {
+    "LocationLocalizationId": 572,
+    "LocationId": 75,
+    "LanguageCode": "DE-DE",
+    "Name": "Füllhorn – EG"
+  },
+  {
+    "LocationLocalizationId": 573,
+    "LocationId": 75,
+    "LanguageCode": "ES-ES",
+    "Name": "Templos de la Cosecha - P1"
+  },
+  {
+    "LocationLocalizationId": 574,
+    "LocationId": 75,
+    "LanguageCode": "ZH-TW",
+    "Name": "豐收神殿‧１樓"
+  },
+  {
+    "LocationLocalizationId": 575,
+    "LocationId": 75,
+    "LanguageCode": "ZH-CN",
+    "Name": "丰收神殿·１楼"
+  },
+  {
+    "LocationLocalizationId": 576,
+    "LocationId": 75,
+    "LanguageCode": "KO-KR",
+    "Name": "풍작의 신전 1층"
+  },
+  {
+    "LocationLocalizationId": 577,
+    "LocationId": 76,
+    "LanguageCode": "JP-JP",
+    "Name": "タイジュ - 神殿 - 2F"
+  },
+  {
+    "LocationLocalizationId": 578,
+    "LocationId": 76,
+    "LanguageCode": "EN-GB",
+    "Name": "The Cornucopion, Level 2"
+  },
+  {
+    "LocationLocalizationId": 579,
+    "LocationId": 76,
+    "LanguageCode": "FR-FR",
+    "Name": "Temple des Vendanges - 1er étage"
+  },
+  {
+    "LocationLocalizationId": 580,
+    "LocationId": 76,
+    "LanguageCode": "IT-IT",
+    "Name": "Tempio della mietitura - P1"
+  },
+  {
+    "LocationLocalizationId": 581,
+    "LocationId": 76,
+    "LanguageCode": "DE-DE",
+    "Name": "Füllhorn – 1. OG"
+  },
+  {
+    "LocationLocalizationId": 582,
+    "LocationId": 76,
+    "LanguageCode": "ES-ES",
+    "Name": "Templos de la Cosecha - P2"
+  },
+  {
+    "LocationLocalizationId": 583,
+    "LocationId": 76,
+    "LanguageCode": "ZH-TW",
+    "Name": "豐收神殿‧２樓"
+  },
+  {
+    "LocationLocalizationId": 584,
+    "LocationId": 76,
+    "LanguageCode": "ZH-CN",
+    "Name": "丰收神殿·２楼"
+  },
+  {
+    "LocationLocalizationId": 585,
+    "LocationId": 76,
+    "LanguageCode": "KO-KR",
+    "Name": "풍작의 신전 2층"
+  },
+  {
+    "LocationLocalizationId": 586,
+    "LocationId": 77,
+    "LanguageCode": "JP-JP",
+    "Name": "タイジュ - 神殿 - 3F"
+  },
+  {
+    "LocationLocalizationId": 587,
+    "LocationId": 77,
+    "LanguageCode": "EN-GB",
+    "Name": "The Cornucopion, Festival Hall"
+  },
+  {
+    "LocationLocalizationId": 588,
+    "LocationId": 77,
+    "LanguageCode": "FR-FR",
+    "Name": "Temple des Vendanges - Grande Chapelle"
+  },
+  {
+    "LocationLocalizationId": 589,
+    "LocationId": 77,
+    "LanguageCode": "IT-IT",
+    "Name": "Sala del raccolto"
+  },
+  {
+    "LocationLocalizationId": 590,
+    "LocationId": 77,
+    "LanguageCode": "DE-DE",
+    "Name": "Füllhorn – Erntehalle"
+  },
+  {
+    "LocationLocalizationId": 591,
+    "LocationId": 77,
+    "LanguageCode": "ES-ES",
+    "Name": "Templo de la Cosecha - Cámara Mayor"
+  },
+  {
+    "LocationLocalizationId": 592,
+    "LocationId": 77,
+    "LanguageCode": "ZH-TW",
+    "Name": "豐收神殿‧大聖堂"
+  },
+  {
+    "LocationLocalizationId": 593,
+    "LocationId": 77,
+    "LanguageCode": "ZH-CN",
+    "Name": "丰收神殿·大圣堂"
+  },
+  {
+    "LocationLocalizationId": 594,
+    "LocationId": 77,
+    "LanguageCode": "KO-KR",
+    "Name": "풍작의 신전 대성당"
+  },
+  {
+    "LocationLocalizationId": 730,
+    "LocationId": 98,
+    "LanguageCode": "JP-JP",
+    "Name": "潜ダンジョン - ルーム"
+  },
+  {
+    "LocationLocalizationId": 731,
+    "LocationId": 98,
     "LanguageCode": "EN-GB",
     "Name": "The Mega Mole Hole"
   },
   {
-    "LocationLocalizationId": 372,
-    "LocationId": 53,
+    "LocationLocalizationId": 732,
+    "LocationId": 98,
     "LanguageCode": "FR-FR",
     "Name": "Super Tauppidum"
   },
   {
-    "LocationLocalizationId": 373,
-    "LocationId": 53,
+    "LocationLocalizationId": 733,
+    "LocationId": 98,
     "LanguageCode": "IT-IT",
     "Name": "Tana delle Talpe Deluxe"
   },
   {
-    "LocationLocalizationId": 374,
-    "LocationId": 53,
+    "LocationLocalizationId": 734,
+    "LocationId": 98,
     "LanguageCode": "DE-DE",
     "Name": "Mega-Maulwurfbau"
   },
   {
-    "LocationLocalizationId": 375,
-    "LocationId": 53,
+    "LocationLocalizationId": 735,
+    "LocationId": 98,
     "LanguageCode": "ES-ES",
     "Name": "La Topera Limonera"
   },
   {
-    "LocationLocalizationId": 376,
-    "LocationId": 53,
+    "LocationLocalizationId": 736,
+    "LocationId": 98,
     "LanguageCode": "ZH-TW",
     "Name": "真追憶的鼴鼠迷宮"
   },
   {
-    "LocationLocalizationId": 377,
-    "LocationId": 53,
+    "LocationLocalizationId": 737,
+    "LocationId": 98,
     "LanguageCode": "ZH-CN",
     "Name": "真回忆的鼹鼠迷宫"
   },
   {
-    "LocationLocalizationId": 378,
-    "LocationId": 53,
+    "LocationLocalizationId": 738,
+    "LocationId": 98,
     "LanguageCode": "KO-KR",
     "Name": "진 추억의 두더지 던전"
+  },
+  {
+    "LocationLocalizationId": 739,
+    "LocationId": 99,
+    "LanguageCode": "JP-JP",
+    "Name": "潜ダンジョン - フロア - 1"
+  },
+  {
+    "LocationLocalizationId": 740,
+    "LocationId": 99,
+    "LanguageCode": "EN-GB",
+    "Name": "The Mega Mole Hole - 1"
+  },
+  {
+    "LocationLocalizationId": 741,
+    "LocationId": 99,
+    "LanguageCode": "FR-FR",
+    "Name": "Super Tauppidum - 1"
+  },
+  {
+    "LocationLocalizationId": 742,
+    "LocationId": 99,
+    "LanguageCode": "IT-IT",
+    "Name": "Tana delle Talpe Deluxe - 1"
+  },
+  {
+    "LocationLocalizationId": 743,
+    "LocationId": 99,
+    "LanguageCode": "DE-DE",
+    "Name": "Mega-Maulwurfbau - 1"
+  },
+  {
+    "LocationLocalizationId": 744,
+    "LocationId": 99,
+    "LanguageCode": "ES-ES",
+    "Name": "La Topera Limonera - 1"
+  },
+  {
+    "LocationLocalizationId": 745,
+    "LocationId": 99,
+    "LanguageCode": "ZH-TW",
+    "Name": "真追憶的鼴鼠迷宮 - 1"
+  },
+  {
+    "LocationLocalizationId": 746,
+    "LocationId": 99,
+    "LanguageCode": "ZH-CN",
+    "Name": "真回忆的鼹鼠迷宫 - 1"
+  },
+  {
+    "LocationLocalizationId": 747,
+    "LocationId": 99,
+    "LanguageCode": "KO-KR",
+    "Name": "진 추억의 두더지 던전 - 1"
+  },
+  {
+    "LocationLocalizationId": 748,
+    "LocationId": 100,
+    "LanguageCode": "JP-JP",
+    "Name": "潜ダンジョン - フロア - 2"
+  },
+  {
+    "LocationLocalizationId": 749,
+    "LocationId": 100,
+    "LanguageCode": "EN-GB",
+    "Name": "The Mega Mole Hole - 2"
+  },
+  {
+    "LocationLocalizationId": 750,
+    "LocationId": 100,
+    "LanguageCode": "FR-FR",
+    "Name": "Super Tauppidum - 2"
+  },
+  {
+    "LocationLocalizationId": 751,
+    "LocationId": 100,
+    "LanguageCode": "IT-IT",
+    "Name": "Tana delle Talpe Deluxe - 2"
+  },
+  {
+    "LocationLocalizationId": 752,
+    "LocationId": 100,
+    "LanguageCode": "DE-DE",
+    "Name": "Mega-Maulwurfbau - 2"
+  },
+  {
+    "LocationLocalizationId": 753,
+    "LocationId": 100,
+    "LanguageCode": "ES-ES",
+    "Name": "La Topera Limonera - 2"
+  },
+  {
+    "LocationLocalizationId": 754,
+    "LocationId": 100,
+    "LanguageCode": "ZH-TW",
+    "Name": "真追憶的鼴鼠迷宮 - 2"
+  },
+  {
+    "LocationLocalizationId": 755,
+    "LocationId": 100,
+    "LanguageCode": "ZH-CN",
+    "Name": "真回忆的鼹鼠迷宫 - 2"
+  },
+  {
+    "LocationLocalizationId": 756,
+    "LocationId": 100,
+    "LanguageCode": "KO-KR",
+    "Name": "진 추억의 두더지 던전 - 2"
+  },
+  {
+    "LocationLocalizationId": 757,
+    "LocationId": 101,
+    "LanguageCode": "JP-JP",
+    "Name": "潜ダンジョン - フロア - 3"
+  },
+  {
+    "LocationLocalizationId": 758,
+    "LocationId": 101,
+    "LanguageCode": "EN-GB",
+    "Name": "The Mega Mole Hole - 3"
+  },
+  {
+    "LocationLocalizationId": 759,
+    "LocationId": 101,
+    "LanguageCode": "FR-FR",
+    "Name": "Super Tauppidum - 3"
+  },
+  {
+    "LocationLocalizationId": 760,
+    "LocationId": 101,
+    "LanguageCode": "IT-IT",
+    "Name": "Tana delle Talpe Deluxe - 3"
+  },
+  {
+    "LocationLocalizationId": 761,
+    "LocationId": 101,
+    "LanguageCode": "DE-DE",
+    "Name": "Mega-Maulwurfbau - 3"
+  },
+  {
+    "LocationLocalizationId": 762,
+    "LocationId": 101,
+    "LanguageCode": "ES-ES",
+    "Name": "La Topera Limonera - 3"
+  },
+  {
+    "LocationLocalizationId": 763,
+    "LocationId": 101,
+    "LanguageCode": "ZH-TW",
+    "Name": "真追憶的鼴鼠迷宮 - 3"
+  },
+  {
+    "LocationLocalizationId": 764,
+    "LocationId": 101,
+    "LanguageCode": "ZH-CN",
+    "Name": "真回忆的鼹鼠迷宫 - 3"
+  },
+  {
+    "LocationLocalizationId": 765,
+    "LocationId": 101,
+    "LanguageCode": "KO-KR",
+    "Name": "진 추억의 두더지 던전 - 3"
+  },
+  {
+    "LocationLocalizationId": 766,
+    "LocationId": 102,
+    "LanguageCode": "JP-JP",
+    "Name": "潜ダンジョン - フロア - 4"
+  },
+  {
+    "LocationLocalizationId": 767,
+    "LocationId": 102,
+    "LanguageCode": "EN-GB",
+    "Name": "The Mega Mole Hole - 4"
+  },
+  {
+    "LocationLocalizationId": 768,
+    "LocationId": 102,
+    "LanguageCode": "FR-FR",
+    "Name": "Super Tauppidum - 4"
+  },
+  {
+    "LocationLocalizationId": 769,
+    "LocationId": 102,
+    "LanguageCode": "IT-IT",
+    "Name": "Tana delle Talpe Deluxe - 4"
+  },
+  {
+    "LocationLocalizationId": 770,
+    "LocationId": 102,
+    "LanguageCode": "DE-DE",
+    "Name": "Mega-Maulwurfbau - 4"
+  },
+  {
+    "LocationLocalizationId": 771,
+    "LocationId": 102,
+    "LanguageCode": "ES-ES",
+    "Name": "La Topera Limonera - 4"
+  },
+  {
+    "LocationLocalizationId": 772,
+    "LocationId": 102,
+    "LanguageCode": "ZH-TW",
+    "Name": "真追憶的鼴鼠迷宮 - 4"
+  },
+  {
+    "LocationLocalizationId": 773,
+    "LocationId": 102,
+    "LanguageCode": "ZH-CN",
+    "Name": "真回忆的鼹鼠迷宫 - 4"
+  },
+  {
+    "LocationLocalizationId": 774,
+    "LocationId": 102,
+    "LanguageCode": "KO-KR",
+    "Name": "진 추억의 두더지 던전 - 4"
+  },
+  {
+    "LocationLocalizationId": 775,
+    "LocationId": 103,
+    "LanguageCode": "JP-JP",
+    "Name": "潜ダンジョン - フロア - 5"
+  },
+  {
+    "LocationLocalizationId": 776,
+    "LocationId": 103,
+    "LanguageCode": "EN-GB",
+    "Name": "The Mega Mole Hole - 5"
+  },
+  {
+    "LocationLocalizationId": 777,
+    "LocationId": 103,
+    "LanguageCode": "FR-FR",
+    "Name": "Super Tauppidum - 5"
+  },
+  {
+    "LocationLocalizationId": 778,
+    "LocationId": 103,
+    "LanguageCode": "IT-IT",
+    "Name": "Tana delle Talpe Deluxe - 5"
+  },
+  {
+    "LocationLocalizationId": 779,
+    "LocationId": 103,
+    "LanguageCode": "DE-DE",
+    "Name": "Mega-Maulwurfbau - 5"
+  },
+  {
+    "LocationLocalizationId": 780,
+    "LocationId": 103,
+    "LanguageCode": "ES-ES",
+    "Name": "La Topera Limonera - 5"
+  },
+  {
+    "LocationLocalizationId": 781,
+    "LocationId": 103,
+    "LanguageCode": "ZH-TW",
+    "Name": "真追憶的鼴鼠迷宮 - 5"
+  },
+  {
+    "LocationLocalizationId": 782,
+    "LocationId": 103,
+    "LanguageCode": "ZH-CN",
+    "Name": "真回忆的鼹鼠迷宫 - 5"
+  },
+  {
+    "LocationLocalizationId": 783,
+    "LocationId": 103,
+    "LanguageCode": "KO-KR",
+    "Name": "진 추억의 두더지 던전 - 5"
+  },
+  {
+    "LocationLocalizationId": 784,
+    "LocationId": 104,
+    "LanguageCode": "JP-JP",
+    "Name": "潜ダンジョン - フロア - 6"
+  },
+  {
+    "LocationLocalizationId": 785,
+    "LocationId": 104,
+    "LanguageCode": "EN-GB",
+    "Name": "The Mega Mole Hole - 6"
+  },
+  {
+    "LocationLocalizationId": 786,
+    "LocationId": 104,
+    "LanguageCode": "FR-FR",
+    "Name": "Super Tauppidum - 6"
+  },
+  {
+    "LocationLocalizationId": 787,
+    "LocationId": 104,
+    "LanguageCode": "IT-IT",
+    "Name": "Tana delle Talpe Deluxe - 6"
+  },
+  {
+    "LocationLocalizationId": 788,
+    "LocationId": 104,
+    "LanguageCode": "DE-DE",
+    "Name": "Mega-Maulwurfbau - 6"
+  },
+  {
+    "LocationLocalizationId": 789,
+    "LocationId": 104,
+    "LanguageCode": "ES-ES",
+    "Name": "La Topera Limonera - 6"
+  },
+  {
+    "LocationLocalizationId": 790,
+    "LocationId": 104,
+    "LanguageCode": "ZH-TW",
+    "Name": "真追憶的鼴鼠迷宮 - 6"
+  },
+  {
+    "LocationLocalizationId": 791,
+    "LocationId": 104,
+    "LanguageCode": "ZH-CN",
+    "Name": "真回忆的鼹鼠迷宫 - 6"
+  },
+  {
+    "LocationLocalizationId": 792,
+    "LocationId": 104,
+    "LanguageCode": "KO-KR",
+    "Name": "진 추억의 두더지 던전 - 6"
+  },
+  {
+    "LocationLocalizationId": 793,
+    "LocationId": 105,
+    "LanguageCode": "JP-JP",
+    "Name": "潜ダンジョン - フロア - 7"
+  },
+  {
+    "LocationLocalizationId": 794,
+    "LocationId": 105,
+    "LanguageCode": "EN-GB",
+    "Name": "The Mega Mole Hole - 7"
+  },
+  {
+    "LocationLocalizationId": 795,
+    "LocationId": 105,
+    "LanguageCode": "FR-FR",
+    "Name": "Super Tauppidum - 7"
+  },
+  {
+    "LocationLocalizationId": 796,
+    "LocationId": 105,
+    "LanguageCode": "IT-IT",
+    "Name": "Tana delle Talpe Deluxe - 7"
+  },
+  {
+    "LocationLocalizationId": 797,
+    "LocationId": 105,
+    "LanguageCode": "DE-DE",
+    "Name": "Mega-Maulwurfbau - 7"
+  },
+  {
+    "LocationLocalizationId": 798,
+    "LocationId": 105,
+    "LanguageCode": "ES-ES",
+    "Name": "La Topera Limonera - 7"
+  },
+  {
+    "LocationLocalizationId": 799,
+    "LocationId": 105,
+    "LanguageCode": "ZH-TW",
+    "Name": "真追憶的鼴鼠迷宮 - 7"
+  },
+  {
+    "LocationLocalizationId": 800,
+    "LocationId": 105,
+    "LanguageCode": "ZH-CN",
+    "Name": "真回忆的鼹鼠迷宫 - 7"
+  },
+  {
+    "LocationLocalizationId": 801,
+    "LocationId": 105,
+    "LanguageCode": "KO-KR",
+    "Name": "진 추억의 두더지 던전 - 7"
+  },
+  {
+    "LocationLocalizationId": 802,
+    "LocationId": 106,
+    "LanguageCode": "JP-JP",
+    "Name": "潜ダンジョン - フロア - 8"
+  },
+  {
+    "LocationLocalizationId": 803,
+    "LocationId": 106,
+    "LanguageCode": "EN-GB",
+    "Name": "The Mega Mole Hole - 8"
+  },
+  {
+    "LocationLocalizationId": 804,
+    "LocationId": 106,
+    "LanguageCode": "FR-FR",
+    "Name": "Super Tauppidum - 8"
+  },
+  {
+    "LocationLocalizationId": 805,
+    "LocationId": 106,
+    "LanguageCode": "IT-IT",
+    "Name": "Tana delle Talpe Deluxe - 8"
+  },
+  {
+    "LocationLocalizationId": 806,
+    "LocationId": 106,
+    "LanguageCode": "DE-DE",
+    "Name": "Mega-Maulwurfbau - 8"
+  },
+  {
+    "LocationLocalizationId": 807,
+    "LocationId": 106,
+    "LanguageCode": "ES-ES",
+    "Name": "La Topera Limonera - 8"
+  },
+  {
+    "LocationLocalizationId": 808,
+    "LocationId": 106,
+    "LanguageCode": "ZH-TW",
+    "Name": "真追憶的鼴鼠迷宮 - 8"
+  },
+  {
+    "LocationLocalizationId": 809,
+    "LocationId": 106,
+    "LanguageCode": "ZH-CN",
+    "Name": "真回忆的鼹鼠迷宫 - 8"
+  },
+  {
+    "LocationLocalizationId": 810,
+    "LocationId": 106,
+    "LanguageCode": "KO-KR",
+    "Name": "진 추억의 두더지 던전 - 8"
+  },
+  {
+    "LocationLocalizationId": 811,
+    "LocationId": 107,
+    "LanguageCode": "JP-JP",
+    "Name": "潜ダンジョン - フロア - 9"
+  },
+  {
+    "LocationLocalizationId": 812,
+    "LocationId": 107,
+    "LanguageCode": "EN-GB",
+    "Name": "The Mega Mole Hole - 9"
+  },
+  {
+    "LocationLocalizationId": 813,
+    "LocationId": 107,
+    "LanguageCode": "FR-FR",
+    "Name": "Super Tauppidum - 9"
+  },
+  {
+    "LocationLocalizationId": 814,
+    "LocationId": 107,
+    "LanguageCode": "IT-IT",
+    "Name": "Tana delle Talpe Deluxe - 9"
+  },
+  {
+    "LocationLocalizationId": 815,
+    "LocationId": 107,
+    "LanguageCode": "DE-DE",
+    "Name": "Mega-Maulwurfbau - 9"
+  },
+  {
+    "LocationLocalizationId": 816,
+    "LocationId": 107,
+    "LanguageCode": "ES-ES",
+    "Name": "La Topera Limonera - 9"
+  },
+  {
+    "LocationLocalizationId": 817,
+    "LocationId": 107,
+    "LanguageCode": "ZH-TW",
+    "Name": "真追憶的鼴鼠迷宮 - 9"
+  },
+  {
+    "LocationLocalizationId": 818,
+    "LocationId": 107,
+    "LanguageCode": "ZH-CN",
+    "Name": "真回忆的鼹鼠迷宫 - 9"
+  },
+  {
+    "LocationLocalizationId": 819,
+    "LocationId": 107,
+    "LanguageCode": "KO-KR",
+    "Name": "진 추억의 두더지 던전 - 9"
+  },
+  {
+    "LocationLocalizationId": 820,
+    "LocationId": 108,
+    "LanguageCode": "JP-JP",
+    "Name": "潜ダンジョン - フロア - 10"
+  },
+  {
+    "LocationLocalizationId": 821,
+    "LocationId": 108,
+    "LanguageCode": "EN-GB",
+    "Name": "The Mega Mole Hole - 10"
+  },
+  {
+    "LocationLocalizationId": 822,
+    "LocationId": 108,
+    "LanguageCode": "FR-FR",
+    "Name": "Super Tauppidum - 10"
+  },
+  {
+    "LocationLocalizationId": 823,
+    "LocationId": 108,
+    "LanguageCode": "IT-IT",
+    "Name": "Tana delle Talpe Deluxe - 10"
+  },
+  {
+    "LocationLocalizationId": 824,
+    "LocationId": 108,
+    "LanguageCode": "DE-DE",
+    "Name": "Mega-Maulwurfbau - 10"
+  },
+  {
+    "LocationLocalizationId": 825,
+    "LocationId": 108,
+    "LanguageCode": "ES-ES",
+    "Name": "La Topera Limonera - 10"
+  },
+  {
+    "LocationLocalizationId": 826,
+    "LocationId": 108,
+    "LanguageCode": "ZH-TW",
+    "Name": "真追憶的鼴鼠迷宮 - 10"
+  },
+  {
+    "LocationLocalizationId": 827,
+    "LocationId": 108,
+    "LanguageCode": "ZH-CN",
+    "Name": "真回忆的鼹鼠迷宫 - 10"
+  },
+  {
+    "LocationLocalizationId": 828,
+    "LocationId": 108,
+    "LanguageCode": "KO-KR",
+    "Name": "진 추억의 두더지 던전 - 10"
+  },
+  {
+    "LocationLocalizationId": 829,
+    "LocationId": 109,
+    "LanguageCode": "JP-JP",
+    "Name": "潜ダンジョン - フロア - 11"
+  },
+  {
+    "LocationLocalizationId": 830,
+    "LocationId": 109,
+    "LanguageCode": "EN-GB",
+    "Name": "The Mega Mole Hole - 11"
+  },
+  {
+    "LocationLocalizationId": 831,
+    "LocationId": 109,
+    "LanguageCode": "FR-FR",
+    "Name": "Super Tauppidum - 11"
+  },
+  {
+    "LocationLocalizationId": 832,
+    "LocationId": 109,
+    "LanguageCode": "IT-IT",
+    "Name": "Tana delle Talpe Deluxe - 11"
+  },
+  {
+    "LocationLocalizationId": 833,
+    "LocationId": 109,
+    "LanguageCode": "DE-DE",
+    "Name": "Mega-Maulwurfbau - 11"
+  },
+  {
+    "LocationLocalizationId": 834,
+    "LocationId": 109,
+    "LanguageCode": "ES-ES",
+    "Name": "La Topera Limonera - 11"
+  },
+  {
+    "LocationLocalizationId": 835,
+    "LocationId": 109,
+    "LanguageCode": "ZH-TW",
+    "Name": "真追憶的鼴鼠迷宮 - 11"
+  },
+  {
+    "LocationLocalizationId": 836,
+    "LocationId": 109,
+    "LanguageCode": "ZH-CN",
+    "Name": "真回忆的鼹鼠迷宫 - 11"
+  },
+  {
+    "LocationLocalizationId": 837,
+    "LocationId": 109,
+    "LanguageCode": "KO-KR",
+    "Name": "진 추억의 두더지 던전 - 11"
+  },
+  {
+    "LocationLocalizationId": 838,
+    "LocationId": 111,
+    "LanguageCode": "JP-JP",
+    "Name": "潜ダンジョン - フロア - 12"
+  },
+  {
+    "LocationLocalizationId": 839,
+    "LocationId": 111,
+    "LanguageCode": "EN-GB",
+    "Name": "The Mega Mole Hole - 12"
+  },
+  {
+    "LocationLocalizationId": 840,
+    "LocationId": 111,
+    "LanguageCode": "FR-FR",
+    "Name": "Super Tauppidum - 12"
+  },
+  {
+    "LocationLocalizationId": 841,
+    "LocationId": 111,
+    "LanguageCode": "IT-IT",
+    "Name": "Tana delle Talpe Deluxe - 12"
+  },
+  {
+    "LocationLocalizationId": 842,
+    "LocationId": 111,
+    "LanguageCode": "DE-DE",
+    "Name": "Mega-Maulwurfbau - 12"
+  },
+  {
+    "LocationLocalizationId": 843,
+    "LocationId": 111,
+    "LanguageCode": "ES-ES",
+    "Name": "La Topera Limonera - 12"
+  },
+  {
+    "LocationLocalizationId": 844,
+    "LocationId": 111,
+    "LanguageCode": "ZH-TW",
+    "Name": "真追憶的鼴鼠迷宮 - 12"
+  },
+  {
+    "LocationLocalizationId": 845,
+    "LocationId": 111,
+    "LanguageCode": "ZH-CN",
+    "Name": "真回忆的鼹鼠迷宫 - 12"
+  },
+  {
+    "LocationLocalizationId": 846,
+    "LocationId": 111,
+    "LanguageCode": "KO-KR",
+    "Name": "진 추억의 두더지 던전 - 12"
+  },
+  {
+    "LocationLocalizationId": 847,
+    "LocationId": 112,
+    "LanguageCode": "JP-JP",
+    "Name": "潜ダンジョン - フロア - 13"
+  },
+  {
+    "LocationLocalizationId": 848,
+    "LocationId": 112,
+    "LanguageCode": "EN-GB",
+    "Name": "The Mega Mole Hole - 13"
+  },
+  {
+    "LocationLocalizationId": 849,
+    "LocationId": 112,
+    "LanguageCode": "FR-FR",
+    "Name": "Super Tauppidum - 13"
+  },
+  {
+    "LocationLocalizationId": 850,
+    "LocationId": 112,
+    "LanguageCode": "IT-IT",
+    "Name": "Tana delle Talpe Deluxe - 13"
+  },
+  {
+    "LocationLocalizationId": 851,
+    "LocationId": 112,
+    "LanguageCode": "DE-DE",
+    "Name": "Mega-Maulwurfbau - 13"
+  },
+  {
+    "LocationLocalizationId": 852,
+    "LocationId": 112,
+    "LanguageCode": "ES-ES",
+    "Name": "La Topera Limonera - 13"
+  },
+  {
+    "LocationLocalizationId": 853,
+    "LocationId": 112,
+    "LanguageCode": "ZH-TW",
+    "Name": "真追憶的鼴鼠迷宮 - 13"
+  },
+  {
+    "LocationLocalizationId": 854,
+    "LocationId": 112,
+    "LanguageCode": "ZH-CN",
+    "Name": "真回忆的鼹鼠迷宫 - 13"
+  },
+  {
+    "LocationLocalizationId": 855,
+    "LocationId": 112,
+    "LanguageCode": "KO-KR",
+    "Name": "진 추억의 두더지 던전 - 13"
+  },
+  {
+    "LocationLocalizationId": 856,
+    "LocationId": 113,
+    "LanguageCode": "JP-JP",
+    "Name": "潜ダンジョン - フロア - 15"
+  },
+  {
+    "LocationLocalizationId": 857,
+    "LocationId": 113,
+    "LanguageCode": "EN-GB",
+    "Name": "The Mega Mole Hole - 15"
+  },
+  {
+    "LocationLocalizationId": 858,
+    "LocationId": 113,
+    "LanguageCode": "FR-FR",
+    "Name": "Super Tauppidum - 15"
+  },
+  {
+    "LocationLocalizationId": 859,
+    "LocationId": 113,
+    "LanguageCode": "IT-IT",
+    "Name": "Tana delle Talpe Deluxe - 15"
+  },
+  {
+    "LocationLocalizationId": 860,
+    "LocationId": 113,
+    "LanguageCode": "DE-DE",
+    "Name": "Mega-Maulwurfbau - 15"
+  },
+  {
+    "LocationLocalizationId": 861,
+    "LocationId": 113,
+    "LanguageCode": "ES-ES",
+    "Name": "La Topera Limonera - 15"
+  },
+  {
+    "LocationLocalizationId": 862,
+    "LocationId": 113,
+    "LanguageCode": "ZH-TW",
+    "Name": "真追憶的鼴鼠迷宮 - 15"
+  },
+  {
+    "LocationLocalizationId": 863,
+    "LocationId": 113,
+    "LanguageCode": "ZH-CN",
+    "Name": "真回忆的鼹鼠迷宫 - 15"
+  },
+  {
+    "LocationLocalizationId": 864,
+    "LocationId": 113,
+    "LanguageCode": "KO-KR",
+    "Name": "진 추억의 두더지 던전 - 15"
+  },
+  {
+    "LocationLocalizationId": 865,
+    "LocationId": 114,
+    "LanguageCode": "JP-JP",
+    "Name": "潜ダンジョン - フロア - 14"
+  },
+  {
+    "LocationLocalizationId": 866,
+    "LocationId": 114,
+    "LanguageCode": "EN-GB",
+    "Name": "The Mega Mole Hole - 14"
+  },
+  {
+    "LocationLocalizationId": 867,
+    "LocationId": 114,
+    "LanguageCode": "FR-FR",
+    "Name": "Super Tauppidum - 14"
+  },
+  {
+    "LocationLocalizationId": 868,
+    "LocationId": 114,
+    "LanguageCode": "IT-IT",
+    "Name": "Tana delle Talpe Deluxe - 14"
+  },
+  {
+    "LocationLocalizationId": 869,
+    "LocationId": 114,
+    "LanguageCode": "DE-DE",
+    "Name": "Mega-Maulwurfbau - 14"
+  },
+  {
+    "LocationLocalizationId": 870,
+    "LocationId": 114,
+    "LanguageCode": "ES-ES",
+    "Name": "La Topera Limonera - 14"
+  },
+  {
+    "LocationLocalizationId": 871,
+    "LocationId": 114,
+    "LanguageCode": "ZH-TW",
+    "Name": "真追憶的鼴鼠迷宮 - 14"
+  },
+  {
+    "LocationLocalizationId": 872,
+    "LocationId": 114,
+    "LanguageCode": "ZH-CN",
+    "Name": "真回忆的鼹鼠迷宫 - 14"
+  },
+  {
+    "LocationLocalizationId": 873,
+    "LocationId": 114,
+    "LanguageCode": "KO-KR",
+    "Name": "진 추억의 두더지 던전 - 14"
   }
 ]
